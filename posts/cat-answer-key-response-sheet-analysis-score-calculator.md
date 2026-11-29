@@ -162,6 +162,7 @@ Do not wait for January scorecards to begin interview prep. Explore our curated 
 ---
 
 ## 🔗 Related Resources
+*   [CAT 2026 Answer Key Expected Date: Response Sheet & Link](/blog/cat-2026-expected-date-answer-key-response-sheet/)
 *   [CAT 2026 Score vs Percentile: What is a Good Score?](/blog/cat-2026-score-vs-percentile-what-is-a-good-score/)
 *   [Top MBA Colleges Accepting CAT Score 80-90 Percentile](/blog/mba-colleges-accepting-cat-score-80-90-percentile-2026/)
 *   [Top MBA Colleges in Delhi NCR Accepting CAT Score](/blog/top-mba-colleges-in-delhi-ncr-accepting-cat-score-2026/)
