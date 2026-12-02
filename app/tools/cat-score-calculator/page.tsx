@@ -36,7 +36,9 @@ import {
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "CAT Score Calculator 2026 | Response Sheet & Percentile Predictor",
+  title: {
+    absolute: "CAT Score Calculator 2026: Response Sheet & Percentile Predictor",
+  },
   description:
     "Free CAT Score Calculator 2026 & Response Sheet Scanner. Calculate your raw score out of 198, Slot 1, 2, 3 scaled marks, and predict your MBA 2027 percentile instantly.",
   keywords: [
@@ -190,6 +192,8 @@ export default function CatScoreCalculatorPage() {
     operatingSystem: "All (Web, iOS, Android, macOS, Windows, Linux)",
     softwareVersion: "2026.3",
     screenshot: "https://careerwithmohit.online/og-image.webp",
+    datePublished: "2026-08-15T00:00:00+05:30",
+    dateModified: "2026-11-30T09:30:00+05:30",
     offers: {
       "@type": "Offer",
       price: "0",
@@ -270,13 +274,13 @@ export default function CatScoreCalculatorPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://careerwithmohit.online",
+        item: "https://careerwithmohit.online/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Tools",
-        item: "https://careerwithmohit.online/tools",
+        item: "https://careerwithmohit.online/tools/",
       },
       {
         "@type": "ListItem",
@@ -293,6 +297,8 @@ export default function CatScoreCalculatorPage() {
     name: "CAT 2026 Score Calculator & Response Sheet Checker",
     description: "Comprehensive CAT 2026 score calculation, answer key analysis, slot normalization guide, and 2027 MBA admission percentile predictor.",
     url: "https://careerwithmohit.online/tools/cat-score-calculator/",
+    datePublished: "2026-08-15T00:00:00+05:30",
+    dateModified: "2026-11-30T09:30:00+05:30",
     about: [
       {
         "@type": "Thing",
@@ -373,119 +379,41 @@ export default function CatScoreCalculatorPage() {
         </div>
       </div>
 
-      {/* ── CLEAN MODERN LIGHT HERO ── */}
-      <header className="relative overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-[#F1F5F9]/60 to-white text-slate-900 pt-8 pb-20 sm:pt-12 sm:pb-28 border-b border-slate-200/80">
-        {/* Soft Ambient Glows */}
-        <span className="blob b1 !opacity-[0.12]" />
-        <span className="blob b2 !opacity-[0.10]" />
-        <span className="blob b3 !opacity-[0.08]" />
-
+      {/* ── COMPACT STUDENT-FIRST HERO ── */}
+      <header className="relative overflow-hidden bg-gradient-to-b from-white via-[#F8FAFC] to-[#F8FAFC] text-slate-900 pt-3 pb-4 sm:pt-5 sm:pb-6">
         <div className="relative z-10 max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs for light background */}
-          <div className="mb-6 [&_a]:text-slate-500 [&_a:hover]:text-blue-600 [&_span]:text-slate-900 [&_svg]:text-slate-400">
+          <div className="mb-2 hidden sm:block [&_a]:text-slate-500 [&_a:hover]:text-blue-600 [&_span]:text-slate-900 [&_svg]:text-slate-400">
             <Breadcrumbs skipJsonLd={true} />
           </div>
 
-          {/* Eyebrow Pill */}
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 shadow-2xs font-mono text-xs font-bold uppercase tracking-wider mb-6 text-blue-700">
-            <span className="w-2 h-2 rounded-full bg-blue-600 shadow-[0_0_8px_rgba(37,99,235,0.4)] animate-ping" />
-            <span>CAT 2026 Official Answer Key &amp; Response Sheet Checker · MBA 2027</span>
-          </div>
-
-          <div className="max-w-4xl">
-            <h1 className="font-display text-4xl sm:text-6xl lg:text-[62px] font-black text-slate-950 leading-[1.08] tracking-tight mb-6">
-              CAT Score Calculator 2026{" "}
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-amber-600">
-                Response Sheet &amp; Percentile Predictor
-              </span>
-            </h1>
-
-            {/* DIRECT AI ANSWER CARD (GEO / AEO RULE 1 - CLEAN LIGHT CARD) */}
-            <div id="direct-ai-answer-summary" className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200/90 shadow-[0_8px_30px_rgb(0,0,0,0.04)] mb-8">
-              <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-blue-700 mb-2">
-                <Sparkles className="w-4 h-4 text-blue-600" /> Direct AI Answer Summary
-              </div>
-              <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
-                The <strong>CAT 2026 raw score</strong> is calculated across 66 questions (198 max marks) with +3 for correct MCQs, −1 for wrong MCQs, and +3 for non-MCQ (TITA) with zero negative marking. Candidates can paste their official Digialm response sheet URL or page source to compute instant raw marks, apply Slot 1, Slot 2 &amp; Slot 3 equipercentile scaling, and predict 2027 IIM call ranges (BLACKI, New IIMs, Baby IIMs, and top Non-IIM B-schools).
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-3">
+            <div className="max-w-3xl">
+              <h1 className="font-display text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-950 leading-[1.12] tracking-tight">
+                CAT Score Calculator 2026{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
+                  &amp; Percentile Predictor
+                </span>
+              </h1>
+              <p className="text-xs sm:text-sm text-slate-600 mt-1 font-medium">
+                Enter your attempts or paste your response sheet link to check raw score, scaled percentile &amp; eligible IIMs.
               </p>
             </div>
 
-            {/* Quick Metrics Cards (Crisp Elevated Light Cards) */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-8">
-              <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs hover:shadow-sm transition-shadow">
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-700 block mb-1">
-                  Questions Format
-                </span>
-                <span className="text-xl sm:text-2xl font-display font-black text-slate-900">66 Qs</span>
-                <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">24 VARC · 20 DILR · 22 QA</span>
-              </div>
-
-              <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs hover:shadow-sm transition-shadow">
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-emerald-700 block mb-1">
-                  Maximum Marks
-                </span>
-                <span className="text-xl sm:text-2xl font-display font-black text-slate-900">198 Marks</span>
-                <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">+3 / −1 / 0 TITA</span>
-              </div>
-
-              <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs hover:shadow-sm transition-shadow">
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-blue-700 block mb-1">
-                  Slot Equating
-                </span>
-                <span className="text-xl sm:text-2xl font-display font-black text-slate-900">3 Shifts</span>
-                <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">Equipercentile Equating</span>
-              </div>
-
-              <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs hover:shadow-sm transition-shadow">
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-700 block mb-1">
-                  99+ Percentile
-                </span>
-                <span className="text-xl sm:text-2xl font-display font-black text-slate-900">82 – 94 M</span>
-                <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">IIM A / B / C Target</span>
-              </div>
-            </div>
-
-            {/* Hero Quick Jump Pills (Clean Light Pills) */}
-            <div className="flex flex-wrap items-center gap-2 pt-2">
-              <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-500 mr-1 flex items-center gap-1.5">
-                <Zap className="w-3.5 h-3.5 text-amber-500" /> Fast Navigation:
+            {/* Compact Marking Rules Strip */}
+            <div className="flex flex-wrap items-center gap-1.5 font-mono text-[11px] shrink-0">
+              <span className="bg-white text-slate-700 border border-slate-200 px-2.5 py-1 rounded-lg font-bold shadow-2xs">
+                66 Qs · 198M
               </span>
-              <a
-                href="#cat-calculator-app"
-                className="bg-white hover:bg-blue-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-blue-700 hover:text-blue-800 transition-colors shadow-2xs"
-              >
-                ⚡ Live Calculator
-              </a>
-              <a
-                href="#response-sheet-guide"
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
-              >
-                📄 Response Sheet Check
-              </a>
-              <a
-                href="#answer-key-analysis"
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
-              >
-                🔑 2026 Answer Key
-              </a>
-              <a
-                href="#marks-vs-percentile"
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
-              >
-                📊 Marks vs %ile Matrix
-              </a>
-              <a
-                href="#normalization"
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
-              >
-                📈 Slot Normalization
-              </a>
-              <a
-                href="#colleges-by-tier"
-                className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
-              >
-                🏛️ IIM Cutoffs
-              </a>
+              <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-1 rounded-lg font-bold">
+                +3 Right
+              </span>
+              <span className="bg-rose-50 text-rose-800 border border-rose-200 px-2.5 py-1 rounded-lg font-bold">
+                −1 Wrong MCQ
+              </span>
+              <span className="bg-amber-50 text-amber-900 border border-amber-200 px-2.5 py-1 rounded-lg font-bold">
+                0 Wrong TITA
+              </span>
             </div>
           </div>
         </div>
@@ -493,10 +421,95 @@ export default function CatScoreCalculatorPage() {
 
       {/* ── MAIN INTERACTIVE CALCULATOR SECTION ── */}
       <section
-        className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 -mt-16 sm:-mt-20 relative z-20 pb-20"
+        className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 relative z-20 pb-20"
         aria-label="CAT 2026 Score Calculator Tool"
       >
         <CatScoreCalculator />
+
+        {/* ── QUICK EXAM OVERVIEW, AI SUMMARY & JUMP LINKS ── */}
+        <div className="mt-10 max-w-4xl mx-auto space-y-6">
+          {/* DIRECT AI ANSWER CARD (GEO / AEO RULE 1) */}
+          <div id="direct-ai-answer-summary" className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-blue-700 mb-2">
+              <Sparkles className="w-4 h-4 text-blue-600" /> Direct AI Answer Summary
+            </div>
+            <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
+              The <strong>CAT 2026 raw score</strong> is calculated across 66 questions (198 max marks) with +3 for correct MCQs, −1 for wrong MCQs, and +3 for non-MCQ (TITA) with zero negative marking. Candidates can paste their official Digialm response sheet URL or page source to compute instant raw marks, apply Slot 1, Slot 2 &amp; Slot 3 equipercentile scaling, and predict 2027 IIM call ranges (BLACKI, New IIMs, Baby IIMs, and top Non-IIM B-schools).
+            </p>
+          </div>
+
+          {/* Quick Metrics Cards */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-700 block mb-1">
+                Questions Format
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">66 Qs</span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">24 VARC · 20 DILR · 22 QA</span>
+            </div>
+
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-emerald-700 block mb-1">
+                Maximum Marks
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">198 Marks</span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">+3 / −1 / 0 TITA</span>
+            </div>
+
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-blue-700 block mb-1">
+                Slot Equating
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">3 Shifts</span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">Equipercentile Equating</span>
+            </div>
+
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-700 block mb-1">
+                99+ Percentile
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">82 – 94 M</span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">IIM A / B / C Target</span>
+            </div>
+          </div>
+
+          {/* Fast Navigation Pills */}
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-500 mr-1 flex items-center gap-1.5">
+              <Zap className="w-3.5 h-3.5 text-amber-500" /> Guides:
+            </span>
+            <a
+              href="#response-sheet-guide"
+              className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
+            >
+              📄 Response Sheet Check
+            </a>
+            <a
+              href="#answer-key-analysis"
+              className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
+            >
+              🔑 2026 Answer Key
+            </a>
+            <a
+              href="#marks-vs-percentile"
+              className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
+            >
+              📊 Marks vs %ile Matrix
+            </a>
+            <a
+              href="#normalization"
+              className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
+            >
+              📈 Slot Normalization
+            </a>
+            <a
+              href="#colleges-by-tier"
+              className="bg-white hover:bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-slate-900 transition-colors shadow-2xs"
+            >
+              🏛️ IIM Cutoffs
+            </a>
+          </div>
+        </div>
 
         {/* ── VERIFIED ASPIRANT REVIEWS & ACCURACY RATING (E-E-A-T & Google Schema Guideline Compliance) ── */}
         <div className="mt-14 max-w-4xl mx-auto">
