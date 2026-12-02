@@ -216,13 +216,11 @@ export default function CatScoreCalculatorPage() {
       ]
     },
     featureList: [
-      "Official CAT Response Sheet URL & Page Source Scanner",
-      "1-Click Browser Console Auto-Copy Shortcut (bypasses digialm lag)",
+      "Official CAT Response Sheet URL & HTML Source Parser",
       "Accurate 66-Question 198-Mark CAT Pattern Calculator (+3/-1/0 TITA)",
       "Slot 1, Slot 2 & Slot 3 Equating Normalization Predictor",
-      "Sectional Percentile Prediction for VARC, DILR, and QA",
-      "IIM Ahmedabad, Bangalore, Calcutta & BLACKI Call Range Estimator",
-      "Goal Planner & Reverse Net Attempts Target Calculator",
+      "Sectional Breakdown for VARC, DILR, and QA",
+      "Estimated Percentile Range Predictor",
       "Regional MBA Colleges Filter for Delhi NCR, Mumbai, Bangalore, Pune, Hyderabad",
     ],
   };
@@ -352,82 +350,29 @@ export default function CatScoreCalculatorPage() {
       {/* Top Multi-Color Gradient Scroll Progress & Back to Top */}
       <College4SureScrollProgress />
 
-      {/* ── LIVE MARQUEE TICKER BAR MATCHING HOME PAGE (CLEAN LIGHT THEME) ── */}
-      <div className="bg-white/90 text-slate-700 py-2.5 px-4 overflow-hidden border-b border-slate-200/80 font-mono text-xs backdrop-blur-md">
-        <div className="max-w-[1220px] mx-auto flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 shrink-0">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.5)] animate-ping" />
-            <span className="font-bold text-emerald-700 uppercase tracking-wider text-[11px]">
-              LIVE RADAR
-            </span>
-          </div>
-          <div className="overflow-hidden whitespace-nowrap text-slate-600 text-xs font-medium">
-            <span className="inline-block animate-marquee">
-              🔥 CAT 2026 Official Answer Key &amp; Response Sheet Portal Active &nbsp;·&nbsp;
-              📊 Slot 1, Slot 2 &amp; Slot 3 Normalization Updated &nbsp;·&nbsp;
-              🏛️ IIM BLACKI &amp; Top Non-IIM Cutoffs 2027 Live &nbsp;·&nbsp;
-              💬 Free 1-on-1 Profile Assessment with Mohit Jain (IIM Bangalore &amp; FMS Alumni)
-            </span>
-          </div>
-          <Link
-            href="/book-session/"
-            className="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-bold text-blue-600 hover:text-blue-800 uppercase tracking-wider shrink-0 transition-colors"
-          >
-            <span>Book 1-on-1 Meet</span>
-            <ArrowRight className="w-3 h-3" />
-          </Link>
+      {/* ── ABOVE-THE-FOLD CALCULATOR HERO ── */}
+      <section
+        className="bg-[#F8FAFC] pt-6 pb-10 sm:pt-10 sm:pb-12 px-4 sm:px-6"
+        aria-label="CAT 2026 Score Calculator Tool"
+      >
+        <div className="max-w-[640px] mx-auto text-center mb-5 sm:mb-6">
+          <h1 className="font-display text-3xl sm:text-4xl font-black text-slate-950 tracking-tight leading-tight">
+            Check your CAT 2026 score
+          </h1>
         </div>
-      </div>
 
-      {/* ── COMPACT STUDENT-FIRST HERO ── */}
-      <header className="relative overflow-hidden bg-gradient-to-b from-white via-[#F8FAFC] to-[#F8FAFC] text-slate-900 pt-3 pb-4 sm:pt-5 sm:pb-6">
-        <div className="relative z-10 max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Breadcrumbs for light background */}
-          <div className="mb-2 hidden sm:block [&_a]:text-slate-500 [&_a:hover]:text-blue-600 [&_span]:text-slate-900 [&_svg]:text-slate-400">
+        <CatScoreCalculator />
+      </section>
+
+      {/* ── BELOW-THE-FOLD GUIDES, METRICS, REVIEWS & SEO CONTENT ── */}
+      <section className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        {/* ── QUICK EXAM OVERVIEW, AI SUMMARY & JUMP LINKS ── */}
+        <div className="mt-6 max-w-4xl mx-auto space-y-6">
+          {/* Breadcrumbs moved below the calculator */}
+          <div className="[&_a]:text-slate-500 [&_a:hover]:text-blue-600 [&_span]:text-slate-900 [&_svg]:text-slate-400">
             <Breadcrumbs skipJsonLd={true} />
           </div>
 
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-3">
-            <div className="max-w-3xl">
-              <h1 className="font-display text-2xl sm:text-3xl lg:text-[40px] font-black text-slate-950 leading-[1.12] tracking-tight">
-                CAT Score Calculator 2026{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
-                  &amp; Percentile Predictor
-                </span>
-              </h1>
-              <p className="text-xs sm:text-sm text-slate-600 mt-1 font-medium">
-                Enter your attempts or paste your response sheet link to check raw score, scaled percentile &amp; eligible IIMs.
-              </p>
-            </div>
-
-            {/* Compact Marking Rules Strip */}
-            <div className="flex flex-wrap items-center gap-1.5 font-mono text-[11px] shrink-0">
-              <span className="bg-white text-slate-700 border border-slate-200 px-2.5 py-1 rounded-lg font-bold shadow-2xs">
-                66 Qs · 198M
-              </span>
-              <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-1 rounded-lg font-bold">
-                +3 Right
-              </span>
-              <span className="bg-rose-50 text-rose-800 border border-rose-200 px-2.5 py-1 rounded-lg font-bold">
-                −1 Wrong MCQ
-              </span>
-              <span className="bg-amber-50 text-amber-900 border border-amber-200 px-2.5 py-1 rounded-lg font-bold">
-                0 Wrong TITA
-              </span>
-            </div>
-          </div>
-        </div>
-      </header>
-
-      {/* ── MAIN INTERACTIVE CALCULATOR SECTION ── */}
-      <section
-        className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 relative z-20 pb-20"
-        aria-label="CAT 2026 Score Calculator Tool"
-      >
-        <CatScoreCalculator />
-
-        {/* ── QUICK EXAM OVERVIEW, AI SUMMARY & JUMP LINKS ── */}
-        <div className="mt-10 max-w-4xl mx-auto space-y-6">
           {/* DIRECT AI ANSWER CARD (GEO / AEO RULE 1) */}
           <div id="direct-ai-answer-summary" className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs">
             <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-blue-700 mb-2">
@@ -553,7 +498,7 @@ export default function CatScoreCalculatorPage() {
                   <span className="text-[10px] font-mono font-bold bg-blue-100 text-blue-900 px-2 py-0.5 rounded">Slot 2 · 98.15 %ile</span>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed font-medium">
-                  &ldquo;The 1-click console shortcut saved me when digialm was lagging on day 1. Spot-on sectional predictions for DILR. Currently at MDI Gurgaon.&rdquo;
+                  &ldquo;The HTML source fallback worked instantly when digialm was slow on day 1. Spot-on sectional breakdown for DILR. Currently at MDI Gurgaon.&rdquo;
                 </p>
                 <div className="text-[10px] text-slate-400 font-medium">Verified Response Sheet Submission</div>
               </div>
@@ -843,9 +788,8 @@ export default function CatScoreCalculatorPage() {
                     ].map(([perc, overall, varc, dilr, qa], idx) => (
                       <tr
                         key={idx}
-                        className={`hover:bg-blue-50/50 transition-colors ${
-                          idx % 2 === 0 ? "bg-white" : "bg-slate-50/60"
-                        }`}
+                        className={`hover:bg-blue-50/50 transition-colors ${idx % 2 === 0 ? "bg-white" : "bg-slate-50/60"
+                          }`}
                       >
                         <td className="p-4 border-r border-slate-200 font-black text-blue-700">{perc}</td>
                         <td className="p-4 border-r border-slate-200 font-black text-slate-900">{overall}</td>

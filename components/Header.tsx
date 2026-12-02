@@ -147,7 +147,7 @@ export function Header() {
             </div>
 
             {/* Center: Prominent Education Portal Search Bar */}
-            <div className="hidden md:flex flex-1 max-w-xl lg:max-w-2xl mx-4 lg:mx-8 items-center justify-center">
+            <div className="hidden md:flex flex-1 min-w-0 max-w-xl lg:max-w-2xl mx-2 lg:mx-8 items-center justify-center">
               <SearchInput isMobile={false} />
             </div>
 

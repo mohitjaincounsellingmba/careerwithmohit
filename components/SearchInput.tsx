@@ -316,7 +316,7 @@ function SearchInputInner({
           }}
           onFocus={() => setIsOpen(true)}
           onKeyDown={handleKeyDown}
-          className="h-full flex-1 bg-transparent px-1 text-[13px] font-medium text-slate-900 placeholder:text-slate-400 focus:outline-none"
+          className="h-full flex-1 min-w-0 bg-transparent px-1 text-[13px] font-medium text-slate-900 placeholder:text-slate-400 focus:outline-none"
         />
 
         {/* Clear Button (When Query Exists) */}

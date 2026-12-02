@@ -1,27 +1,80 @@
+import {
+  parseCatResponseSheetHtml,
+  validateCatResponseUrl,
+} from "../../lib/cat-response-parser";
+
 type PagesFunction = (context: { request: Request }) => Response | Promise<Response>;
 
 export const onRequestPost: PagesFunction = async ({ request }) => {
   try {
-    const { url } = await request.json() as { url?: string };
-    if (!url || (!url.includes("digialm.com") && !url.includes("iimcat.ac.in") && !url.includes("nta.ac.in") && !url.includes("tcsion.com"))) {
-      return Response.json({ error: "Please provide a valid CAT / NTA Response Sheet URL (e.g., cdn.digialm.com or iimcat.ac.in)." }, { status: 400 });
+    const body = (await request.json()) as { url?: unknown; html?: unknown };
+    let pageHtml = typeof body.html === "string" ? body.html : "";
+
+    if (!pageHtml) {
+      const urlStr = typeof body.url === "string" ? body.url : "";
+      const validation = validateCatResponseUrl(urlStr);
+      if (!validation.valid || !validation.normalizedUrl) {
+        return Response.json(
+          { error: validation.error || "Invalid CAT response sheet URL." },
+          { status: 400 }
+        );
+      }
+
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 15000);
+        const response = await fetch(validation.normalizedUrl, {
+          headers: {
+            "User-Agent":
+              "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+            Accept:
+              "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-IN,en;q=0.9",
+          },
+          signal: controller.signal,
+        });
+        clearTimeout(timer);
+
+        if (!response.ok) {
+          return Response.json(
+            {
+              error:
+                "Could not fetch that response sheet link directly. Please use 'Paste HTML source' below (open your link, press Ctrl+U / View Page Source, copy all, and paste it here).",
+              suggestHtmlFallback: true,
+            },
+            { status: 422 }
+          );
+        }
+
+        pageHtml = await response.text();
+      } catch {
+        return Response.json(
+          {
+            error:
+              "Could not reach the response sheet server directly. Please use 'Paste HTML source' below (open your link, View Page Source, copy all, and paste it here).",
+            suggestHtmlFallback: true,
+          },
+          { status: 422 }
+        );
+      }
     }
-    const response = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
-    if (!response.ok) return Response.json({ error: "Failed to access the response sheet." }, { status: 400 });
-    const html = await response.text();
-    const questions = html.split(/<div\s+class="question-pnl"/i).slice(1).map((block) => {
-      const value = (pattern: RegExp, fallback: string) => block.match(pattern)?.[1]?.replace(/&nbsp;/g, "").trim() || fallback;
-      return {
-        qNum: value(/Q\.\s*(\d+)/i, "Unknown"),
-        questionId: value(/Question\s*ID\s*:\s*(?:<\/td>\s*<td[^>]*>)?\s*(\d+)/i, "Unknown"),
-        status: value(/Status\s*:\s*(?:<\/td>\s*<td[^>]*>)?\s*([^<>\n\r]+?)/i, "Unknown"),
-        chosenOption: value(/Chosen\s*Option\s*:\s*(?:<\/td>\s*<td[^>]*>)?\s*([^<>\n\r]+?)/i, "--"),
-      };
-    }).filter((question) => question.questionId !== "Unknown");
-    if (!questions.length) return Response.json({ error: "No question data found." }, { status: 400 });
-    const answeredCount = questions.filter((question) => question.status.toLowerCase().includes("answered") || !["", "--"].includes(question.chosenOption)).length;
-    return Response.json({ success: true, data: { totalFetched: questions.length, answeredCount, unansweredCount: questions.length - answeredCount, questions } });
+
+    const parsed = parseCatResponseSheetHtml(pageHtml);
+    if (!parsed.ok) {
+      return Response.json(
+        { error: parsed.error, suggestHtmlFallback: true },
+        { status: 422 }
+      );
+    }
+
+    return Response.json({
+      success: true,
+      data: parsed.data,
+    });
   } catch {
-    return Response.json({ error: "An unexpected error occurred during analysis." }, { status: 500 });
+    return Response.json(
+      { error: "Could not read that request. Please try again or enter marks manually." },
+      { status: 400 }
+    );
   }
 };

@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Sparkles, ArrowRight, Flame, Bell, X } from "lucide-react";
 
 interface AlertItem {
@@ -49,6 +50,7 @@ const ALERTS: AlertItem[] = [
 ];
 
 export function EducationTicker() {
+  const pathname = usePathname();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isVisible, setIsVisible] = useState(true);
 
@@ -59,7 +61,7 @@ export function EducationTicker() {
     return () => clearInterval(timer);
   }, []);
 
-  if (!isVisible) return null;
+  if (pathname?.startsWith("/tools/cat-score-calculator") || !isVisible) return null;
 
   const currentAlert = ALERTS[currentIndex];
 
