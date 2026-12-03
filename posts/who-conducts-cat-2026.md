@@ -147,7 +147,7 @@ The official portal is [iimcat.ac.in](https://iimcat.ac.in). Be careful of phish
 ### Need Profile Analysis and Strategy?
 Preparing for CAT 2026 requires more than just studies—it requires profile building to secure final calls from the top IIMs.
 
-[👉 Connect with Mohit Jain for Profile Analysis and Personalized MBA Mentorship](/inquiry)
+[👉 Connect with Mohit Jain for Profile Analysis and Personalized MBA Mentorship](/inquiry/)
 
 *Related Posts:*
 * [CAT 2026 Preparation Strategy & Roadmap](/blog/cat-2026-preparation-strategy-syllabus-dates/)
@@ -157,6 +157,6 @@ Preparing for CAT 2026 requires more than just studies—it requires profile bui
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

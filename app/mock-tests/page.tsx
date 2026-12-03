@@ -419,12 +419,12 @@ export default function MockTestHubPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/tools/mock-test/xat/" className="hover:text-amber-700 transition-colors">
+                    <Link href="/tools/xat-mock-test/" className="hover:text-amber-700 transition-colors">
                       → XAT Decision Making &amp; QA-DI mock test
                     </Link>
                   </li>
                   <li>
-                    <Link href="/tools/mock-test/snap/" className="hover:text-amber-700 transition-colors">
+                    <Link href="/tools/snap-mock-test/" className="hover:text-amber-700 transition-colors">
                       → SNAP SIBM Pune 60-minute test series
                     </Link>
                   </li>
@@ -475,7 +475,7 @@ export default function MockTestHubPage() {
                 </h3>
                 <ul className="space-y-2 text-xs font-semibold text-slate-600">
                   <li>
-                    <Link href="/tools/mock-test/ielts/" className="hover:text-purple-700 transition-colors">
+                    <Link href="/tools/ielts-mock-test/" className="hover:text-purple-700 transition-colors">
                       → IELTS Academic complete 4-module test
                     </Link>
                   </li>
@@ -490,7 +490,7 @@ export default function MockTestHubPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/tools/mock-test/duolingo/" className="hover:text-purple-700 transition-colors">
+                    <Link href="/tools/duolingo-mock-test/" className="hover:text-purple-700 transition-colors">
                       → Duolingo English test online practice
                     </Link>
                   </li>

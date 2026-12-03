@@ -79,7 +79,7 @@ CURaj provides excellent residential facilities, making it highly accommodating 
 *   [Pondicherry University Review 2026](/blog/pondicherry-university-review-2026/)
 *   [Babasaheb Bhimrao Ambedkar University (BBAU) Review 2026](/blog/babasaheb-bhimrao-ambedkar-university-bbau-review-2026/)
 
-[👉 Get Admission Consultation for Top Central Universities!](/inquiry)
+[👉 Get Admission Consultation for Top Central Universities!](/inquiry/)
 
 ---
 
@@ -97,6 +97,6 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -119,7 +119,7 @@ The NTA’s role is limited to conducting the exam, releasing answer keys, and d
 
 Are you confused about choosing the right college based on your CUET scores? Filling out preference sheets for DU, BHU, or IP University can be stressful. Let experts handle the strategy for you.
 
-[👉 Get Expert Admission Guidance - Connect with Mohit Jain!](/inquiry)
+[👉 Get Expert Admission Guidance - Connect with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -142,6 +142,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

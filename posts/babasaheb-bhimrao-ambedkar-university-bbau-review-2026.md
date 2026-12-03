@@ -94,7 +94,7 @@ BBAU provides on-campus hostel facilities for both boys and girls, ensuring a sa
 *   [University of Hyderabad (UoH) Review 2026](/blog/university-of-hyderabad-uoh-review-2026/)
 *   [BML Munjal University Placement Review 2025](/blog/bml-munjal-university-placement-review-2025/)
 
-[👉 Get Admission Consultation for Central Universities!](/inquiry)
+[👉 Get Admission Consultation for Central Universities!](/inquiry/)
 
 ---
 
@@ -112,6 +112,6 @@ Specializations in Business Analytics, Digital Marketing, Finance, and Internati
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

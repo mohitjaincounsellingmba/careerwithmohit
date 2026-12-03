@@ -220,9 +220,9 @@ The total program tuition fee for 2-year **PGDM** is approximately **₹9.25 Lak
 
 Explore further comparisons and guides to plan your management education journey:
 
-*   [Top Tier MBA Colleges 2026–2027: Compare Fees, Placements & Cutoffs](/top-tier-mba-colleges)
-*   [MBA & PGDM Direct Admission 2027: Complete Eligibility Guide](/mba-pgdm-admission-2027)
-*   [Explore & Compare Top Colleges in Bangalore](/colleges)
+*   [Top Tier MBA Colleges 2026–2027: Compare Fees, Placements & Cutoffs](/top-tier-mba-colleges/)
+*   [MBA & PGDM Direct Admission 2027: Complete Eligibility Guide](/mba-pgdm-admission-2027/)
+*   [Explore & Compare Top Colleges in Bangalore](/colleges/)
 *   [CAT 2026 Percentile Calculator & College Matcher](/tools/cat-mock-test/)
 
 [InquiryCard title="Get Direct Admission Counseling for GIBS Bangalore" subtitle="Verify your eligibility, check cutoff percentiles, and download official placement brochures instantly." ctaText="Apply Now / Check Eligibility"]
@@ -231,7 +231,7 @@ Explore further comparisons and guides to plan your management education journey
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

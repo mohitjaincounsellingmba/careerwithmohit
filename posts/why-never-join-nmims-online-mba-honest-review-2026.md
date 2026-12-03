@@ -35,7 +35,7 @@ faqs:
       MBA do so by leveraging their **previous work experience**, not the degree
       itself.
   - question: Is the degree certificate different from the Mumbai campus?
-    answer: "Yes. It clearly mentions \"NMIMS Global Access School for Continuing Education.\" Every HR will know the difference immediately.\n\n[\U0001F449 Get a Free Career Audit Before You Pay!](/inquiry)\n\n**Don't Let Marketing Define Your Future.**\nAt **CareerWithMohit**, we help you find the **ROI** (Return on Investment), not just the brand. \n\n[\U0001F449 Speak to an Honest Consultant Now!](/inquiry)"
+    answer: "Yes. It clearly mentions \"NMIMS Global Access School for Continuing Education.\" Every HR will know the difference immediately.\n\n[\U0001F449 Get a Free Career Audit Before You Pay!](/inquiry/)\n\n**Don't Let Marketing Define Your Future.**\nAt **CareerWithMohit**, we help you find the **ROI** (Return on Investment), not just the brand. \n\n[\U0001F449 Speak to an Honest Consultant Now!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -102,12 +102,12 @@ Highly unlikely. Most students who secure high packages after an online MBA do s
 **3. Is the degree certificate different from the Mumbai campus?**
 Yes. It clearly mentions "NMIMS Global Access School for Continuing Education." Every HR will know the difference immediately.
 
-[👉 Get a Free Career Audit Before You Pay!](/inquiry)
+[👉 Get a Free Career Audit Before You Pay!](/inquiry/)
 
 **Don't Let Marketing Define Your Future.**
 At **CareerWithMohit**, we help you find the **ROI** (Return on Investment), not just the brand. 
 
-[👉 Speak to an Honest Consultant Now!](/inquiry)
+[👉 Speak to an Honest Consultant Now!](/inquiry/)
 
 
 
@@ -118,7 +118,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

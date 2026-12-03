@@ -71,7 +71,7 @@ state: Delhi NCR
 *   [SOIL Gurgaon Placement Review 2025](/blog/soil-gurgaon-placement-review-2025/)
 *   [BIMTECH Placement Review 2024-2025](/blog/bimtech-greater-noida-placement-review-2025/)
 
-[👉 Need Admission Help for [Jaipuria Noida](/colleges/jaipuria-noida/)? Click Here!](/inquiry)
+[👉 Need Admission Help for [Jaipuria Noida](/colleges/jaipuria-noida/)? Click Here!](/inquiry/)
 
 ---
 
@@ -95,6 +95,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

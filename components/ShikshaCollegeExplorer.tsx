@@ -98,28 +98,28 @@ export function ShikshaCollegeExplorer() {
                 location: "BANGALORE",
                 badge: "Highest: 45 LPA",
                 tagline: "Top Engg College in India | Placements",
-                href: "/colleges/nhce-bangalore",
+                href: "/colleges/nhce-bangalore/",
               },
               {
                 name: "AMITY UNIVERSITY",
                 location: "NOIDA (DELHI NCR)",
                 badge: "Ranked Top 3% Globally",
                 tagline: "Admissions Open 2026-27 | MBA & B.Tech",
-                href: "/colleges/amity-noida",
+                href: "/colleges/amity-noida/",
               },
               {
                 name: "SRM UNIVERSITY DELHI-NCR",
                 location: "SONEPAT",
                 badge: "NAAC A+ Accredited",
                 tagline: "High Placement Ratio | AICTE Approved",
-                href: "/colleges/srm-institute-of-science-and-technology-kattankulathur",
+                href: "/colleges/srm-institute-of-science-and-technology-kattankulathur/",
               },
               {
                 name: "IIM INDORE - INDIAN INSTITUTE OF MGMT",
                 location: "INDORE",
                 badge: "Ranked 4 for IIMs",
                 tagline: "Tier-1 Cutoffs & Audited Placements",
-                href: "/colleges/iim-indore",
+                href: "/colleges/iim-indore/",
               },
             ].map((inst, idx) => (
               <Link

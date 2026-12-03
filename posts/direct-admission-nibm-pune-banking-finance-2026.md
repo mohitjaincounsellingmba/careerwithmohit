@@ -97,7 +97,7 @@ For a specialized career in **Banking and Financial Risk Management**, NIBM is c
 - [Best MBA Colleges in Pune 2026](/blog/best-mba-colleges-in-pune-2026/)
 - [Direct MBA Admission in India Master List](/blog/direct-mba-admission-india/)
 
-[👉 Want to build a career in Banking? Get a free profile evaluation from Mohit Jain today!](/inquiry)
+[👉 Want to build a career in Banking? Get a free profile evaluation from Mohit Jain today!](/inquiry/)
 
 
 
@@ -107,6 +107,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

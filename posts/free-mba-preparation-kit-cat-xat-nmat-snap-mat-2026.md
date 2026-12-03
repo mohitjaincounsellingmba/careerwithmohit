@@ -44,7 +44,7 @@ faqs:
   - question: How can I download the MBA Preparation Starter Kit?
     answer: >-
       You can access and download the complete PDF kit instantly by visiting the
-      [Free MBA Preparation Kit Portal](/starter-kit), submitting your target
+      [Free MBA Preparation Kit Portal](/starter-kit/), submitting your target
       exam and specialization preferences, and unlocking direct high-speed PDF
       downloads.
   - question: Is this MBA Preparation Kit completely free?
@@ -72,7 +72,7 @@ Every year, over **3.5 Lakh candidates** register for management entrance exams 
 
 Whether you are preparing for **CAT, XAT, NMAT, SNAP, MAT, or CMAT**, relying on scattered YouTube videos and unverified forum threads wastes precious prep time. 
 
-To bridge this critical gap, we have built the **[100% Free MBA Preparation Kit 2026-27](https://careerwithmohit.online/starter-kit)** — an all-in-one digital toolkit packed with official syllabus breakdowns, verified 4-tier percentile cutoff placement reports, 100 trending GDPI interview frameworks, and financial aid guides.
+To bridge this critical gap, we have built the **[100% Free MBA Preparation Kit 2026-27](https://www.careerwithmohit.online/starter-kit/)** — an all-in-one digital toolkit packed with official syllabus breakdowns, verified 4-tier percentile cutoff placement reports, 100 trending GDPI interview frameworks, and financial aid guides.
 
 ---
 
@@ -97,7 +97,7 @@ Choosing the right mix of entrance exams is the single most important strategic 
 
 ## What is Inside the Free MBA Preparation Kit 2026-27?
 
-The **[Free MBA Preparation Starter Kit](/starter-kit)** is engineered as a zero-fluff, highly actionable resource repository. Here is a granular preview of what you will unlock upon instant PDF download:
+The **[Free MBA Preparation Starter Kit](/starter-kit/)** is engineered as a zero-fluff, highly actionable resource repository. Here is a granular preview of what you will unlock upon instant PDF download:
 
 ```mermaid
 graph TD
@@ -159,7 +159,7 @@ Unlike generic ranking tables, the Starter Kit organizes B-Schools into **4 tran
 └───────────────────┴────────────────────────────┴────────────────────┴───────────────────────┘
 ```
 
-You can interactively explore and filter these colleges directly on the **[Starter Kit Placement Table](/starter-kit#placement-data)**.
+You can interactively explore and filter these colleges directly on the **[Starter Kit Placement Table](/starter-kit/#placement-data)**.
 
 ---
 
@@ -246,7 +246,7 @@ Month 6: Exam Simulation & Score Maximization
 
 Getting instant access to all 6 study guides, syllabus PDFs, and placement master reports takes less than 30 seconds:
 
-1. **Step 1:** Visit the official **[Free MBA Preparation Kit Portal](https://careerwithmohit.online/starter-kit)**.
+1. **Step 1:** Visit the official **[Free MBA Preparation Kit Portal](https://www.careerwithmohit.online/starter-kit/)**.
 2. **Step 2:** Fill in your details (Full Name, Active WhatsApp Number, Target MBA Entrance Exam, and Preferred Specialization like Marketing, Finance, HR, Business Analytics, or Operations).
 3. **Step 3:** Click **"Download 100% Free Preparation Kit (PDF)"**.
 4. **Step 4:** Instantly unlock direct download links for all syllabus PDFs, percentile cutoff sheets, and the 100 GDPI question bank.
@@ -264,7 +264,7 @@ To supercharge your admission journey, explore our in-depth analysis of major en
 
 * **[All About CAT Exam 2026: Pattern, Registration & Cutoffs](/blog/all-about-cat-exam/)**
 * **[All About XAT Exam 2026: Decision Making & XLRI Cutoffs](/blog/all-about-xat-exam/)**
-* **[All About NMAT Exam 2026: [NMIMS Mumbai](/colleges/nmims-mumbai/) Cutoffs & Scoring](/blog/all-about-nmat-exam)**
+* **[All About NMAT Exam 2026: [NMIMS Mumbai](/colleges/nmims-mumbai/) Cutoffs & Scoring](/blog/all-about-nmat-exam/)**
 * **[All About SNAP Exam 2026: Symbiosis Institutes & Strategy](/blog/all-about-snap-exam/)**
 * **[All About MAT Exam 2026: Frequency, Syllabuses & Colleges](/blog/all-about-mat-exam/)**
 * **[All About CMAT Exam 2026: Top Accepting Colleges & Strategy](/blog/all-about-cmat-exam/)**
@@ -279,7 +279,7 @@ To supercharge your admission journey, explore our in-depth analysis of major en
 The kit includes official exam syllabuses with sectional weightage for CAT, XAT, NMAT, SNAP, MAT & CMAT; 4-tier percentile cutoff placement master reports; 100 trending GDPI & WAT topics with IIM alumni frameworks; DRCC Bihar Student Credit Card approved private B-school guides; and month-by-month study roadmaps.
 
 ### 2. How can I download the MBA Preparation Starter Kit?
-You can access and download the complete PDF kit instantly by visiting the [Free MBA Preparation Kit Portal](/starter-kit), submitting your target exam and specialization preferences, and unlocking direct high-speed PDF downloads.
+You can access and download the complete PDF kit instantly by visiting the [Free MBA Preparation Kit Portal](/starter-kit/), submitting your target exam and specialization preferences, and unlocking direct high-speed PDF downloads.
 
 ### 3. Is this MBA Preparation Kit completely free?
 Yes, the entire MBA Preparation Kit is 100% free with no hidden paywalls. It is curated by career counsellor Mohit Jain to assist MBA and PGDM aspirants across India in making data-backed admission and preparation decisions.
@@ -294,6 +294,6 @@ Yes, premier institutions like [NMIMS Mumbai](/colleges/nmims-mumbai/) (via NMAT
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

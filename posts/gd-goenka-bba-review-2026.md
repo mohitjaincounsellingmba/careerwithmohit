@@ -129,7 +129,7 @@ If you are still confused, check our comparison guides:
 *   **GD Goenka vs. [Amity University](/colleges/amity-noida/):** Amity has a larger brand, but Goenka offers a more personalized "campus-life" experience.
 *   **GD Goenka vs. [Bennett University](/colleges/bennett-greater-noida/):** Both are premium; Bennett is stronger for Tech-integrated business, while Goenka is great for core Marketing and Finance.
 
-[👉 Apply to GD Goenka BBA 2026](/inquiry) | [💬 Get a Private Career Counselling Session](/inquiry)
+[👉 Apply to GD Goenka BBA 2026](/inquiry/) | [💬 Get a Private Career Counselling Session](/inquiry/)
 
 ---
 
@@ -153,6 +153,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

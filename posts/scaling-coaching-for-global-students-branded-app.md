@@ -131,7 +131,7 @@ Yes, but **Email and In-App Chat** are preferred in western markets for a more p
 **Don't Just Teach Your Neighborhood—Teach the World.**
 Geography is a constraint of the past. Your teaching expertise is a global asset. Don't waste your revenue by staying local. Mohit Jain provides a **"Global Market Audit"**—helping you set up international gateways, multi-currency pricing, and the branded app that positions your academy as a world-class institution in 2026.
 
-[👉 Take My Academy Global](/inquiry/) | [💬 Chat with Mohit](/inquiry)
+[👉 Take My Academy Global](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -141,6 +141,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

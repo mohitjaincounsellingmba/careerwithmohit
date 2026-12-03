@@ -77,7 +77,7 @@ Located in Dehmi Kalan, Jaipur, **MUJ** operates as a separate state university 
 - **Top Courses:** CSE (AI & ML), CSE (Data Science), Information Technology.
 - **Fees:** The total B.Tech tuition fee costs around **₹16 - ₹18 Lakhs**, with luxury hostel options pushing total expenses up.
 - **Placements:** Growing exceptionally fast. Top coders secure packages above **₹40 LPA** with Amazon, Microsoft, and Dell. Average CSE placements sit comfortably at **₹8 - ₹10 LPA**.
-- **Direct Admission Info:** Since MUJ operates slightly differently, students with lower MET scores often seek premium branch entries here. Read our extensive guide on [Direct Admission in [Manipal University Jaipur](/colleges/manipal-university-jaipur/) B.Tech 2026](/blog/direct-admission-manipal-university-jaipur-btech-2026) for exact protocols.
+- **Direct Admission Info:** Since MUJ operates slightly differently, students with lower MET scores often seek premium branch entries here. Read our extensive guide on [Direct Admission in [Manipal University Jaipur](/colleges/manipal-university-jaipur/) B.Tech 2026](/blog/direct-admission-manipal-university-jaipur-btech-2026/) for exact protocols.
 
 ## 4. Sikkim Manipal Institute of Technology (SMIT)
 Situated on the serene banks of the river Teesta in Majitar, Sikkim, **SMIT** is the oldest off-campus institute of the Manipal group. It provides a peaceful, pollution-free, and highly disciplined academic environment.
@@ -95,7 +95,7 @@ Situated on the serene banks of the river Teesta in Majitar, Sikkim, **SMIT** is
 3. **Choose MUJ (Jaipur)** if you missed the main campus cutoff for CSE, want spectacular infrastructure, or are looking for management/[direct admissions to B.Tech Colleges in India](/blog/best-btech-cse-colleges-delhi-ncr-direct-admission-2026/).
 4. **Choose SMIT Sikkim** if you're seeking a budget-friendly Manipal tag with gorgeous terrain and a calm atmosphere away from city distractions.
 
-Are you still confused about where to secure your B.Tech seat? Familiarize yourself with the various [B.Tech Specializations Available in 2026](/blog/btech-specializations-skills-salary-2026-guide/) or test your engineering preparation levels completely free using our [Online JEE Main Mock Test Evaluator](/tools/jee-main-mock-test).
+Are you still confused about where to secure your B.Tech seat? Familiarize yourself with the various [B.Tech Specializations Available in 2026](/blog/btech-specializations-skills-salary-2026-guide/) or test your engineering preparation levels completely free using our [Online JEE Main Mock Test Evaluator](/tools/jee-main-mock-test/).
 
 ---
 
@@ -119,6 +119,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

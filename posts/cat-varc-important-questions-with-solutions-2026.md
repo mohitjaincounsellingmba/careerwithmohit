@@ -221,7 +221,7 @@ Yet, radical connectionism faces a stubborn epistemological hurdle known as the 
 
 ### 🚀 Boost Your Preparation
 Want to test your Reading Comprehension reading speed and eliminate VARC trap options under timed exam conditions?  
-👉 **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to practice AI-curated CAT mocks with detailed sectional performance analytics.
+👉 **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to practice AI-curated CAT mocks with detailed sectional performance analytics.
 
 ---
 

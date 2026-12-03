@@ -102,7 +102,7 @@ Yes, [IMI Delhi](/colleges/imi-delhi/) has a good mix of both freshers and stude
 - [MBA PGDM Admission Guide 2026-28](/blog/mba-pgdm-admissions-2026-2028-complete-guide/)
 - [Direct MBA Admission India 2026 Profile Weights](/blog/direct-mba-admission-india/)
 
-[👉 Want to secure your seat at [IMI Delhi](/colleges/imi-delhi/)? Speak to our admission experts today!](/inquiry)
+[👉 Want to secure your seat at [IMI Delhi](/colleges/imi-delhi/)? Speak to our admission experts today!](/inquiry/)
 
 
 
@@ -112,6 +112,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

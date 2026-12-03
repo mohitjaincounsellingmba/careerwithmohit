@@ -127,7 +127,7 @@ The selection process at JKBS is more rigorous than many other undergraduate col
 *   **JKBS Gurgaon:** Better if you want a more disciplined, academically focused environment with a state university degree.
 *   **GD Goenka:** Better if you want a massive campus, international exposure, and a more vibrant social/extra-curricular life.
 
-[👉 Apply to JKBS Gurgaon BBA 2026](/inquiry) | [💬 Schedule a Private Profile Review with Mohit](/inquiry)
+[👉 Apply to JKBS Gurgaon BBA 2026](/inquiry/) | [💬 Schedule a Private Profile Review with Mohit](/inquiry/)
 
 ---
 
@@ -151,7 +151,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

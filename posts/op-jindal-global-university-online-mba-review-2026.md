@@ -85,7 +85,7 @@ The brand value of OP Jindal is immense. It is highly favored by top consulting 
 ## 🏆 Final Verdict: The Best for Global Careers
 If you are looking for a program that carries the same weight as an international degree at a fraction of the cost, the **OP Jindal Global University Online MBA** is the clear winner.
 
-[👉 Apply for OP Jindal Online MBA](/inquiry) | [💬 Get Free Counselling from Mohit Jain](/inquiry)
+[👉 Apply for OP Jindal Online MBA](/inquiry/) | [💬 Get Free Counselling from Mohit Jain](/inquiry/)
 
 ---
 **Explore More Premium Options:**
@@ -115,7 +115,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

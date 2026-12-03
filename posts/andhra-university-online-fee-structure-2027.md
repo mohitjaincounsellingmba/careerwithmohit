@@ -88,7 +88,7 @@ The **Online MBA** is a 2-year (4-semester) degree with specializations in Finan
 
 ## How to Get Admission Support
 
-1. Explore the [Andhra University Online Hub Page](https://www.careerwithmohit.online/online-degree-certification/andhra-university-online).
+1. Explore the [Andhra University Online Hub Page](https://www.careerwithmohit.online/online-degree-certification/andhra-university-online/).
 2. Connect with Chief Counsellor Mohit Jain for application assistance.
 
 * **Call Chief Counsellor Mohit Jain**: [+91 95600 20771](tel:+919560020771)
@@ -112,6 +112,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

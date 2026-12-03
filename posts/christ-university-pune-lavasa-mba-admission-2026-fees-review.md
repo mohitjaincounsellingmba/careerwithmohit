@@ -34,7 +34,7 @@ faqs:
       offers specialized placement cycles that are highly targeted for analytic
       roles.
   - question: What is the climate like at Pune Lavasa?
-    answer: "Lush green hills with a mild climate, providing one of the most beautiful campus settings in India.\n\nExplore other Christ Campuses:\n*   [Christ University Central Campus MBA: Review](/blog/christ-university-central-campus-mba-admission-2026-fees-review/)\n*   [Christ University Kengeri Campus MBA: Review](/blog/christ-university-kengeri-mba-admission-2026-fees-review/)\n*   [Christ University Delhi-NCR MBA: Guide](/blog/christ-university-delhi-ncr-mba-admission-2026-fees-review/)\n\n**Confused About the Remote Location?**\nWhile Lavasa is peaceful, it is a self-contained city. At **CareerWithMohit**, we help you decide if the focused environment of Pune Lavasa is the right catalyst for your management career compared to the urban chaos of other campuses.\n\n[\U0001F449 Get Expert MBA Admission Guidance for Christ University!](/inquiry)"
+    answer: "Lush green hills with a mild climate, providing one of the most beautiful campus settings in India.\n\nExplore other Christ Campuses:\n*   [Christ University Central Campus MBA: Review](/blog/christ-university-central-campus-mba-admission-2026-fees-review/)\n*   [Christ University Kengeri Campus MBA: Review](/blog/christ-university-kengeri-mba-admission-2026-fees-review/)\n*   [Christ University Delhi-NCR MBA: Guide](/blog/christ-university-delhi-ncr-mba-admission-2026-fees-review/)\n\n**Confused About the Remote Location?**\nWhile Lavasa is peaceful, it is a self-contained city. At **CareerWithMohit**, we help you decide if the focused environment of Pune Lavasa is the right catalyst for your management career compared to the urban chaos of other campuses.\n\n[\U0001F449 Get Expert MBA Admission Guidance for Christ University!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -101,7 +101,7 @@ Explore other Christ Campuses:
 **Confused About the Remote Location?**
 While Lavasa is peaceful, it is a self-contained city. At **CareerWithMohit**, we help you decide if the focused environment of Pune Lavasa is the right catalyst for your management career compared to the urban chaos of other campuses.
 
-[👉 Get Expert MBA Admission Guidance for Christ University!](/inquiry)
+[👉 Get Expert MBA Admission Guidance for Christ University!](/inquiry/)
 
 
 
@@ -111,7 +111,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

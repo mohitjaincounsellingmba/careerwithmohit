@@ -117,7 +117,7 @@ A BBA gives you the *theoretical* tools; the skills above are the *practical* we
 
 ---
 ### 🚀 Ready to Accelerate Your Startup?
-Explore our **[Free MBA Mock Test Series 2026](/mock-tests)** to sharpen your business acumen, or book a free 30‑minute consultation with Mohit Jain for personalized guidance.
+Explore our **[Free MBA Mock Test Series 2026](/mock-tests/)** to sharpen your business acumen, or book a free 30‑minute consultation with Mohit Jain for personalized guidance.
 ---
 
 ## Frequently Asked Questions (FAQ)
@@ -139,7 +139,7 @@ Explore our **[Free MBA Mock Test Series 2026](/mock-tests)** to sharpen your bu
 
 ---
 
-Ready to take the next step? **[Book a free strategy session](/inquiry)** with Mohit Jain and turn your BBA into a launchpad for entrepreneurship.
+Ready to take the next step? **[Book a free strategy session](/inquiry/)** with Mohit Jain and turn your BBA into a launchpad for entrepreneurship.
 
 
 

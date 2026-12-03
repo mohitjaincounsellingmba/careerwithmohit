@@ -371,7 +371,7 @@ $$\text{Domestic Revenue} = \text{Total Revenue} - \text{International Revenue}$
 
 ### 🚀 Boost Your Preparation
 Looking to test your speed and accuracy under real exam simulation?  
-👉 **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to practice full-length, sectional, and topic-wise AI-evaluated CAT mock tests.
+👉 **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to practice full-length, sectional, and topic-wise AI-evaluated CAT mock tests.
 
 ---
 

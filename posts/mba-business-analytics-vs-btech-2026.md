@@ -129,7 +129,7 @@ Choosing between staying in pure engineering or moving to Business Analytics dep
 **Mohit's Insight**: "An MBA in Business Analytics doesn't erase your engineering degree; it acts as a massive multiplier. In 2026, companies aren't just looking for people who can process data; they want leaders who can tell a compelling business story using that data. If you have a B.Tech background, you already have half the skills needed to dominate this field."
 
 **Ready to start your MBA journey?**
-[👉 Get a Personalized Career Roadmap from our Experts](/inquiry)
+[👉 Get a Personalized Career Roadmap from our Experts](/inquiry/)
 
 ---
 
@@ -153,6 +153,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

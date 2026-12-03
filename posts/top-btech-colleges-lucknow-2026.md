@@ -167,7 +167,7 @@ IET Lucknow charges approximately ₹70,000 per year — making it one of the mo
 
 ---
 
-**[👉 Want expert help choosing a Lucknow engineering college? Book a FREE counselling session with Mohit!](/inquiry)**
+**[👉 Want expert help choosing a Lucknow engineering college? Book a FREE counselling session with Mohit!](/inquiry/)**
 
 
 
@@ -177,6 +177,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

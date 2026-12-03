@@ -65,8 +65,8 @@ state: Delhi NCR
 
 **Final Verdict**: A good value-for-money option for students in Delhi tracking stable placements and an ethical learning environment.
 
-[👉 Apply to GNIM Delhi](/inquiry)
-[👉 View More B-Schools in Delhi](/colleges)
+[👉 Apply to GNIM Delhi](/inquiry/)
+[👉 View More B-Schools in Delhi](/colleges/)
 
 ---
 
@@ -90,7 +90,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

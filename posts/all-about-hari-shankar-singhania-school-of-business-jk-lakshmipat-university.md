@@ -113,14 +113,14 @@ The college accepts scores from national level entrance examinations including C
 
 **Final Verdict**: [Hari Shankar Singhania School of Business, JK Lakshmipat University](/colleges/hari-shankar-singhania-school-of-business-jk-lakshmipat-university/) is an excellent choice for management aspirants looking for a balanced curriculum, standard return on investment (ROI), and a robust alumni network.
 
-[👉 Apply to Hari Shankar Singhania School of Business, JK Lakshmipat University](/inquiry) | [👉 Get Free Counselling](/inquiry)
+[👉 Apply to Hari Shankar Singhania School of Business, JK Lakshmipat University](/inquiry/) | [👉 Get Free Counselling](/inquiry/)
 
 Source: Shiksha.com
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

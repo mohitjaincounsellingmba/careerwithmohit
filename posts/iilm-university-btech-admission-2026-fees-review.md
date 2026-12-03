@@ -89,7 +89,7 @@ Explore other top engineering options in the NCR:
 **Confused About the Greater Noida vs. Gurugram Choice?**
 While Greater Noida is the hub for B.Tech specializations, the Gurugram campus is perfect for those who want proximity to major corporate headquarters in the CSR and tech sector. At **CareerWithMohit**, we help you pick the right IILM campus based on your career goals.
 
-[👉 Get Expert Admission Guidance for IILM University!](/inquiry)
+[👉 Get Expert Admission Guidance for IILM University!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Does IILM University participate in UPTAC?**
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

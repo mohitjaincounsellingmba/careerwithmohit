@@ -38,7 +38,7 @@ In this definitive **2027 Executive MBA & Online Degrees Guide**, we analyze gov
 
 > 🎓 **Unsure Whether an Executive MBA or Online MBA Suits Your Career Goal?**
 >
-> [👉 Compare 35+ UGC-Approved Executive & Online MBA Programs in 2 Minutes](/online-degree-certification)
+> [👉 Compare 35+ UGC-Approved Executive & Online MBA Programs in 2 Minutes](/online-degree-certification/)
 
 ---
 
@@ -199,12 +199,12 @@ Q3: What is your total work experience?
 ### Compare Online & Executive MBA Programs Today!
 
 * 📞 **Executive Admission Helpdesk:** Talk directly to Lead Counsellor **Mohit Jain** for eligibility check.
-* 📋 **[Compare 35+ Online & Executive MBA Colleges](/online-degree-certification)** on fees, NAAC grades, and curriculum flexibility.
+* 📋 **[Compare 35+ Online & Executive MBA Colleges](/online-degree-certification/)** on fees, NAAC grades, and curriculum flexibility.
 
 ---
 
 ### Boost Your Preparation
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

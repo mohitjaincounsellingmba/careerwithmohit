@@ -121,7 +121,7 @@ Unlike distance learning centers that charge extra for exam hall tickets, **Amit
 
 ## How to Apply & Claim Scholarship / Fee Discount
 
-1. Visit the [Amity University Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/amity-university-online) on CareerWithMohit.
+1. Visit the [Amity University Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/amity-university-online/) on CareerWithMohit.
 2. Verify eligibility (50% in Graduation for MBA/MCA, 45% in 10+2 for BBA/BCA).
 3. Connect with Counsellor Mohit Jain for official fee rebate vouchers and zero-cost EMI assistance.
 
@@ -146,6 +146,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -124,8 +124,8 @@ Symbiosis (SLAT) applications usually close by **mid-April**. Always check the o
 **Confused About the Private Law Route?**
 Private law schools can be a massive investment. Don't invest ₹30 Lakhs without knowing the actual placement ROI. Mohit Jain provides a "Private Law Audit"—verifying the placement data and helps you decide if a private degree matches your career ambition.
 
-[👉 Book My Private Law Shortlist](/inquiry) | [💬 Chat with Mohit](/inquiry)
-) | [👉 Start Your Admission Process Now](/inquiry)
+[👉 Book My Private Law Shortlist](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
+) | [👉 Start Your Admission Process Now](/inquiry/)
 
 
 
@@ -135,6 +135,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

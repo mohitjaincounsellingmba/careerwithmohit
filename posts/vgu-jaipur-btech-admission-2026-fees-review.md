@@ -83,7 +83,7 @@ Explore other top engineering options in Jaipur:
 **Confused About the VGU vs. JKLU Choice?**
 While both universities are in Jaipur, VGU is often the preferred choice for its wider multidisciplinary exposure and slightly higher domestic highest packages. At **CareerWithMohit**, we help you decide which university is the best fit for your specific rank and branch preference.
 
-[👉 Get Expert Admission Guidance for VGU Jaipur!](/inquiry)
+[👉 Get Expert Admission Guidance for VGU Jaipur!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is VGU Jaipur better than JECRC?**
@@ -104,6 +104,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

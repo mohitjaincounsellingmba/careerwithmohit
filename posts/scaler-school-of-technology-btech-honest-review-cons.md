@@ -89,7 +89,7 @@ Many critics argue that Scaler's model is more like a **glorified coaching cente
 **Confused between Scaler and a traditional B.Tech College?**
 Choosing the wrong college can cost you lakhs and 4 precious years of your life. Get a professional opinion before finalizing.
 
-[👉 Connect with Mohit Jain for an Unbiased Career Counselling Session!](/inquiry)
+[👉 Connect with Mohit Jain for an Unbiased Career Counselling Session!](/inquiry/)
 
 ---
 
@@ -120,6 +120,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

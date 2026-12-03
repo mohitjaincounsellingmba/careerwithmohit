@@ -69,8 +69,8 @@ state: Delhi NCR
 
 **Final Verdict**: Best for students who want a tech-heavy MBA with strong industrial certifications and premium residential life in Greater Noida.
 
-[👉 Apply to Lloyd Business School](/inquiry)
-[👉 View More B-Schools in Greater Noida](/colleges)
+[👉 Apply to Lloyd Business School](/inquiry/)
+[👉 View More B-Schools in Greater Noida](/colleges/)
 
 ---
 
@@ -94,7 +94,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

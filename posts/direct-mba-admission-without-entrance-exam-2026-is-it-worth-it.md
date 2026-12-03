@@ -145,7 +145,7 @@ Recruiters generally don't care how you entered the college. They focus on your 
 **Confused About the Direct Route?**
 Don't guess with your future. Mohit Jain provides a **Verification Service**—he verifies if a college's management quota is genuine and if the placement data they show is real.
 
-[👉 Book My Safe Admission Session](/inquiry) | [💬 Verify a College on WhatsApp](/inquiry)
+[👉 Book My Safe Admission Session](/inquiry/) | [💬 Verify a College on WhatsApp](/inquiry/)
 
 
 
@@ -155,6 +155,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -143,7 +143,7 @@ Ideal for students looking for consistent growth and a solid entry into the Mumb
 - **If you want the best ROI:** **JBIMS or SIMSREE** are your dream destinations.
 - **If you have an NMAT score:** **NMIMS** is the gold standard.
 
-[👉 Confused about Mumbai city life or which college fits your budget? Get a free profile evaluation from Mohit Jain!](/inquiry)
+[👉 Confused about Mumbai city life or which college fits your budget? Get a free profile evaluation from Mohit Jain!](/inquiry/)
 
 ---
 
@@ -167,7 +167,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

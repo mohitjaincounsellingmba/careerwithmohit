@@ -83,7 +83,7 @@ BHU is famous for its residential nature, offering extensive hostel facilities f
 *   [University of Delhi (DU) Review 2026](/blog/university-of-delhi-du-review-2026/)
 *   [Aligarh Muslim University (AMU) Review 2026](/blog/aligarh-muslim-university-amu-review-2026/)
 
-[👉 Need guidance for BHU Admissions? Book a Consultation!](/inquiry)
+[👉 Need guidance for BHU Admissions? Book a Consultation!](/inquiry/)
 
 ---
 
@@ -103,4 +103,4 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Prepare effectively for BHU entrances! **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests)** to analyze your performance and secure your seat.
+Prepare effectively for BHU entrances! **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests/)** to analyze your performance and secure your seat.

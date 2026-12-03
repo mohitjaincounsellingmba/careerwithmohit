@@ -108,7 +108,7 @@ Here are the premier business schools in Bangalore for the 2027 admission intake
   * Highly active corporate panel and guest speakers
   * 100% placement track with prominent domestic and global firms
 
-#### 7. [JAGSoM Bangalore ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/))](/blog/jagsom-bangalore)
+#### 7. [JAGSoM Bangalore ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/))](/blog/all-about-jagsom-bangalore/)
 - **Accreditation:** AICTE Approved · AACSB Accredited (Top 5% Globally)
 - **Fee:** ₹17.50 Lakhs (Total)
 - **USP:** JAGSoM Bangalore ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/)), located in Electronic City, is a prestigious AACSB-accredited business school. Ranked in QS World University rankings, it offers domain-led specialist PGDM programs mentored by global corporate veterans.
@@ -131,14 +131,14 @@ Here are the premier business schools in Bangalore for the 2027 admission intake
 | **[Alliance University (Alliance School of Business)](/colleges/alliance-university-bangalore/)** | ₹15.00L - ₹18.00L (Total) | Elite Private University | Anekal Campus, Bangalore |
 | **[ISME Bangalore (School of Management Excellence)](/colleges/isme-bangalore/)** | ₹9.90L - ₹10.95L (Total) | Global Academic Tie-Ups | Sarjapur Road, Bangalore |
 | **[Indus Business Academy (IBA Bangalore)](/colleges/mba-colleges-bangalore/)** | ₹10.25 Lakhs (Total) | IACBE USA Accredited | Kanakapura Road, Bangalore |
-| **[JAGSoM Bangalore ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/))](/blog/jagsom-bangalore)** | ₹17.50 Lakhs (Total) | AACSB Accredited (Top 5%) | Electronic City, Bangalore |
+| **[JAGSoM Bangalore ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/))](/blog/all-about-jagsom-bangalore/)** | ₹17.50 Lakhs (Total) | AACSB Accredited (Top 5%) | Electronic City, Bangalore |
 
 ---
 
 ### 🚀 Direct Admission Guidance 2027
 Admissions in Bangalore B-Schools are based on CAT, XAT, MAT, CMAT, and ATMA scores. Many private universities also offer direct admissions under management quota for eligible candidates.
 
-[👉 Build My Bangalore B-School Admission Roadmap](/mba-pgdm-admission-2027)
+[👉 Build My Bangalore B-School Admission Roadmap](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -158,6 +158,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

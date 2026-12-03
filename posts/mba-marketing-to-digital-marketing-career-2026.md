@@ -120,7 +120,7 @@ Your MBA degree gets you into the room, but your digital skills will determine h
 **Mohit’s Insight:** "An MBA teaches you how to manage a business. Digital Marketing teaches you how to grow it. Combining the two makes you an unstoppable force in the 2026 job market. If you are a Marketing student, stop thinking of 'Digital' as a separate subject—it *is* the subject."
 
 **Need help choosing the right specialization or certifications?**
-[👉 Get a Personalized Career Roadmap from Mohit Jain!](/inquiry)
+[👉 Get a Personalized Career Roadmap from Mohit Jain!](/inquiry/)
 
 ---
 
@@ -144,7 +144,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

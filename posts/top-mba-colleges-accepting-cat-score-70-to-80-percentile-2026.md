@@ -135,10 +135,10 @@ Most close by **mid-January**. It is better to apply *before* the CAT result is 
 **Don't Settle for Less in the 70th Percentile.**
 A 75 percentile can still lead to a ₹12 LPA career if you choose the right college. Mohit Jain specializes in profile-mapping—finding the college that values *you* beyond just your CAT score.
 
-[👉 Get My Profile Mapping Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Get My Profile Mapping Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 ### Check Your Current Percentile:
-Not sure where you stand? Take our **[Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test)** and get an immediate percentile prediction and section-wise analysis.
+Not sure where you stand? Take our **[Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test/)** and get an immediate percentile prediction and section-wise analysis.
 
 
 
@@ -148,6 +148,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

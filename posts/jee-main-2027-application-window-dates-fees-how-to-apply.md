@@ -65,7 +65,7 @@ Below is your definitive, step-by-step master guide to the **JEE Main 2027 appli
 
 > 🎯 **Planning Your Engineering Dream Rank?**
 > Evaluate your real-time speed, accuracy, and percentile with our precision CBT exam simulator.
-> [👉 Attempt the Free JEE Main 2027 Mock Test](/tools/jee-main-mock-test) | [Explore the B.Tech College Predictor](/tools/btech-college-predictor)
+> [👉 Attempt the Free JEE Main 2027 Mock Test](/tools/jee-main-mock-test/) | [Explore the B.Tech College Predictor](/tools/btech-college-predictor/)
 
 ---
 
@@ -250,6 +250,6 @@ Before you finalize your JEE Main application and make the online fee payment, c
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

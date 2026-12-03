@@ -93,7 +93,7 @@ If you are looking for other top engineering institutes, check our detailed seat
 **Need Help with IIT Admissions?**
 Navigating the JoSAA choice-filling process can be overwhelming. Choosing the right branch vs. a better IIT is a common dilemma. Our expert counselors at **CareerWithMohit** provide personalized guidance to help you secure the best possible seat based on your JEE Advanced rank.
 
-[👉 Get Expert IIT Admission Support!](/inquiry)
+[👉 Get Expert IIT Admission Support!](/inquiry/)
 
 ---
 
@@ -117,6 +117,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

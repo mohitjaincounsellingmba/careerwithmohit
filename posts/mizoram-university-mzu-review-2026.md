@@ -65,13 +65,13 @@ The Career Counselling and Placement Cell supports students well, maintaining a 
 *   [Tezpur University Review 2026](/blog/tezpur-university-review-2026/)
 *   [Top Engineering Colleges in North East](/blog/top-10-engineering-colleges-india-2026/)
 
-[👉 Get Admission Consultation for Mizoram University!](/inquiry)
+[👉 Get Admission Consultation for Mizoram University!](/inquiry/)
 
 ---
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium CUET & JEE Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium CUET & JEE Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

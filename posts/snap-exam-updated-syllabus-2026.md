@@ -199,4 +199,4 @@ Source: Shiksha.com / Official SNAP Bulletin (snaptest.org)
 
 ### 🚀 Boost Your Preparation
 
-Looking for exam-level practice? **[Explore Our Free MBA Mock Test Series 2026](/mock-tests)** to practice full-length timed CBT tests with instant section performance analytics and percentile breakdown!
+Looking for exam-level practice? **[Explore Our Free MBA Mock Test Series 2026](/mock-tests/)** to practice full-length timed CBT tests with instant section performance analytics and percentile breakdown!

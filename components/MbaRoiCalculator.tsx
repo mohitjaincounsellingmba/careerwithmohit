@@ -348,7 +348,7 @@ export default function MbaRoiCalculator() {
                     </div>
 
                     <button 
-                        onClick={() => window.location.href = '/inquiry'}
+                        onClick={() => window.location.href = '/inquiry/'}
                         className="w-full bg-rose-500 text-white border-4 border-[#18181b] py-5 text-xl font-black uppercase tracking-widest hover:bg-[#18181b] transition-all flex items-center justify-center gap-3 shadow-[8px_8px_0px_0px_rgba(24,24,27,1)] active:translate-x-1 active:translate-y-1 active:shadow-none"
                     >
                         Secure Admission Support <ArrowRight className="w-6 h-6" />

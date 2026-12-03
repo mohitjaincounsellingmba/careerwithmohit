@@ -55,7 +55,7 @@ In this comprehensive guide, we **compare MAT MBA / PGDM colleges**, break down 
 
 When evaluating business schools that accept MAT, three metrics matter the most: **Tuition Fees**, **Average Placements (ROI)**, and **Entrance Cutoffs**. 
 
-Below is a detailed side-by-side comparison of the top-performing MAT-accepting colleges in India, based on our verified [College Directory](/colleges):
+Below is a detailed side-by-side comparison of the top-performing MAT-accepting colleges in India, based on our verified [College Directory](/colleges/):
 
 | College Name | Location | Average Package | Highest Package | Approx. Total Fees | Expected MAT Cutoff |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -79,7 +79,7 @@ If your primary focus is landing a high-paying corporate role right after gradua
 *   **Why it wins**: While BIMTECH's flagship PGDM accepts CAT/XAT, their specialized programs in **Retail Management (RM)** and **Insurance Business Management (IBM)** accept MAT scores. These programs enjoy the same centralized placement drive, bringing in a robust **average package of ₹11.10 LPA**.
 *   **Best For**: Insurance and Retail sectors.
 
-### 2. [NDIM Delhi ([New Delhi Institute of Management](/colleges/new-delhi-institute-of-management/))](/colleges/ndim-delhi)
+### 2. [NDIM Delhi ([New Delhi Institute of Management](/colleges/new-delhi-institute-of-management/))](/colleges/ndim-delhi/)
 *   **Why it wins**: NDIM is renowned for its excellent industry linkages and corporate exposure. The campus offers an **average package of ₹9.50 LPA** with a 100% placement track record since inception.
 *   **Best For**: Marketing and Finance.
 
@@ -115,7 +115,7 @@ By booking a **free profile evaluation and counselling session** with Mohit Jain
 ### **Ready to Secure Your Seat?**
 Don't make your decision based on generic brochures. Let's find your best-fit B-school today.
 
-*   **[👉 Book Your Free Profile Evaluation & Counselling Session!](/inquiry)**
+*   **[👉 Book Your Free Profile Evaluation & Counselling Session!](/inquiry/)**
 *   **[💬 Chat Directly with Our Expert on WhatsApp](https://wa.me/919560020771)**
 
 ---
@@ -136,6 +136,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

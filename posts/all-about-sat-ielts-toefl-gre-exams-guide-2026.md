@@ -98,7 +98,7 @@ The Duolingo English Test is the fastest-growing English proficiency test, known
 *   **Duration:** Under 1 hour.
 *   **Cost:** Approx. ₹5,500 (much cheaper than IELTS/TOEFL).
 *   **Acceptance:** Accepted by over 5,000 institutions globally, including top US universities.
-*   **Mock Test:** Practice for free with our [Duolingo Mock Test Series](/tools/mock-test/duolingo/).
+*   **Mock Test:** Practice for free with our [Duolingo Mock Test Series](/tools/duolingo-mock-test/).
 
 ---
 
@@ -119,7 +119,7 @@ Many universities remain "Test Optional," but we strongly recommend taking the G
 ## 🚀 Plan Your Study Abroad Journey
 Don't let the complex admission process overwhelm you. Whether it is choosing the right exam or drafting the perfect SOP, our experts are here to help.
 
-[👉 Book a Free Study Abroad Consultation](/inquiry) | [💬 WhatsApp our Expert Desk](https://wa.me/919560020771)
+[👉 Book a Free Study Abroad Consultation](/inquiry/) | [💬 WhatsApp our Expert Desk](https://wa.me/919560020771)
 
 ---
 
@@ -138,6 +138,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

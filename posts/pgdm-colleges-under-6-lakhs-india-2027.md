@@ -120,7 +120,7 @@ Several AICTE approved colleges offer full 2-year programs with fees **under 6 L
 * **Placement Cell:** Check average placements specifically for marketing, operations, and finance rather than just highest packages.
 * **Education Loans:** Most of these colleges have direct tie-ups with banks for easy student loan approvals.
 
-[💬 Talk to Mohit Jain for Free Budget College Recommendation](/mba-pgdm-admission-2027)
+[💬 Talk to Mohit Jain for Free Budget College Recommendation](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -140,6 +140,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

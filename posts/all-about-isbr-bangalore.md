@@ -94,7 +94,7 @@ Thanks to its proximity to tech giants and startups, ISBR brings excellent profi
 **Our Verdict:** ISBR Bangalore is a safe and reliable bet if you want to start your career in the IT capital of India. Those interested in Business Analytics and Digital Marketing will benefit immensely from the college ecosystem. It is an ideal college for steady, secure career growth.
 
 ---
-[👉 Thinking of studying in Bangalore? Compare ISBR with other top colleges by talking to our experts!](/inquiry)
+[👉 Thinking of studying in Bangalore? Compare ISBR with other top colleges by talking to our experts!](/inquiry/)
 
 ---
 
@@ -118,7 +118,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

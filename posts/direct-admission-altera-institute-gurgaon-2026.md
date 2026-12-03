@@ -98,7 +98,7 @@ Minimum 50% in graduation and a valid score in ALNAT or any national entrance ex
 - [Best MBA Colleges in Delhi NCR 2026](/blog/best-mba-colleges-in-delhi-2026/)
 - [Direct MBA Admission India 2026](/blog/direct-mba-admission-india/)
 
-[👉 Take the next step in your career at Altera! Get started today.](/inquiry)
+[👉 Take the next step in your career at Altera! Get started today.](/inquiry/)
 
 
 
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

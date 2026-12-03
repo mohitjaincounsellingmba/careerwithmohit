@@ -101,12 +101,12 @@ graph TD
 - **Pick FORE School of Management** if you prefer studying in central South Delhi, prioritize consulting/IT-consulting careers, and seek balanced placement distributions.
 - **Pick LBSIM New Delhi** if your focus is equity research, corporate banking, or investment advisory, and you want to minimize your educational loan liability.
 
-[MockTestCard title="Boost Your Percentile for IMT & FORE Calls" link="/mock-tests" questions="Sectional CAT Test" time="40 Mins/Sec"]
+[MockTestCard title="Boost Your Percentile for IMT & FORE Calls" link="/mock-tests/" questions="Sectional CAT Test" time="40 Mins/Sec"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

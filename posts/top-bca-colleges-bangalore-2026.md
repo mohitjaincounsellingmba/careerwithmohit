@@ -129,7 +129,7 @@ Data Science, Artificial Intelligence (AI), and Cloud Computing are the highest-
 **Ready to start your code journey in Bangalore?**
 Bangalore is competitive. Don't waste your years at a college with zero placement records. Mohit Jain provides a "Coding Potential Audit"—helping you pick the Bangalore college that actually transforms you into a developer.
 
-[👉 Book My Bangalore BCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Bangalore BCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -139,6 +139,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

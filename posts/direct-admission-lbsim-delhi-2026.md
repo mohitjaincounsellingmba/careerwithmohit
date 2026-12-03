@@ -98,7 +98,7 @@ No, it is a transparent, merit-linked process conducted through official institu
 - [MBA Admission Guide 2027–29: Timelines & Strategy](/blog/acca-benefits-with-mba-career-guide-2026/)
 - [Direct MBA Admission India Master List](/blog/direct-mba-admission-india/)
 
-[👉 Aiming for LBSIM Delhi? Let us help you craft the perfect application!](/inquiry)
+[👉 Aiming for LBSIM Delhi? Let us help you craft the perfect application!](/inquiry/)
 
 
 
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

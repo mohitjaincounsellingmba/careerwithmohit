@@ -90,7 +90,7 @@ With the exam now set for June 21, candidates have a crucial window to consolida
 **Need Guidance for Medical Admissions?**
 With changing dates and uncertain cut-offs, navigating medical admissions can be overwhelming. Mohit Jain and his team are here to provide expert counselling and keep your career path secure.
 
-[👉 Get Career Counselling Support](/inquiry) | [💬 Message Mohit on WhatsApp](/inquiry)
+[👉 Get Career Counselling Support](/inquiry/) | [💬 Message Mohit on WhatsApp](/inquiry/)
 
 ---
 
@@ -114,6 +114,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

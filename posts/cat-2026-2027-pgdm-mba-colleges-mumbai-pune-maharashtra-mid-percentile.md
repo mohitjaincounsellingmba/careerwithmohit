@@ -248,8 +248,8 @@ Graduates from established institutes in this fee bracket secure average placeme
 ### 🎯 Need Direct Guidance for CAT 2026-2027 & Top Colleges in Mumbai & Pune (Maharashtra)?
 Connect directly with **Mohit Jain**, Senior MBA Admissions Consultant. Get your profile evaluated, unlock scholarship options, and secure admission in AICTE-approved top B-schools.
 - **WhatsApp Direct**: [+91 92898 87788](https://wa.me/919289887788)
-- **Book 1-on-1 Profile Call**: [careerwithmohit.online/inquiry](/inquiry)
-- **Practice Mock Exam**: [Free CAT 2026-2027 Mock Test](/mock-tests)
+- **Book 1-on-1 Profile Call**: [careerwithmohit.online/inquiry](/inquiry/)
+- **Practice Mock Exam**: [Free CAT 2026-2027 Mock Test](/mock-tests/)
 
 ---
 

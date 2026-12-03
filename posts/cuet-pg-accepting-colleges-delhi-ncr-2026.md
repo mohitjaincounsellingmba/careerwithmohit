@@ -100,7 +100,7 @@ If you want to dive deeper into specific cities within the National Capital Regi
 **Need help with DU CSAS PG Registration or JNU Admission?**
 Our expert counselors can guide you through the complex preference filling and document verification process.
 
-[👉 Get Admission Counseling Now!](/inquiry)
+[👉 Get Admission Counseling Now!](/inquiry/)
 
 ---
 
@@ -124,6 +124,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

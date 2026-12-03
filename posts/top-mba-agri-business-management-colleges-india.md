@@ -189,7 +189,7 @@ Major recruiters include FMCG giants (ITC, Nestle), Agri-Input companies (UPL, B
 ---
 
 **Ready to lead the rural revolution?**
-[👉 Book My Session](/inquiry)
+[👉 Book My Session](/inquiry/)
  and credit for farmers and agri-corporates in banks.
 *   **Product Manager (Agri-input)**: Launching new seeds, pesticides, or fertilizers.
 
@@ -198,7 +198,7 @@ Major recruiters include FMCG giants (ITC, Nestle), Agri-Input companies (UPL, B
 ### Need Help Choosing the Right ABM College?
 Choosing between a premium IIM or a specialized institute like MANAGE depends on your background and career goals. At **CareerWithMohit**, we help you navigate entrances like CAT, CMAT, and CUET-PG to secure your seat.
 
-[**Inquiry Now for Personalized Counselling**](/inquiry) | [**Explore More Career Guides**](/blog/)
+[**Inquiry Now for Personalized Counselling**](/inquiry/) | [**Explore More Career Guides**](/blog/)
 
 
 
@@ -208,7 +208,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

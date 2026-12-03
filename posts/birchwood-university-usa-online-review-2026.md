@@ -57,7 +57,7 @@ As we move into the 2026-27 academy session, Birchwood University Online is a to
 | **Starting Fee** | Approx. ₹4,03,000 (Total program) |
 | **Key Advantage** | Most Affordable Genuine US Online Degree |
 
-👉 **[Start Your US Career Journey with Birchwood Online](/inquiry)**
+👉 **[Start Your US Career Journey with Birchwood Online](/inquiry/)**
 
 
 
@@ -94,11 +94,11 @@ Yes. All programs from Birchwood University are **WES recognized** and hold the 
 
 ## Decision Guide 2026
 - **Compare:** Check [Golden Gate Online 2026](/blog/golden-gate-university-usa-online-review-2026/) vs [NMIMS Online 2026](/blog/nmims-online-review-2026/).
-- **Global Hub:** Read about the [Top-5 Online MBAs from US/UK for Indian Students](/online-degree-certification).
-- **Personalized Advice:** Not sure how a US degree fits your career goals? [Get free roadmap advice from Mohit Jain today!](/inquiry)
+- **Global Hub:** Read about the [Top-5 Online MBAs from US/UK for Indian Students](/online-degree-certification/).
+- **Personalized Advice:** Not sure how a US degree fits your career goals? [Get free roadmap advice from Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Thinking about Birchwood USA? Talk to our expert counselors to get a detailed fee breakdown and enrollment guide today!](/inquiry)
+[👉 Thinking about Birchwood USA? Talk to our expert counselors to get a detailed fee breakdown and enrollment guide today!](/inquiry/)
 
 ---
 
@@ -123,7 +123,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

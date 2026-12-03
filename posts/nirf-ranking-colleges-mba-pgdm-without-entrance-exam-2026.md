@@ -215,13 +215,13 @@ The tuition fee ranges from ₹2.5 Lakhs to ₹6.0 Lakhs for online/distance pro
 **Confused About College Selection & Safe Admission?**
 Get a free profile evaluation and genuine seat verification with **Mohit Jain**.
 
-[👉 Book Free Safe Admission Counselling Session](/inquiry) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry)
+[👉 Book Free Safe Admission Counselling Session](/inquiry/) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry/)
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

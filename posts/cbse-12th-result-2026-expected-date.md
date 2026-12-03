@@ -101,7 +101,7 @@ Keep your Admit Card handy. You will need:
 **Confused about your college options based on your marks?**
 Don't worry! Mohit Jain provides specialized career counselling to help you find the best college and course that fits your profile and interests.
 
-[👉 Get Expert Admission Guidance Now!](/inquiry) | [💬 Chat with Mohit on WhatsApp](https://wa.me/919560020771)
+[👉 Get Expert Admission Guidance Now!](/inquiry/) | [💬 Chat with Mohit on WhatsApp](https://wa.me/919560020771)
 
 ---
 
@@ -125,6 +125,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

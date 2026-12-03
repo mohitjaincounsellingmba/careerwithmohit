@@ -175,7 +175,7 @@ Yes. DAIICT has its own entrance test. Private colleges like Silver Oak, Parul, 
 
 ---
 
-**[👉 Want expert help choosing the right Ahmedabad B.Tech college? Get a FREE counselling session with Mohit!](/inquiry)**
+**[👉 Want expert help choosing the right Ahmedabad B.Tech college? Get a FREE counselling session with Mohit!](/inquiry/)**
 
 
 
@@ -185,6 +185,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

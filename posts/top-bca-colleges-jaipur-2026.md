@@ -128,7 +128,7 @@ Usually in **June/July**, following the RBSE and CBSE board result declarations.
 **Planning your Pink City Tech Career?**
 Jaipur offers authority and value. Don't pick a college that is just a building on a highway. Mohit Jain provides a "Jaipur BCA Audit"—helping you pick the college that puts you in the offices of Infosys, Genpact, and the Jaipur Tech SEZ.
 
-[👉 Book My Jaipur BCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Jaipur BCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -138,6 +138,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

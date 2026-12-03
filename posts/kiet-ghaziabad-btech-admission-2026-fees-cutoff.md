@@ -91,7 +91,7 @@ Explore more AKTU engineering options:
 **Confused Between KIET and GL Bajaj?**
 KIET is often preferred for its academic stability and massive bulk placement record, whereas GL Bajaj is known for modern branding. At **CareerWithMohit**, we help you choose the best college based on your UPTAC rank and current placement trends.
 
-[👉 Get Expert UPTAC Admission Guidance for KIET!](/inquiry)
+[👉 Get Expert UPTAC Admission Guidance for KIET!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is KIET Ghaziabad better than GL Bajaj?**
@@ -112,6 +112,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

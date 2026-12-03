@@ -123,7 +123,7 @@ Selection is holistic and depends on more than just your 12th marks:
 *   **GD Goenka:** Better for students who want a tech-heavy industry integration (Microsoft) and a more "corporate" vibe.
 *   **KR Mangalam:** Better for students who want a balanced university life with equal focus on extra-curriculars and academics.
 
-[👉 Apply to GD Goenka BCA 2026](/inquiry) | [💬 Chat with a Career Expert for Gurgaon Admissions](/inquiry)
+[👉 Apply to GD Goenka BCA 2026](/inquiry/) | [💬 Chat with a Career Expert for Gurgaon Admissions](/inquiry/)
 
 ---
 
@@ -147,6 +147,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

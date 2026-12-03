@@ -87,7 +87,7 @@ JNU is inherently residential, but getting a hostel is competitive.
 *   [University of Delhi (DU) Review 2026](/blog/university-of-delhi-du-review-2026/)
 *   [Jamia Millia Islamia (JMI) Review 2026](/blog/jamia-millia-islamia-jmi-review-2026/)
 
-[👉 Need guidance for JNU Admissions? Book a Consultation!](/inquiry)
+[👉 Need guidance for JNU Admissions? Book a Consultation!](/inquiry/)
 
 ---
 
@@ -107,4 +107,4 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Cracking JNU requires top percentiles. **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests)** to secure your admission!
+Cracking JNU requires top percentiles. **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests/)** to secure your admission!

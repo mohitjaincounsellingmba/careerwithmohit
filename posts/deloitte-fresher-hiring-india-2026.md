@@ -108,7 +108,7 @@ Deloitte’s hiring process is known for being rigorous yet structured:
 - [Top 100 MNC Career Links in India](/blog/top-100-mnc-career-links-india/)
 - [Career Roadmaps for 2026 Success](/blog/career-roadmaps-2026/)
 
-[👉 Get Personalised Career Guidance Today!](/inquiry)
+[👉 Get Personalised Career Guidance Today!](/inquiry/)
 
 ---
 
@@ -132,6 +132,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

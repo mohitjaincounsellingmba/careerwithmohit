@@ -55,7 +55,7 @@ In this definitive **MAH MBA CET 2027 Cutoffs & CAP Round Counselling Guide**, w
 
 > 📊 **Predict Your MBA College & CET Percentile in 2 Minutes!**
 >
-> [👉 Use the Free MAH CET Score vs Percentile & College Predictor Tool](/mock-tests)
+> [👉 Use the Free MAH CET Score vs Percentile & College Predictor Tool](/mock-tests/)
 
 ---
 
@@ -192,6 +192,6 @@ To ensure a smooth admission journey through MAH MBA CET 2027:
 ---
 
 ### Boost Your Preparation
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

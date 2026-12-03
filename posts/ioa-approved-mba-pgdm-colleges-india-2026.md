@@ -166,7 +166,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 ### 🚀 Boost Your Preparation
 
 Are you targeting top MBA colleges for Business Analytics this year? 
-**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to practice for CAT, MAT, and CMAT with real-time analytics and improve your chances of securing a seat in an elite institution!
+**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to practice for CAT, MAT, and CMAT with real-time analytics and improve your chances of securing a seat in an elite institution!
 
 
 ## Verified 2027–2029 MBA / PGDM Comparison Matrix

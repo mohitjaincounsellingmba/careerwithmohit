@@ -89,12 +89,12 @@ The declaration of board results marks the beginning of a new chapter. Whether y
 ### **HBSE Scrutiny & Compartment Exams**
 If you are not satisfied with your marks, the Haryana Board provides an option for **Scrutiny (Re-evaluation)**. Additionally, students who fail in one or two subjects can apply for **Compartment Exams**, which are usually conducted in June or July.
 
-[👉 Need Expert Career Counselling? Connect with Mohit Jain Now!](/inquiry)
+[👉 Need Expert Career Counselling? Connect with Mohit Jain Now!](/inquiry/)
 
 ---
 
 ### 🚀 Level Up Your Career
-Preparing for top entrance exams like CAT, JEE, or NEET? **[Explore Our Premium Mock Test Hub 2026](/mock-tests)** to practice with real exam patterns and detailed solutions.
+Preparing for top entrance exams like CAT, JEE, or NEET? **[Explore Our Premium Mock Test Hub 2026](/mock-tests/)** to practice with real exam patterns and detailed solutions.
 
 ---
 

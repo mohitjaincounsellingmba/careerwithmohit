@@ -155,11 +155,11 @@ For aspirants looking to build a career in **Consulting, BFSI, Marketing, or Tec
 
 Make an informed decision by comparing fee structures, placement reports, and admission cutoffs across India's top management institutions:
 
-*   [Top Tier MBA Colleges 2026–2027: Compare Fees, Placements & Cutoffs](/top-tier-mba-colleges)
-*   [MBA & PGDM Direct Admission 2027: Complete Eligibility Guide](/mba-pgdm-admission-2027)
-*   [Explore & Compare 200+ Top Colleges in India](/colleges)
+*   [Top Tier MBA Colleges 2026–2027: Compare Fees, Placements & Cutoffs](/top-tier-mba-colleges/)
+*   [MBA & PGDM Direct Admission 2027: Complete Eligibility Guide](/mba-pgdm-admission-2027/)
+*   [Explore & Compare 200+ Top Colleges in India](/colleges/)
 *   [CAT 2026 Mock Test & Expected Percentile Calculator](/tools/cat-mock-test/)
-*   [Check Your Eligibility for Scholarships & Education Loans](/scholarships-2026)
+*   [Check Your Eligibility for Scholarships & Education Loans](/scholarships-2026/)
 
 [InquiryCard title="Get Direct Admission Counseling for Indus Business Academy (IBA Bangalore)" subtitle="Verify your eligibility, check cutoff percentiles, and download official placement brochures instantly." ctaText="Apply Now / Check Eligibility"]
 
@@ -183,7 +183,7 @@ Yes, **Indus Business Academy (IBA Bangalore)** offers merit-based scholarships 
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

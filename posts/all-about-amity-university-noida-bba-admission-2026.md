@@ -92,7 +92,7 @@ Generally, specializations are chosen at the time of admission. However, check w
 **Overwhelmed by the 20+ BBA options at Amity?**
 From 'BBA Fintech' to 'BBA Sports Management,' picking the right track is crucial for your career. Mohit Jain’s "Amity Specialization Audit" helps you pick the one with the highest industry demand.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -104,6 +104,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

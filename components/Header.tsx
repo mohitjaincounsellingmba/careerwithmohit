@@ -486,11 +486,11 @@ export function Header() {
               </div>
               {[
                 { name: "CAT Score Calculator 2026", href: "/tools/cat-score-calculator/", icon: Calculator },
-                { name: "MBA Form Combo Discounts", href: "/mba-application-form-discount", icon: Percent },
-                { name: "Free CBT Mock Tests (50+)", href: "/mock-tests", icon: Target },
-                { name: "Free ATS Resume Builder", href: "/tools/ats-resume-builder", icon: FileText },
-                { name: "Accreditation & UGC-DEB Checker", href: "/tools/accreditation-checker", icon: ShieldCheck },
-                { name: "Colleges Directory (770+)", href: "/colleges", icon: Building2 },
+                { name: "MBA Form Combo Discounts", href: "/mba-application-form-discount/", icon: Percent },
+                { name: "Free CBT Mock Tests (50+)", href: "/mock-tests/", icon: Target },
+                { name: "Free ATS Resume Builder", href: "/tools/ats-resume-builder/", icon: FileText },
+                { name: "Accreditation & UGC-DEB Checker", href: "/tools/accreditation-checker/", icon: ShieldCheck },
+                { name: "Colleges Directory (770+)", href: "/colleges/", icon: Building2 },
               ].map((tool) => {
                 const Icon = tool.icon;
                 return (

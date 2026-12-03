@@ -89,7 +89,7 @@ Explore other engineering options in Pune:
 **Need Help with your DYPIU Interview?**
 Unlike traditional engineering colleges, DYPIU uses a **Personal Interaction (PI)** round for final selection. Our experts at **CareerWithMohit** provide mock interview prep and profile-building strategies to help you secure your seat.
 
-[👉 Get Expert Admission Guidance for DYPIU!](/inquiry)
+[👉 Get Expert Admission Guidance for DYPIU!](/inquiry/)
 
 ---
 
@@ -113,6 +113,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

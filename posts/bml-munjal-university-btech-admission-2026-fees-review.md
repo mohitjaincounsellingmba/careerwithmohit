@@ -90,7 +90,7 @@ Explore other top NCR private universities:
 **Confused About the Hero Group Advantage?**
 Being a "Hero Group" university, BML Munjal offers unparalleled internship access to manufacturing and automotive giants. At **CareerWithMohit**, we help you decide if the "experiential learning" model of BMU is worth the higher tuition fee compared to other private institutions.
 
-[👉 Get Expert Admission Guidance for BML Munjal!](/inquiry)
+[👉 Get Expert Admission Guidance for BML Munjal!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. What is the Hero Group connection with BML Munjal?**
@@ -111,6 +111,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

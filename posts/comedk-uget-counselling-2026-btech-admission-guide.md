@@ -76,12 +76,12 @@ state: Karnataka
 **Pro Tip for COMEDK 2026**:
 Bangalore is the "Silicon Valley" of India. If your rank is good, prioritize colleges in Bangalore (RVCE, MSRIT, BMSCE) as they offer significantly better exposure and high-tech internships compared to remote colleges.
 
-[👉 Check Top COMEDK Bangalore Colleges & Reviews Here!](/colleges?location=Bangalore)
+[👉 Check Top COMEDK Bangalore Colleges & Reviews Here!](/colleges/?location=Bangalore)
 
 **Stuck with Choice Filling?**
 With 150+ colleges, one wrong click can move you to a lower-ranked institute. At **CareerWithMohit**, we provide a professional preference order list based on your COMEDK rank.
 
-[👉 Get Expert COMEDK Counselling Support!](/inquiry)
+[👉 Get Expert COMEDK Counselling Support!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is COMEDK open for outside state students?**
@@ -102,6 +102,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

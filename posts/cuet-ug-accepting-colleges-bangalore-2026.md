@@ -73,7 +73,7 @@ A top-tier technical institute that considers CUET scores for specific programs.
 *   **Exposure:** Being in a global city provides access to diverse cultural events and industrial networking.
 *   **Specializations:** From Data Science and AI to Fashion and Media, Bangalore has it all.
 
-[👉 Get Bangalore CUET Admission Guidance](/inquiry)
+[👉 Get Bangalore CUET Admission Guidance](/inquiry/)
 [👉 View Full Citywise CUET University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about subject combinations for Bangalore 2026? Connect with our experts today!**
@@ -100,6 +100,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

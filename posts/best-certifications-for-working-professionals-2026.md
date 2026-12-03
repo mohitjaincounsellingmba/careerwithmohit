@@ -162,7 +162,7 @@ Before investing your hard-earned money and valuable weekend hours, ask yourself
 
 Choosing the right course depends heavily on your current academic background, years of experience, budget, and long-term career goals. Get personalized counselling support to compare top universities, course fees, and accreditation realities.
 
-[👉 Get Career Counselling Support](/inquiry) | [💬 Message Mohit on WhatsApp](/inquiry)
+[👉 Get Career Counselling Support](/inquiry/) | [💬 Message Mohit on WhatsApp](/inquiry/)
 
 ---
 
@@ -183,6 +183,6 @@ Source: Shiksha.com / PMI / CFA Institute
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

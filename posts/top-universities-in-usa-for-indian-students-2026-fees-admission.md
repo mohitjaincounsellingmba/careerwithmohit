@@ -202,7 +202,7 @@ The United States of America remains the **#1 study abroad destination** for Ind
 
 Navigating USA university admissions alone can be overwhelming. From shortlisting the right university to preparing your SOP and acing interviews, our counselors have helped hundreds of Indian students secure admissions in top US institutions.
 
-[👉 Book a Free Consultation with Mohit Jain](/inquiry) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
+[👉 Book a Free Consultation with Mohit Jain](/inquiry/) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
 
 ---
 
@@ -238,6 +238,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

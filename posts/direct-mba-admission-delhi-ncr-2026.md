@@ -153,12 +153,12 @@ Pursuing an MBA in Delhi NCR provides exceptional corporate proximity that regio
 ### Need Personalized Guidance on Delhi NCR B-Schools?
 Navigating through hundreds of private institutions, differentiating genuine corporate connections from marketing banners, and verifying official management quota guidelines requires objective mentorship.
 
-[👉 Connect with Mohit Jain for Profile Evaluation](/inquiry) | [💬 WhatsApp Admission Support](https://wa.me/919560020771)
+[👉 Connect with Mohit Jain for Profile Evaluation](/inquiry/) | [💬 WhatsApp Admission Support](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

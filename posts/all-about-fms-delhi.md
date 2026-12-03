@@ -94,7 +94,7 @@ FMS consistently matches or beats the average packages of [IIM Ahmedabad](/colle
 **Our Verdict:** [FMS Delhi](/colleges/fms-delhi/) is the holy grail for MBA aspirants. If you score 99+ percentile in CAT and secure a seat here, you do not think twice. While you will miss out on the lavish 100-acre IIM campuses, graduating debt-free with a job at MBB (McKinsey, BCG, Bain) or top FMCG firms makes FMS an absolute no-brainer.
 
 ---
-[👉 Need help preparing for the rigorous FMS Extempore and Personal Interview? Connect with Mohit Jain for expert guidance!](/inquiry)
+[👉 Need help preparing for the rigorous FMS Extempore and Personal Interview? Connect with Mohit Jain for expert guidance!](/inquiry/)
 
 ---
 
@@ -118,7 +118,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

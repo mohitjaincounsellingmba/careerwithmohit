@@ -155,7 +155,7 @@ For a complete step-by-step counselling guide, check out: [JoSAA Counselling 202
 
 Choosing the right IIT branch or deciding between IIT, NIT, and private institutes can be overwhelming. Our expert counsellors at **CareerWithMohit** have helped thousands of students convert their JEE ranks into admissions at the best possible institutions.
 
-[👉 Book a Free Counselling Session Today!](/inquiry)
+[👉 Book a Free Counselling Session Today!](/inquiry/)
 
 ---
 
@@ -178,6 +178,6 @@ Source: IIT Roorkee (jeeadv.ac.in), Indian Express, Careers360
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

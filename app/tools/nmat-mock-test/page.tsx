@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     title: 'Free NMAT Mock Test 2026/27 | 108 Qs CBT Practice & NMIMS Call Predictor',
     description: 'Realistic 108-Question NMAT CBT Simulation with sectional timers, scaled score calculator out of 360, zero negative marking, and step-by-step solutions.',
     type: 'website',
-    url: 'https://www.careerwithmohit.online/tools/nmat-mock-test',
+    url: 'https://www.careerwithmohit.online/tools/nmat-mock-test/',
     siteName: 'CareerWithMohit',
     images: [
       {
@@ -212,7 +212,7 @@ export default function NmatMockTestToolPage() {
             "@type": "ListItem",
             "position": 3,
             "name": "NMAT Mock Test",
-            "item": "https://www.careerwithmohit.online/tools/nmat-mock-test"
+            "item": "https://www.careerwithmohit.online/tools/nmat-mock-test/"
           }
         ]
       }

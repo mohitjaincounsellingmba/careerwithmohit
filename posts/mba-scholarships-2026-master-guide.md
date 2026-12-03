@@ -152,8 +152,8 @@ While merit-based scholarships like Aditya Birla require a high entrance rank, s
 *   **Track Deadlines**: Most scholarships open between **January and June**.
 *   **Focus on Essays**: Scholarships like Aditya Birla and Reliance value your vision and leadership potential as much as your marks.
 
-[👉 View Top 100 MBA Colleges in India](/colleges)
-[👉 Need help with your Scholarship Essay?](/inquiry)
+[👉 View Top 100 MBA Colleges in India](/colleges/)
+[👉 Need help with your Scholarship Essay?](/inquiry/)
 
 **Don't let finances stop your MBA dream. Apply today!**
 
@@ -165,7 +165,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

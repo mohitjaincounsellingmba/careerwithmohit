@@ -252,7 +252,7 @@ While BMU is designed as a vibrant residential university that fosters peer netw
 Planning your MBA journey requires matching your entrance percentiles, career ambitions, and budget with the right B-School ecosystem. If you are comparing **BML Munjal University against SOIL, Jaipuria Noida, Bennett, Great Lakes Gurgaon, or JKBS**, get personalized, unbiased career counseling from **Mohit Jain**.
 
 * 📞 **Direct WhatsApp / Call**: [+91 8851231268](https://wa.me/918851231268?text=Hi%20Mohit,%20I%20want%20to%20know%20about%20BML%20Munjal%20MBA%20Admission)
-* 📋 **Apply & Get Profile Review**: [Submit Free MBA Inquiry Form](/inquiry)
+* 📋 **Apply & Get Profile Review**: [Submit Free MBA Inquiry Form](/inquiry/)
 * 📖 **Related Delhi-NCR College Guides**:
   * [Top MBA/PGDM Colleges in Gurgaon (Fees, Cutoffs & Placements)](/blog/1-year-online-mba-colleges-india-2026/)
   * [USPs of SOIL Gurgaon PGDM 2026](/blog/usp-of-soil-gurgaon-pgdm-2026/)
@@ -263,6 +263,6 @@ Planning your MBA journey requires matching your entrance percentiles, career am
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

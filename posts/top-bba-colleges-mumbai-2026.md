@@ -128,14 +128,14 @@ Some private universities like **SNDT (Women) or Somaiya** have their own select
 ### Useful Links:
 - [Top BBA Colleges in India 2026](/blog/top-bba-colleges-india-2026/)
 - [BBA vs B.Com — Future Career Comparison](/blog/bba-vs-bcom-vs-bms-career-comparison/)
-- [Admission in [NMIMS Mumbai](/colleges/nmims-mumbai/) — NPAT Guide](/blog/nmims-npat-preparation-strategy-2026)
+- [Admission in [NMIMS Mumbai](/colleges/nmims-mumbai/) — NPAT Guide](/blog/all-about-nmims-mumbai-bba-admission-2026/)
 
 ---
 
 **Do You Have the Hustle for the Financial Capital?**
 Mumbai is about speed and specialized networking. Don't waste your score on a college without a stable industry link. Mohit Jain provides a **"Mumbai Management Audit"**—helping you pick the college that puts you on the radar of J.P. Morgan, Deloitte, and the global fintech giants.
 
-[👉 Book My Mumbai BBA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Mumbai BBA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -145,7 +145,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

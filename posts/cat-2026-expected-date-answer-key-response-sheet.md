@@ -170,7 +170,7 @@ The table below provides expert benchmark raw scores needed to achieve target pe
 | **99.0+ Percentile** | **76 – 82 Marks** | 32 – 35 Marks | 21 – 24 Marks | 22 – 25 Marks | [IIM Lucknow](/colleges/iim-lucknow/), [IIM Kozhikode](/colleges/iim-kozhikode/), [IIM Indore](/colleges/iim-indore/), [SPJIMR Mumbai](/colleges/spjimr-mumbai/) |
 | **95.0+ Percentile** | **58 – 64 Marks** | 25 – 28 Marks | 16 – 18 Marks | 16 – 19 Marks | [MDI Gurgaon](/colleges/mdi-gurgaon/), [IIM Shillong](/colleges/iim-shillong/), IIT Delhi DoMS, IIT Bombay SJMSOM |
 | **90.0+ Percentile** | **46 – 52 Marks** | 20 – 23 Marks | 12 – 14 Marks | 12 – 15 Marks | [IIM Ranchi](/colleges/iim-ranchi/), [IIM Raipur](/colleges/iim-raipur/), [IIM Udaipur](/colleges/iim-udaipur/), [IMT Ghaziabad](/colleges/imt-ghaziabad/) |
-| **85.0+ Percentile** | **38 – 44 Marks** | 16 – 18 Marks | 9 – 11 Marks | 9 – 12 Marks | [FORE School of Management](/colleges/fore-school-delhi/), [GIM Goa](/colleges/gim-goa/), [TAPMI Manipal](/colleges/tapmi-manipal/) |
+| **85.0+ Percentile** | **38 – 44 Marks** | 16 – 18 Marks | 9 – 11 Marks | 9 – 12 Marks | [FORE School of Management](/colleges/fore-school-delhi/), [GIM Goa](/colleges/gim-goa/), [TAPMI Manipal](/blog/direct-admission-tapmi-manipal-mgmt-quota-2026/) |
 | **80.0+ Percentile** | **32 – 36 Marks** | 13 – 15 Marks | 7 – 9 Marks | 7 – 10 Marks | [Great Lakes Chennai](/colleges/great-lakes-chennai/), [BIMTECH Greater Noida](/colleges/bimtech-greater-noida/), [LBSIM Delhi](/colleges/lbsim-delhi/) |
 | **75.0+ Percentile** | **26 – 30 Marks** | 10 – 12 Marks | 5 – 7 Marks | 5 – 8 Marks | [NDIM New Delhi](/colleges/ndim-delhi/), [SOIL Gurgaon](/colleges/soil-gurgaon/), [Jaipuria Noida](/colleges/jaipuria-noida/) |
 
@@ -206,7 +206,7 @@ The Written Ability Test (WAT) and Personal Interview (PI) carry 35% to 50% comp
 
 ---
 
-[MockTestCard title="Take Free CAT & OMETs Mock Tests" link="/mock-tests" questions="66" time="120 Mins"]
+[MockTestCard title="Take Free CAT & OMETs Mock Tests" link="/mock-tests/" questions="66" time="120 Mins"]
 
 ---
 
@@ -248,6 +248,6 @@ Premier non-IIM institutions like FMS Delhi, SPJIMR Mumbai, MDI Gurgaon, IMT Gha
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

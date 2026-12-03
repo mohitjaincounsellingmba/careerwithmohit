@@ -175,7 +175,7 @@ They prove that in logistics, **the simplest process that solves the problem is 
 *   [Amul Cooperative Model: Cold-Chain Logistics & Reverse Supply Chain Success](/blog/amul-cooperative-cold-chain-logistics-supply-chain/)
 *   [Southwest & IndiGo: Ultra-Fast Turnaround Time & Fleet Standardization Secrets](/blog/southwest-airlines-indigo-ultra-fast-turnaround-fleet-standardization/)
 
-[👉 Want to crack your MBA operations interview? Talk to our expert counselors today!](/inquiry)
+[👉 Want to crack your MBA operations interview? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -193,6 +193,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

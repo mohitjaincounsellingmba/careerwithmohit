@@ -136,7 +136,7 @@ Only within the same slot. Across different slots, a lower raw score in a diffic
 
 Securing a high CAT percentile is the first step. Securing final admission requires profile evaluation, group discussions, and interview preparation. 
 
-[👉 Book a Free Consultation Session with MBA Career Coach Mohit Jain](/inquiry)
+[👉 Book a Free Consultation Session with MBA Career Coach Mohit Jain](/inquiry/)
 
 *Related Reads:*
 * [Who Conducts CAT 2026? Organizing IIM & Rotational Policy](/blog/who-conducts-cat-2026/)
@@ -147,6 +147,6 @@ Securing a high CAT percentile is the first step. Securing final admission requi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

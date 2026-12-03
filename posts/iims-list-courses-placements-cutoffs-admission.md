@@ -196,7 +196,7 @@ Most "New" and "Baby" IIMs conduct a synchronized admission round called **CAP**
 ### Need Help with IIM Admission?
 Cracking IIM is about strategy, not just score. At **CareerWithMohit**, we provide personalized mentoring for WAT/GD/PI rounds and help you build a profile that stands out.
 
-[**Inquiry Now for IIM Admission Support**](/inquiry) | [**Explore More Career Guides**](/blog/)
+[**Inquiry Now for IIM Admission Support**](/inquiry/) | [**Explore More Career Guides**](/blog/)
 
 ---
 
@@ -220,6 +220,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

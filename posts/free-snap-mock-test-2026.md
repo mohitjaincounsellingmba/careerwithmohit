@@ -35,9 +35,9 @@ faqs:
 ---
 Succeeding in the **SNAP Dec 2026** entrance exam demands not just subject expertise but also robust pacing, high accuracy under pressure, and sharp decision-making. Utilizing simulated tests is the absolute benchmark method utilized by high-scoring candidates to gauge their preparedness and improve their execution speed.
 
-[MockTestCard title="Free SNAP 2026 Full CBT Mock Test 2026" link="/snap-mock-test" questions="60 Questions" time="60 Mins"]
+[MockTestCard title="Free SNAP 2026 Full CBT Mock Test 2026" link="/tools/snap-mock-test/" questions="60 Questions" time="60 Mins"]
 
-To help you measure your standing, we offer a high-fidelity **[Free SNAP Dec 2026 Mock Test](/tools/mock-test/snap)** designed to match the current 2026 exam pattern. Get instant percentiles, deep sectional analysis, and master your time management.
+To help you measure your standing, we offer a high-fidelity **[Free SNAP Dec 2026 Mock Test](/tools/snap-mock-test/)** designed to match the current 2026 exam pattern. Get instant percentiles, deep sectional analysis, and master your time management.
 
 ---
 
@@ -73,7 +73,7 @@ A score of 42-44+ out of 60 (98.5+ percentile) is generally needed to receive a 
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.
 
 
 ---

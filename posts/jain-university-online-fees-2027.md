@@ -118,7 +118,7 @@ No. The quoted fee covers:
 
 ## How to Apply for Admissions & Get Fee Guidance
 
-1. Explore the [Jain University Online Hub](https://www.careerwithmohit.online/online-degree-certification/jain-university-online).
+1. Explore the [Jain University Online Hub](https://www.careerwithmohit.online/online-degree-certification/jain-university-online/).
 2. Connect with Chief Counsellor Mohit Jain for 1-on-1 eligibility checks and zero-cost EMI approval.
 
 * **Call Chief Counsellor Mohit Jain**: [+91 95600 20771](tel:+919560020771)
@@ -142,6 +142,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

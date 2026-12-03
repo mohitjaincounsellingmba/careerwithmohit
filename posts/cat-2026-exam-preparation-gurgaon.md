@@ -108,7 +108,7 @@ Struggling to design your CAT study timetable or choose target B-schools for the
 
 **Get professional profile evaluation and study roadmap from experts:**
 
-[👉 Build My MBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My MBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 ---
 
@@ -126,6 +126,6 @@ To secure admission in the 2027-28 batch at older IIMs (Ahmedabad, Bangalore, Ca
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

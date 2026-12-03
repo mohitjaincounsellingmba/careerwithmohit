@@ -89,7 +89,7 @@ Explore other top colleges in Delhi-NCR:
 **Confused Between IPU State Rank and All India Rank?**
 GGSIPU uses your All India Rank (AIR) but applies a separate state quota. At **CareerWithMohit**, we help you calculate your chances for a CSE seat at MSIT based on the 85% home state reservation.
 
-[👉 Get Personalised Admission Guidance for MSIT!](/inquiry)
+[👉 Get Personalised Admission Guidance for MSIT!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. How is the metro connectivity for MSIT?**
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

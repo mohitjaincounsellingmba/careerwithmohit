@@ -35,7 +35,7 @@ faqs:
 > - **Window Duration**: Open for exactly 72 hours following the closure of regular CAT registration.
 > - **Non-Editable Data**: Name, category (General/OBC/SC/ST), date of birth, and email ID are locked permanently.
 
-[MockTestCard title="CAT 2026 Free Full-Length Mock" link="/tools/cat-mock-test" questions="66" time="120 Mins"]
+[MockTestCard title="CAT 2026 Free Full-Length Mock" link="/tools/cat-mock-test/" questions="66" time="120 Mins"]
 
 ---
 

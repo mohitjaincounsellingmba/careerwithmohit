@@ -94,12 +94,12 @@ If you have scored or are targeting 85 percentile in CAT 2026, here is your targ
 2. **Prepare for WAT-GD-PI Rigorously**: At 85 percentile, the interview component accounts for 30–40% of final conversion merit. Be ready to articulate your career goals, ethical reasoning, and domain fundamentals.
 3. **Target Parallel Exams**: If your CAT score is hovering around 85 percentile, take SNAP, XAT, and CMAT to unlock colleges like SIBM Pune, XLRI (via XAT), and JBIMS (via CMAT/CET).
 
-[MockTestCard title="Evaluate Your Percentile with Free CBT Mock Tests" link="/mock-tests" questions="66 Questions" time="120 Mins"]
+[MockTestCard title="Evaluate Your Percentile with Free CBT Mock Tests" link="/mock-tests/" questions="66 Questions" time="120 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

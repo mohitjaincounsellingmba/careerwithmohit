@@ -111,7 +111,7 @@ Don't be fooled by the shared logo.
 **Still confused about the admission process?** 
 Navigating the cutoffs for MAT/CAT or IPU-CET can be tricky. At **CareerWithMohit**, we help you choose the campus that actually aligns with your career goals, not just the brand name.
 
-[👉 Get Free Admission Guidance!](/inquiry) | [👉 Explore Top MBA Colleges in Delhi 2026](/blog/best-mba-colleges-in-delhi-2026/)
+[👉 Get Free Admission Guidance!](/inquiry/) | [👉 Explore Top MBA Colleges in Delhi 2026](/blog/best-mba-colleges-in-delhi-2026/)
 
 ---
 *Note: Placement data is based on 2025-26 projections and may vary based on specialization.*
@@ -138,6 +138,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

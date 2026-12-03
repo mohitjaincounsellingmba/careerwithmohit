@@ -191,12 +191,12 @@ To strengthen your 2026–2027 admission roadmap, explore our expert resources:
 > 
 > Don't leave your IIM dream to chance. Assess your real-time percentile and benchmark your sectional preparation today.
 > 
-> [👉 Take the Free AI-Powered CAT 2026 Mock Test Now](/tools/cat-mock-test)
+> [👉 Take the Free AI-Powered CAT 2026 Mock Test Now](/tools/cat-mock-test/)
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

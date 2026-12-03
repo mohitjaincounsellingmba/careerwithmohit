@@ -98,12 +98,12 @@ graph TD
 - If you can only afford one, **NMAT provides a broader safety net**: clearing 235+ gets you NMIMS Mumbai (₹26.6 LPA), while clearing 220+ gets you TAPMI and K J Somaiya (₹13–15 LPA).
 - On the other hand, **SNAP is top-heavy**: if you miss the 97th percentile cutoff for SIBM/SCMHRD by just 2 marks, the next tier of Symbiosis institutes (SIBM Bangalore, SITM) averages around ₹12–14 LPA.
 
-[MockTestCard title="Launch Free SNAP & NMAT Adaptive Mock Tests" link="/mock-tests" questions="Full Length" time="Timed Simulation"]
+[MockTestCard title="Launch Free SNAP & NMAT Adaptive Mock Tests" link="/mock-tests/" questions="Full Length" time="Timed Simulation"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

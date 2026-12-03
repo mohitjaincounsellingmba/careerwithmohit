@@ -69,13 +69,13 @@ While the university emphasizes research and higher studies (with up to 80% of s
 *   [Central University of South Bihar Review 2026](/blog/central-university-of-south-bihar-cusb-review-2026/)
 *   [Top Arts Colleges via CUET](/blog/cuet-ug-university-list-2026-citywise/)
 
-[👉 Get Admission Consultation for Visva-Bharati!](/inquiry)
+[👉 Get Admission Consultation for Visva-Bharati!](/inquiry/)
 
 ---
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

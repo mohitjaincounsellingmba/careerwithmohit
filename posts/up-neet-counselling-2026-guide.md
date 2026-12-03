@@ -140,7 +140,7 @@ Usually 15-20 days after the Round 1 result. Round 2 is often when the "Category
 **Don't Lose Your 2 Lakhs to Bad Choice Filling.**
 UP counselling is a game of strategy. One wrong move and your security deposit is forfeited or you end up in a college with zero patient load. Mohit Jain provides a "UP NEET Strategy Audit"—helping you build a choice list that maximizes your score and secures your career.
 
-[👉 Book My UP NEET Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My UP NEET Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -150,6 +150,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

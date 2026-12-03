@@ -60,7 +60,7 @@ The **MAT May 2026 Paper-Based Test (PBT)** was held on **May 31, 2026** across 
 
 <div class="calculator-cta-top">
 
-> 🎯 **[Use Free MAT May 2026 Score Calculator →](/tools/mat-score-calculator)**
+> 🎯 **[Use Free MAT May 2026 Score Calculator →](/tools/mat-score-calculator/)**
 >
 > Enter your correct & incorrect answers across all 4 sections (LC, MS, DA, ICR) and instantly get your estimated **composite score out of 800** and **expected percentile**. No login required!
 
@@ -163,7 +163,7 @@ Understanding your score in context helps you target the right colleges:
 
 <div class="calculator-cta-mid">
 
-> 📊 **[Open MAT Score Calculator → /tools/mat-score-calculator](/tools/mat-score-calculator)**
+> 📊 **[Open MAT Score Calculator → /tools/mat-score-calculator](/tools/mat-score-calculator/)**
 >
 > ✅ Enter your **correct answers** and **wrong answers** for LC, MS, DA, and ICR sections  
 > ✅ Instantly see your **estimated composite score out of 800**  
@@ -201,7 +201,7 @@ Once you have your scorecard, immediately begin applying to relevant colleges:
 Act immediately — shortlist colleges, check their GD/PI schedules, and apply directly. Most top MAT-accepting B-Schools run rolling admissions and seats fill fast.
 
 ### ✅ If Your Score is 60–80 Percentile
-Target mid-range PGDM institutes with strong placement records. Use the **[MAT College Predictor](/tools/mat-college-predictor)** to get a personalised list.
+Target mid-range PGDM institutes with strong placement records. Use the **[MAT College Predictor](/tools/mat-college-predictor/)** to get a personalised list.
 
 ### ✅ If Your Score is Below 60 Percentile
 Consider re-appearing in the **MAT September 2026** session. It is the last window for 2027–29 batch admissions at many institutes. Meanwhile, explore institutes accepting **CMAT, MAH-CET, or direct admissions**.
@@ -249,7 +249,7 @@ The maximum composite score is **800** (200 per section × 4 sections: LC, ICR, 
 
 <div class="calculator-cta-footer">
 
-> 🚀 **[Open MAT May 2026 Score Calculator — Free & Instant →](/tools/mat-score-calculator)**
+> 🚀 **[Open MAT May 2026 Score Calculator — Free & Instant →](/tools/mat-score-calculator/)**
 >
 > Enter your attempted answers for all 4 sections → Get your **composite score**, **percentile estimate**, and a **personalised college list** based on your projected score.  
 > **Zero cost. Zero login. Instant results.**
@@ -260,11 +260,11 @@ The maximum composite score is **800** (200 per section × 4 sections: LC, ICR, 
 
 **Need personalised MBA admission guidance?** Connect with **Mohit Jain** for expert counselling. With extensive experience helping students secure admissions into top PGDM and MBA programs using MAT scores, we'll help you identify the best colleges for your profile, score, and budget.
 
-📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry)**
+📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry/)**
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

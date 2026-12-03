@@ -83,7 +83,7 @@ Check out other engineering college seat guides:
 **Confused About GFTI and Newer NITs?**
 Many established GFTIs like PEC Chandigarh or BIT Mesra are often ranked higher in terms of placements and industrial heritage than newer NITs. At **CareerWithMohit**, we clarify these nuances to help you choose the best return on investment for your career.
 
-[👉 Get Expert GFTI Admission Guidance!](/inquiry)
+[👉 Get Expert GFTI Admission Guidance!](/inquiry/)
 
 ---
 
@@ -107,6 +107,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -76,7 +76,7 @@ For those who appeared in the first session, you can check the previous updates 
 ---
 **Aiming for a Top B-School through MHCET?** Get expert guidance on the CAP round and college selection from our counseling team.
 
-[👉 Connect for Career Counselling!](/inquiry)
+[👉 Connect for Career Counselling!](/inquiry/)
 
 ---
 
@@ -100,6 +100,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

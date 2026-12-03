@@ -162,11 +162,11 @@ Most good Business Analytics programs will introduce you to basic Python or R sc
 **Confused about which MBA specialization fits your profile?**  
 Deciding between the strategic layer of Business Analytics and the technical depth of Data Analytics requires analyzing your career goals and technical strengths. Mohit Jain offers personalized career counselling sessions to help you evaluate B-schools, understand the curriculum, and map out your admission strategy.
 
-[👉 Book My MBA Career Roadmap Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My MBA Career Roadmap Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

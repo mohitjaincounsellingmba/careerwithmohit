@@ -108,7 +108,7 @@ The management quota process is heavily time-sensitive. Counseling and document 
 *   [Is Management Quota Legal? Fraud Protection Guide](/blog/management-quota-legality-fraud-protection/)
 *   [Education Loan Guide for B.Tech](/blog/education-loan-guide-mba-btech/)
 
-[👉 Missed the CSE cut-off? B.Tech IT is the next best path. Connect with our admission experts for guaranteed legal guidance.](/inquiry)
+[👉 Missed the CSE cut-off? B.Tech IT is the next best path. Connect with our admission experts for guaranteed legal guidance.](/inquiry/)
 
 ---
 
@@ -132,6 +132,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

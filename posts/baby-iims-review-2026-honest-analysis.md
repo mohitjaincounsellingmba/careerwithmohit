@@ -252,7 +252,7 @@ Most Baby IIMs participate in the **CAP (Common Admission Process)**:
 
 **Scored 90–95 percentile in CAT and confused between Baby IIMs, New IIMs, and private B-schools? Get personalized guidance based on your profile.**
 
-[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry)
+[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -276,6 +276,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -184,7 +184,7 @@ No. [MNIT Jaipur](/colleges/mnit-jaipur/) does not have an NRI quota, donation s
 
 If your JEE Main rank doesn't make the cut for [MNIT Jaipur](/colleges/mnit-jaipur/), consider these legitimate alternatives in Jaipur and Rajasthan:
 
-- [Direct Admission in [Manipal University Jaipur](/colleges/manipal-university-jaipur/) for B.Tech](/blog/direct-admission-manipal-university-jaipur-btech-2026)
+- [Direct Admission in [Manipal University Jaipur](/colleges/manipal-university-jaipur/) for B.Tech](/blog/direct-admission-manipal-university-jaipur-btech-2026/)
 - [Direct Admission in SKIT Jaipur for B.Tech](/blog/direct-admission-skit-jaipur-btech-2026/)
 - [Direct Admission in Poornima College Jaipur for B.Tech](/blog/direct-admission-poornima-college-jaipur-btech-2026/)
 - [REAP Counselling 2026 – Rajasthan B.Tech Admission Guide](/blog/reap-counselling-2026-rajasthan-btech-admission/)
@@ -194,7 +194,7 @@ If your JEE Main rank doesn't make the cut for [MNIT Jaipur](/colleges/mnit-jaip
 
 **Still confused about your options after JEE Main results? We will help you find the best college for your rank, budget, and career goals.**
 
-[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry)
+[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry/)
 
 
 
@@ -219,6 +219,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

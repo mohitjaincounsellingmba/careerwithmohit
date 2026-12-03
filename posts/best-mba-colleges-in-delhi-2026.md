@@ -39,7 +39,7 @@ faqs:
       Yes, **[FMS Delhi](/colleges/fms-delhi/)** (₹2 Lakhs) and **SRCC GBO**
       (₹3.2 Lakhs) are excellent low-fee, high-ROI options.
   - question: 'Is [MDI Gurgaon](/colleges/mdi-gurgaon/) better than new IIMs?'
-    answer: "Yes, **[MDI Gurgaon](/colleges/mdi-gurgaon/)** is widely considered better than most \"New\" and \"Baby\" IIMs due to its legacy and location advantage.\n\n[\U0001F449 Not sure which Delhi/NCR college fits your score and budget? Get a free profile evaluation from Mohit Jain today!](/inquiry)"
+    answer: "Yes, **[MDI Gurgaon](/colleges/mdi-gurgaon/)** is widely considered better than most \"New\" and \"Baby\" IIMs due to its legacy and location advantage.\n\n[\U0001F449 Not sure which Delhi/NCR college fits your score and budget? Get a free profile evaluation from Mohit Jain today!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -149,7 +149,7 @@ These colleges are known for their modern curriculum and strong ties with Gurgao
 ## Tier 3: Value-for-Money & Career Starters
 Ideal for students with moderate entrance scores looking for solid placement starts.
 
-### 14. [NDIM Delhi ([New Delhi Institute of Management](/colleges/new-delhi-institute-of-management/))](/colleges/ndim-delhi)
+### 14. [NDIM Delhi ([New Delhi Institute of Management](/colleges/new-delhi-institute-of-management/))](/colleges/ndim-delhi/)
 - **Fees:** ₹12.7 Lakhs
 - **Average Placement:** ₹9.50 LPA
 - **USP:** Recognized for global industry link; 100% placements for decades.
@@ -228,7 +228,7 @@ Yes, **[FMS Delhi](/colleges/fms-delhi/)** (₹2 Lakhs) and **SRCC GBO** (₹3.2
 ### 4. Is [MDI Gurgaon](/colleges/mdi-gurgaon/) better than new IIMs?
 Yes, **[MDI Gurgaon](/colleges/mdi-gurgaon/)** is widely considered better than most "New" and "Baby" IIMs due to its legacy and location advantage.
 
-[👉 Not sure which Delhi/NCR college fits your score and budget? Get a free profile evaluation from Mohit Jain today!](/inquiry)
+[👉 Not sure which Delhi/NCR college fits your score and budget? Get a free profile evaluation from Mohit Jain today!](/inquiry/)
 
 
 
@@ -238,6 +238,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -130,13 +130,13 @@ Choosing the right integrated MBA track that aligns with your placement expectat
 
 **Get expert profile evaluation and admissions guidance:**
 
-[👉 Build My Integrated MBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My Integrated MBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 Source: Shiksha.com
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

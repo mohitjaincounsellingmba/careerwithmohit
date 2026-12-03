@@ -145,7 +145,7 @@ Most Mumbai B-schools have limited hostels. Use areas like Kurla, Santacruz, or 
 **Dreaming of South Mumbai B-Schools?**
 Mumbai is competitive. Don't be just another applicant. Get Mohit's direct industry feedback on which Mumbai college actually delivers on its placement promises.
 
-[👉 Get My Mumbai Shortlist Session](/inquiry) | [💬 Talk to Mohit Over WhatsApp](/inquiry)
+[👉 Get My Mumbai Shortlist Session](/inquiry/) | [💬 Talk to Mohit Over WhatsApp](/inquiry/)
 
 
 
@@ -155,6 +155,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

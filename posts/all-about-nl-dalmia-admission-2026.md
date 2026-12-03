@@ -111,7 +111,7 @@ The institute is a regular hunting ground for global financial giants:
 
 ---
 
-[👉 Check out other Top MBA Colleges in Mumbai](/blog/best-mba-colleges-in-mumbai-2026/) | [💬 Get a Free Profile Evaluation from Mohit Jain](/inquiry)
+[👉 Check out other Top MBA Colleges in Mumbai](/blog/best-mba-colleges-in-mumbai-2026/) | [💬 Get a Free Profile Evaluation from Mohit Jain](/inquiry/)
 
 ---
 
@@ -135,7 +135,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

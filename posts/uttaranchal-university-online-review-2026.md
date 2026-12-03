@@ -59,7 +59,7 @@ Based in the serene education hub of Dehradun, [Uttaranchal University](/college
 | **Starting Fee** | Approx. ₹15,000 - ₹30,000 per semester |
 | **Key Advantage** | Most Affordable NAAC A+ Option in India |
 
-👉 **[Start Your Admission Journey at [Uttaranchal University](/colleges/uttaranchal-university/) Online](/inquiry)**
+👉 **[Start Your Admission Journey at [Uttaranchal University](/colleges/uttaranchal-university/) Online](/inquiry/)**
 
 
 
@@ -97,11 +97,11 @@ Yes. All online programs from [Uttaranchal University](/colleges/uttaranchal-uni
 
 ## Next Steps for You
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Affordable Choice:** Read about the [Top-5 Online MBAs Under 1 Lakh](/online-degree-certification).
-- **Personalized Help:** Not sure about which specialization to pick? [Consult with Mohit Jain today!](/inquiry)
+- **Affordable Choice:** Read about the [Top-5 Online MBAs Under 1 Lakh](/online-degree-certification/).
+- **Personalized Help:** Not sure about which specialization to pick? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarly info or current enrollment deadlines for [Uttaranchal University](/colleges/uttaranchal-university/)? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarly info or current enrollment deadlines for [Uttaranchal University](/colleges/uttaranchal-university/)? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -126,7 +126,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

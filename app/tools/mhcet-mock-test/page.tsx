@@ -294,7 +294,7 @@ export default function MhcetMockTestPage() {
                 </li>
                 <li className="flex items-center gap-3 font-bold">
                   <CheckCircle2 className="text-primary w-5 h-5" /> 
-                  <a href="/blog/direct-admission-simsree-mumbai-mms-pgdm-2027-29/" className="underline hover:text-primary">SIMSREE Mumbai (Best ROI in India)</a>
+                  <a href="/blog/direct-admission-simsree-mumbai-mms-pgdm-2026/" className="underline hover:text-primary">SIMSREE Mumbai (Best ROI in India)</a>
                 </li>
                 <li className="flex items-center gap-3 font-bold">
                   <CheckCircle2 className="text-primary w-5 h-5" /> 

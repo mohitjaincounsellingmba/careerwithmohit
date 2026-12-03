@@ -84,7 +84,7 @@ If you are a student from Bihar planning to pursue an MBA in the **2027–29 ses
 - **Admission**: Must have a valid **Bonafide Certificate** and **Fee Structure** from a recognized institution.
 
 > [!TIP]
-> Talk to our experts to see if the ₹4 Lakh DRCC loan combined with your chosen college's placement will give you a good return on investment. [**Check ROI with Experts**](/inquiry)
+> Talk to our experts to see if the ₹4 Lakh DRCC loan combined with your chosen college's placement will give you a good return on investment. [**Check ROI with Experts**](/inquiry/)
 
 ---
 
@@ -147,7 +147,7 @@ Usually **45 to 60 days** from the date of your DRCC office visit.
 
 ---
 
-[**Get Your DRCC College List & Free Counselling**](/inquiry) | [**Book a Session with Mohit Jain**](/blog/join-mba-student-community-whatsapp-telegram-groups-2027/)
+[**Get Your DRCC College List & Free Counselling**](/inquiry/) | [**Book a Session with Mohit Jain**](/blog/join-mba-student-community-whatsapp-telegram-groups-2027/)
 
 <script type="application/ld+json">
 {
@@ -191,7 +191,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

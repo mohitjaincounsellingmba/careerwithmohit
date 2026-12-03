@@ -132,7 +132,7 @@ When choosing a branch, students should use the following three-step framework:
 ### Need Help Making the Right Choice?
 Selecting your B.Tech specialization dictates your career path for the next several decades. Make your decision with the help of an expert.
 
-**[👉 Get Personalized Career & Admission Counselling from Mohit Jain today!](/inquiry)**
+**[👉 Get Personalized Career & Admission Counselling from Mohit Jain today!](/inquiry/)**
 
 ---
 
@@ -156,6 +156,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

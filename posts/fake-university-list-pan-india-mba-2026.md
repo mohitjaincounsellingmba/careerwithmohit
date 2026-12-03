@@ -362,9 +362,9 @@ To ensure you choose verified, accredited, and high-ROI management institutions,
 * 💡 [Why PGDM is Better than MBA: Comprehensive Breakdown](/blog/why-pgdm-better-than-mba-2026/)
 * 🌐 [Top 1-Year Online MBA Colleges in India: Genuine vs Fake](/blog/1-year-online-mba-colleges-india-2026/)
 * ⚖️ [MBA vs PGDM vs MMS vs Executive MBA Comparison](/blog/alternate-masters-to-mba-pgdm-mms-pgp/)
-* 🎯 [Free CAT 2026 Full-Length CBT Mock Test](/tools/cat-mock-test)
-* ⚡ [Free NMAT 2026 Adaptive Practice Test](/tools/nmat-mock-test)
-* ⏱️ [Free SNAP 2026 Speed Mock Test](/tools/mock-test/snap/)
+* 🎯 [Free CAT 2026 Full-Length CBT Mock Test](/tools/cat-mock-test/)
+* ⚡ [Free NMAT 2026 Adaptive Practice Test](/tools/nmat-mock-test/)
+* ⏱️ [Free SNAP 2026 Speed Mock Test](/tools/snap-mock-test/)
 
 ---
 
@@ -386,6 +386,6 @@ Aspirants should check three official portals: (1) UGC portal (`ugc.gov.in`) und
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

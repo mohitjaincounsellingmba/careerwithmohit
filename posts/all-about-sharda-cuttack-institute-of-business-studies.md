@@ -99,14 +99,14 @@ The college accepts scores from national level entrance examinations including C
 
 **Final Verdict**: [Sharda Cuttack Institute of Business Studies](/colleges/sharda-cuttack-institute-of-business-studies/) is an excellent choice for management aspirants looking for a balanced curriculum, standard return on investment (ROI), and a robust alumni network.
 
-[👉 Apply to Sharda Cuttack Institute of Business Studies](/inquiry) | [👉 Get Free Counselling](/inquiry)
+[👉 Apply to Sharda Cuttack Institute of Business Studies](/inquiry/) | [👉 Get Free Counselling](/inquiry/)
 
 Source: Shiksha.com
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

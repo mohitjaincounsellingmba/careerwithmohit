@@ -64,7 +64,7 @@ These private business schools keep their total tuition fees under ₹10 Lakhs (
 > - **Eligibility & Selection**: Minimum 50% aggregate in Graduation (45% for reserved categories) plus GD-PI-WAT score.
 > - **ROI & Scholarships**: Merit scholarships ranging from 10% to 50% tuition waiver available for early 2027–29 applicants.
 
-## 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)
+## 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)
 - **Approximate Fees:** ₹6.2 Lakhs (Total)
 - **Accepted Entrance Exams:** MAT / CMAT / CAT
 - **Average Placement Package:** **₹5.8 LPA**
@@ -96,7 +96,7 @@ Here is a quick snapshot comparing the fee structures and average placements for
 
 | College Name | Entrance Exams | Approximate Fees | Avg Placement Package |
 | :--- | :--- | :--- | :--- |
-| **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)** | MAT / CMAT / CAT | ₹6.2 Lakhs (Total) | **₹5.8 LPA** |
+| **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)** | MAT / CMAT / CAT | ₹6.2 Lakhs (Total) | **₹5.8 LPA** |
 | **[Galgotias University](/colleges/galgotias-university/) (MBA Program)** | CUET-PG / CMAT | ₹4.5 Lakhs (Total) | **₹5.2 LPA** |
 | **[GL Bajaj Institute of Technology and Management](/colleges/gl-bajaj-greater-noida/)** | UPSEE / CMAT / CAT | ₹6.0 Lakhs (Total) | **₹6.0 LPA** |
 | **IILM Graduate School of Management** | CAT / MAT / CMAT | ₹7.5 Lakhs (Total) | **₹6.5 LPA** |
@@ -133,7 +133,7 @@ Finding the right budget private MBA college that matches your profile and caree
 
 **Get professional profile evaluation and admissions guidance:**
 
-[👉 Build My MBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My MBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 Source: Shiksha.com
 
@@ -141,14 +141,14 @@ Source: Shiksha.com
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 
 ## ❓ Frequently Asked Questions (FAQ)
 
 ### Which is the best low budget private MBA college in Greater Noida?
-In Greater Noida, the top affordable private choices include institutes like [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims) which offer total MBA/PGDM tuition fees ranging from ₹3.5 Lakhs to ₹8.5 Lakhs, coupled with consistent local corporate placement support.
+In Greater Noida, the top affordable private choices include institutes like [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/) which offer total MBA/PGDM tuition fees ranging from ₹3.5 Lakhs to ₹8.5 Lakhs, coupled with consistent local corporate placement support.
 
 ### Can I get direct admission in cheap private MBA colleges in Greater Noida?
 Yes, many private MBA institutions in Greater Noida offer direct admissions based on graduation merit (management quota) or via scores from exams like MAT, CMAT, CAT, or regional exams.

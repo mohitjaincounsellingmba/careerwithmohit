@@ -219,7 +219,7 @@ While basic entry roles sometimes accept **JLPT N3**, most IT, engineering, and 
 
 Need personalized guidance on choosing the right study abroad destination, language certification requirements, or SOP preparation? Our experts are here to help.
 
-[👉 Book a Free Study & Career Consultation](/inquiry) | [💬 WhatsApp our Expert Desk](https://wa.me/919560020771)
+[👉 Book a Free Study & Career Consultation](/inquiry/) | [💬 WhatsApp our Expert Desk](https://wa.me/919560020771)
 
 ---
 
@@ -238,6 +238,6 @@ Source: Shiksha.com & Official CEFR, JLPT, TOPIK Guidelines 2026
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

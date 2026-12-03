@@ -84,7 +84,7 @@ CUH is celebrated for its highly economical fee structure:
 *   [Central University of Karnataka Review 2026](/blog/central-university-of-karnataka-cuk-review-2026/)
 *   [BML Munjal University Placement Review 2025](/blog/bml-munjal-university-placement-review-2025/)
 
-[👉 Get Admission Consultation for Central University of Haryana!](/inquiry)
+[👉 Get Admission Consultation for Central University of Haryana!](/inquiry/)
 
 ---
 
@@ -102,6 +102,6 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

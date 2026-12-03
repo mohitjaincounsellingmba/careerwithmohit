@@ -126,7 +126,7 @@ Finding a budget-friendly engineering college that aligns with your tech aspirat
 
 **Get professional profile evaluation and admissions guidance:**
 
-[👉 Build My B.Tech Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My B.Tech Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 Source: Shiksha.com
 
@@ -134,7 +134,7 @@ Source: Shiksha.com
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium Engineering Mock Test Series 2026 (JEE Main, BITSAT, VITEEE Prep)](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium Engineering Mock Test Series 2026 (JEE Main, BITSAT, VITEEE Prep)](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

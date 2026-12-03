@@ -58,7 +58,7 @@ In this guide, I will walk you through the latest **GGSIPU MBA counselling dates
 > 🎓 **Confused about which IPU college fits your rank?**
 > Don't make a decision based on brochures. Get an expert opinion.
 >
-> [👉 Book a Free Admission Strategy Call with Mohit](/inquiry)
+> [👉 Book a Free Admission Strategy Call with Mohit](/inquiry/)
 
 ---
 
@@ -145,7 +145,7 @@ When filling your choices, prioritize the colleges based on cutoffs, placements,
 1. **USMS Dwarka (University Main Campus)** — Best ROI (Fees ~₹2.4 Lakhs, Avg package ~₹9-10 LPA).
 2. **USMS East Campus (Surajmal Vihar)** — Highly modern infrastructure, great for entrepreneurship and analytics.
 3. **Maharaja Agrasen Institute of Technology (MAIT), Rohini** — Top private affiliate (Avg package ~₹7.5 - 8.5 LPA).
-4. **[Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi)** — Highly corporate-connected (Avg package ~₹7.5 - 9 LPA).
+4. **[Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/)** — Highly corporate-connected (Avg package ~₹7.5 - 9 LPA).
 5. **[Maharaja Surajmal Institute (MSI)](/colleges/maharaja-surajmal-institute-msi-delhi/), Janakpuri** — Strong academic record and decent placements.
 
 For a deeper dive into these colleges, check out our honest review of [IPU MBA Colleges Review & Cutoff 2026](/blog/ggsipu-mba-colleges-expected-cut-off-fees-placements-pros-cons-2026/).
@@ -189,6 +189,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -58,7 +58,7 @@ state: Delhi NCR
 ### **Fee Structure:**
 The total fee for the MBA program is very competitive, making it accessible to a wide range of students. It serves as a reliable entry point for students looking to start their corporate careers in Pune.
 
-[👉 Get direct admission guidance for AKEMI Pune!](/inquiry)
+[👉 Get direct admission guidance for AKEMI Pune!](/inquiry/)
 
 ---
 
@@ -82,7 +82,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

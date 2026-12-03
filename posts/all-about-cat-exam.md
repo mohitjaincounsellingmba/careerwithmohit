@@ -42,7 +42,7 @@ faqs:
       DILR, and Quantitative Aptitude** based on graduate-level logic and
       high-school mathematics.
   - question: Can I get a top college with 90 percentile in CAT?
-    answer: "Yes, colleges like **GIM Goa, BIMTECH, and [FORE School of Management](/colleges/fore-school-delhi/)** often accept students in the 85-92 percentile range.\n\n[\U0001F449 Need help preparing a winning strategy for CAT 2026? Speak to our MBA admission experts today!](/inquiry)"
+    answer: "Yes, colleges like **GIM Goa, BIMTECH, and [FORE School of Management](/colleges/fore-school-delhi/)** often accept students in the 85-92 percentile range.\n\n[\U0001F449 Need help preparing a winning strategy for CAT 2026? Speak to our MBA admission experts today!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -55,7 +55,7 @@ If you are serious about pursuing an MBA in India, CAT is the non-negotiable ben
 
 > 🎯 **Score 99+ Percentile with our AI-Powered Simulation**
 >
-> [👉 Start Your Free CAT 2026 Mock Test Now](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Start Your Free CAT 2026 Mock Test Now](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
@@ -138,11 +138,11 @@ While there is no "official" syllabus, CAT consistently tests **VARC, DILR, and 
 ### 4. Can I get a top college with 90 percentile in CAT?
 Yes, colleges like **GIM Goa, BIMTECH, and [FORE School of Management](/colleges/fore-school-delhi/)** often accept students in the 85-92 percentile range.
 
-[👉 Need help preparing a winning strategy for CAT 2026? Speak to our MBA admission experts today!](/inquiry)
+[👉 Need help preparing a winning strategy for CAT 2026? Speak to our MBA admission experts today!](/inquiry/)
 
 ### Useful Resources:
 * **[CAT Score Calculator & Percentile Predictor 2026](/tools/cat-score-calculator/)**
-* **[Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test)**
+* **[Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test/)**
 * **[CAT 2026 Preparation Strategy & Roadmap](/blog/cat-2026-preparation-strategy-syllabus-dates/)**
 * **[Top MBA Entrance Exams 2026 Guide](/blog/top-mba-entrance-exams-2026-guide/)**
 
@@ -154,6 +154,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

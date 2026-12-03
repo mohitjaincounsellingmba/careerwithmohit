@@ -111,7 +111,7 @@ Based on past 5 years of SNAP paper slots, here is the average distribution of t
 
 For a comprehensive prep plan, check out our guide on [SNAP 2026 Preparation Strategy](/blog/all-about-snap-exam/) or read the comparison between different [MBA Entrance Exams](/blog/mba-entrance-exams-2026-fees-difficulty-conducting-body/).
 
-[👉 Want to learn more short-cuts for SNAP 2026? Join our online mentorship program!](/inquiry)
+[👉 Want to learn more short-cuts for SNAP 2026? Join our online mentorship program!](/inquiry/)
 
 ---
 
@@ -135,6 +135,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

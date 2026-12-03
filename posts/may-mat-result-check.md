@@ -60,7 +60,7 @@ If you are waiting for the official scorecard release by the **All India Managem
 >
 > Don't wait weeks for the official results. Enter your correct and incorrect responses in our free score predictor tool.
 >
-> [👉 Open MAT May 2026 Score Calculator Tool](/tools/mat-score-calculator)
+> [👉 Open MAT May 2026 Score Calculator Tool](/tools/mat-score-calculator/)
 
 ---
 
@@ -185,6 +185,6 @@ For a full breakdown of regional cutoffs, explore **[MBA Colleges Accepting MAT 
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

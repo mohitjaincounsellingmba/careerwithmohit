@@ -84,7 +84,7 @@ Consistently ranked #1 among private affiliates for academics and discipline.
 - **Avg. Placement**: ₹7.0 LPA
 - **Top Recruiters**: KPMG, Infosys, Accenture, Federal Bank, TCS.
 
-#### 3. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi)
+#### 3. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/)
 Famous for its placement cell and massive industry network.
 - **Fees**: ₹3.50 Lakhs (Total)
 - **Avg. Placement**: ₹7.5 LPA
@@ -187,7 +187,7 @@ If you want the best placement-to-fee ratio (ROI), prioritize **USMS**, **MAIT**
 > **Need help picking the right IPU college?**
 > Don't gamble with your career. Get a personalized roadmap and admission strategy from Mohit Jain.
 
-[👉 Get Free Counselling](/inquiry) | [💬 Book Private Session](/inquiry)
+[👉 Get Free Counselling](/inquiry/) | [💬 Book Private Session](/inquiry/)
 
 ---
 
@@ -211,7 +211,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

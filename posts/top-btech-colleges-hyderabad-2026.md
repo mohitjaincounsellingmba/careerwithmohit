@@ -215,7 +215,7 @@ BITS Hyderabad has slightly higher placement packages for CSE/ECE. NIT Warangal 
 
 ---
 
-**[👉 Need help choosing between Hyderabad B.Tech colleges? Book a FREE counselling session with Mohit!](/inquiry)**
+**[👉 Need help choosing between Hyderabad B.Tech colleges? Book a FREE counselling session with Mohit!](/inquiry/)**
 
 
 
@@ -225,6 +225,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

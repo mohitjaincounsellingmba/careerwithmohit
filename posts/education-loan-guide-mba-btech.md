@@ -121,7 +121,7 @@ The student and the co-applicant must visit the bank to sign the official educat
 Education loans are rarely given to the student's bank account. The bank will directly disburse the funds via Demand Draft (DD) or RTGS/NEFT to the college's official bank account in semester-wise or year-wise installments as per the fee schedule. 
 
 ---
-[👉 Confused about which bank loan is best for your specific college? Let us guide you through the financial planning process!](/inquiry)
+[👉 Confused about which bank loan is best for your specific college? Let us guide you through the financial planning process!](/inquiry/)
 
 ---
 
@@ -145,6 +145,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

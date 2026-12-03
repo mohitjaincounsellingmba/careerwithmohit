@@ -49,7 +49,7 @@ Unlike other competitive MBA entrance exams, NMAT stands out due to its scheduli
 
 > 🎯 **Master the Adaptive Format of NMAT**
 >
-> [👉 Start Your Free NMAT 2026 Mock Test Now](https://www.careerwithmohit.online/tools/nmat-mock-test)
+> [👉 Start Your Free NMAT 2026 Mock Test Now](https://www.careerwithmohit.online/tools/nmat-mock-test/)
 
 ---
 
@@ -133,6 +133,6 @@ You are allowed up to three attempts in a single testing cycle (1 original attem
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

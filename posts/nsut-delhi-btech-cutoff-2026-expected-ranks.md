@@ -101,7 +101,7 @@ Plan your JAC Delhi 2026 journey with these resources:
 **Confused about your JAC Delhi Choice Filling?**
 Choosing between NSUT IT and DTU CSE can be tricky. At **CareerWithMohit**, we help you analyze placement trends and branch scope to make the best decision for your career.
 
-[👉 Book a Career Counselling Session with Mohit Jain!](/inquiry)
+[👉 Book a Career Counselling Session with Mohit Jain!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. What is the difference between CSE and CSAI at NSUT?**
@@ -117,7 +117,7 @@ Cutoffs for reserved categories are much higher (relaxed). For example, SC candi
 
 ### 🚀 Prepare for Success
 
-Need help with entrance exams? **[Explore Our Premium Mock Test Series](/mock-tests)** for real-time exam simulation and performance tracking.
+Need help with entrance exams? **[Explore Our Premium Mock Test Series](/mock-tests/)** for real-time exam simulation and performance tracking.
 
 ---
 

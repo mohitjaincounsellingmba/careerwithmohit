@@ -162,7 +162,7 @@ SRIHER has a total intake of 250 MBBS seats.
 Expected NEET score is between 380 and 450 in MCC Deemed Counselling.
 
 
-[👉 Need guidance for NEET 2026 counselling and choice filling? Connect with Mohit Jain for expert admission counselling!](/inquiry)
+[👉 Need guidance for NEET 2026 counselling and choice filling? Connect with Mohit Jain for expert admission counselling!](/inquiry/)
 
 ---
 
@@ -171,6 +171,6 @@ Source: Official College Prospectus & Medical Counselling Guidelines
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

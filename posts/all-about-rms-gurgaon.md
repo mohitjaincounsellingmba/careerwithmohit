@@ -65,8 +65,8 @@ state: Delhi NCR
 
 **Final Verdict**: A great choice for career-focused students aiming for high-paying roles in finance, consulting, or IT in the NCR region.
 
-[👉 Apply to RMS Business School](/inquiry)
-[👉 View More B-Schools in Gurgaon](/colleges)
+[👉 Apply to RMS Business School](/inquiry/)
+[👉 View More B-Schools in Gurgaon](/colleges/)
 
 ---
 
@@ -90,7 +90,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

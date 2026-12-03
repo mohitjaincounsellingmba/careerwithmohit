@@ -64,30 +64,30 @@ function getRegionFromLocation(location: string): string {
 function getGeoHubLink(location: string): { name: string; href: string } {
   const loc = location.toLowerCase();
   if (loc.includes("delhi") || loc.includes("noida") || loc.includes("gurgaon") || loc.includes("ghaziabad") || loc.includes("faridabad")) {
-    return { name: "Top MBA Colleges in Delhi NCR", href: "/colleges/mba-colleges-delhi-ncr" };
+    return { name: "Top MBA Colleges in Delhi NCR", href: "/colleges/mba-colleges-delhi-ncr/" };
   }
   if (loc.includes("mumbai") || loc.includes("navi mumbai")) {
-    return { name: "Top MBA Colleges in Mumbai", href: "/colleges/mba-colleges-mumbai" };
+    return { name: "Top MBA Colleges in Mumbai", href: "/colleges/mba-colleges-mumbai/" };
   }
   if (loc.includes("pune")) {
-    return { name: "Top MBA Colleges in Pune", href: "/colleges/mba-colleges-pune" };
+    return { name: "Top MBA Colleges in Pune", href: "/colleges/mba-colleges-pune/" };
   }
   if (loc.includes("bangalore") || loc.includes("bengaluru")) {
-    return { name: "Top MBA Colleges in Bangalore", href: "/colleges/mba-colleges-bangalore" };
+    return { name: "Top MBA Colleges in Bangalore", href: "/colleges/mba-colleges-bangalore/" };
   }
   if (loc.includes("hyderabad")) {
-    return { name: "Top MBA Colleges in Hyderabad", href: "/colleges/mba-colleges-hyderabad" };
+    return { name: "Top MBA Colleges in Hyderabad", href: "/colleges/mba-colleges-hyderabad/" };
   }
   if (loc.includes("jaipur")) {
-    return { name: "Top MBA Colleges in Jaipur", href: "/colleges/mba-colleges-jaipur" };
+    return { name: "Top MBA Colleges in Jaipur", href: "/colleges/mba-colleges-jaipur/" };
   }
   if (loc.includes("kolkata")) {
-    return { name: "Top MBA Colleges in Kolkata", href: "/colleges/mba-colleges-kolkata" };
+    return { name: "Top MBA Colleges in Kolkata", href: "/colleges/mba-colleges-kolkata/" };
   }
   if (loc.includes("ahmedabad")) {
-    return { name: "Top MBA Colleges in Ahmedabad", href: "/colleges/mba-colleges-ahmedabad" };
+    return { name: "Top MBA Colleges in Ahmedabad", href: "/colleges/mba-colleges-ahmedabad/" };
   }
-  return { name: "Explore Regional MBA Hubs", href: "/mba-pgdm-admissions-by-region" };
+  return { name: "Explore Regional MBA Hubs", href: "/mba-pgdm-admissions-by-region/" };
 }
 
 // Parse programs from markdown content like "- **MBA**: General Management | 2 Years | ₹15.0 Lakhs"

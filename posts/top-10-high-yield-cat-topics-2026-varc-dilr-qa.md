@@ -110,9 +110,9 @@ To prepare efficiently, tackle these high-yield topics in the following chronolo
 4. **Step 4:** Study Venn Diagrams and Games & Tournaments (DILR).
 5. **Step 5:** Complete Geometry and Modern Math (QA).
 
-For a comprehensive preparation strategy, read our guide on [CAT 2026 Preparation Strategy & Syllabus](/blog/cat-2026-preparation-strategy-syllabus-dates/). You can also evaluate your current standing by starting a [Free CAT Mock Test](/tools/cat-mock-test).
+For a comprehensive preparation strategy, read our guide on [CAT 2026 Preparation Strategy & Syllabus](/blog/cat-2026-preparation-strategy-syllabus-dates/). You can also evaluate your current standing by starting a [Free CAT Mock Test](/tools/cat-mock-test/).
 
-[👉 Need help structuring your CAT study timetable? Get in touch with our experts today!](/inquiry)
+[👉 Need help structuring your CAT study timetable? Get in touch with our experts today!](/inquiry/)
 
 ---
 
@@ -136,7 +136,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

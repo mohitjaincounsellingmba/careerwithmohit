@@ -81,7 +81,7 @@ The CET is mandatory for the following flagship undergraduate programs at IPU:
 Stay tuned to the official website **ipu.ac.in** for the course-wise detailed timetable of the entrance exams.
 
 ---
-[👉 Confused about IPU's complex counseling process? Get expert guidance today!](/inquiry)
+[👉 Confused about IPU's complex counseling process? Get expert guidance today!](/inquiry/)
 
 ---
 
@@ -105,6 +105,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

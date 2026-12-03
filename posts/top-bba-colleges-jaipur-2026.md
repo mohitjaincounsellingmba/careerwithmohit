@@ -94,7 +94,7 @@ Jaipur is an excellent choice for students who want a balanced lifestyle with qu
 ## 📞 Confused About BBA in Jaipur?
 With so many options, choosing the right one can be overwhelming. Let's filter the best colleges for your rank and budget.
 
-[👉 Build My BBA Roadmap with Mohit Jain](/inquiry) | [💬 Schedule a Counselling Session](/inquiry)
+[👉 Build My BBA Roadmap with Mohit Jain](/inquiry/) | [💬 Schedule a Counselling Session](/inquiry/)
 
 ---
 
@@ -118,6 +118,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

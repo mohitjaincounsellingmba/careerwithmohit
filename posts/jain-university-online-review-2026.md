@@ -58,7 +58,7 @@ As we look toward the 2026 session, Jain’s online programs are a top pick for 
 | **Starting Fee** | Approx. ₹40,000 - ₹60,000 per semester |
 | **Key Advantage** | High-Tech Specializations with Bangalore Ecosystem Hub |
 
-👉 **[Launch Your Admission Journey at Jain Online](/inquiry)**
+👉 **[Launch Your Admission Journey at Jain Online](/inquiry/)**
 
 
 
@@ -96,11 +96,11 @@ Yes. All online programs from [Jain University](/colleges/jain-university/) are 
 
 ## Your Path to Graduation
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Bangalore Hub:** Read our report on [Top Tech Online Degrees in Bangalore](/online-degree-certification).
-- **Consultation:** Not sure which specialization fits your profile? [Get a free roadmap from Mohit Jain!](/inquiry)
+- **Bangalore Hub:** Read our report on [Top Tech Online Degrees in Bangalore](/online-degree-certification/).
+- **Consultation:** Not sure which specialization fits your profile? [Get a free roadmap from Mohit Jain!](/inquiry/)
 
 ---
-[👉 Looking for special discounts or early-bird offers? Talk to our [Jain University](/colleges/jain-university/) counselors!](/inquiry)
+[👉 Looking for special discounts or early-bird offers? Talk to our [Jain University](/colleges/jain-university/) counselors!](/inquiry/)
 
 ---
 
@@ -125,7 +125,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

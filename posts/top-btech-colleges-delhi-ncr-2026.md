@@ -95,7 +95,7 @@ Maharaja Agrasen and Maharaja Surajmal (located in Delhi) are the top choices fo
 ## 📞 Get Personalized Counselling
 Not sure which college accepts your JEE rank? Or confused between a core branch at DTU vs. CSE at a top private college? Our experts can help you make the right choice to maximize your career ROI.
 
-[👉 Get Free B.Tech Counselling](/inquiry) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry)
+[👉 Get Free B.Tech Counselling](/inquiry/) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry/)
 
 ---
 
@@ -119,6 +119,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

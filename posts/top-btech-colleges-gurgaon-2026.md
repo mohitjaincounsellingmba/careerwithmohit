@@ -47,7 +47,7 @@ Gurgaon (Gurugram) is not just a major corporate powerhouse but also an emerging
 
 If you are aiming for B.Tech admission in 2026, here is our comprehensive list of the **Top B.Tech Colleges in Gurgaon** including their key highlights, expected fees, and placement records.
 
-*(Need help deciding? Contact our experts for **[Free B.Tech Career Counselling](/inquiry)**).*
+*(Need help deciding? Contact our experts for **[Free B.Tech Career Counselling](/inquiry/)**).*
 
 ---
 
@@ -112,7 +112,7 @@ If you are looking for colleges with specific quotas or slightly lower fee struc
 ### **Need Admission Assistance?**
 Securing a seat in top colleges like Amity, NCU, or BML Munjal can be competitive. Sometimes, institutional and management quotas are available for deserving candidates.
 
-[👉 Check Your Eligibility Now](/calculator/jee-main-2026) | [👉 Get Direct Admission Guidance](/inquiry)
+[👉 Check Your Eligibility Now](/calculator/jee-main-2026/) | [👉 Get Direct Admission Guidance](/inquiry/)
 
 ---
 
@@ -136,6 +136,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

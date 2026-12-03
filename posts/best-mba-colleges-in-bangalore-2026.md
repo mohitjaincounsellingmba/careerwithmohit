@@ -139,7 +139,7 @@ Perfect for students looking for a foothold in the Bangalore tech and retail lan
 - **For E-commerce and Tech roles:** **[SIBM Bangalore](/colleges/sibm-bangalore/) and JAGSoM** are top choices.
 - **For a balanced ROI:** **XIME and Christ University** offer excellent value.
 
-[👉 Need help choosing between a main campus and a satellite campus in Bangalore? Get expert advice from Mohit Jain!](/inquiry)
+[👉 Need help choosing between a main campus and a satellite campus in Bangalore? Get expert advice from Mohit Jain!](/inquiry/)
 
 ---
 
@@ -163,7 +163,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -353,8 +353,8 @@ Yes — merit-based scholarships linked to JEE Main percentile and Class 12 scor
 
 ---
 
-[👉 Apply to [BML Munjal University](/colleges/bml-munjal-gurgaon/) — Get Free Guidance](/inquiry)  
-[👉 Read: [BML Munjal University](/colleges/bml-munjal-gurgaon/) Placement Review 2025](/blog/bml-munjal-university-placement-review-2025)  
+[👉 Apply to [BML Munjal University](/colleges/bml-munjal-gurgaon/) — Get Free Guidance](/inquiry/)  
+[👉 Read: [BML Munjal University](/colleges/bml-munjal-gurgaon/) Placement Review 2025](/blog/bml-munjal-university-placement-review-2025/)  
 [👉 Best BTech Colleges in Gurgaon 2026](/blog/top-btech-colleges-gurgaon-2026/)  
 [👉 Best MBA Colleges in Delhi NCR 2026](/blog/best-mba-colleges-in-delhi-2026/)  
 [👉 USP of BML Munjal MBA 2026 (Detailed)](/blog/usp-of-bml-munjal-university-mba-2026/)
@@ -363,7 +363,7 @@ Yes — merit-based scholarships linked to JEE Main percentile and Class 12 scor
 
 ### 🚀 Boost Your Preparation
 
-**[Explore Our Free Mock Test Series 2026](/mock-tests)** — JEE, CAT, CUET, NMAT and more. Real-time analytics, detailed solutions, and topic-wise practice.
+**[Explore Our Free Mock Test Series 2026](/mock-tests/)** — JEE, CAT, CUET, NMAT and more. Real-time analytics, detailed solutions, and topic-wise practice.
 
 ---
 

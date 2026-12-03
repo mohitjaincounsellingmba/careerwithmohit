@@ -103,7 +103,7 @@ Explore more about SRM and other top engineering options:
 **Need Help with Your SRM Application?**
 Whether you should choose SRM KTR or a mid-tier NIT is a critical decision. Our expert counselors at **CareerWithMohit** analyze your SRMJEEE and JEE Main scores to provide you with the best ROI-based admission advice.
 
-[👉 Get Personalised Admission Guidance Today!](/inquiry)
+[👉 Get Personalised Admission Guidance Today!](/inquiry/)
 
 ---
 
@@ -127,6 +127,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

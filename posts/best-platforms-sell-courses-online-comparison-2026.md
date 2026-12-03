@@ -131,7 +131,7 @@ Marketplaces are often the easiest to scrape. Branded apps provide the highest l
 **Don't Just Teach—Build an Empire.**
 Your knowledge is your greatest asset. Don't waste it on a platform that doesn't let you own your brand. Mohit Jain provides a **"Digital Ecosystem Audit"**—helping you choose the right hosting strategy and building the branded app that turns your teaching skills into a sustainable business empire.
 
-[👉 Book My Digital Academy Demo](/inquiry/) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Digital Academy Demo](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -141,6 +141,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

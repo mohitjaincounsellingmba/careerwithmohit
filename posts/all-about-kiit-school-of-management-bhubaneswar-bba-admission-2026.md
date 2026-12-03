@@ -70,11 +70,11 @@ Yes, KIIT is a Deemed to be University recognized by the UGC and has been grante
 **Worried about the Logical Reasoning section in KIITEE?**
 KIITEE is known for its tricky logic questions. Mohit Jain’s "KIITEE Accelerator" helps you master the shortcuts to solve complex reasoning sets in record time.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

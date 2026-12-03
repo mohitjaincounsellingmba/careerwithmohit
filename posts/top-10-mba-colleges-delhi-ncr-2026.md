@@ -162,11 +162,11 @@ Institutions like FMS, MDI, and IIT Delhi strictly admit through entrance exams 
 **Planning your MBA admission in Delhi NCR?**
 Navigating cutoffs, profiles, and GD-PI rounds for these top 10 colleges can be overwhelming. Mohit Jain provides verified, data-backed counseling to help you target the right B-school.
 
-[👉 Book My Delhi NCR Admission Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Delhi NCR Admission Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

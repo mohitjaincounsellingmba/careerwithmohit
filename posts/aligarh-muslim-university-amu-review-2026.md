@@ -72,7 +72,7 @@ AMU's residential life is a core part of its identity, featuring historic halls 
 *   [Jamia Millia Islamia (JMI) Review 2026](/blog/jamia-millia-islamia-jmi-review-2026/)
 *   [Banaras Hindu University (BHU) Review 2026](/blog/banaras-hindu-university-bhu-review-2026/)
 
-[👉 Need guidance for AMU Admissions? Book a Consultation!](/inquiry)
+[👉 Need guidance for AMU Admissions? Book a Consultation!](/inquiry/)
 
 ---
 
@@ -92,4 +92,4 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Ace the AMUEEE and CUET with confidence! **[Explore Our Premium Mock Test Series 2026](/mock-tests)** for comprehensive exam practice.
+Ace the AMUEEE and CUET with confidence! **[Explore Our Premium Mock Test Series 2026](/mock-tests/)** for comprehensive exam practice.

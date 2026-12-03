@@ -43,7 +43,7 @@ Whether you are a working professional or a college student, this ultimate **CAT
 
 > 🚀 **Think you're ready for the IIMs?**
 >
-> [👉 Take the Realistic CAT 2026 Mock Test (Free)](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Take the Realistic CAT 2026 Mock Test (Free)](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
@@ -136,7 +136,7 @@ Yes. Dedicate 2 hours daily and 6-8 hours on weekends. Many toppers are working 
 **Stuck in the CAT Prep Loop?**
 Stop following generic advice. Mohit Jain provides a **Personalized CAT Roadmap** based on your current diagnostic mock scores. Let's fix your strategy before you waste another mock.
 
-[👉 Get My Personal CAT Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Get My Personal CAT Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -146,7 +146,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

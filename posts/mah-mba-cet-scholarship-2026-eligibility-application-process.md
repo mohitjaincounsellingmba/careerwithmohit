@@ -131,7 +131,7 @@ Usually, the scholarship is discontinued if you fail. However, if you are promot
 ---
 
 [👉 Check out the Top MBA Colleges in Mumbai & Pune accepting CET scores](/blog/mah-mba-cet-colleges-mumbai-pune/)
-[👉 Get help with your Maharashtra Scholarship Documentation](/inquiry)
+[👉 Get help with your Maharashtra Scholarship Documentation](/inquiry/)
 
 **Need more clarity on your eligibility? Leave a comment below or book a consultation call!**
 
@@ -158,6 +158,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

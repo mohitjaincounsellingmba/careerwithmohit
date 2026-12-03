@@ -126,7 +126,7 @@ Ideal for students looking for a solid start in the regional Rajasthan market or
 - **If you want a high-package startup culture:** **[Taxila Business School](/colleges/taxila-jaipur/)** is the way to go.
 - **If you want a low-fee government brand:** **[MNIT Jaipur](/colleges/mnit-jaipur/)** offers incredible ROI.
 
-[👉 Thinking about MBA in Jaipur but worried about placements? Let Mohit Jain evaluate your profile and find the right fit!](/inquiry)
+[👉 Thinking about MBA in Jaipur but worried about placements? Let Mohit Jain evaluate your profile and find the right fit!](/inquiry/)
 
 ---
 
@@ -150,7 +150,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

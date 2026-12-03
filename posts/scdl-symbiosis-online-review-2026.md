@@ -59,7 +59,7 @@ As we move into the 2026-27 academy session, SCDL is a top-tier choice for stude
 | **Starting Fee** | Approx. ₹20,000 - ₹40,000 per year |
 | **Key Advantage** | Most Respected Distance Brand in Pune + High Corporate ROI |
 
-👉 **[Start Your Admission Journey at SCDL](/inquiry)**
+👉 **[Start Your Admission Journey at SCDL](/inquiry/)**
 
 
 
@@ -97,11 +97,11 @@ Yes. All programs from Symbiosis Centre for Distance Learning are **AICTE approv
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Pune Hub:** Read about the [Top-5 Online MBAs in Pune](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **Pune Hub:** Read about the [Top-5 Online MBAs in Pune](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for SCDL? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for SCDL? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -126,7 +126,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

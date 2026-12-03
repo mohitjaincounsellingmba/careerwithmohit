@@ -112,7 +112,7 @@ ISB&M Nande is more scenic and "campus-like," but slightly further from the main
 **Confused about your MBA journey?** 
 Don't make a decision based only on brochures. Get a personalized roadmap for your career!
 
-[👉 Book Free Counselling with Mohit Jain](/inquiry) | [📊 Try our MBA College Predictor](/blog/cuet-pg-predictor-2026-mba-colleges/)
+[👉 Book Free Counselling with Mohit Jain](/inquiry/) | [📊 Try our MBA College Predictor](/blog/cuet-pg-predictor-2026-mba-colleges/)
 
 **Related Articles:**
 *   [Best MBA Colleges in Pune 2026](/blog/best-mba-colleges-in-pune-2026/)
@@ -140,6 +140,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

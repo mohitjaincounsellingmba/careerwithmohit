@@ -24,7 +24,7 @@ faqs:
       companies like Infosys, Wipro, TCS, Capgemini, and niche analytics
       startups right off the campus.
   - question: Are hostels included in the 10 Lakhs?
-    answer: "Generally, no. Hostel fees in Bangalore can range from ₹1.2 Lakhs to ₹1.6 Lakhs per year depending on the location and facilities.\n\n**Explore More Insights:**\n*   [\U0001F449 Read: Christ University Yeshwanthpur MBA Review](/blog/christ-university-yeshwanthpur-mba-admission-2026-fees-review/)\n*   [\U0001F449 Overwhelmed with options? Book an Admission Audit Today!](/inquiry)\n\n*At **CareerWithMohit**, our goal is transparent, data-driven career counseling. Don't compromise on your college choice because of a bad exam day.*"
+    answer: "Generally, no. Hostel fees in Bangalore can range from ₹1.2 Lakhs to ₹1.6 Lakhs per year depending on the location and facilities.\n\n**Explore More Insights:**\n*   [\U0001F449 Read: Christ University Yeshwanthpur MBA Review](/blog/christ-university-yeshwanthpur-mba-admission-2026-fees-review/)\n*   [\U0001F449 Overwhelmed with options? Book an Admission Audit Today!](/inquiry/)\n\n*At **CareerWithMohit**, our goal is transparent, data-driven career counseling. Don't compromise on your college choice because of a bad exam day.*"
 location: Bangalore
 state: Karnataka
 ---
@@ -84,7 +84,7 @@ Generally, no. Hostel fees in Bangalore can range from ₹1.2 Lakhs to ₹1.6 La
 
 **Explore More Insights:**
 *   [👉 Read: Christ University Yeshwanthpur MBA Review](/blog/christ-university-yeshwanthpur-mba-admission-2026-fees-review/)
-*   [👉 Overwhelmed with options? Book an Admission Audit Today!](/inquiry)
+*   [👉 Overwhelmed with options? Book an Admission Audit Today!](/inquiry/)
 
 *At **CareerWithMohit**, our goal is transparent, data-driven career counseling. Don't compromise on your college choice because of a bad exam day.*
 
@@ -96,7 +96,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

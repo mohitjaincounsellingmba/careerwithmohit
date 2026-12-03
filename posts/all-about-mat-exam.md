@@ -102,10 +102,10 @@ While Tier-1 B-Schools prefer CAT/XAT, many excellent Tier-2 and PGDM colleges a
 - NDIM ([New Delhi Institute of Management](/colleges/new-delhi-institute-of-management/)), Delhi
 - ITM Business School, Navi Mumbai
 - PIBM (Pune Institute of Business Management), Pune
-- [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi), Delhi
+- [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/), Delhi
 
 ---
-[👉 Thinking of taking MAT as a backup? Evaluate your college options with our admission experts!](/inquiry)
+[👉 Thinking of taking MAT as a backup? Evaluate your college options with our admission experts!](/inquiry/)
 
 ---
 
@@ -129,7 +129,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

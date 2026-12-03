@@ -93,7 +93,7 @@ Explore other top NCR private universities:
 **Confused About the High Fees?**
 Bennett offers generous scholarships up to 100% of the tuition fee for high achievers (95+ Percentile in JEE). At **CareerWithMohit**, we help you calculate your final scholarship-adjusted ROI to see if Bennett is the right fit for your budget.
 
-[👉 Get Expert Admission Support for [Bennett University](/colleges/bennett-greater-noida/)!](/inquiry)
+[👉 Get Expert Admission Support for [Bennett University](/colleges/bennett-greater-noida/)!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is [Bennett University](/colleges/bennett-greater-noida/) worth the high fees?**
@@ -114,6 +114,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

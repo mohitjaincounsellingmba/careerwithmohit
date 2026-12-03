@@ -177,15 +177,15 @@ Yes — by the 1973 batch of [IIM Ahmedabad](/colleges/iim-ahmedabad/). FOSTIIMA
 
 ---
 
-[👉 Apply to FOSTIIMA — Get Free Guidance](/inquiry)  
-[👉 Compare Top MBA Colleges in Delhi](/tools/college-comparison)  
+[👉 Apply to FOSTIIMA — Get Free Guidance](/inquiry/)  
+[👉 Compare Top MBA Colleges in Delhi](/tools/college-comparison/)  
 [👉 Top MBA Colleges in Delhi 2026](/blog/best-mba-colleges-in-delhi-2026/)
 
 ---
 
 ### 🚀 Boost Your MBA Preparation
 
-**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** for real-time exam practice and analytics.
+**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** for real-time exam practice and analytics.
 
 ---
 

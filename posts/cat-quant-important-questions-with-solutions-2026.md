@@ -271,7 +271,7 @@ $$S = \frac{1}{3} + \frac{2}{3^2} + \frac{3}{3^3} + \frac{4}{3^4} + \cdots \inft
 
 ### 🚀 Boost Your Preparation
 Looking to test your Quant calculation speed and sectional time management under actual CAT simulation?  
-👉 **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to access 100+ topic-wise tests, full-length mocks, and AI-driven weak-area diagnosis.
+👉 **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to access 100+ topic-wise tests, full-length mocks, and AI-driven weak-area diagnosis.
 
 ---
 

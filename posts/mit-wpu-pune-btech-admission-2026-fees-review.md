@@ -89,7 +89,7 @@ Explore more engineering colleges in Pune:
 **Need Help with the MIT-WPU Direct Application?**
 Unlike many other Pune colleges, MIT-WPU has its own registration portal and deadlines. At **CareerWithMohit**, we help students navigate the direct application process and understand the difference between a JEE-based offer vs. an MHT-CET based offer.
 
-[👉 Get Expert Admission Guidance for MIT-WPU!](/inquiry)
+[👉 Get Expert Admission Guidance for MIT-WPU!](/inquiry/)
 
 ---
 
@@ -113,6 +113,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

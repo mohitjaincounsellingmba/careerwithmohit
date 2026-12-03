@@ -100,7 +100,7 @@ Most of these universities conduct their own entrance exams or accept scores fro
 ---
 
 ## 🔗 Related Resources
-- [CUET PG 2026 Score Calculator & Predictor](/calculator/cuet-pg-2026)
+- [CUET PG 2026 Score Calculator & Predictor](/calculator/cuet-pg-2026/)
 - [Top MBA Colleges Accepting CUET PG 2026](/blog/top-mba-colleges-cuet-pg/)
 - [Career Counselling: How to Choose the Right Master's Degree](/book-session/)
 
@@ -109,7 +109,7 @@ Most of these universities conduct their own entrance exams or accept scores fro
 ## 📞 Get Expert Admission Help
 Confused between two private universities? Our team can help you analyze the faculty, campus placement reports, and alumni feedback for free.
 
-[👉 Get Free Career Counselling](/inquiry) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry)
+[👉 Get Free Career Counselling](/inquiry/) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry/)
 
 ---
 
@@ -133,6 +133,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

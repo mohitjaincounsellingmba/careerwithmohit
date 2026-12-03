@@ -65,8 +65,8 @@ state: Delhi NCR
 
 **Final Verdict**: Best suited for students looking for a reliable, well-established institution with strong regional corporate links and a proven track record.
 
-[👉 Apply to ITS Ghaziabad](/inquiry)
-[👉 View More B-Schools in Ghaziabad](/colleges)
+[👉 Apply to ITS Ghaziabad](/inquiry/)
+[👉 View More B-Schools in Ghaziabad](/colleges/)
 
 ---
 
@@ -90,7 +90,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

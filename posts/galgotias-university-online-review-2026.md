@@ -58,7 +58,7 @@ As we move into the 2026-27 academy session, [Galgotias University](/colleges/ga
 | **Starting Fee** | Approx. ₹30,000 - ₹50,000 per semester |
 | **Key Advantage** | Greater Noida Hub + High Brand Value in NCR |
 
-👉 **[Launch Your Admission Journey at [Galgotias University](/colleges/galgotias-university/) Online](/inquiry)**
+👉 **[Launch Your Admission Journey at [Galgotias University](/colleges/galgotias-university/) Online](/inquiry/)**
 
 
 
@@ -96,11 +96,11 @@ Yes. All online programs from [Galgotias University](/colleges/galgotias-univers
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **NCR Hub:** Read about the [Top-5 Online MBAs in Delhi NCR](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **NCR Hub:** Read about the [Top-5 Online MBAs in Delhi NCR](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for Galgotias Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for Galgotias Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -125,7 +125,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

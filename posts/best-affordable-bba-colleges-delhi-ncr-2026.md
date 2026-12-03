@@ -85,7 +85,7 @@ Another reputed constituent college of Delhi University that offers a highly com
 - **Entrance Exam:** CUET UG
 - **Why it fits:** Exceptional ROI with Delhi University's central branding.
 
-### 6. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi) - Delhi
+### 6. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/) - Delhi
 JIMS Rohini offers an industry-centric BBA curriculum under IP University with a robust alumni base.
 - **Total Program Fees (3 Years):** ~₹3.5 Lakhs
 - **Average Placement Package:** ₹4.5 LPA
@@ -142,6 +142,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

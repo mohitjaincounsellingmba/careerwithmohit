@@ -88,7 +88,7 @@ Ranked #1 among private affiliates.
 *   **Pros:** Highly disciplined, strong alumni network in tech and consulting.
 *   **Cons:** High pressure on academics, feels a bit "school-like."
 
-### 4. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi)
+### 4. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/)
 Known for its industry-ready curriculum and placement drives.
 *   **Placement:** ₹7.5 - 9.0 LPA Average.
 *   **Pros:** Excellent corporate relations, active student life.
@@ -140,7 +140,7 @@ Known for its industry-ready curriculum and placement drives.
 > **Still confused about which IPU college fits your rank?**
 > Don't make a decision based on brochures. Get an expert opinion.
 >
-> [👉 Book a Free Admission Strategy Call with Mohit](/inquiry)
+> [👉 Book a Free Admission Strategy Call with Mohit](/inquiry/)
 
 ---
 
@@ -164,7 +164,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

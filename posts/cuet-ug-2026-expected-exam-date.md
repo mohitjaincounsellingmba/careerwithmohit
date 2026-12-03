@@ -93,7 +93,7 @@ The **CUET 2026 Admit Card** will be released in phases. If your exam is on May 
 3. Click on 'Download Admit Card'.
 4. Verify your exam center details and reporting time.
 
-[👉 Need help with CUET College Selection? Connect with Experts](/inquiry)
+[👉 Need help with CUET College Selection? Connect with Experts](/inquiry/)
 
 ---
 
@@ -111,7 +111,7 @@ With more private and state universities joining the CUET umbrella this year, th
 
 **Are you confused about your admission chances based on your current preparation?**
 
-[👉 Get a Free Profile Analysis and Professional Career Counselling Today!](/inquiry)
+[👉 Get a Free Profile Analysis and Professional Career Counselling Today!](/inquiry/)
 
 ---
 
@@ -142,6 +142,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

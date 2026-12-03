@@ -55,7 +55,7 @@ state: Maharashtra
 > - **Total Fee Structure**: Verified at ₹25.00 Lakhs for the complete 2-year full-time curriculum.
 > - **Placement & ROI Benchmark**: Average salary stands at ₹26.63 LPA (Highest ₹67.8 LPA) with AACSB Accredited.
 
-[MockTestCard title="Free NMAT 2026 Full CBT Mock Test 2026" link="/nmat-mock-test" questions="108 Questions" time="120 Mins"]
+[MockTestCard title="Free NMAT 2026 Full CBT Mock Test 2026" link="/tools/nmat-mock-test/" questions="108 Questions" time="120 Mins"]
 
 The **NMAT by GMAC (NMAT 2026)** is the premier gateway for admission into **[NMIMS Mumbai](/colleges/nmims-mumbai/) (SBM), NMIMS Bengaluru, K J Somaiya, TAPMI, XIM University (Bhubaneswar), and SDA Bocconi Asia Center**. With its unique format of **108 questions in 120 minutes with zero negative marking**, scoring high in NMAT requires exceptional speed, prompt decision-making, and rapid section pacing.
 
@@ -91,4 +91,4 @@ The primary college is NMIMS (Mumbai, Bengaluru, Hyderabad). Other top colleges 
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

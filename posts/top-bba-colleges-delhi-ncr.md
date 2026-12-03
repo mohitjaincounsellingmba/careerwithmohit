@@ -141,7 +141,7 @@ These universities offer world-class infrastructure, global exposure, and a mode
 ## 📞 Confused About the Right College?
 Selection depends on your profile, career goals, and entrance scores. Let's build your roadmap together.
 
-[👉 Build My BBA Roadmap with Mohit Jain](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My BBA Roadmap with Mohit Jain](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 ---
 
@@ -165,6 +165,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

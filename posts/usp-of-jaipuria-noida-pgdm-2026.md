@@ -186,15 +186,15 @@ Yes — placing it in the top 6% of B-schools globally.
 
 ---
 
-[👉 Apply to [Jaipuria Noida](/colleges/jaipuria-noida/) — Get Free Guidance](/inquiry)  
-[👉 Read: [Jaipuria Noida](/colleges/jaipuria-noida/) Placement Review 2025](/blog/jaipuria-noida-placement-review-2025)  
+[👉 Apply to [Jaipuria Noida](/colleges/jaipuria-noida/) — Get Free Guidance](/inquiry/)  
+[👉 Read: [Jaipuria Noida](/colleges/jaipuria-noida/) Placement Review 2025](/blog/jaipuria-noida-placement-review-2025/)  
 [👉 Top MBA Colleges in Noida & Ghaziabad 2026](/blog/best-mba-colleges-in-noida-ghaziabad-2026/)
 
 ---
 
 ### 🚀 Boost Your MBA Preparation
 
-**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** for real-time exam practice and analytics.
+**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** for real-time exam practice and analytics.
 
 ---
 

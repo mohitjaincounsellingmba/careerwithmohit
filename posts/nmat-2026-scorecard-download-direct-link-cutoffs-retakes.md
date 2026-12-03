@@ -65,7 +65,7 @@ Below is your complete guide to downloading your official scorecard, understandi
 
 > 🎯 **Planning a Retake or Preparing for Next Attempt?**
 > Practice with precision computer-adaptive questions matching GMAC's exact difficulty algorithms.
-> [👉 Take the Free NMAT 2026 CBT Mock Test](/tools/nmat-mock-test) | [Read: How to Score 240+ in NMAT](/blog/nmat-2026-preparation-strategy-240-score/)
+> [👉 Take the Free NMAT 2026 CBT Mock Test](/tools/nmat-mock-test/) | [Read: How to Score 240+ in NMAT](/blog/nmat-2026-preparation-strategy-240-score/)
 
 ---
 
@@ -198,6 +198,6 @@ Once you download your official NMAT 2026 PDF scorecard, take these immediate op
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

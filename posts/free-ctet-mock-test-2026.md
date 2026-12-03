@@ -37,9 +37,9 @@ faqs:
 ---
 Succeeding in the **CTET 2026 (Paper 1)** entrance exam demands not just subject expertise but also robust pacing, high accuracy under pressure, and sharp decision-making. Utilizing simulated tests is the absolute benchmark method utilized by high-scoring candidates to gauge their preparedness and improve their execution speed.
 
-[MockTestCard title="Free Free Mock Test Full CBT Mock Test 2026" link="/mock-tests" questions="Full-Length" time="Timed Exam"]
+[MockTestCard title="Free Free Mock Test Full CBT Mock Test 2026" link="/mock-tests/" questions="Full-Length" time="Timed Exam"]
 
-To help you measure your standing, we offer a high-fidelity **[Free CTET 2026 (Paper 1) Mock Test](/tools/mock-test/ctet)** designed to match the current 2026 exam pattern. Get instant percentiles, deep sectional analysis, and master your time management.
+To help you measure your standing, we offer a high-fidelity **[Free CTET 2026 (Paper 1) Mock Test](/tools/mock-test/ctet/)** designed to match the current 2026 exam pattern. Get instant percentiles, deep sectional analysis, and master your time management.
 
 ---
 
@@ -75,4 +75,4 @@ Yes, all our online mock tests are fully responsive and optimized for mobile, ta
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

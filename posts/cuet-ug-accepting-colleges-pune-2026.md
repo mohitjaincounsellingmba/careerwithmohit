@@ -71,7 +71,7 @@ A relatively new but highly popular choice for professional undergraduate progra
 *   **Jobs:** Proximity to Hinjewadi IT Park and industrial zones makes placements promising.
 *   **Education:** A wide array of multidisciplinary and liberal arts courses.
 
-[👉 Inquire About Pune CUET Admission 2026](/inquiry)
+[👉 Inquire About Pune CUET Admission 2026](/inquiry/)
 [👉 Check State-wise CUET 2026 University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Need help deciding between Pune and Mumbai? Talk to our counselors!**
@@ -98,6 +98,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

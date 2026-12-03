@@ -154,7 +154,7 @@ MAIT is generally ranked higher for its coding culture and placement packages, b
 
 ---
 
-**[👉 Still confused about which IPU college you can get at your JEE rank? Get a FREE counseling session with Mohit!](/inquiry)**
+**[👉 Still confused about which IPU college you can get at your JEE rank? Get a FREE counseling session with Mohit!](/inquiry/)**
 
 
 
@@ -164,6 +164,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

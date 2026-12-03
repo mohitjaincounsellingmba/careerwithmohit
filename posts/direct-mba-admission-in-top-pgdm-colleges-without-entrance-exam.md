@@ -97,7 +97,7 @@ graph TD
 - **Myth 3: Direct admission costs 2x normal tuition fees.**  
   *Reality*: At reputable AICTE colleges, institutional quota tuition fees are identical or have nominal regulatory fee differentials published clearly on their website.
 
-[MockTestCard title="Practice Free MBA CBT Simulation Tests" link="/mock-tests" questions="Full Length" time="Timed CBT"]
+[MockTestCard title="Practice Free MBA CBT Simulation Tests" link="/mock-tests/" questions="Full Length" time="Timed CBT"]
 
 ---
 
@@ -111,6 +111,6 @@ Need help finding the best PGDM college matching your budget and career goals? R
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

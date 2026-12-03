@@ -73,7 +73,7 @@ Explore other top engineering options in Uttarakhand:
 **Confused About the COER vs. [Quantum University](/colleges/quantum-university-roorkee/) Choice?**
 COER is often preferred for its slightly more established brand name and academic rigor, while Quantum is known for its modern curriculum. At **CareerWithMohit**, we help you decide which Roorkee-based college is the right fit for your career goals.
 
-[👉 Get Expert Admission Guidance for COER Roorkee!](/inquiry)
+[👉 Get Expert Admission Guidance for COER Roorkee!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is COER University the same as the College of Engineering Roorkee?**
@@ -94,6 +94,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

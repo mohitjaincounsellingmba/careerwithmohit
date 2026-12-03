@@ -64,7 +64,7 @@ The **MAT May 2026 Computer-Based Test (CBT)** is scheduled for **June 14, 2026*
 
 <div class="calculator-cta-top">
 
-> 🎯 **[Use Free MAT May 2026 Score Calculator →](/tools/mat-score-calculator)**
+> 🎯 **[Use Free MAT May 2026 Score Calculator →](/tools/mat-score-calculator/)**
 >
 > Enter your section-wise correct and wrong answers (LC, MS, DA, ICR) and instantly get your **estimated composite score out of 800** and **expected percentile**. Free, fast, no login needed.
 
@@ -163,7 +163,7 @@ Use this table to benchmark your MAT CBT performance:
 
 <div class="calculator-cta-mid">
 
-> 📊 **[Open MAT Score Calculator → /tools/mat-score-calculator](/tools/mat-score-calculator)**
+> 📊 **[Open MAT Score Calculator → /tools/mat-score-calculator](/tools/mat-score-calculator/)**
 >
 > ✅ Works for PBT, CBT, and IBT mode candidates  
 > ✅ Enter correct & wrong answers for LC, MS, DA, ICR  
@@ -213,7 +213,7 @@ All colleges accepting MAT accept your CBT score equally. Apply to these as soon
 Don't wait. Download the scorecard, shortlist colleges, and send applications immediately. MAT-accepting colleges run rolling admissions — seats fill up fast in June-July.
 
 ### ✅ Score 60–80 Percentile?
-Use the **[MAT College Predictor](/tools/mat-college-predictor)** to identify realistic options. Several good PGDM colleges have seats available even at this range.
+Use the **[MAT College Predictor](/tools/mat-college-predictor/)** to identify realistic options. Several good PGDM colleges have seats available even at this range.
 
 ### ✅ Score Below 60 Percentile?
 Two options: Apply for **direct admissions** at colleges not requiring entrance exams, or re-appear in **MAT September 2026** — the final window for 2027–29 batch admissions.
@@ -262,7 +262,7 @@ Yes. Every MBA/PGDM institute accepting MAT treats CBT, PBT, and IBT scores inte
 
 <div class="calculator-cta-footer">
 
-> 🚀 **[Open MAT May 2026 Score Calculator — Free & Instant →](/tools/mat-score-calculator)**
+> 🚀 **[Open MAT May 2026 Score Calculator — Free & Instant →](/tools/mat-score-calculator/)**
 >
 > ✔ Enter your section-wise answers  
 > ✔ Get your **composite score out of 800**  
@@ -276,11 +276,11 @@ Yes. Every MBA/PGDM institute accepting MAT treats CBT, PBT, and IBT scores inte
 
 **Need personalised MBA counselling based on your MAT CBT score?** Connect with **Mohit Jain** for expert guidance on selecting the right college, preparing for GD/PI, and securing your admission.
 
-📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry)**
+📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry/)**
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

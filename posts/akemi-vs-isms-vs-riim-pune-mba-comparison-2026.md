@@ -121,7 +121,7 @@ Its combination of **competitive fees**, **IIM-affiliated certifications**, and 
 ### **Need Help Selecting the Best Pune College?**
 Comparing fee structures and real placement data can be tricky. At **CareerWithMohit**, we verify the data so you don't have to.
 
-**[👉 Get a Free Profile Audit & Pune College Comparison!](/inquiry)** | **[💬 WhatsApp Our Experts](https://wa.me/919560020771)**
+**[👉 Get a Free Profile Audit & Pune College Comparison!](/inquiry/)** | **[💬 WhatsApp Our Experts](https://wa.me/919560020771)**
 
 ---
 
@@ -145,6 +145,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

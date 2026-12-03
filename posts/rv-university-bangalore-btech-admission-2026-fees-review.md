@@ -86,7 +86,7 @@ Explore other engineering options in Bangalore:
 **Confused About the RV Brand?**
 Choosing between the high cutoffs of RVCE and the modern flexibility of RVU can be tough. At **CareerWithMohit**, we help you decide based on your rank and your preference for a traditional academic environment vs. a new-age university experience.
 
-[👉 Get Expert Admission Guidance for RV University!](/inquiry)
+[👉 Get Expert Admission Guidance for RV University!](/inquiry/)
 
 ---
 
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

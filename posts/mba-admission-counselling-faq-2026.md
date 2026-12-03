@@ -220,7 +220,7 @@ Making the right MBA decision in 2026 requires more than just clearing an entran
 - [Direct MBA Admission Guide India 2026](/blog/direct-mba-admission-india/)
 - [Top MBA Entrance Exams 2026 Guide](/blog/top-mba-entrance-exams-2026-guide/)
 
-[👉 Get Free MBA Admission Counselling Today](/inquiry) | [💬 WhatsApp Expert Now](https://wa.me/919560020771)
+[👉 Get Free MBA Admission Counselling Today](/inquiry/) | [💬 WhatsApp Expert Now](https://wa.me/919560020771)
 
 ---
 
@@ -232,6 +232,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

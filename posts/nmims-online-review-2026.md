@@ -57,7 +57,7 @@ Enrolling in the 2026 session gives you access to a premium ecosystem with an el
 | **Starting Fee** | Approx. ₹45,000 - ₹60,000 per semester |
 | **Brand Legacy** | India's Top-5 Private B-School Brand |
 
-👉 **[Start Your Premium MBA Journey with NMIMS](/inquiry)**
+👉 **[Start Your Premium MBA Journey with NMIMS](/inquiry/)**
 
 
 
@@ -89,11 +89,11 @@ Yes. All online programs from NMIMS are **UGC-DEB approved** and hold the highes
 
 ## Your Decision Support
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Mumbai Hub:** Read about [Top-5 Online MBAs in Mumbai 2026](/online-degree-certification).
-- **Specialized Advice:** Not sure if NMIMS fits your budget? [Consult with Mohit Jain today!](/inquiry)
+- **Mumbai Hub:** Read about [Top-5 Online MBAs in Mumbai 2026](/online-degree-certification/).
+- **Specialized Advice:** Not sure if NMIMS fits your budget? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Thinking about NMIMS? Talk to our expert counselors to get a detailed fee breakdown and specialization guide!](/inquiry)
+[👉 Thinking about NMIMS? Talk to our expert counselors to get a detailed fee breakdown and specialization guide!](/inquiry/)
 
 ---
 
@@ -118,7 +118,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

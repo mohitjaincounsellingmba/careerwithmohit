@@ -48,7 +48,7 @@ For students planning their admissions for the 2027–2029 intake, this guide hi
 | :--- | :--- | :--- | :--- |
 | **[IIM Calcutta (Indian Institute of Management)](/colleges/iim-calcutta/)** | CAT | ₹24.5 Lakhs (Total) | **₹35.07 LPA** |
 | **[Praxis Business School](/colleges/praxis-kolkata/)** | CAT / XAT / CMAT / MAT | ₹6.5 Lakhs (Total) | **₹13.50 LPA** |
-| **[IISWBM Kolkata ([Indian Institute of Social Welfare and Business Management](/colleges/indian-institute-of-social-welfare-and-business-management/))](/colleges/indian-institute-of-social-welfare-and-business-management)** | CAT | ₹6.0 Lakhs (Total) | **₹8.50 LPA** |
+| **[IISWBM Kolkata ([Indian Institute of Social Welfare and Business Management](/colleges/indian-institute-of-social-welfare-and-business-management/))](/colleges/indian-institute-of-social-welfare-and-business-management/)** | CAT | ₹6.0 Lakhs (Total) | **₹8.50 LPA** |
 | **[IMI Kolkata (International Management Institute)](/colleges/imi-kolkata/)** | CAT / XAT / GMAT | ₹14.5 Lakhs (Total) | **₹10.45 LPA** |
 
 ---
@@ -82,7 +82,7 @@ Choosing a B-school in this region offers key advantages:
 - **Average Placement Package:** **₹13.50 LPA**
 - **Key Highlight:** Rigorous PGDM program with strong operations and digital media specializations.
 
-### 3. [IISWBM Kolkata ([Indian Institute of Social Welfare and Business Management](/colleges/indian-institute-of-social-welfare-and-business-management/))](/colleges/indian-institute-of-social-welfare-and-business-management)
+### 3. [IISWBM Kolkata ([Indian Institute of Social Welfare and Business Management](/colleges/indian-institute-of-social-welfare-and-business-management/))](/colleges/indian-institute-of-social-welfare-and-business-management/)
 - **Approximate Fees:** ₹6.0 Lakhs (Total)
 - **Accepted Entrance Exams:** CAT
 - **Average Placement Package:** **₹8.50 LPA**
@@ -117,7 +117,7 @@ Finding a program that fits your academic profile, budget, and placement goals c
 
 **Get verified profiles analysis and guidance:**
 
-[👉 Book My Counselling Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Counselling Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 Source: Shiksha.com
 
@@ -137,6 +137,6 @@ IISWBM offers high value with a total tuition fee of around INR 6.0 Lakhs and hi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

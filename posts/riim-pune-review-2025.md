@@ -58,7 +58,7 @@ RIIM (Ramachandran International Institute of Management) is often dubbed as one
 ### **Fee Structure:**
 The total fee is approximately **₹6.5 - ₹7.5 Lakhs**. For students who want a solid start in the corporate world with a manageable financial burden, RIIM is an excellent strategic choice.
 
-[👉 Compare [RIIM Pune](/colleges/riim-pune/) with other high-ROI colleges. Join our counseling!](/inquiry)
+[👉 Compare [RIIM Pune](/colleges/riim-pune/) with other high-ROI colleges. Join our counseling!](/inquiry/)
 
 ---
 
@@ -82,7 +82,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

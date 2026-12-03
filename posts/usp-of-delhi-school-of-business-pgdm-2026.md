@@ -227,7 +227,7 @@ Yes — DSB offers a dedicated full-time **PGDM (FinTech)** program, one of the 
 
 ---
 
-[👉 Apply to Delhi School of Business — Get Free Guidance](/inquiry)  
+[👉 Apply to Delhi School of Business — Get Free Guidance](/inquiry/)  
 [👉 Compare NDIM vs DSB VIPS](/blog/ndim-vs-delhi-school-of-business-dsb-comparison-2026/)  
 [👉 Best MBA Colleges in Delhi 2026](/blog/best-mba-colleges-in-delhi-2026/)
 
@@ -235,7 +235,7 @@ Yes — DSB offers a dedicated full-time **PGDM (FinTech)** program, one of the 
 
 ### 🚀 Boost Your MBA Preparation
 
-**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** for real-time exam practice and detailed analytics.
+**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** for real-time exam practice and detailed analytics.
 
 ---
 

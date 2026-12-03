@@ -157,11 +157,11 @@ Interested candidates can apply online by visiting the Careers section on the of
 * [Is an Online BBA Degree Valid for UPSC, Bank Exams, and Government Jobs?](/blog/is-online-bba-degree-valid-government-jobs-upsc-bank-exams/)
 * [Top MBA Specializations: Career Opportunities, Salaries & Scope](/blog/bba-specializations-skills-salary-2026-guide/)
 
-[👉 Connect with Our Career Experts for Custom Prep Advice & Counseling](/inquiry)
+[👉 Connect with Our Career Experts for Custom Prep Advice & Counseling](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -349,12 +349,12 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
           <div className="flex flex-wrap justify-center items-center gap-2 mt-6 max-w-3xl mx-auto">
             <span className="text-xs text-slate-300 font-medium mr-1">Trending:</span>
             {[
-              { label: 'Top 20 IIMs', href: '/top-tier-mba-colleges' },
-              { label: 'Delhi NCR B-Schools', href: '/colleges?search=Delhi' },
-              { label: 'Pune Tier-1 PGDM', href: '/colleges?search=Pune' },
-              { label: 'Budget < ₹10L', href: '/colleges' },
-              { label: 'Direct Admissions', href: '/inquiry' },
-              { label: 'Online MBA 2027', href: '/online-degree-certification' },
+              { label: 'Top 20 IIMs', href: '/top-tier-mba-colleges/' },
+              { label: 'Delhi NCR B-Schools', href: '/colleges/?search=Delhi' },
+              { label: 'Pune Tier-1 PGDM', href: '/colleges/?search=Pune' },
+              { label: 'Budget < ₹10L', href: '/colleges/' },
+              { label: 'Direct Admissions', href: '/inquiry/' },
+              { label: 'Online MBA 2027', href: '/online-degree-certification/' },
             ].map((chip) => (
               <Link
                 key={chip.label}
@@ -707,12 +707,12 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
           {[
-            { name: 'Delhi NCR', count: '45+ Campuses', tag: 'Top ROI', href: '/colleges?search=Delhi' },
-            { name: 'Pune', count: '32+ Campuses', tag: 'Oxford of East', href: '/colleges?search=Pune' },
-            { name: 'Bangalore', count: '38+ Campuses', tag: 'Tech Hub', href: '/colleges?search=Bangalore' },
-            { name: 'Mumbai', count: '24+ Campuses', tag: 'Finance Capital', href: '/colleges?search=Mumbai' },
-            { name: 'Noida', count: '28+ Campuses', tag: 'Corporate Belt', href: '/colleges?search=Noida' },
-            { name: 'Jaipur', count: '16+ Campuses', tag: 'Heritage Hub', href: '/colleges?search=Jaipur' },
+            { name: 'Delhi NCR', count: '45+ Campuses', tag: 'Top ROI', href: '/colleges/?search=Delhi' },
+            { name: 'Pune', count: '32+ Campuses', tag: 'Oxford of East', href: '/colleges/?search=Pune' },
+            { name: 'Bangalore', count: '38+ Campuses', tag: 'Tech Hub', href: '/colleges/?search=Bangalore' },
+            { name: 'Mumbai', count: '24+ Campuses', tag: 'Finance Capital', href: '/colleges/?search=Mumbai' },
+            { name: 'Noida', count: '28+ Campuses', tag: 'Corporate Belt', href: '/colleges/?search=Noida' },
+            { name: 'Jaipur', count: '16+ Campuses', tag: 'Heritage Hub', href: '/colleges/?search=Jaipur' },
           ].map((hub) => (
             <Link
               key={hub.name}

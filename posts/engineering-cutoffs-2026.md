@@ -191,7 +191,7 @@ Uttarakhand Post‑Test Admission Counseling (UPTAC) for AKTU 2026:
 
 Staying updated with the latest cut‑off trends is crucial for strategic counselling and college selection. Bookmark this guide, share it with peers, and follow our **CareerwithMohan** blog for future updates on engineering admissions.
 
-*Ready to start your engineering journey?* **[Explore our counselling services](https://careerwithmohit.online/book-session/)** today.
+*Ready to start your engineering journey?* **[Explore our counselling services](https://www.careerwithmohit.online/book-session/)** today.
 
 ---
 
@@ -209,6 +209,6 @@ B.Tech (Bachelor of Technology) is generally more practical and application-orie
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

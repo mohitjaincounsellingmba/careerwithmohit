@@ -128,7 +128,7 @@ Usually held in **March/April**. Registrations typically open in January/Februar
 **Ready to start your code journey in the Oxford of the East?**
 Pune is the city of logic. Don't waste your years at a college with no recruiter ties. Mohit Jain provides a "Pune IT Career Roadmap"—ensuring you pick the college that puts you in the interview room of TCS, Infosys, and NVIDIA.
 
-[👉 Book My Pune MCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Pune MCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -138,6 +138,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

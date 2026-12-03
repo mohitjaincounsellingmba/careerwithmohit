@@ -101,7 +101,7 @@ Here is the unfiltered data on all four BITS campuses for 2026 admissions:
 **Our Verdict:** If you clear the BITSAT cutoffs for Pilani, Goa, or Hyderabad, there is no debate—take it. [BITS Pilani](/colleges/bits-pilani/) is the only private institute in India that stands shoulder-to-shoulder with [IIT Bombay](/colleges/iit-bombay/) and IIT Delhi. The fees are high, but the staggering average packages and the sheer power of the "BITSian" tag provide an instant ROI that lasts a lifetime.
 
 ---
-[👉 Wondering how to crack BITSAT or compare it with NITs? Book a free strategy call with our engineering counsellors!](/inquiry)
+[👉 Wondering how to crack BITSAT or compare it with NITs? Book a free strategy call with our engineering counsellors!](/inquiry/)
 
 ---
 
@@ -125,6 +125,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

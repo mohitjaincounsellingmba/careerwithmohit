@@ -127,7 +127,7 @@ The corporate world hires for **Problem Solving and Communication**. Non-math BB
 **Don't Let One Subject Stop Your CEO Dreams.**
 A management mind is about strategy, not just numbers. Don't waste your score on a college that doesn't respect your stream. Mohit Jain provides a **"Non-Math Success Roadmap"**—helping you pick the college that offers the best bridge courses and placement support for non-math graduates.
 
-[👉 Book My Non-Math BBA Strategy](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Non-Math BBA Strategy](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -137,7 +137,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

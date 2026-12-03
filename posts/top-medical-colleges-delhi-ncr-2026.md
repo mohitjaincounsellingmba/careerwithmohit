@@ -144,7 +144,7 @@ Usually starts in **July/August**, conducted by the Medical Counselling Committe
 **Do You Have the Grit for the Capital?**
 Delhi medical life is high-pressure and high-reward. Don't waste your score on a college with empty hospital beds. Mohit Jain provides a "NCR Medical Hub Audit"—helping you identify the college that puts you on the frontlines of India's healthcare.
 
-[👉 Book My Delhi NCR Medical Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Delhi NCR Medical Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -154,6 +154,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

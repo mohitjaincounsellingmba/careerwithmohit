@@ -94,7 +94,7 @@ For students who want the prestige of a South Indian university but in Delhi NCR
 ## 📞 Still Confused About BBA in Ghaziabad?
 Choosing between ROI and Brand? Let's analyze your future goals (MBA? Job? Startup?) and choose the right base.
 
-[👉 Build My Ghaziabad Roadmap](/inquiry) | [💬 Schedule a Private Session](/inquiry)
+[👉 Build My Ghaziabad Roadmap](/inquiry/) | [💬 Schedule a Private Session](/inquiry/)
 
 ---
 
@@ -118,6 +118,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

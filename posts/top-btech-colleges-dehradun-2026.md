@@ -178,7 +178,7 @@ Graphic Era charges approximately ₹1.8 Lakhs per year. Total B.Tech programme 
 
 ---
 
-**[👉 Need expert help choosing a Dehradun B.Tech college? Get a FREE counselling session with Mohit!](/inquiry)**
+**[👉 Need expert help choosing a Dehradun B.Tech college? Get a FREE counselling session with Mohit!](/inquiry/)**
 
 
 
@@ -188,6 +188,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

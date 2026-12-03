@@ -106,7 +106,7 @@ Here is a comprehensive list of top colleges in Pune and Mumbai that accept the 
 Mumbai, the financial capital of India, is home to some of the highest-ranked B-schools in the country.
 
 ### Top Government / University Colleges
-*   **[Jamnalal Bajaj [Institute of Management Studies](/colleges/institute-of-management-studies/) (JBIMS)](/colleges/jbims-mumbai)**
+*   **[Jamnalal Bajaj [Institute of Management Studies](/colleges/institute-of-management-studies/) (JBIMS)](/colleges/jbims-mumbai/)**
     *   **MAH CET Cutoff**: 99.99 Percentile
     *   **Total Fees**: ₹6.50 Lakhs
     *   **Avg. Placement**: ₹28.00 LPA
@@ -156,7 +156,7 @@ Mumbai, the financial capital of India, is home to some of the highest-ranked B-
 **Confused about the CAP round process or which college fits your percentile?**
 Our experts help you navigate the admission journey with 100% transparency.
 
-[👉 Get Free Counselling](/inquiry) | [💬 Book Private Session](/inquiry)
+[👉 Get Free Counselling](/inquiry/) | [💬 Book Private Session](/inquiry/)
 
 ---
 
@@ -180,7 +180,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

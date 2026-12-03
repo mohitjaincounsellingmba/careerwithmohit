@@ -114,7 +114,7 @@ Use these benchmarks to estimate your percentile based on your composite score:
 *   [Direct MBA Admission Guide](/blog/direct-mba-admission-india/)
 
 **Confused about your MAT score?**
-[💬 Get Expert Admission Guidance](/inquiry)
+[💬 Get Expert Admission Guidance](/inquiry/)
 
 ---
 
@@ -138,7 +138,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

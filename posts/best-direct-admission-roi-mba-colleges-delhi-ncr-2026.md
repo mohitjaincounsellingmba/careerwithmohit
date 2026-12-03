@@ -102,7 +102,7 @@ NDIM is renowned for its industry linkage and having one of the largest corporat
 - **Why it has High ROI:** Consistent placements and heavy recruitment by Finance and Marketing giants. 
 - **Admission Mode:** A dedicated percentage of seats is reserved for Management Quota.
 
-### 5. [FIIB ([Fortune Institute of International Business](/colleges/fortune-institute-of-international-business/)), Delhi](/colleges/fiib-delhi)
+### 5. [FIIB ([Fortune Institute of International Business](/colleges/fortune-institute-of-international-business/)), Delhi](/colleges/fiib-delhi/)
 FIIB offers a robust curriculum focused on international business and sustainability.
 - **Estimated Tuition Fee:** ₹12.85 Lakhs
 - **Average Placement:** ₹8.50 – ₹9.00 Lakhs
@@ -169,7 +169,7 @@ It depends on the college. Some institutes charge a premium "donation" fee for M
 ---
 
 > [!TIP]
-> **Need help picking the right college?** Don't waste money on high-fee colleges with poor placements. Connect with **Mohit Jain** for a data-driven admission strategy. [Click here to book a free consultation!](/inquiry)
+> **Need help picking the right college?** Don't waste money on high-fee colleges with poor placements. Connect with **Mohit Jain** for a data-driven admission strategy. [Click here to book a free consultation!](/inquiry/)
 
 *Explore more at [careerwithmohit.online](https://www.careerwithmohit.online)*
 
@@ -181,6 +181,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

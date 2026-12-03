@@ -188,7 +188,7 @@ CU holds **NAAC A+** (not A++). Do not confuse it with other universities — al
 
 ---
 
-[👉 Apply for CU Online MBA – Talk to an Expert](/inquiry) | [💬 WhatsApp Mohit Jain](https://wa.me/919560020771)
+[👉 Apply for CU Online MBA – Talk to an Expert](/inquiry/) | [💬 WhatsApp Mohit Jain](https://wa.me/919560020771)
 
 ---
 
@@ -206,7 +206,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -123,7 +123,7 @@ Feedback from current and former students highlights the college's focus on main
 **Need Help with the GGSIPU Counselling Process?**
 Choosing the right branch and understanding the IPU admission ranks can be complex. At **CareerWithMohit**, we provide customized advice to help you secure the best seats based on your JEE Main percentile or exam scores.
 
-[👉 Get Expert Admission Guidance for EIT Faridabad!](/inquiry)
+[👉 Get Expert Admission Guidance for EIT Faridabad!](/inquiry/)
 
 ---
 
@@ -146,6 +146,6 @@ Source: Shiksha.com, EIT Faridabad Official Portal
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

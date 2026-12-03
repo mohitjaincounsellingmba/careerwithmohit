@@ -104,7 +104,7 @@ Some of the most prominent colleges you can apply to using your MAT May 2026 sco
 - **[NDIM New Delhi](/blog/all-about-ndim-delhi/)**
 - **[Lexicon MILE, Pune](/blog/lexicon-mile-pune-review-2025/)**
 
-*Wondering exactly which college accepts your projected percentile? Try our free **[MAT College Predictor 2026](/tools/mat-college-predictor)** to get a personalized list instantly.*
+*Wondering exactly which college accepts your projected percentile? Try our free **[MAT College Predictor 2026](/tools/mat-college-predictor/)** to get a personalized list instantly.*
 
 ## Key Preparation Tips for the Final Stretch
 
@@ -137,6 +137,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -57,7 +57,7 @@ As we move into the 2026-27 academy session, UPES Online is a top-tier choice fo
 | **Starting Fee** | Approx. ₹40,000 - ₹65,000 per semester |
 | **Key Advantage** | World-Class Brand in Energy & Logistics Management |
 
-👉 **[Start Your Admission Journey at UPES Online](/inquiry)**
+👉 **[Start Your Admission Journey at UPES Online](/inquiry/)**
 
 
 
@@ -95,11 +95,11 @@ Yes. All online programs from UPES are **UGC-DEB approved** and recognized by th
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Niche Choice:** Read about the [Top-5 Online MBAs in Energy & Logistics](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **Niche Choice:** Read about the [Top-5 Online MBAs in Energy & Logistics](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for UPES Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for UPES Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -124,7 +124,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

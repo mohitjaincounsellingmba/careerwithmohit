@@ -57,7 +57,7 @@ As we move into the 2026-27 academy session, SASTRA University Online is a top-t
 | **Starting Fee** | Approx. ₹40,000 - ₹65,000 per semester |
 | **Key Advantage** | Highest NAAC Grade + Strongest Technical Heritage in TN |
 
-👉 **[Launch Your Admission Journey at SASTRA University Online](/inquiry)**
+👉 **[Launch Your Admission Journey at SASTRA University Online](/inquiry/)**
 
 
 
@@ -95,11 +95,11 @@ Yes. All online programs from SASTRA University are **UGC-DEB approved** and rec
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **South India Hub:** Read about the [Top-5 Online MBAs in Tamil Nadu](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **South India Hub:** Read about the [Top-5 Online MBAs in Tamil Nadu](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for SASTRA Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for SASTRA Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -124,7 +124,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -81,7 +81,7 @@ The cutoff for JEE Advanced is determined based on the performance of all candid
 **Need Help with Counseling?**
 Choosing the right branch and college during JoSAA counseling can be tricky. Our expert counselors provide personalized guidance to help you secure the best possible seat based on your rank.
 
-[👉 Get Expert Counseling Guidance for NIT/IIIT Admissions!](/inquiry)
+[👉 Get Expert Counseling Guidance for NIT/IIIT Admissions!](/inquiry/)
 
 ---
 
@@ -105,6 +105,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

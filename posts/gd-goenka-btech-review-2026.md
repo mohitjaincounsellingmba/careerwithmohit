@@ -123,7 +123,7 @@ Admissions are based on a mix of entrance scores and personal interaction:
 *   **GD Goenka vs. Bennett:** Bennett is stronger for "Silicon Valley" style tech focus, while Goenka is a more balanced multidisciplinary university.
 *   **GD Goenka vs. Amity Noida:** Amity has a larger alumni network, but Goenka offers a less crowded, more personalized campus experience in Gurgaon.
 
-[👉 Apply to GD Goenka BTech 2026](/inquiry) | [💬 Chat with an Engineering Career Expert](/inquiry)
+[👉 Apply to GD Goenka BTech 2026](/inquiry/) | [💬 Chat with an Engineering Career Expert](/inquiry/)
 
 ---
 
@@ -147,6 +147,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -132,7 +132,7 @@ Pune is a hub for IT, Manufacturing, and Automobile sectors, making it ideal for
 
 If you are a Finance aspirant, **Mumbai** is your playground. If you are looking for a balance of lifestyle and academic rigor in a student-friendly city, **Pune** is the place to be.
 
-[👉 Still not sure which college your CET percentile will get you? Get a free profile evaluation from Mohit Jain!](/inquiry)
+[👉 Still not sure which college your CET percentile will get you? Get a free profile evaluation from Mohit Jain!](/inquiry/)
 
 ---
 
@@ -162,7 +162,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

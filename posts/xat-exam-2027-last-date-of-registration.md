@@ -60,7 +60,7 @@ Understanding the **XAT exam 2027 last date of registration** is essential for a
 
 > 🎯 **Planning your XAT 2027 Strategy?**
 >
-> [👉 Take our Free MBA Mock Tests Now](/mock-tests) | [Read All About XAT Exam Pattern & Syllabus](/blog/all-about-xat-exam/)
+> [👉 Take our Free MBA Mock Tests Now](/mock-tests/) | [Read All About XAT Exam Pattern & Syllabus](/blog/all-about-xat-exam/)
 
 ---
 
@@ -190,12 +190,12 @@ XAT 2027 is scheduled for **Sunday, January 3, 2027**, conducted in a single aft
 * [All About XLRI Jamshedpur: Cutoffs, Fees & Placements](/blog/all-about-xlri-jamshedpur/)
 * [CAT Exam 2026 Last Date of Registration & Guidelines](/blog/cat-exam-2026-last-date-of-registration/)
 * [NMAT Exam 2026 Last Date of Registration & Retake Guide](/blog/nmat-exam-2026-last-date-of-registration/)
-* [Speak with Our Senior MBA Admission Experts](/inquiry)
+* [Speak with Our Senior MBA Admission Experts](/inquiry/)
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

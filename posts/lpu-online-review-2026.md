@@ -60,7 +60,7 @@ As one of India's largest and most innovative universities, LPU offers a world-c
 | **Starting Fee** | Approx. ₹30,000 - ₹50,000 per semester |
 | **Key Advantage** | Record Placements (Recent highest at ₹1Cr+) |
 
-👉 **[Launch Your Admission Journey at LPU Online](/inquiry)**
+👉 **[Launch Your Admission Journey at LPU Online](/inquiry/)**
 
 
 
@@ -98,11 +98,11 @@ Yes. All online programs from [Lovely Professional University](/colleges/lovely-
 
 ## Decision Making Guide
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [Chandigarh University Online 2026](/blog/chandigarh-university-online-review-2026/).
-- **Accreditation Hub:** Read about [UGC-DEB Approved Online Universities in India](/online-degree-certification).
-- **Personalized Advice:** Not sure which program to pick? [Consult with Mohit Jain for free today!](/inquiry)
+- **Accreditation Hub:** Read about [UGC-DEB Approved Online Universities in India](/online-degree-certification/).
+- **Personalized Advice:** Not sure which program to pick? [Consult with Mohit Jain for free today!](/inquiry/)
 
 ---
-[👉 Thinking about LPU? Talk to our admission counselors for the latest scholarships and fee discounts!](/inquiry)
+[👉 Thinking about LPU? Talk to our admission counselors for the latest scholarships and fee discounts!](/inquiry/)
 
 ---
 
@@ -127,7 +127,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -93,7 +93,7 @@ Yes, the degree (PGDM) and all placement opportunities are identical for all stu
 - [Best MBA Colleges in Mumbai 2026](/blog/best-mba-colleges-in-mumbai-2026/)
 - [MAH MBA CET 2026 Review & Cutoffs](/blog/all-about-mah-mba-cet-exam/)
 
-[👉 Secure your seat at Welingkar! Click for expert admission assistance.](/inquiry)
+[👉 Secure your seat at Welingkar! Click for expert admission assistance.](/inquiry/)
 
 
 
@@ -103,6 +103,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

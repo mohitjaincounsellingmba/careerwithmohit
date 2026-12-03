@@ -65,7 +65,7 @@ The **MAT May 2026 Internet-Based Test (IBT)** was conducted across **multiple s
 
 <div class="calculator-cta-top">
 
-> 🎯 **[Use Free MAT May 2026 Score Calculator →](/tools/mat-score-calculator)**
+> 🎯 **[Use Free MAT May 2026 Score Calculator →](/tools/mat-score-calculator/)**
 >
 > Enter your answers section-wise (LC, MS, DA, ICR) and get your **estimated composite score out of 800** + **expected percentile** + **a list of MBA colleges matching your score**. Free. No login. Instant.
 
@@ -170,7 +170,7 @@ The composite score scale and college targeting is identical for all MAT modes:
 
 <div class="calculator-cta-mid">
 
-> 📊 **[Open MAT Score Calculator → /tools/mat-score-calculator](/tools/mat-score-calculator)**
+> 📊 **[Open MAT Score Calculator → /tools/mat-score-calculator](/tools/mat-score-calculator/)**
 >
 > ✅ Works for **IBT, PBT, and CBT** candidates equally  
 > ✅ Enter section-wise **correct + wrong answers**  
@@ -233,7 +233,7 @@ All MAT-accepting colleges treat IBT scores equally with PBT and CBT. Apply to t
 You have excellent options. Start applying to Tier-1 MAT colleges immediately — TAPMI, Great Lakes, BIMTECH, Christ University. Most are accepting applications now.
 
 ### ✅ Score 60–80 Percentile?
-Use our **[MAT College Predictor](/tools/mat-college-predictor)** to get a personalised shortlist. Apply to multiple colleges simultaneously as MAT admission windows are short.
+Use our **[MAT College Predictor](/tools/mat-college-predictor/)** to get a personalised shortlist. Apply to multiple colleges simultaneously as MAT admission windows are short.
 
 ### ✅ Score Below 60 Percentile?
 Two strategic options:
@@ -285,7 +285,7 @@ Immediately on the day of result declaration. Download the scorecard and start a
 
 <div class="calculator-cta-footer">
 
-> 🚀 **[Open MAT May 2026 Score Calculator — Free & Instant →](/tools/mat-score-calculator)**
+> 🚀 **[Open MAT May 2026 Score Calculator — Free & Instant →](/tools/mat-score-calculator/)**
 >
 > ✔ Designed for **IBT, PBT, and CBT** candidates  
 > ✔ Enter your section-wise answers (LC, MS, DA, ICR)  
@@ -299,11 +299,11 @@ Immediately on the day of result declaration. Download the scorecard and start a
 
 **Want personalised advice on the best MBA college for your MAT IBT score?** Connect with **Mohit Jain** for expert admission counselling tailored to your score, budget, and career goals.
 
-📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry)**
+📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry/)**
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

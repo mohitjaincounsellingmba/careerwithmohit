@@ -85,7 +85,7 @@ A Manav Rachna Online MBA is well-regarded by top MNCs and manufacturing firms i
 ## 🏆 Final Verdict: The Popular Choice for Professionals
 If you want a **reliable, NAAC 'A' accredited MBA** from a university with a strong physical presence and corporate reach, **Manav Rachna University** is a top contender for your 2026 plans.
 
-[👉 Apply for Manav Rachna Online MBA](/inquiry) | [💬 WhatsApp Mohit Jain for Career Help](/inquiry)
+[👉 Apply for Manav Rachna Online MBA](/inquiry/) | [💬 WhatsApp Mohit Jain for Career Help](/inquiry/)
 
 ---
 **See Also:**
@@ -115,7 +115,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

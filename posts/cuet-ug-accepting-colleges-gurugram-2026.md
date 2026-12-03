@@ -82,7 +82,7 @@ Known for its management and law education legacy.
 *   **Specializations:** From Media and Design to Data Science and Bio-technology, Gurugram has it all.
 *   **Infrastructure:** World-class campuses with global-standard facilities.
 
-[👉 Get Gurugram CUET Admission Assistance](/inquiry)
+[👉 Get Gurugram CUET Admission Assistance](/inquiry/)
 [👉 View Full Citywise University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about which Gurugram college fits your profile? Link up with our CUET consultants for free!**
@@ -109,6 +109,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -214,7 +214,7 @@ Investing in the **best certifications for bca students** dramatically improves 
 **Still Confused?**
 Don't pick a degree just because your friends are doing it. Mohit Jain provides a "Technical Career Audit"—analyzing your 12th marks and coding aptitude to see which path will actually lead to success for YOU.
 
-[👉 Book My Career Strategy Call](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Career Strategy Call](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -224,6 +224,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -113,7 +113,7 @@ If you are in **B.Tech CSE (Computer Science)**, you are relatively safe. Howeve
 **Still confused about your engineering college?**
 Selecting the wrong college can cost you lakhs and ruin your career trajectory. Speak to an expert before making the final payment.
 
-[👉 Connect with Mohit Jain for an Unbiased Career Counselling Session!](/inquiry)
+[👉 Connect with Mohit Jain for an Unbiased Career Counselling Session!](/inquiry/)
 
 ---
 
@@ -126,7 +126,7 @@ Selecting the wrong college can cost you lakhs and ruin your career trajectory. 
 
 ### 🚀 Level Up Your Exam Game
 
-Preparing for JEE or other entrance exams? **[Explore Our Premium Mock Test Hub](/mock-tests)** to practice with real-time analytics and rank prediction.
+Preparing for JEE or other entrance exams? **[Explore Our Premium Mock Test Hub](/mock-tests/)** to practice with real-time analytics and rank prediction.
 
 ---
 

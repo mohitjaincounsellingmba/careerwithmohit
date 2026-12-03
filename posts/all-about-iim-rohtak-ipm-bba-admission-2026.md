@@ -82,12 +82,12 @@ The intake is approximately 180 students for the 2027–2029 intake.
 **Confused between IIM Indore and IIM Rohtak?**
 While both are IIMs, their exam patterns and placement cultures differ. Mohit Jain provides a "Deep-Dive Comparison"—helping you decide which IIM aligns better with your career goals in Finance or Marketing.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

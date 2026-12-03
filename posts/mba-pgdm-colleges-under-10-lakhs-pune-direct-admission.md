@@ -24,7 +24,7 @@ faqs:
       integration under 10 Lakhs, autonomous PGDM programs (like Lexicon or
       PIBM) often outperform university-affiliated MBAs.
   - question: Do direct admission students face discrimination during placements?
-    answer: "Absolutely not. Companies recruit based on skills, communication, and aptitude. Your entry ticket (merit vs. management quota) is irrelevant in the interview room.\n\n**Explore More Insights:**\n*   [\U0001F449 Which MBA specializations offer the highest salary?](/blog)\n*   [\U0001F449 Stuck configuring your target colleges? Get a 1-on-1 Strategy Session!](/inquiry)\n\n*At **CareerWithMohit**, we break down the real ROI of Pune colleges so you don't overpay for an average degree.*"
+    answer: "Absolutely not. Companies recruit based on skills, communication, and aptitude. Your entry ticket (merit vs. management quota) is irrelevant in the interview room.\n\n**Explore More Insights:**\n*   [\U0001F449 Which MBA specializations offer the highest salary?](/blog/)\n*   [\U0001F449 Stuck configuring your target colleges? Get a 1-on-1 Strategy Session!](/inquiry/)\n\n*At **CareerWithMohit**, we break down the real ROI of Pune colleges so you don't overpay for an average degree.*"
 location: Pune
 state: Maharashtra
 ---
@@ -87,8 +87,8 @@ If you are aiming for a dynamic, updated curriculum with heavy corporate integra
 Absolutely not. Companies recruit based on skills, communication, and aptitude. Your entry ticket (merit vs. management quota) is irrelevant in the interview room.
 
 **Explore More Insights:**
-*   [👉 Which MBA specializations offer the highest salary?](/blog)
-*   [👉 Stuck configuring your target colleges? Get a 1-on-1 Strategy Session!](/inquiry)
+*   [👉 Which MBA specializations offer the highest salary?](/blog/)
+*   [👉 Stuck configuring your target colleges? Get a 1-on-1 Strategy Session!](/inquiry/)
 
 *At **CareerWithMohit**, we break down the real ROI of Pune colleges so you don't overpay for an average degree.*
 
@@ -100,7 +100,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

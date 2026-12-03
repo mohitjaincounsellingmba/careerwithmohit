@@ -327,7 +327,7 @@ export default function XatScoreCalculatorPage() {
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link
-              href="/tools/mock-test/xat/"
+              href="/tools/xat-mock-test/"
               className="bg-white border-4 border-foreground p-6 font-black hover:bg-amber-50 transition-colors flex items-center justify-between group"
             >
               <span>Free XAT 2027 Mock Test →</span>

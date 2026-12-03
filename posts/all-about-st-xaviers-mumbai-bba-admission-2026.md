@@ -82,12 +82,12 @@ BMS (Bachelor of Management Studies) is the terminology used by Mumbai Universit
 **Worried about the "Creative Thinking" section of XET?**
 St. Xavier's exam is unique because it tests your ability to think outside the box. Mohit Jain’s "XET Masterclass" helps you tackle the non-traditional questions that make the difference in the final merit list.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

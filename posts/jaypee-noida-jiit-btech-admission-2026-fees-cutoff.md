@@ -86,7 +86,7 @@ Looking for other top options in Noida/Delhi?
 **Confused Between JIIT and an NIT Core?**
 For many students, JIIT CSE is a better career move than a lower NIT core branch. At **CareerWithMohit**, we analyze your future role aspirations to help you decide between a specialized private brand and a government institution.
 
-[👉 Get Expert Admission Support for JIIT Noida!](/inquiry)
+[👉 Get Expert Admission Support for JIIT Noida!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is JIIT Noida a government college?**
@@ -107,6 +107,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

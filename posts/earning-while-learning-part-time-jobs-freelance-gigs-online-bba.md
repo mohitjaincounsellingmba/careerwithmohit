@@ -42,7 +42,7 @@ Here is a guide to the best freelance gigs and part-time jobs for online BBA stu
 >
 > Filter 34+ top online universities by fees, NAAC grades, and courses. Find your best BBA path.
 >
-> [👉 Compare & Filter Online BBA Colleges Now](/online-degree-certification)
+> [👉 Compare & Filter Online BBA Colleges Now](/online-degree-certification/)
 
 ---
 
@@ -112,6 +112,6 @@ For more insights on online universities and courses, explore [Online Shiksha](h
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

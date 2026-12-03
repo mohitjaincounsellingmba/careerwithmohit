@@ -295,7 +295,7 @@ Bangalore provides unmatched exposure to global tech giants (Google, Microsoft, 
   - [SIBM Bangalore](/colleges/sibm-bangalore/) & [NMIMS Bangalore](/colleges/nmims-bangalore/)
   - [XIME Bangalore](/colleges/xime-bangalore/) (Xavier Institute of Management & Entrepreneurship)
   - [Alliance School of Business (Alliance University)](/blog/alliance-university-bangalore-review-2026/)
-  - [JAGSoM ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/))](/colleges/jagsom-bangalore)
+  - [JAGSoM ([Jagdish Sheth School of Management](/colleges/jagdish-sheth-school-of-management/))](/colleges/jagsom-bangalore/)
   - [ISBR Business School](/colleges/isbr-bangalore/), [AIMS Institutes](/colleges/aims-bangalore/), [Welingkar Bangalore](/colleges/welingkar-bangalore/)
   - [Christ University (School of Business and Management)](/blog/christ-university-bangalore-review-2026/)
 * **Top Engineering & BBA Colleges in Bangalore**:
@@ -363,10 +363,10 @@ School graduates often follow herd mentality, choosing popular branches without 
 The ideal time is **6 to 9 months before the target academic session**. For MBA/PGDM, beginning during the entrance exam registration phase (August–November) ensures strategic form filling, while B.Tech/BBA candidates should begin right after Board/Entrance preparations.
 
 ### Q5. How can I schedule an in-person or online counselling session?
-You can book an immediate online video consultation or telephonic session by filling the inquiry form on [CareerWithMohit.online](/inquiry) or contacting directly on WhatsApp at **+91 9560020771**.
+You can book an immediate online video consultation or telephonic session by filling the inquiry form on [CareerWithMohit.online](/inquiry/) or contacting directly on WhatsApp at **+91 9560020771**.
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience, sectional analytics, and score improvement strategies.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience, sectional analytics, and score improvement strategies.

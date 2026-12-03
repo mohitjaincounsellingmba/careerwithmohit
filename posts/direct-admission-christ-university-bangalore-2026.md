@@ -99,7 +99,7 @@ The admission cycle typically begins in **December/January** for the July intake
 - [MBA Admission Guide 2027–29](/blog/acca-benefits-with-mba-career-guide-2026/)
 - [Direct MBA Admission in India 2026](/blog/direct-mba-admission-india/)
 
-[👉 Get expert help for your Christ University application today!](/inquiry)
+[👉 Get expert help for your Christ University application today!](/inquiry/)
 
 
 
@@ -109,6 +109,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

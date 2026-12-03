@@ -82,7 +82,7 @@ Calculating your MHCET score is simpler than CAT or XAT because there is **no ne
 `Total Raw Score = (Number of Correct Attempts)`
 
 > **Instantly predict your percentile!**  
-> Use our **[MHCET MBA 2026 Score & Percentile Predictor](/calculator/mhcet-mba-2026)** to see where you stand among thousands of aspirants.
+> Use our **[MHCET MBA 2026 Score & Percentile Predictor](/calculator/mhcet-mba-2026/)** to see where you stand among thousands of aspirants.
 
 ---
 
@@ -130,6 +130,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

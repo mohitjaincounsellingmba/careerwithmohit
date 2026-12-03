@@ -76,7 +76,7 @@ These private business schools keep their total tuition fees under ₹10 Lakhs (
 - **Average Placement Package:** **₹7.4 LPA**
 - **Key Highlight:** Superb private business school focused on marketing, finance, and business analytics.
 
-### 3. [JIMS Kalkaji ([Jagannath International Management School](/colleges/jagannath-international-management-school/))](/colleges/jims-kalkaji)
+### 3. [JIMS Kalkaji ([Jagannath International Management School](/colleges/jagannath-international-management-school/))](/colleges/jims-kalkaji/)
 - **Approximate Fees:** ₹8.7 Lakhs (Total)
 - **Accepted Entrance Exams:** CAT / MAT / CMAT / XAT
 - **Average Placement Package:** **₹7.2 LPA**
@@ -104,7 +104,7 @@ Here is a quick snapshot comparing the fee structures and average placements for
 | :--- | :--- | :--- | :--- |
 | **JIMS Rohini (Jagannath [Institute of Management Studies](/colleges/institute-of-management-studies/))** | CAT / MAT / CMAT | ₹8.7 Lakhs (Total) | **₹7.5 LPA** |
 | **[Fortune Institute of International Business](/colleges/fortune-institute-of-international-business/) (FIIB)** | CAT / MAT / CMAT | ₹8.9 Lakhs (Total) | **₹7.4 LPA** |
-| **[JIMS Kalkaji ([Jagannath International Management School](/colleges/jagannath-international-management-school/))](/colleges/jims-kalkaji)** | CAT / MAT / CMAT / XAT | ₹8.7 Lakhs (Total) | **₹7.2 LPA** |
+| **[JIMS Kalkaji ([Jagannath International Management School](/colleges/jagannath-international-management-school/))](/colleges/jims-kalkaji/)** | CAT / MAT / CMAT / XAT | ₹8.7 Lakhs (Total) | **₹7.2 LPA** |
 | **FOSTIIMA Business School** | CAT / MAT / CMAT / XAT | ₹9.0 Lakhs (Total) | **₹8.0 LPA** |
 | **Asia-Pacific Institute of Management (APIM Delhi)** | CAT / CMAT / MAT / GMAT | ₹9.5 Lakhs (Total) | **₹7.5 LPA** |
 
@@ -140,7 +140,7 @@ Finding the right budget private MBA college that matches your profile and caree
 
 **Get professional profile evaluation and admissions guidance:**
 
-[👉 Build My MBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My MBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 Source: Shiksha.com
 
@@ -148,7 +148,7 @@ Source: Shiksha.com
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

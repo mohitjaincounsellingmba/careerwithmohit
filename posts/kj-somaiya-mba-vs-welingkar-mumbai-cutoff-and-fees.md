@@ -98,12 +98,12 @@ The entrance exam cutoff benchmarks differ noticeably between the two campuses:
 - **Choose K J Somaiya** if you have a competitive score (NMAT 225+ or CAT 84%+), value a vibrant residential campus life, and want a unified MBA degree with traditional finance or marketing majors.
 - **Choose Welingkar Mumbai** if your CAT/XAT score is between 75% and 82%, you want specialized modern tracks (like E-Biz or Business Design), or you wish to keep your tuition fees under ₹15.5 Lakhs for higher financial ROI.
 
-[MockTestCard title="Practice Free MAH CET & CMAT Mock Tests" link="/mock-tests" questions="Full Length" time="150 Mins"]
+[MockTestCard title="Practice Free MAH CET & CMAT Mock Tests" link="/mock-tests/" questions="Full Length" time="150 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -86,7 +86,7 @@ Explore other top NCR private universities:
 **Confused About the Design-Tech Integration?**
 Sushant's B.Tech programs are famous for integrating "Human-Centric Design" into the core technology curriculum. At **CareerWithMohit**, we help you decide if a design-integrated B.Tech is better for your career than a traditional engineering degree.
 
-[👉 Get Expert Admission Guidance for Sushant University!](/inquiry)
+[👉 Get Expert Admission Guidance for Sushant University!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. What is the unique selling point of Sushant University?**
@@ -107,6 +107,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -127,7 +127,7 @@ Based on NIRF rankings and placement records, here are the top NLUs you should a
 ## 📞 Confused About Law Admissions?
 Whether it's choosing the right NLU or understanding the difference between NLU Delhi (AILET) and other NLUs (CLAT), we are here to help.
 
-[👉 Book a Law Career Counselling Session with Mohit Jain](/inquiry) | [💬 Chat with Our Admission Experts](/inquiry)
+[👉 Book a Law Career Counselling Session with Mohit Jain](/inquiry/) | [💬 Chat with Our Admission Experts](/inquiry/)
 
 ---
 
@@ -151,6 +151,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

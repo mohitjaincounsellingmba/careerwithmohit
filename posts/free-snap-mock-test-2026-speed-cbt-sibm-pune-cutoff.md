@@ -54,7 +54,7 @@ state: Maharashtra
 > - **Total Fee Structure**: Verified at ₹24.50 Lakhs for the complete 2-year full-time curriculum.
 > - **Placement & ROI Benchmark**: Average salary stands at ₹28.16 LPA (Highest ₹49.0 LPA) with Symbiosis Flagship.
 
-[MockTestCard title="Free SNAP 2026 Full CBT Mock Test 2026" link="/snap-mock-test" questions="60 Questions" time="60 Mins"]
+[MockTestCard title="Free SNAP 2026 Full CBT Mock Test 2026" link="/tools/snap-mock-test/" questions="60 Questions" time="60 Mins"]
 
 The **Symbiosis National Aptitude Test (SNAP 2026)** is the sole gateway to 16 prestigious Symbiosis institutes across India, led by flagship campuses **[SIBM Pune](/colleges/sibm-pune/), [SCMHRD Pune](/colleges/scmhrd-pune/), [SIBM Bangalore](/colleges/sibm-bangalore/), and SIIB Pune**.
 
@@ -66,7 +66,7 @@ Unlike CAT, which tests in-depth conceptual stamina over 2 hours, SNAP is an ult
 
 > ⚡ **Test your 60-minute speed and accuracy right now!**
 >
-> [👉 **Start Free SNAP 2026 Speed Mock Test (60 Qs | 60 Mins)**](/tools/mock-test/snap/)
+> [👉 **Start Free SNAP 2026 Speed Mock Test (60 Qs | 60 Mins)**](/tools/snap-mock-test/)
 >
 > *No login barriers — Instant Symbiosis Call Probability & Full Solutions.*
 
@@ -92,4 +92,4 @@ A score of 42-44+ out of 60 (98.5+ percentile) is generally needed to receive a 
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

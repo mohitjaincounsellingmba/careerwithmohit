@@ -59,7 +59,7 @@ state: Delhi NCR
 > - **Total Fee Structure**: Verified at ₹28.60 Lakhs for the complete 2-year full-time curriculum.
 > - **Placement & ROI Benchmark**: Average salary stands at ₹29.80 LPA (Highest ₹75.0 LPA) with Premier Private B-School.
 
-[MockTestCard title="Free XAT 2027 Full CBT Mock Test 2026" link="/xat-mock-test" questions="95 Questions" time="210 Mins"]
+[MockTestCard title="Free XAT 2027 Full CBT Mock Test 2026" link="/tools/xat-mock-test/" questions="95 Questions" time="210 Mins"]
 
 The **Xavier Aptitude Test (XAT 2027)**, conducted by **[XLRI Jamshedpur](/colleges/xlri-jamshedpur/)**, is celebrated as one of India's most prestigious and intellectually rigorous management entrance exams. XAT scores are accepted by over 160 premier B-schools, including **[XLRI Jamshedpur](/colleges/xlri-jamshedpur/), XLRI Delhi-NCR, XIM University (Bhubaneswar), IMT Ghaziabad, GIM Goa, TAPMI Manipal, and [FORE School of Management](/colleges/fore-school-delhi/)**.
 
@@ -71,7 +71,7 @@ To help you master this format, **CareerWithMohit** provides a **100% Free Full-
 
 > 💼 **Benchmark your XLRI admission chances today!**
 >
-> [👉 **Start Free XAT 2027 Full Mock Test (95 Questions | 175 Mins)**](/tools/mock-test/xat/)
+> [👉 **Start Free XAT 2027 Full Mock Test (95 Questions | 175 Mins)**](/tools/xat-mock-test/)
 >
 > *Instant Decision Making & Sectional Analysis — Completely Free.*
 
@@ -97,4 +97,4 @@ For BM (Business Management), a percentile of 96+ is required for male candidate
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

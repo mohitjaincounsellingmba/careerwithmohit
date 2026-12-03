@@ -97,7 +97,7 @@ Below is an exhaustive overview of the top private universities and colleges acr
 | **Manav Rachna (MRIIRS)** | Faridabad | MRIIRS (*Deemed-to-be University - UGC Approved*) | BBA (Banking and Financial Markets - in assoc. with NSE / BSE) | ₹2,30,000 | ₹6.9 Lakh (3 Yrs) / ₹9.2 Lakh (4 Yrs) |
 | **SGT University** | Gurugram | SGT University (*Private University - UGC*) | BBA (Banking & Financial Services / Finance) | ₹1,65,000 | ₹4.95 Lakh (3 Yrs) / ₹6.6 Lakh (4 Yrs) |
 | **Lingaya’s Vidyapeeth** | Faridabad | Lingaya’s Vidyapeeth (*Deemed-to-be University - UGC Approved*) | BBA (Banking and Finance) | ₹1,20,000 | ₹3.6 Lakh (3 Yrs) / ₹4.8 Lakh (4 Yrs) |
-| **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)** | Greater Noida | CCS University, Meerut (*Chaudhary Charan Singh University - State Affiliated*) | BBA (Banking & Finance / General BBA with Finance Specialization) | ₹95,000 | ₹2.85 Lakh (3 Yrs) |
+| **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)** | Greater Noida | CCS University, Meerut (*Chaudhary Charan Singh University - State Affiliated*) | BBA (Banking & Finance / General BBA with Finance Specialization) | ₹95,000 | ₹2.85 Lakh (3 Yrs) |
 | **IMS Noida (University Courses Campus)** | Noida | CCS University, Meerut (*Chaudhary Charan Singh University - State Affiliated*) | BBA (Banking & Finance Track / Financial Management) | ₹1,25,000 | ₹3.75 Lakh (3 Yrs) |
 | **Asian School of Business (ASB)** | Noida | CCS University, Meerut (*Chaudhary Charan Singh University - State Affiliated*) | BBA (with Diploma in Banking, Finance & Analytics) | ₹1,50,000 | ₹4.5 Lakh (3 Yrs) |
 | **[Lloyd Business School](/colleges/lloyd-business-school-greater-noida/)** | Greater Noida | CCS University, Meerut (*Chaudhary Charan Singh University - State Affiliated*) | BBA (Financial Markets & Banking Operations) | ₹1,35,000 | ₹4.05 Lakh (3 Yrs) |
@@ -179,7 +179,7 @@ For students seeking self-financed private colleges affiliated with established 
 
 ### 1. CCS University, Meerut (Affiliated Colleges in Noida & Greater Noida)
 - **Top Colleges**:
-  - **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)**, Greater Noida
+  - **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)**, Greater Noida
   - **IMS Noida (University Courses Campus)**
   - **Asian School of Business (ASB)**, Noida
   - **[Lloyd Business School](/colleges/lloyd-business-school-greater-noida/)**, Greater Noida
@@ -261,7 +261,7 @@ Graduates with a specialized BBA in Banking and Finance from Delhi NCR colleges 
 
 If you are planning to crack top management entrance exams or want to test your aptitude for business and financial studies, regular mock practice is key to securing top ranks and scholarships.
 
-- **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)**: Attempt chapter-wise tests, full-length mocks, and real-time exam simulations designed by industry experts.
+- **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)**: Attempt chapter-wise tests, full-length mocks, and real-time exam simulations designed by industry experts.
 
 ---
 

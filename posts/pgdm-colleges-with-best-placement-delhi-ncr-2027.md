@@ -157,7 +157,7 @@ Here are the PGDM colleges in Delhi NCR with the best placement records for 2027
 ### 💬 Need Profile Assessment?
 Wondering which high-placement B-School aligns with your CAT/CMAT percentile and target sector (Investment Banking, FinTech, Digital Marketing)?
 
-[👉 Connect with Mohit Jain for Profile Analysis](/mba-pgdm-admission-2027)
+[👉 Connect with Mohit Jain for Profile Analysis](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -177,7 +177,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

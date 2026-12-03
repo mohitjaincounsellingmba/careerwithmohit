@@ -79,7 +79,7 @@ Known for its engineering and architecture focus.
 *   **Growth:** Emerging as a tech and startup hub.
 *   **Heritage:** A culturally rich and secure environment for students.
 
-[👉 Get Admission Counseling for Jaipur 2026](/inquiry)
+[👉 Get Admission Counseling for Jaipur 2026](/inquiry/)
 [👉 View Full Citywise University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Need help deciding between Manipal Jaipur and Poornima? Let our experts guide you!**
@@ -106,6 +106,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -157,7 +157,7 @@ If you fall in the 80-90 percentile range, don't lose hope. While the top IIMs m
 
 At **CareerWithMohit**, we help you navigate the complex IIM admission process with personalized profile evaluation and interview coaching.
 
-[**Book a Free Counselling Session**](/inquiry) | [**Explore Our Mock Test Series**](/mock-tests)
+[**Book a Free Counselling Session**](/inquiry/) | [**Explore Our Mock Test Series**](/mock-tests/)
 
 ---
 

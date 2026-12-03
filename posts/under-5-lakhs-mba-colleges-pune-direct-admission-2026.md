@@ -116,7 +116,7 @@ If you are targeting an **under 5 lacs MBA college in Pune (direct admission)**,
 Finding an **under 5 lacs MBA college in Pune (direct admission)** is entirely possible if you target the right SPPU-affiliated private institutes rather than autonomous tier-1 B-Schools. Focus on colleges in the Pimpri-Chinchwad or Wakad belts where educational trusts offer excellent infrastructure and decent placements at very sensible fee structures.
 
 ---
-[👉 Confused about which affordable Pune college offers the best placements? Contact Career with Mohit for a FREE direct admission consultation today!](/inquiry)
+[👉 Confused about which affordable Pune college offers the best placements? Contact Career with Mohit for a FREE direct admission consultation today!](/inquiry/)
 
 ---
 
@@ -140,7 +140,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

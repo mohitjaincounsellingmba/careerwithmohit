@@ -57,7 +57,7 @@ As we move into the 2026-27 academy session, Guru Kashi University Online is a t
 | **Starting Fee** | Approx. ₹30,000 - ₹50,000 per semester |
 | **Key Advantage** | Highest NAAC Grade + Strongest Value Hub in Punjab |
 
-👉 **[Launch Your Admission Journey at Guru Kashi University Online](/inquiry)**
+👉 **[Launch Your Admission Journey at Guru Kashi University Online](/inquiry/)**
 
 
 
@@ -95,11 +95,11 @@ Yes. All online programs from Guru Kashi University are **UGC-DEB approved** and
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Affordable Choice:** Read about the [Top-10 Online MBAs in Punjab](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **Affordable Choice:** Read about the [Top-10 Online MBAs in Punjab](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for Guru Kashi Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for Guru Kashi Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -124,7 +124,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

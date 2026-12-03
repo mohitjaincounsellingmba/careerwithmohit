@@ -35,7 +35,7 @@ faqs:
       score (MAT/CMAT). Only a few direct-admission colleges exist, but their
       placement quality is often low.
   - question: What is the total cost of applying for all exams?
-    answer: "If you apply for 4 major exams (CAT, XAT, NMAT, SNAP), expect to spend around **₹10,000 to ₹12,000** just on application fees.\n\n[\U0001F449 Use our College Predictor based on your Exam Score!](/tools/mat-college-predictor)\n\n**Confused about which exam fits your profile?**\nAt **CareerWithMohit**, we analyze your strengths (Quants vs. Verbal) to suggest the best exam strategy for your dream B-school.\n\n[\U0001F449 Book a Personalized Strategy Session!](/inquiry)"
+    answer: "If you apply for 4 major exams (CAT, XAT, NMAT, SNAP), expect to spend around **₹10,000 to ₹12,000** just on application fees.\n\n[\U0001F449 Use our College Predictor based on your Exam Score!](/tools/mat-college-predictor/)\n\n**Confused about which exam fits your profile?**\nAt **CareerWithMohit**, we analyze your strengths (Quants vs. Verbal) to suggest the best exam strategy for your dream B-school.\n\n[\U0001F449 Book a Personalized Strategy Session!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -111,12 +111,12 @@ Most AICTE-approved PGDM/MBA programs require at least one national-level score 
 **3. What is the total cost of applying for all exams?**
 If you apply for 4 major exams (CAT, XAT, NMAT, SNAP), expect to spend around **₹10,000 to ₹12,000** just on application fees.
 
-[👉 Use our College Predictor based on your Exam Score!](/tools/mat-college-predictor)
+[👉 Use our College Predictor based on your Exam Score!](/tools/mat-college-predictor/)
 
 **Confused about which exam fits your profile?**
 At **CareerWithMohit**, we analyze your strengths (Quants vs. Verbal) to suggest the best exam strategy for your dream B-school.
 
-[👉 Book a Personalized Strategy Session!](/inquiry)
+[👉 Book a Personalized Strategy Session!](/inquiry/)
 
 
 
@@ -126,6 +126,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

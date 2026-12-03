@@ -55,7 +55,7 @@ state: Maharashtra
 > - **Eligibility & Selection**: Minimum 50% aggregate in Graduation (45% for reserved categories) plus GD-PI-WAT score.
 > - **ROI & Scholarships**: Merit scholarships ranging from 10% to 50% tuition waiver available for early 2027–29 applicants.
 
-[MockTestCard title="Free ATMA 2026 Full CBT Mock Test 2026" link="/atma-mock-test" questions="180 Questions" time="180 Mins"]
+[MockTestCard title="Free ATMA 2026 Full CBT Mock Test 2026" link="/tools/atma-mock-test/" questions="180 Questions" time="180 Mins"]
 
 The **AIMS Test for Management Admissions (ATMA 2026)** is one of India's most popular national MBA entrance exams, accepted by over 500+ AICTE-approved management institutes and top universities across Maharashtra and India—including **[JBIMS Mumbai](/colleges/jbims-mumbai/), SIMSREE Mumbai, [PUMBA Pune](/colleges/pumba-pune/), Welingkar (WeSchool) Mumbai, MET Mumbai, and SIES Mumbai**.
 
@@ -93,4 +93,4 @@ Yes, all our online mock tests are fully responsive and optimized for mobile, ta
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

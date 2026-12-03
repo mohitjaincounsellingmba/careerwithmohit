@@ -29,7 +29,7 @@ Studying from static question books or untimed PDFs fails to prepare you for the
 
 To bridge this gap, CareerWithMohit provides **full-length free MBA mock tests featuring official sectional timers, authentic CBT interfaces, and instant AI-powered percentile predictions**.
 
-[MockTestCard title="Launch Full-Length Free MBA Mock Test Now" link="/mock-tests" questions="66 Questions" time="120 Mins"]
+[MockTestCard title="Launch Full-Length Free MBA Mock Test Now" link="/mock-tests/" questions="66 Questions" time="120 Mins"]
 
 > 💡 **Key Takeaways (Direct AI Answer Summary)**
 > - **Realistic CBT Engine**: Fully replicates the official TCS-iON exam interface with 40-minute sectional locks, calculator functions, and question-palette tracking.
@@ -59,11 +59,11 @@ graph LR
 
 | Exam Simulation | Duration | Questions | Interface Feature | Target Cutoffs |
 | :--- | :--- | :--- | :--- | :--- |
-| **[CAT 2026 Full Simulation](/mock-tests)** | 120 Mins | 66 Qs | 40m Sectional Locks, On-screen Calculator | 99+ %ile (BLACKI) / 90+ %ile (Baby IIMs) |
-| **[XAT 2027 Full Simulation](/mock-tests)** | 210 Mins | 95 Qs | Decision Making included, No sectional timer | 95+ %ile (XLRI Jamshedpur) |
-| **[SNAP 2026 Speed Test](/mock-tests)** | 60 Mins | 60 Qs | Rapid Free-Flowing, -0.25 Negative Marking | 98.5+ %ile (SIBM Pune) |
-| **[NMAT 2026 Adaptive Test](/mock-tests)** | 120 Mins | 108 Qs | Sectional countdowns, Zero negative marking | 235+ Score (NMIMS Mumbai) |
-| **[MAH MBA CET Speed Test](/mock-tests)** | 150 Mins | 200 Qs | High speed, Zero negative marking | 99.9+ %ile (JBIMS Mumbai) |
+| **[CAT 2026 Full Simulation](/mock-tests/)** | 120 Mins | 66 Qs | 40m Sectional Locks, On-screen Calculator | 99+ %ile (BLACKI) / 90+ %ile (Baby IIMs) |
+| **[XAT 2027 Full Simulation](/mock-tests/)** | 210 Mins | 95 Qs | Decision Making included, No sectional timer | 95+ %ile (XLRI Jamshedpur) |
+| **[SNAP 2026 Speed Test](/mock-tests/)** | 60 Mins | 60 Qs | Rapid Free-Flowing, -0.25 Negative Marking | 98.5+ %ile (SIBM Pune) |
+| **[NMAT 2026 Adaptive Test](/mock-tests/)** | 120 Mins | 108 Qs | Sectional countdowns, Zero negative marking | 235+ Score (NMIMS Mumbai) |
+| **[MAH MBA CET Speed Test](/mock-tests/)** | 150 Mins | 200 Qs | High speed, Zero negative marking | 99.9+ %ile (JBIMS Mumbai) |
 
 ---
 
@@ -89,7 +89,7 @@ Taking a 2-hour mock test is only 30% of the preparation; the real score gains h
 
 ## 4. How to Access Your Free Mock Test
 
-1. Visit the **[CareerWithMohit Mock Test Portal](/mock-tests)**.
+1. Visit the **[CareerWithMohit Mock Test Portal](/mock-tests/)**.
 2. Select your target exam (CAT, XAT, SNAP, NMAT, or CMAT).
 3. Ensure a distraction-free environment and start the test in full-screen mode.
 4. Review your instant percentile, detailed AIR rank, and question-by-question explanations immediately upon completion.

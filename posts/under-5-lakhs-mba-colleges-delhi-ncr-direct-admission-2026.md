@@ -73,7 +73,7 @@ Before looking at the colleges, it's important to clarify how "Direct Admission"
 
 Here are some of the most reputable institutions where the total tuition fee for the 2-year MBA/PGDM program sits comfortably under the ₹5 Lakh mark.
 
-### 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims), Greater Noida
+### 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/), Greater Noida
 - **Approximate Fees:** ₹4.0 Lakh - ₹5.0 Lakh
 - **Status:** AICTE Approved, PGDM.
 - **Why Choose It:** GNIOT has heavily upgraded its infrastructure and placement cell. It attracts companies from various sectors offering decent median packages for freshers.
@@ -114,7 +114,7 @@ Since the demand for these affordable seats is skyrocketing across the Northern 
 A high ROI MBA under 5 Lakhs is achievable in Delhi NCR. Focus on building a good profile, and make sure to leverage the massive networking opportunities the capital provides!
 
 ---
-[👉 Still confused? Want to secure a direct management quota seat in a verified Delhi NCR college? Book a personalized counselling session with Mohit Jain today!](/inquiry)
+[👉 Still confused? Want to secure a direct management quota seat in a verified Delhi NCR college? Book a personalized counselling session with Mohit Jain today!](/inquiry/)
 
 ---
 
@@ -138,7 +138,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -53,7 +53,7 @@ state: Karnataka
 > - **Eligibility & Selection**: Minimum 50% aggregate in Graduation (45% for reserved categories) plus GD-PI-WAT score.
 > - **ROI & Scholarships**: Merit scholarships ranging from 10% to 50% tuition waiver available for early 2027–29 applicants.
 
-[MockTestCard title="Free MAT 2026 Full CBT Mock Test 2026" link="/mat-mock-test" questions="150 Questions" time="120 Mins"]
+[MockTestCard title="Free MAT 2026 Full CBT Mock Test 2026" link="/tools/mat-mock-test/" questions="150 Questions" time="120 Mins"]
 
 The **GMAT™ Focus Edition** is the official global standard for admission into premier business schools worldwide—including **ISB Hyderabad, [IIM Ahmedabad](/colleges/iim-ahmedabad/) (PGPX), [IIM Bangalore](/colleges/iim-bangalore/) (EPGP), INSEAD France/Singapore, London Business School, Harvard Business School, and Stanford GSB**.
 
@@ -65,7 +65,7 @@ With the removal of Sentence Correction and the introduction of the dedicated **
 
 > 🌍 **Benchmark your ISB & Global MBA readiness now!**
 >
-> [👉 **Start Free GMAT Focus Edition Mock Test (64 Qs | 135 Mins)**](/tools/mock-test/gmat/)
+> [👉 **Start Free GMAT Focus Edition Mock Test (64 Qs | 135 Mins)**](/tools/gmat-mock-test/)
 >
 > *Instant 205–805 Scaled Score, ISB Call Predictor, and Step-by-Step Solutions.*
 
@@ -91,4 +91,4 @@ Yes, all our online mock tests are fully responsive and optimized for mobile, ta
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

@@ -64,8 +64,8 @@ state: Delhi NCR
 
 **Final Verdict**: A reliable choice for students aiming for BFSI or IT management roles with steady growth and a solid reputation in Western India.
 
-[👉 Apply to ISBS Pune](/inquiry)
-[👉 View More B-Schools in Pune](/colleges)
+[👉 Apply to ISBS Pune](/inquiry/)
+[👉 View More B-Schools in Pune](/colleges/)
 
 ---
 
@@ -89,7 +89,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

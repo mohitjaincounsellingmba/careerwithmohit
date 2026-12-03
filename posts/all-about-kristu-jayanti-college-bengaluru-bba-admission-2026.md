@@ -78,7 +78,7 @@ While the General BBA is the most popular, 'BBA in Business Analytics' and 'BBA 
 **Nervous about the Kristu Jayanti Interview?**
 The panel at KJC focuses on your values and communication skills. Mohit Jain’s "BBA Interview Prep" helps you align your personal story with the college’s mission of 'Light and Prosperity.'
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -90,6 +90,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

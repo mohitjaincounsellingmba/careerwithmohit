@@ -84,7 +84,7 @@ Absolutely not. It is an AICTE-approved institution with AIU equivalence and EFM
 **Still Unclear? Get an Unbiased Opinion**
 Don't rely on just one review. Our career counselors track actual placement records and student feedback without the marketing fluff. We can help you analyze if XIME Kochi is the right fit for your profile.
 
-[👉 Talk to a Career Expert for an Unbiased Review!](/inquiry)
+[👉 Talk to a Career Expert for an Unbiased Review!](/inquiry/)
 
 ---
 
@@ -108,7 +108,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

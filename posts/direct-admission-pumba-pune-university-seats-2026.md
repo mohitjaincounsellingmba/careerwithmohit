@@ -98,7 +98,7 @@ The primary exam is **MAH MBA CET**. For All India seats, CAT and CMAT scores ar
 - [MAH MBA CET 2026 Exam Details](/blog/all-about-mah-mba-cet-exam/)
 - [PUMBA Pune Review 2025: Placements & Life](/blog/pumba-pune-review-2025/)
 
-[👉 Need help with your PUMBA application? Book a free profile evaluation with our Pune experts!](/inquiry)
+[👉 Need help with your PUMBA application? Book a free profile evaluation with our Pune experts!](/inquiry/)
 
 
 
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

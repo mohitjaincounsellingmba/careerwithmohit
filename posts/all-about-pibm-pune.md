@@ -93,7 +93,7 @@ PIBM has partnered with over 650+ corporate recruiters, ensuring a massive influ
 **Our Verdict:** [PIBM Pune](/colleges/pibm-pune/) is an excellent option for Tier-2 B-School aspirants. It offers a solid ROI, especially for Finance and Marketing students. If you are willing to embrace a rigorous, demanding two years of corporate preparation, PIBM will guarantee you a solid launchpad for your career.
 
 ---
-[👉 Need help clearing the PIBM interview? Request a free 1-on-1 strategy session with us!](/inquiry)
+[👉 Need help clearing the PIBM interview? Request a free 1-on-1 strategy session with us!](/inquiry/)
 
 ---
 
@@ -117,7 +117,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

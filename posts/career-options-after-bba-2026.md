@@ -125,7 +125,7 @@ The choice depends entirely on your long-term career goals:
 
 **Still confused about your career path after BBA?**
 Let us help you map out your journey! 
-[👉 Talk to our experts for a personalized Career Roadmap!](/inquiry)
+[👉 Talk to our experts for a personalized Career Roadmap!](/inquiry/)
 
 ---
 
@@ -156,6 +156,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

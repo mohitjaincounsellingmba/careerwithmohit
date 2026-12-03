@@ -124,7 +124,7 @@ JKBS does not offer direct admission on marks alone. They follow a holistic sele
 *   **JKBS Gurgaon:** Preferred if you want a larger campus (10 acres) and a more structured, assessment-heavy selection process.
 *   **IBMR Gurgaon:** Preferred if you are on a tight budget and want a more integrated tech-management (BCA+UGPM) course.
 
-[👉 Apply to JKBS Gurgaon BCA 2026](/inquiry) | [💬 Get Expert IT Career Guidance](/inquiry)
+[👉 Apply to JKBS Gurgaon BCA 2026](/inquiry/) | [💬 Get Expert IT Career Guidance](/inquiry/)
 
 ---
 
@@ -148,7 +148,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

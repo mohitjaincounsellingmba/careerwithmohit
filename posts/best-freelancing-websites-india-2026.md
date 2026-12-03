@@ -296,7 +296,7 @@ There is no single "best" freelancing website in India. The smartest approach is
 
 The gig economy rewards those who are consistent, skilled, and strategic. Stop waiting for the perfect moment—create your profile today and send your first proposal.
 
-[👉 Need Personalized Career Guidance? Talk to Our Experts Today!](/inquiry)
+[👉 Need Personalized Career Guidance? Talk to Our Experts Today!](/inquiry/)
 
 ---
 
@@ -320,6 +320,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

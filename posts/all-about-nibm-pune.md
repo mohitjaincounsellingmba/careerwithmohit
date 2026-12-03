@@ -88,7 +88,7 @@ NIBM boasts an almost 100% placement record year after year, exclusively within 
 **Our Verdict:** NIBM Pune is a hidden gem for finance enthusiasts. If your goal is unequivocally set on Banking, Risk Management, or Corporate Finance, NIBM offers better industry connect and specialized knowledge than many newer IIMs.
 
 ---
-[👉 Is your CMAT score enough for NIBM Pune? Ask our admissions experts today!](/inquiry)
+[👉 Is your CMAT score enough for NIBM Pune? Ask our admissions experts today!](/inquiry/)
 
 ---
 
@@ -112,7 +112,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

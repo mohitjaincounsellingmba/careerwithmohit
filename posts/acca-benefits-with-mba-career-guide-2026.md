@@ -110,7 +110,7 @@ The number of exemptions depends on the university's curriculum. Typically:
 *   [Importance of SAP in MBA & PGDM Career 2026](/blog/importance-of-sap-in-mba-pgdm-career-2026/)
 *   [Top MBA Colleges for Finance Specialization in India 2026](/blog/top-mba-colleges-for-finance-specialization-india-2026/)
 
-[👉 Need help choosing the right MBA + ACCA college? Get Free Counselling Today!](/inquiry)
+[👉 Need help choosing the right MBA + ACCA college? Get Free Counselling Today!](/inquiry/)
 
 ---
 
@@ -134,6 +134,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -421,7 +421,7 @@ NMIMS runs a partially centralized placement system. Students from newer campuse
 
 ---
 
-[👉 Confused about which NMIMS campus is right for your NMAT score? Book a free counselling session and get personalized guidance!](/inquiry)
+[👉 Confused about which NMIMS campus is right for your NMAT score? Book a free counselling session and get personalized guidance!](/inquiry/)
 
 *Related reads you may find helpful:*
 - [All About the NMAT Exam](/blog/all-about-nmat-exam/)
@@ -437,6 +437,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -81,7 +81,7 @@ As a Central University, HNBGU maintains extremely low fees:
 *   [Guru Ghasidas Vishwavidyalaya Review 2026](/blog/guru-ghasidas-vishwavidyalaya-ggv-review-2026/)
 *   [BML Munjal University Placement Review 2025](/blog/bml-munjal-university-placement-review-2025/)
 
-[👉 Get Admission Consultation for HNBGU!](/inquiry)
+[👉 Get Admission Consultation for HNBGU!](/inquiry/)
 
 ---
 
@@ -99,6 +99,6 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

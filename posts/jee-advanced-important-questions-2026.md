@@ -95,8 +95,8 @@ Since JEE Advanced involves deep derivations, we recommend practicing these 60 q
 ### **Final Pro-Tip for JEE Advanced**
 Don't just look at the solution. Try to solve each question for at least 15 minutes before checking the answer. JEE Advanced is about the **journey of solving**, not just reaching the final number.
 
-[👉 Use our JEE Result & College Predictor](/calculator/jee-main-2026)
-[👉 Talk to our IITian Mentors for Doubt Clearing](/inquiry)
+[👉 Use our JEE Result & College Predictor](/calculator/jee-main-2026/)
+[👉 Talk to our IITian Mentors for Doubt Clearing](/inquiry/)
 
 **Stay Hungry, Stay Focused!**
 
@@ -122,6 +122,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -84,7 +84,7 @@ Explore other AKTU engineering options:
 **Trying to Compare GL Bajaj and Galgotias?**
 Deciding between GL Bajaj and Galgotias for CSE is a common struggle for AKTU aspirants. At **CareerWithMohit**, we break down the placement trends of both institutions to help you find the best ROI-based fit for 2026.
 
-[👉 Get Personalised Admission Guidance for GL Bajaj!](/inquiry)
+[👉 Get Personalised Admission Guidance for GL Bajaj!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Where is GL Bajaj Greater Noida located?**
@@ -105,6 +105,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

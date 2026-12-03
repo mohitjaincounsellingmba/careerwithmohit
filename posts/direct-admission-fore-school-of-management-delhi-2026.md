@@ -103,7 +103,7 @@ Yes, FORE has a balanced mix of freshers and students with professional work exp
 - [MBA PGDM Admission Timelines 2027–29](/blog/acca-benefits-with-mba-career-guide-2026/)
 - [Direct MBA Admission India 2026 FAQs](/blog/direct-mba-admission-india/)
 
-[👉 Want to be a part of FORE Delhi's 2026 batch? Chat with our experts for admission tips!](/inquiry)
+[👉 Want to be a part of FORE Delhi's 2026 batch? Chat with our experts for admission tips!](/inquiry/)
 
 
 
@@ -113,6 +113,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

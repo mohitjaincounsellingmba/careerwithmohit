@@ -336,20 +336,20 @@ export default function CollegesPage() {
                 </div>
                 <div className="grid sm:grid-cols-2 gap-3.5">
                   {[
-                    { city: "Maharashtra (Mumbai & Pune)", link: "/colleges/mba-colleges-mumbai", sub: "IIM Mumbai, JBIMS, SPJIMR, SIBM, WeSchool, Somaiya" },
-                    { city: "Delhi NCR (Delhi & Noida)", link: "/colleges/mba-colleges-delhi-ncr", sub: "FMS, DMS IIT-D, MDI, IIFT, FORE, BIMTECH, NDIM" },
-                    { city: "Karnataka (Bangalore)", link: "/colleges/mba-colleges-bangalore", sub: "IIM-B, TAPMI, JAGSoM, Christ, XIME, Alliance, ISBR" },
-                    { city: "Tamil Nadu (Chennai & Trichy)", link: "/colleges", sub: "DoMS IIT Madras, IIM Trichy, Great Lakes, LIBA, PSGIM" },
-                    { city: "Telangana (Hyderabad)", link: "/colleges/mba-colleges-hyderabad", sub: "ISB, IBS Hyderabad, IPE, Woxsen, VJIM, SIBM-H" },
-                    { city: "Gujarat (Ahmedabad & Anand)", link: "/colleges/mba-colleges-ahmedabad", sub: "IIM-A, MICA, IRMA Anand, Nirma, PDEU, EDII" },
-                    { city: "West Bengal (Kolkata)", link: "/colleges/mba-colleges-kolkata", sub: "IIM Calcutta, VGSoM IIT Kharagpur, IMI, Praxis, Globsyn" },
-                    { city: "Rajasthan (Jaipur & Udaipur)", link: "/colleges/mba-colleges-jaipur", sub: "IIM Udaipur, BITS Pilani, Jaipuria, Taxila, IIHMR" },
-                    { city: "Kerala (Kochi & Kozhikode)", link: "/colleges", sub: "IIM Kozhikode, Rajagiri RCBS, SCMS Cochin" },
-                    { city: "Madhya Pradesh (Indore)", link: "/colleges", sub: "IIM Indore, PIMR, IMS DAVV, SIBM Indore" },
-                    { city: "Odisha (Bhubaneswar)", link: "/colleges", sub: "XIMB, IIM Sambalpur, KSOM KIIT, IMI Bhubaneswar" },
-                    { city: "Goa (Sanquelim & Panaji)", link: "/colleges", sub: "Goa Institute of Management (GIM), Goa Business School" },
-                    { city: "Punjab & Chandigarh", link: "/colleges", sub: "IIM Amritsar, UBS Panjab Univ, LMTSM Thapar, LPU" },
-                    { city: "Jharkhand (Jamshedpur & Ranchi)", link: "/colleges", sub: "XLRI Jamshedpur, IIM Ranchi, XISS Ranchi, BIT Mesra" }
+                    { city: "Maharashtra (Mumbai & Pune)", link: "/colleges/mba-colleges-mumbai/", sub: "IIM Mumbai, JBIMS, SPJIMR, SIBM, WeSchool, Somaiya" },
+                    { city: "Delhi NCR (Delhi & Noida)", link: "/colleges/mba-colleges-delhi-ncr/", sub: "FMS, DMS IIT-D, MDI, IIFT, FORE, BIMTECH, NDIM" },
+                    { city: "Karnataka (Bangalore)", link: "/colleges/mba-colleges-bangalore/", sub: "IIM-B, TAPMI, JAGSoM, Christ, XIME, Alliance, ISBR" },
+                    { city: "Tamil Nadu (Chennai & Trichy)", link: "/colleges/", sub: "DoMS IIT Madras, IIM Trichy, Great Lakes, LIBA, PSGIM" },
+                    { city: "Telangana (Hyderabad)", link: "/colleges/mba-colleges-hyderabad/", sub: "ISB, IBS Hyderabad, IPE, Woxsen, VJIM, SIBM-H" },
+                    { city: "Gujarat (Ahmedabad & Anand)", link: "/colleges/mba-colleges-ahmedabad/", sub: "IIM-A, MICA, IRMA Anand, Nirma, PDEU, EDII" },
+                    { city: "West Bengal (Kolkata)", link: "/colleges/mba-colleges-kolkata/", sub: "IIM Calcutta, VGSoM IIT Kharagpur, IMI, Praxis, Globsyn" },
+                    { city: "Rajasthan (Jaipur & Udaipur)", link: "/colleges/mba-colleges-jaipur/", sub: "IIM Udaipur, BITS Pilani, Jaipuria, Taxila, IIHMR" },
+                    { city: "Kerala (Kochi & Kozhikode)", link: "/colleges/", sub: "IIM Kozhikode, Rajagiri RCBS, SCMS Cochin" },
+                    { city: "Madhya Pradesh (Indore)", link: "/colleges/", sub: "IIM Indore, PIMR, IMS DAVV, SIBM Indore" },
+                    { city: "Odisha (Bhubaneswar)", link: "/colleges/", sub: "XIMB, IIM Sambalpur, KSOM KIIT, IMI Bhubaneswar" },
+                    { city: "Goa (Sanquelim & Panaji)", link: "/colleges/", sub: "Goa Institute of Management (GIM), Goa Business School" },
+                    { city: "Punjab & Chandigarh", link: "/colleges/", sub: "IIM Amritsar, UBS Panjab Univ, LMTSM Thapar, LPU" },
+                    { city: "Jharkhand (Jamshedpur & Ranchi)", link: "/colleges/", sub: "XLRI Jamshedpur, IIM Ranchi, XISS Ranchi, BIT Mesra" }
                   ].map((item, i) => (
                     <Link
                       key={i}

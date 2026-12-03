@@ -65,8 +65,8 @@ state: Delhi NCR
 
 **Final Verdict**: A solid option for students who want a balanced MBA experience with strong placement packages for top performers in the Greater Noida region.
 
-[👉 Apply to Mangalmay Group](/inquiry)
-[👉 View More B-Schools in Greater Noida](/colleges)
+[👉 Apply to Mangalmay Group](/inquiry/)
+[👉 View More B-Schools in Greater Noida](/colleges/)
 
 ---
 
@@ -90,7 +90,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

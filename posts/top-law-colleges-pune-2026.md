@@ -126,7 +126,7 @@ The 5-year CET is usually in **May**, and the 3-year CET is in **June**.
 **Planning your Legal Journey in the Oxford of the East?**
 Pune isn't just about Vada Pav; it's about the law that runs the nation. Don't waste your years at a college without a mooting culture. Mohit Jain provides a "Pune Legal Audit"—helping you pick the college that puts you in the offices of India's Top Law Firms.
 
-[👉 Book My Pune Law Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Pune Law Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -136,6 +136,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

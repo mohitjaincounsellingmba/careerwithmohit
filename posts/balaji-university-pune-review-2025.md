@@ -30,7 +30,7 @@ faqs:
       Yes, Balaji University accepts **CAT, MAT, XAT, CMAT, and MAH CET**
       scores.
   - question: What is the unique 'Corporate Culture' at Balaji?
-    answer: "The university operates on a **365-day model** with strict attendance and professional grooming standards to make students corporate-ready.\n\n[\U0001F449 Take the first step toward Sri Balaji University! Click for admission help.](/inquiry)"
+    answer: "The university operates on a **365-day model** with strict attendance and professional grooming standards to make students corporate-ready.\n\n[\U0001F449 Take the first step toward Sri Balaji University! Click for admission help.](/inquiry/)"
 location: Pune
 state: Maharashtra
 ---
@@ -93,7 +93,7 @@ Yes, Balaji University accepts **CAT, MAT, XAT, CMAT, and MAH CET** scores.
 ### 4. What is the unique 'Corporate Culture' at Balaji?
 The university operates on a **365-day model** with strict attendance and professional grooming standards to make students corporate-ready.
 
-[👉 Take the first step toward Sri Balaji University! Click for admission help.](/inquiry)
+[👉 Take the first step toward Sri Balaji University! Click for admission help.](/inquiry/)
 
 
 
@@ -103,6 +103,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -108,12 +108,12 @@ One of the most praised innovations in the GMAT Focus Edition is the **Question 
 | **Harvard / Stanford GSB / Wharton** | **695 – 735+** | 750 – 780 | Global elite MBA programs |
 | **INSEAD / London Business School** | **675 – 715+** | 730 – 760 | World leaders in international business and private equity |
 
-[MockTestCard title="Simulate GMAT Focus Exam with Adaptive CBT Tests" link="/mock-tests" questions="64 Questions" time="135 Mins"]
+[MockTestCard title="Simulate GMAT Focus Exam with Adaptive CBT Tests" link="/mock-tests/" questions="64 Questions" time="135 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

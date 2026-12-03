@@ -79,7 +79,7 @@ No, Madras Christian College is a co-educational institution for all its undergr
 **Love nature and management?**
 MCC is the only college in India with a scrub jungle on campus. Mohit Jain’s "Chennai College Audit" helps you compare MCC with Loyola to see which environment suits your learning style better.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -91,6 +91,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

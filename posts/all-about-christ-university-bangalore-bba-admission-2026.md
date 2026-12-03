@@ -84,11 +84,11 @@ There is no "Management Quota" or direct admission through agents. All students 
 **Nervous about the Christ Micro Presentation?**
 Christ University is unique for its "90-second" Micro Presentation round. Mohit Jain’s "Christ Interview Prep" includes mock MPs on trending topics to ensure you speak with confidence.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

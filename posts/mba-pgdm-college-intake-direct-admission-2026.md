@@ -127,7 +127,7 @@ Right now! Most direct admission registrations for the July 2026 batch close by 
 *   [Top MBA Colleges Accepting CUET PG 2026](/blog/top-mba-colleges-cuet-pg/)
 *   [Why Never Join High-Intake MBA Colleges in Pune](/blog/why-never-join-high-intake-mba-colleges-pune/)
 
-[👉 Need help choosing the right college? Schedule a free counseling session today!](/inquiry)
+[👉 Need help choosing the right college? Schedule a free counseling session today!](/inquiry/)
 
 
 
@@ -137,6 +137,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

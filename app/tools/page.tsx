@@ -50,12 +50,12 @@ const TOOL_CATEGORIES = [
     accentColor: 'bg-primary',
     icon: FileText,
     tools: [
-      { name: 'Word to PDF', desc: 'Convert .docx files to PDF locally', href: '/tools/file-converter', badge: 'Free', color: 'text-blue-600' },
-      { name: 'PDF to Excel CSV', desc: 'Extract PDF data to spreadsheet', href: '/tools/file-converter', badge: 'Free', color: 'text-emerald-600' },
-      { name: 'PNG to JPG', desc: 'Convert PNG images to JPEG format', href: '/tools/file-converter', badge: 'Free', color: 'text-amber-600' },
-      { name: 'JPG to PNG', desc: 'Convert JPEG images to PNG', href: '/tools/file-converter', badge: 'Free', color: 'text-rose-600' },
-      { name: 'JSON to CSV', desc: 'Flatten JSON arrays to spreadsheet', href: '/tools/file-converter', badge: 'Free', color: 'text-violet-600' },
-      { name: 'TXT to PDF', desc: 'Generate PDF from plain text files', href: '/tools/file-converter', badge: 'Free', color: 'text-cyan-600' },
+      { name: 'Word to PDF', desc: 'Convert .docx files to PDF locally', href: '/tools/file-converter/', badge: 'Free', color: 'text-blue-600' },
+      { name: 'PDF to Excel CSV', desc: 'Extract PDF data to spreadsheet', href: '/tools/file-converter/', badge: 'Free', color: 'text-emerald-600' },
+      { name: 'PNG to JPG', desc: 'Convert PNG images to JPEG format', href: '/tools/file-converter/', badge: 'Free', color: 'text-amber-600' },
+      { name: 'JPG to PNG', desc: 'Convert JPEG images to PNG', href: '/tools/file-converter/', badge: 'Free', color: 'text-rose-600' },
+      { name: 'JSON to CSV', desc: 'Flatten JSON arrays to spreadsheet', href: '/tools/file-converter/', badge: 'Free', color: 'text-violet-600' },
+      { name: 'TXT to PDF', desc: 'Generate PDF from plain text files', href: '/tools/file-converter/', badge: 'Free', color: 'text-cyan-600' },
     ]
   },
   {
@@ -67,12 +67,12 @@ const TOOL_CATEGORIES = [
     icon: Calculator,
     tools: [
       { name: 'CAT 2026 Score Calculator', desc: 'Response sheet check & 2027 MBA percentile', href: '/tools/cat-score-calculator/', badge: 'Popular', color: 'text-amber-600' },
-      { name: 'Sept MAT Score Calculator & Checker', desc: 'September MAT composite score (out of 800) & percentile', href: '/tools/mat-score-calculator', badge: 'Popular', color: 'text-green-600' },
-      { name: 'XAT 2027 Calculator', desc: 'Get XAT score and percentile estimate', href: '/tools/xat-score-calculator-2027', badge: null, color: 'text-orange-600' },
-      { name: 'JEE Main Predictor', desc: 'Predict rank based on JEE score', href: '/calculator/jee-main-2026', badge: null, color: 'text-red-600' },
-      { name: 'CUET PG MBA Tool', desc: 'Estimate CUET PG MBA cutoff rank', href: '/calculator/cuet-pg-2026', badge: null, color: 'text-cyan-600' },
-      { name: 'CUET UG Predictor', desc: 'CUET UG score to admission chances', href: '/calculator/cuet-ug-2026', badge: null, color: 'text-teal-600' },
-      { name: 'MHCET MBA 2027', desc: 'Maharashtra MBA entrance calculator', href: '/calculator/mhcet-mba-2026', badge: null, color: 'text-pink-600' },
+      { name: 'Sept MAT Score Calculator & Checker', desc: 'September MAT composite score (out of 800) & percentile', href: '/tools/mat-score-calculator/', badge: 'Popular', color: 'text-green-600' },
+      { name: 'XAT 2027 Calculator', desc: 'Get XAT score and percentile estimate', href: '/tools/xat-score-calculator-2027/', badge: null, color: 'text-orange-600' },
+      { name: 'JEE Main Predictor', desc: 'Predict rank based on JEE score', href: '/calculator/jee-main-2026/', badge: null, color: 'text-red-600' },
+      { name: 'CUET PG MBA Tool', desc: 'Estimate CUET PG MBA cutoff rank', href: '/calculator/cuet-pg-2026/', badge: null, color: 'text-cyan-600' },
+      { name: 'CUET UG Predictor', desc: 'CUET UG score to admission chances', href: '/calculator/cuet-ug-2026/', badge: null, color: 'text-teal-600' },
+      { name: 'MHCET MBA 2027', desc: 'Maharashtra MBA entrance calculator', href: '/calculator/mhcet-mba-2026/', badge: null, color: 'text-pink-600' },
     ]
   },
   {
@@ -83,12 +83,12 @@ const TOOL_CATEGORIES = [
     accentColor: 'bg-secondary',
     icon: GraduationCap,
     tools: [
-      { name: 'MBA Form Combo Discounts (55+ Colleges)', desc: 'Create custom college bundles & save up to ₹5,000+ on application fees', href: '/mba-application-form-discount', badge: 'Save ₹', color: 'text-emerald-600' },
-      { name: 'B.Tech College Predictor', desc: 'JEE rank to NIT/IIIT admission chances', href: '/tools/btech-college-predictor', badge: 'Hot', color: 'text-yellow-600' },
-      { name: 'MBA College Predictor', desc: 'CAT/GMAT score to top B-school match', href: '/tools/cuet-pg-mba-predictor', badge: null, color: 'text-indigo-600' },
-      { name: 'BBA College Generator', desc: 'Find best BBA colleges for your score', href: '/tools/academic-calculators', badge: null, color: 'text-purple-600' },
-      { name: 'College Comparison', desc: 'Side-by-side comparison of top colleges', href: '/tools/college-comparison', badge: null, color: 'text-blue-600' },
-      { name: 'Accreditation Checker', desc: 'Verify college NAAC/UGC recognition', href: '/tools/accreditation-checker', badge: null, color: 'text-green-600' },
+      { name: 'MBA Form Combo Discounts (55+ Colleges)', desc: 'Create custom college bundles & save up to ₹5,000+ on application fees', href: '/mba-application-form-discount/', badge: 'Save ₹', color: 'text-emerald-600' },
+      { name: 'B.Tech College Predictor', desc: 'JEE rank to NIT/IIIT admission chances', href: '/tools/btech-college-predictor/', badge: 'Hot', color: 'text-yellow-600' },
+      { name: 'MBA College Predictor', desc: 'CAT/GMAT score to top B-school match', href: '/tools/cuet-pg-mba-predictor/', badge: null, color: 'text-indigo-600' },
+      { name: 'BBA College Generator', desc: 'Find best BBA colleges for your score', href: '/tools/academic-calculators/', badge: null, color: 'text-purple-600' },
+      { name: 'College Comparison', desc: 'Side-by-side comparison of top colleges', href: '/tools/college-comparison/', badge: null, color: 'text-blue-600' },
+      { name: 'Accreditation Checker', desc: 'Verify college NAAC/UGC recognition', href: '/tools/accreditation-checker/', badge: null, color: 'text-green-600' },
     ]
   },
   {
@@ -99,8 +99,8 @@ const TOOL_CATEGORIES = [
     accentColor: 'bg-violet-500',
     icon: Briefcase,
     tools: [
-      { name: 'Career Roadmap Builder', desc: 'Build a customized 6-month career plan', href: '/calculator/career-roadmap', badge: 'New', color: 'text-blue-600' },
-      { name: 'Hashtag Generator', desc: 'Create trending hashtags for social content', href: '/tools/hashtag-generator', badge: null, color: 'text-pink-600' },
+      { name: 'Career Roadmap Builder', desc: 'Build a customized 6-month career plan', href: '/calculator/career-roadmap/', badge: 'New', color: 'text-blue-600' },
+      { name: 'Hashtag Generator', desc: 'Create trending hashtags for social content', href: '/tools/hashtag-generator/', badge: null, color: 'text-pink-600' },
     ]
   },
   {
@@ -111,16 +111,16 @@ const TOOL_CATEGORIES = [
     accentColor: 'bg-rose-500',
     icon: BookOpen,
     tools: [
-      { name: 'Duolingo English Test (DET)', desc: 'Adaptive skills & Writing/Speaking with 10-160 scoring', href: '/tools/mock-test/duolingo', badge: 'New', color: 'text-emerald-600' },
-      { name: 'IELTS Academic Mock Test', desc: '80 Qs Listening & Reading + Writing with Band scoring', href: '/tools/mock-test/ielts', badge: 'New', color: 'text-rose-600' },
-      { name: 'CAT Mock Test 2027', desc: 'Full-length CAT exam simulation', href: '/tools/cat-mock-test', badge: 'Free', color: 'text-rose-600' },
-      { name: 'MAT Mock Test 2026/27', desc: '150 Qs MAT CBT simulation for Sept/Dec/Feb/May', href: '/tools/mat-mock-test', badge: 'Free', color: 'text-emerald-600' },
-      { name: 'XAT Mock Test', desc: 'XAT full-length mock with decision making & analytics', href: '/tools/xat-mock-test', badge: 'Free', color: 'text-cyan-600' },
-      { name: 'GMAT Mock Test', desc: 'GMAT Focus Edition 64 Qs practice test', href: '/tools/gmat-mock-test', badge: 'Free', color: 'text-indigo-600' },
-      { name: 'JEE Main Mock Test', desc: 'Physics, Chemistry, Math – all sections', href: '/tools/jee-main-mock-test', badge: 'Free', color: 'text-orange-600' },
-      { name: 'JEE Advanced Mock', desc: 'Advanced-level JEE practice papers', href: '/tools/jee-advanced-mock-test', badge: 'Free', color: 'text-red-600' },
-      { name: 'MHCET Mock Test', desc: 'Maharashtra MBA entrance practice test', href: '/tools/mhcet-mock-test', badge: 'Free', color: 'text-amber-600' },
-      { name: 'NMAT Mock Test', desc: 'Full NMAT exam preparation pack', href: '/tools/nmat-mock-test', badge: 'Free', color: 'text-blue-600' },
+      { name: 'Duolingo English Test (DET)', desc: 'Adaptive skills & Writing/Speaking with 10-160 scoring', href: '/tools/duolingo-mock-test/', badge: 'New', color: 'text-emerald-600' },
+      { name: 'IELTS Academic Mock Test', desc: '80 Qs Listening & Reading + Writing with Band scoring', href: '/tools/ielts-mock-test/', badge: 'New', color: 'text-rose-600' },
+      { name: 'CAT Mock Test 2027', desc: 'Full-length CAT exam simulation', href: '/tools/cat-mock-test/', badge: 'Free', color: 'text-rose-600' },
+      { name: 'MAT Mock Test 2026/27', desc: '150 Qs MAT CBT simulation for Sept/Dec/Feb/May', href: '/tools/mat-mock-test/', badge: 'Free', color: 'text-emerald-600' },
+      { name: 'XAT Mock Test', desc: 'XAT full-length mock with decision making & analytics', href: '/tools/xat-mock-test/', badge: 'Free', color: 'text-cyan-600' },
+      { name: 'GMAT Mock Test', desc: 'GMAT Focus Edition 64 Qs practice test', href: '/tools/gmat-mock-test/', badge: 'Free', color: 'text-indigo-600' },
+      { name: 'JEE Main Mock Test', desc: 'Physics, Chemistry, Math – all sections', href: '/tools/jee-main-mock-test/', badge: 'Free', color: 'text-orange-600' },
+      { name: 'JEE Advanced Mock', desc: 'Advanced-level JEE practice papers', href: '/tools/jee-advanced-mock-test/', badge: 'Free', color: 'text-red-600' },
+      { name: 'MHCET Mock Test', desc: 'Maharashtra MBA entrance practice test', href: '/tools/mhcet-mock-test/', badge: 'Free', color: 'text-amber-600' },
+      { name: 'NMAT Mock Test', desc: 'Full NMAT exam preparation pack', href: '/tools/nmat-mock-test/', badge: 'Free', color: 'text-blue-600' },
     ]
   },
 ];

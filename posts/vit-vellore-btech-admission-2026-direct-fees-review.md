@@ -88,7 +88,7 @@ Looking for more on VIT? Check out our other guides:
 **Confused About the VIT Category System?**
 Choosing between Category 1 in a newer VIT campus vs Category 4 in [VIT Vellore](/colleges/vit-vellore/) for CSE is a common dilemma. At **CareerWithMohit**, we help you calculate the ROI of your education and guide you through the choice-filling process.
 
-[👉 Get Personalised Admission Guidance Now!](/inquiry)
+[👉 Get Personalised Admission Guidance Now!](/inquiry/)
 
 ---
 
@@ -112,6 +112,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -107,7 +107,7 @@ pie title SPJIMR Domain Distribution 2025
 ## 4. Related Placement Reports
 
 *   **[MDI Gurgaon PGDM Placement Report 2027–29](/blog/mdi-gurgaon-pgdm-placement-report-2027-29/)**
-*   **[XLRI Jamshedpur & Delhi Placement Report 2025](/blog/xlri-jamshedpur-delhi-placement-report-2027-29/)**
+*   **[XLRI Jamshedpur & Delhi Placement Report 2025](/blog/xlri-jamshedpur-delhi-placement-report-2025/)**
 *   **[IIM BLACKI Placement Report 2025](/blog/iim-blacki-placement-report-2025-salary-recruiters/)**
 *   **[All 21 IIMs Recent Placement Report 2025](/blog/all-iim-recent-placement-report-2027-29/)**
 

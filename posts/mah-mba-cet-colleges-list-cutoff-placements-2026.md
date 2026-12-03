@@ -132,7 +132,7 @@ It is important to remember that MAH MBA CET has **no fixed passing marks**. You
 ### Need Help with MHCET Counselling?
 Choosing the right college based on your percentile can be tricky. Don't waste your score on a college with poor placements.
 
-[👉 Get Expert Career Counselling & Profile Evaluation from Mohit Jain!](/inquiry)
+[👉 Get Expert Career Counselling & Profile Evaluation from Mohit Jain!](/inquiry/)
 
 ---
 
@@ -164,6 +164,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

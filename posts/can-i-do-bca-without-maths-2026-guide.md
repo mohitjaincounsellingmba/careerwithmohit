@@ -128,7 +128,7 @@ Yes, but you will need to take the **NIMCET** or other state exams, which typica
 **Don't Let One Subject Stop Your Tech Dream.**
 Many of India's top developers came from non-science backgrounds. Don't let a "Maths Compulsory" brochure discourage you. Mohit Jain specializes in finding "Bridge Pathways"—colleges that value your logic more than your 12th-grade mark sheet.
 
-[👉 Book My Non-Maths BCA Consultation](/inquiry) | [💬 Talk to Mohit](/inquiry)
+[👉 Book My Non-Maths BCA Consultation](/inquiry/) | [💬 Talk to Mohit](/inquiry/)
 
 
 
@@ -138,6 +138,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

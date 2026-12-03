@@ -59,7 +59,7 @@ for the 2027–2029 intake, D.Y. Patil Online stands as one of the most credible
 | **Starting Fee** | Approx. ₹47,000 - ₹60,000 per semester |
 | **Key Advantage** | Highest NAAC Grade + WES Approved (Top pick for moving abroad) |
 
-👉 **[Start Your Higher Studies Journey at D.Y. Patil Online](/inquiry)**
+👉 **[Start Your Higher Studies Journey at D.Y. Patil Online](/inquiry/)**
 
 
 
@@ -97,11 +97,11 @@ Yes. All online programs from D.Y. Patil Vidyapeeth (Pune) are **UGC-DEB approve
 
 ## Decision Guide 2026
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [Jain University Online 2026](/blog/jain-university-online-review-2026/).
-- **Abroad Aspirants:** Read about [Top WES-Approved Online Degrees in India](/online-degree-certification).
-- **Consultation:** Not sure if this fits your career goals? [Get free professional counselling from Mohit Jain!](/inquiry)
+- **Abroad Aspirants:** Read about [Top WES-Approved Online Degrees in India](/online-degree-certification/).
+- **Consultation:** Not sure if this fits your career goals? [Get free professional counselling from Mohit Jain!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for D.Y. Patil Pune? Talk to our counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for D.Y. Patil Pune? Talk to our counselors today!](/inquiry/)
 
 ---
 
@@ -126,7 +126,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

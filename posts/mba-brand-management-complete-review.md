@@ -119,7 +119,7 @@ The beauty of Brand Management is the clear, structured growth path.
 **Avoid it if:**
 - You prefer purely technical or operational roles without a creative element.
 
-[👉 Not sure if your profile is a match for MICA or SPJIMR? Join our profile evaluation call with Mohit Jain!](/inquiry)
+[👉 Not sure if your profile is a match for MICA or SPJIMR? Join our profile evaluation call with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -149,7 +149,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

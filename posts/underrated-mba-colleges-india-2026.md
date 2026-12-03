@@ -103,7 +103,7 @@ Broadening your college list to include these hidden gems can significantly redu
 **Need Help Shortlisting Colleges?**
 Finding the right college that fits your profile and budget can be tricky. Let our experts guide you!
 
-[👉 Book a Free MBA Counselling Session Today!](/inquiry) | [💬 Chat with Us on WhatsApp](https://wa.me/919560020771)
+[👉 Book a Free MBA Counselling Session Today!](/inquiry/) | [💬 Chat with Us on WhatsApp](https://wa.me/919560020771)
 
 ---
 
@@ -127,7 +127,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

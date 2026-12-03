@@ -115,7 +115,7 @@ For private colleges like Prestige, the average package ranges from **₹4.5L to
 **Do You Have the Grit for the Educational Capital?**
 Indore is about speed and specialized networking. Don't waste your score on a college without a stable industry link. Mohit Jain provides an **"Indore Management Audit"**—helping you pick the college that matches your goals for an IIM tag or a core industry placement.
 
-[👉 Book My Indore BBA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Indore BBA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -125,6 +125,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

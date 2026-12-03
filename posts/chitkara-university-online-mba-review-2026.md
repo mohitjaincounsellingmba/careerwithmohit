@@ -87,7 +87,7 @@ While the fees are on the premium side (**₹2 Lakhs**), the quality of educatio
 ## 🏆 Final Verdict: Highly Recommended for Tech-Savvy Leaders
 If you want an Online MBA that isn't just a "degree-on-paper" but a truly **modern, tech-driven management program**, **[Chitkara University](/colleges/chitkara-university/)** is one of the best choices in 2026.
 
-[👉 Inquire for Chitkara Online MBA](/inquiry) | [💬 Chat with Mohit Jain for Expert Guidance](/inquiry)
+[👉 Inquire for Chitkara Online MBA](/inquiry/) | [💬 Chat with Mohit Jain for Expert Guidance](/inquiry/)
 
 ---
 **Related Reviews:**
@@ -117,7 +117,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

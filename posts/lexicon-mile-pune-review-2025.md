@@ -60,7 +60,7 @@ state: Delhi NCR
 ### **Fee Structure:**
 The total fee for the PGDM program is approximately **₹10.8 Lakhs**, while the Global MBA programs are highly competitive. It is an excellent choice for students aiming for elite consultancy and finance roles.
 
-[👉 Fast-track your career with Lexicon MILE. Click for admission help!](/inquiry)
+[👉 Fast-track your career with Lexicon MILE. Click for admission help!](/inquiry/)
 
 ---
 
@@ -84,7 +84,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

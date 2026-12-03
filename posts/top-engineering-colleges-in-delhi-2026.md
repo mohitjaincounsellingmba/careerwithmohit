@@ -54,7 +54,7 @@ If you are an engineering aspirant targeting admission in 2026, navigating the n
 
 > 🎓 **Compare Top Engineering Colleges & Get Admission Guidance!**
 >
-> [👉 Find My Dream College Now](/inquiry)
+> [👉 Find My Dream College Now](/inquiry/)
 
 ---
 
@@ -149,14 +149,14 @@ To get into the top engineering colleges in Delhi, you must primarily focus on t
 
 Confused about choice filling in JAC Delhi or GGSIPU counselling? Unsure which college or branch to prefer based on your JEE Main rank? Let our expert counsellors guide you.
 
-[👉 Get Free B.Tech Admission Counselling 2026](/inquiry)
+[👉 Get Free B.Tech Admission Counselling 2026](/inquiry/)
 
 ---
 
 *Related Posts:*
 - [IPU B.Tech Admissions Guide 2026](/colleges/top-engineering-colleges-in-delhi/)
 - [Direct B.Tech Admission in Pune](/blog/best-btech-colleges-india-2026/)
-- [Top B.Tech Colleges in India: NIRF Rankings](/colleges)
+- [Top B.Tech Colleges in India: NIRF Rankings](/colleges/)
 
 ---
 
@@ -180,6 +180,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

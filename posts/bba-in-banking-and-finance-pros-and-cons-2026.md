@@ -188,7 +188,7 @@ After completing a BBA in Banking and Finance, graduates can target employers ac
 - [Direct Admission NIBM Pune Banking & Finance 2026](/blog/direct-admission-nibm-pune-banking-finance-2026/)
 - [5-Year vs 3-Year LLB 2026 — Which is Better for Your Career?](/blog/5-year-llb-vs-3-year-llb-which-is-better-for-your-career-2026/)
 
-[👉 Get Personalised Career & Specialization Guidance Today!](/inquiry)
+[👉 Get Personalised Career & Specialization Guidance Today!](/inquiry/)
 
 ---
 
@@ -210,4 +210,4 @@ The most powerful post-graduation combinations are an MBA/PGDM in Finance, Chart
 
 ### 🚀 Boost Your Career & Exam Preparation
 
-Looking for expert mentorship to choose your college or crack major entrance exams? **[Explore Our Premium MBA & BBA Mock Test Series 2026](/mock-tests)** to get real-time exam simulation and detailed performance analytics.
+Looking for expert mentorship to choose your college or crack major entrance exams? **[Explore Our Premium MBA & BBA Mock Test Series 2026](/mock-tests/)** to get real-time exam simulation and detailed performance analytics.

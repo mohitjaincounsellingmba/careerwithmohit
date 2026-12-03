@@ -110,7 +110,7 @@ Confused about the registration process or scheduling retakes? Let our local exp
 
 **Connect with our senior admission consultants today:**
 
-[👉 Build My MBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My MBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 ---
 
@@ -128,6 +128,6 @@ A safe cut-off score for the MBA Core program at [NMIMS Mumbai](/colleges/nmims-
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

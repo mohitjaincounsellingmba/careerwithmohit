@@ -107,9 +107,9 @@ XAT consistently features a short poem. To solve poem questions:
 - **Days 21–40:** Solve past XAT papers (2015 to 2025). Analyze the explanations for every VALR question, especially the ones you got wrong. Understand why the other options were eliminated.
 - **Days 41–60:** Take sectional tests under timed conditions. Learn to balance speed and accuracy. In the actual XAT, you should spend about **50 to 55 minutes** on the VALR section.
 
-For a broader perspective on how to balance your preparation with other exams, check out our [Top MBA Entrance Exams Guide](/blog/top-mba-entrance-exams-2026-guide/) and practice using our [Free CAT Mock Test](/tools/cat-mock-test).
+For a broader perspective on how to balance your preparation with other exams, check out our [Top MBA Entrance Exams Guide](/blog/top-mba-entrance-exams-2026-guide/) and practice using our [Free CAT Mock Test](/tools/cat-mock-test/).
 
-[👉 Having trouble improving your verbal accuracy? Reach out to our expert mentors today!](/inquiry)
+[👉 Having trouble improving your verbal accuracy? Reach out to our expert mentors today!](/inquiry/)
 
 ---
 
@@ -133,6 +133,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

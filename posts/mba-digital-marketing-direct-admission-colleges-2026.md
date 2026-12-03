@@ -124,7 +124,7 @@ Graduates from these top colleges often land roles like:
 ### **Confused About Which College is Best for You?**
 Don't let high fees or tough entrance exams stop your career growth. Our expert counselors help you find high-ROI colleges that fit your budget and location.
 
-**[👉 Get a Free Admission Audit Today!](/inquiry)** | **[💬 Chat with us on WhatsApp](https://wa.me/919560020771)**
+**[👉 Get a Free Admission Audit Today!](/inquiry/)** | **[💬 Chat with us on WhatsApp](https://wa.me/919560020771)**
 
 ---
 
@@ -148,6 +148,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

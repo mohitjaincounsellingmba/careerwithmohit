@@ -29,7 +29,7 @@ faqs:
       No. Nearly 80% of placements happen for roles stationed in Delhi NCR,
       Gurgaon, and Noida.
   - question: Which specialization thrives best at these colleges?
-    answer: "Agri-Business Management (popular at DBS) is uniquely strong here. Aside from that, standard Marketing & Finance specializations see the heaviest recruitment.\n\n**Explore More Insights:**\n*   [\U0001F449 Read: Why Never Join Galgotias University for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)\n*   [\U0001F449 Need specific counseling? Book a Strategy Session!](/inquiry)\n\n*At **CareerWithMohit**, we recommend Dehradun for students who want focused academic rigor matched with a premier campus life experience.*"
+    answer: "Agri-Business Management (popular at DBS) is uniquely strong here. Aside from that, standard Marketing & Finance specializations see the heaviest recruitment.\n\n**Explore More Insights:**\n*   [\U0001F449 Read: Why Never Join Galgotias University for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)\n*   [\U0001F449 Need specific counseling? Book a Strategy Session!](/inquiry/)\n\n*At **CareerWithMohit**, we recommend Dehradun for students who want focused academic rigor matched with a premier campus life experience.*"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -90,8 +90,8 @@ No. Nearly 80% of placements happen for roles stationed in Delhi NCR, Gurgaon, a
 Agri-Business Management (popular at DBS) is uniquely strong here. Aside from that, standard Marketing & Finance specializations see the heaviest recruitment.
 
 **Explore More Insights:**
-*   [👉 Read: Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA](/blog/why-never-join-galgotias-university-for-mba-review)
-*   [👉 Need specific counseling? Book a Strategy Session!](/inquiry)
+*   [👉 Read: Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)
+*   [👉 Need specific counseling? Book a Strategy Session!](/inquiry/)
 
 *At **CareerWithMohit**, we recommend Dehradun for students who want focused academic rigor matched with a premier campus life experience.*
 
@@ -103,7 +103,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

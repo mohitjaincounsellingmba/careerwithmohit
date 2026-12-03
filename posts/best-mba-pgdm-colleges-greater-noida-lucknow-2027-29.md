@@ -92,7 +92,7 @@ Both cities offer state-of-the-art infrastructure, AICTE-approved PGDM programs,
 * **Corporate Connections**: Shared placement pool across 4 campuses (Lucknow, Noida, Jaipur, Indore).
 * **Placements**: Median salary ₹11.49 LPA with 300+ recruiters. Explore [All About Jaipuria Lucknow](/blog/all-about-jaipuria-institute-of-management-lucknow/).
 
-### 3. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims), Greater Noida
+### 3. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/), Greater Noida
 * **Highlights**: Premium autonomous institute of GNIOT Group offering PGDM with dual specializations and corporate certifications.
 * **High ROI**: Fee of just ₹6.78 Lakhs delivering an average package of ₹7.25 LPA. Read review at [All About GNIOT GIMS](/blog/all-about-gniot-institute-of-management-studies-gims/).
 
@@ -128,6 +128,6 @@ For students seeking top tier-1 accreditation in NCR, BIMTECH and Jaipuria Luckn
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

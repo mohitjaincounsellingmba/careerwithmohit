@@ -64,8 +64,8 @@ state: Delhi NCR
 
 **Final Verdict**: A good option for students looking for a reasonably priced MBA/PGDM in Gurgaon with decent placement support.
 
-[👉 Apply to IBMR Gurgaon](/inquiry)
-[👉 View More B-Schools in Gurgaon](/colleges)
+[👉 Apply to IBMR Gurgaon](/inquiry/)
+[👉 View More B-Schools in Gurgaon](/colleges/)
 
 ---
 
@@ -89,7 +89,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -137,12 +137,12 @@ Not sure which college fits your budget? Or confused between **IMS vs ITS vs Chr
 
 Our experts help you find the right fit based on your profile, budget, and career goals.
 
-[👉 Book a Free Consultation](/inquiry) | [💬 Chat on WhatsApp](https://wa.me/9199114400)
+[👉 Book a Free Consultation](/inquiry/) | [💬 Chat on WhatsApp](https://wa.me/9199114400)
 
 ---
 
 ### 🚀 Prepare for BBA Entrance Exams
-Don't leave your admission to luck. **[Access our Free Mock Test Hub](/mock-tests)** to practice for CUET, JET, and other management entrance exams with real-time analytics.
+Don't leave your admission to luck. **[Access our Free Mock Test Hub](/mock-tests/)** to practice for CUET, JET, and other management entrance exams with real-time analytics.
 
 ---
 

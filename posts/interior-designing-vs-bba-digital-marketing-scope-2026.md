@@ -124,7 +124,7 @@ Both fields offer incredible scope in 2026. However, **BBA in Digital Marketing*
 *   Check out: [Transition from Marketing to Digital Marketing](/blog/mba-marketing-to-digital-marketing-career-2026/)
 
 **Need Personalized Career Counselling?**
-[👉 Click here to talk to our expert career counselors!](/inquiry)
+[👉 Click here to talk to our expert career counselors!](/inquiry/)
 
 ---
 
@@ -148,6 +148,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

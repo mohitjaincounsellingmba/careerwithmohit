@@ -72,7 +72,7 @@ If you're hunting for high-value PGDM programs for the 2027–2029 batch, here a
 
 ---
 
-## 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims), Greater Noida
+## 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/), Greater Noida
 
 GIMS continues to emerge as a dominant player in Greater Noida, balancing an incredibly practical PGDM pedagogy with reasonable fees.
 
@@ -160,7 +160,7 @@ When evaluating PGDM programs under ₹10 Lakhs:
 3.  **Review the Alumni Network.**
 
 **Confused about which budget B-school to pick?**
-[👉 Talk to our experts today](/inquiry)
+[👉 Talk to our experts today](/inquiry/)
 
 
 
@@ -170,7 +170,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

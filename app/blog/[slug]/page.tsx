@@ -867,7 +867,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 By {postData.author || 'Mohit Jain'}
               </span>
               <Link
-                href={`/blog/?category=${encodeURIComponent(postData.category || 'General & Career Guide')}`}
+                href="/blog/"
                 className="bg-primary hover:bg-secondary text-white px-3 py-1 font-bold uppercase tracking-wider rounded transition-colors inline-block"
               >
                 {postData.category || 'General & Career Guide'}
@@ -1075,7 +1075,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 if (targetHref.endsWith('.md')) {
                   targetHref = targetHref.slice(0, -3);
                 }
-                const isInternal = targetHref.startsWith('/') || targetHref.startsWith('https://www.careerwithmohit.online');
+                const isInternal = targetHref.startsWith('/') || targetHref.startsWith('https://www.careerwithmohit.online') || targetHref.startsWith('https://careerwithmohit.online');
                 if (isInternal && !targetHref.endsWith('/') && !targetHref.includes('?') && !targetHref.includes('#') && !targetHref.includes('.')) {
                   targetHref += '/';
                 }
@@ -1171,7 +1171,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               More in <span className="bg-accent px-2 py-0.5 rounded border-2 border-foreground">{postData.category || 'General & Career Guide'}</span>:
             </h4>
             <Link
-              href={`/blog/?category=${encodeURIComponent(postData.category || 'General & Career Guide')}`}
+              href="/blog/"
               className="inline-flex items-center gap-1.5 text-sm font-black uppercase tracking-wider text-primary hover:underline"
             >
               <span>View All {postData.category} Posts</span>

@@ -74,7 +74,7 @@ A state university known for its deep focus on social sciences and humanities. A
 *   **Exposure:** Being in the capital provides unmatched access to internships, political exposure, and cultural diversity.
 *   **ROI:** Central universities offer extremely low fees with some of the highest placement packages in India.
 
-[👉 Get CUET 2026 Delhi NCR Admission Counseling](/inquiry)
+[👉 Get CUET 2026 Delhi NCR Admission Counseling](/inquiry/)
 [👉 View Full Citywise CUET University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about Subject Combinations for DU? Connect with our experts today!**
@@ -101,6 +101,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

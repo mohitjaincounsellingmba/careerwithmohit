@@ -142,7 +142,7 @@ The ROI is exceptionally high. While the fees range between ₹30 to ₹40 Lakhs
 **Confused about which IIM entrance exam to prioritize?**
 Preparing for IPMAT requires a clear understanding of sectional cutoffs and speed techniques. Book a customized counseling session with Mohit Jain to map your preparation strategy.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -152,6 +152,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

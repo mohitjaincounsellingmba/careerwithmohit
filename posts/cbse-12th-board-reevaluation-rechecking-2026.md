@@ -115,7 +115,7 @@ Regardless of your re-evaluation results, it's time to focus on your future. Whe
 
 *   **Engineering Aspirants:** Check the **[Top B.Tech Colleges in India 2026](/blog/best-btech-colleges-india-2026/)**.
 *   **Commerce Students:** Explore **[Career Options After 12th Commerce 2026](/blog/career-options-after-12th-commerce-2026/)**.
-*   **Admission Help:** Need help choosing the right college? **[Get Expert Admission Guidance Here](/inquiry)** or **[Chat on WhatsApp](https://wa.me/919560020771)**.
+*   **Admission Help:** Need help choosing the right college? **[Get Expert Admission Guidance Here](/inquiry/)** or **[Chat on WhatsApp](https://wa.me/919560020771)**.
 
 Stay updated with the latest exam news and career tips at **CareerWithMohit**.
 
@@ -136,7 +136,7 @@ NAAC accreditation grades (like A++, A+, A) evaluate the overall quality of educ
 ---
 
 ### 🚀 Boost Your Preparation
-Planning for competitive exams? **[Explore Our Free Mock Test Series 2026](/mock-tests)** to test your skills and get ahead of the competition!
+Planning for competitive exams? **[Explore Our Free Mock Test Series 2026](/mock-tests/)** to test your skills and get ahead of the competition!
 
 
 Source: Shiksha.com

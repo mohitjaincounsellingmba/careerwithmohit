@@ -136,7 +136,7 @@ To apply for the RBI Young Professional recruitment, candidates must submit thei
 * [Top Career Path Options and Success Roadmaps](/blog/career-roadmaps-2026/)
 * [GDPI Interview Topics and Preparation Tips](/blog/gdpi-interview-topics-solutions-mba/)
 
-[👉 Need Personalised Career or Exam Counselling? Connect with Us Today!](/inquiry)
+[👉 Need Personalised Career or Exam Counselling? Connect with Us Today!](/inquiry/)
 
 ---
 
@@ -158,6 +158,6 @@ Source: RBI Official Recruitment Notifications
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

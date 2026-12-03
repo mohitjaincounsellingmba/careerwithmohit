@@ -91,7 +91,7 @@ The **Online MA** is a 2-year postgraduate degree with specializations in Englis
 
 ## How to Apply for Admissions
 
-1. Check program guidelines on our [Jamia Millia Islamia Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/jamia-millia-islamia-online).
+1. Check program guidelines on our [Jamia Millia Islamia Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/jamia-millia-islamia-online/).
 2. Connect with Counsellor Mohit Jain for admission notifications and application support.
 
 * **Call Chief Counsellor Mohit Jain**: [+91 95600 20771](tel:+919560020771)
@@ -115,6 +115,6 @@ NAAC accreditation grades (like A++, A+, A) evaluate the overall quality of educ
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

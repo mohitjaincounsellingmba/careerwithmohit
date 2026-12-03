@@ -91,7 +91,7 @@ Check the following details carefully on your provisional certificate:
 **Confused About College Admissions?**
 Whether it’s choosing the right B.Tech branch or finding the best BBA/BCA college, **CareerWithMohit** provides personalized counseling to help you navigate the competitive landscape of Indian higher education.
 
-[👉 Get Expert Career Counseling Now!](/inquiry)
+[👉 Get Expert Career Counseling Now!](/inquiry/)
 
 ---
 
@@ -115,6 +115,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

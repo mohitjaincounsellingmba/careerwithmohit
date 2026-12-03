@@ -156,12 +156,12 @@ Pursuing an MBA in Mumbai offers a powerful geographic edge, particularly for st
 ### Need Guidance on Mumbai B-School Admissions?
 Avoid falling for fraudulent management quota claims in government institutes. Get verified, professional counsel from Mohit Jain on legitimate autonomous PGDM and private university seats in Mumbai.
 
-[👉 Book a B-School Strategy Session with Mohit Jain](/inquiry) | [💬 WhatsApp Consultation](https://wa.me/919560020771)
+[👉 Book a B-School Strategy Session with Mohit Jain](/inquiry/) | [💬 WhatsApp Consultation](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

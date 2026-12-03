@@ -80,7 +80,7 @@ Explore more engineering colleges in Bangalore:
 **Confused Between RVCE CSE and NIT Core?**
 Deciding between the "top brand" of an NIT and the "top branch" of RVCE is a common dilemma. At **CareerWithMohit**, we analyze your ROI and career aspirations to help you make the right choice.
 
-[👉 Get Expert Admission Guidance for RVCE!](/inquiry)
+[👉 Get Expert Admission Guidance for RVCE!](/inquiry/)
 
 ---
 
@@ -104,6 +104,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -103,7 +103,7 @@ Placements at Jaipuria are conducted centrally across all its campuses, bringing
 
 Yes, absolutely. Despite the relatively higher fee bracket (around ₹17-19 Lakhs with hostel), [Jaipuria Jaipur](/colleges/jaipuria-jaipur/) provides an elite B-School environment. The centralized placement process ensures that you are exposed to the same top-tier recruiters visiting metro cities. If you want to study at one of the undisputed [best MBA colleges in Jaipur](/blog/best-mba-colleges-in-jaipur-2026/), Jaipuria is a brilliant, high-ROI investment.
 
-[👉 Get Free Personal Counselling for [Jaipuria Institute of Management](/colleges/jaipuria-institute-of-management-noida/) Admissions!](/inquiry) | [💬 Schedule a Call with Mohit Jain](/inquiry)
+[👉 Get Free Personal Counselling for [Jaipuria Institute of Management](/colleges/jaipuria-institute-of-management-noida/) Admissions!](/inquiry/) | [💬 Schedule a Call with Mohit Jain](/inquiry/)
 
 ---
 
@@ -127,7 +127,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

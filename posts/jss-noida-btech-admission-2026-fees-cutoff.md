@@ -89,7 +89,7 @@ Explore other options in the Delhi-NCR:
 **Confused Between JSS and JIIT?**
 While both are in Sector 62, JSS follows the AKTU curriculum and charges lower fees. JIIT is a self-regulated deemed university with its own exam pattern and higher fees. At **CareerWithMohit**, we help you decide based on your career goals and budget.
 
-[👉 Get Expert UPTAC Admission Support for JSS Noida!](/inquiry)
+[👉 Get Expert UPTAC Admission Support for JSS Noida!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is JSS Noida better than JIIT?**
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -278,12 +278,12 @@ Yes! A large percentage of students selected at IIM Indore and IIM Rohtak come f
 ---
 
 ### 🚀 Get Professional Career Counselling
-Confused between IPMAT, CUET, and other BBA entrance exams? **[Speak to our Expert Counsellors Today](/inquiry)** for personalized profile evaluation and college selection guidance.
+Confused between IPMAT, CUET, and other BBA entrance exams? **[Speak to our Expert Counsellors Today](/inquiry/)** for personalized profile evaluation and college selection guidance.
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

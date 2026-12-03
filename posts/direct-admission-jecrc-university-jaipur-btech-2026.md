@@ -177,7 +177,7 @@ The university does have a **management quota** for a limited number of seats, b
 
 - [REAP Counselling 2026 – Rajasthan B.Tech Admission Guide](/blog/reap-counselling-2026-rajasthan-btech-admission/)
 - [JECRC University MBA Review 2026](/blog/jecrc-university-mba-review-2026/)
-- [Direct Admission in [Manipal University Jaipur](/colleges/manipal-university-jaipur/) for B.Tech 2026](/blog/direct-admission-manipal-university-jaipur-btech-2026)
+- [Direct Admission in [Manipal University Jaipur](/colleges/manipal-university-jaipur/) for B.Tech 2026](/blog/direct-admission-manipal-university-jaipur-btech-2026/)
 - [All About JEE Exam – Complete Guide](/blog/all-about-jee-exam/)
 - [B.Tech Specializations, Skills & Salary Guide](/blog/btech-specializations-skills-salary-2026-guide/)
 
@@ -185,7 +185,7 @@ The university does have a **management quota** for a limited number of seats, b
 
 **Need help deciding between JECRC, Poornima, SKIT or Manipal Jaipur for B.Tech?**
 
-[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry)
+[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -209,6 +209,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

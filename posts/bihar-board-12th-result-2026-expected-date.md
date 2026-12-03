@@ -77,7 +77,7 @@ Ensure that the following details are correct on your downloaded Bihar Board 12t
 **Confusion About Your Career?**
 Bihar Board students often aim for top universities across India. If you need help with college admissions, entrance exam forms (CUET, JEE, etc.), or career selection, our experts are here to mentor you.
 
-[👉 Get Personalised Admission Guidance Today!](/inquiry)
+[👉 Get Personalised Admission Guidance Today!](/inquiry/)
 
 ---
 
@@ -101,6 +101,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

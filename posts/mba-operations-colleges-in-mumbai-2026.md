@@ -47,7 +47,7 @@ For students planning their admissions for the 2027–2029 intake, this guide hi
 | College Name | Accepted Entrance Exams | Total Program Fees | Average Placement Package |
 | :--- | :--- | :--- | :--- |
 | **[SPJIMR Mumbai (S.P. Jain Institute of Management and Research)](/colleges/spjimr-mumbai/)** | CAT / GMAT | ₹21.0 Lakhs (Total) | **₹33.00 LPA** |
-| **[JBIMS Mumbai (Jamnalal Bajaj [Institute of Management Studies](/colleges/institute-of-management-studies/))](/colleges/jbims-mumbai)** | MAH CET / CAT | ₹6.0 Lakhs (Total) | **₹28.02 LPA** |
+| **[JBIMS Mumbai (Jamnalal Bajaj [Institute of Management Studies](/colleges/institute-of-management-studies/))](/colleges/jbims-mumbai/)** | MAH CET / CAT | ₹6.0 Lakhs (Total) | **₹28.02 LPA** |
 | **[NMIMS Mumbai (School of Business Management)](/colleges/nmims-mumbai/)** | NMAT | ₹24.0 Lakhs (Total) | **₹26.63 LPA** |
 | **Welingkar Mumbai (WeSchool)** | CAT / XAT / CMAT / ATMA | ₹14.0 Lakhs (Total) | **₹12.50 LPA** |
 
@@ -76,7 +76,7 @@ Choosing a B-school in this region offers key advantages:
 - **Average Placement Package:** **₹33.00 LPA**
 - **Key Highlight:** Elite B-school offering a highly sought-after dedicated PGDM program in Operations & Supply Chain.
 
-### 2. [JBIMS Mumbai (Jamnalal Bajaj [Institute of Management Studies](/colleges/institute-of-management-studies/))](/colleges/jbims-mumbai)
+### 2. [JBIMS Mumbai (Jamnalal Bajaj [Institute of Management Studies](/colleges/institute-of-management-studies/))](/colleges/jbims-mumbai/)
 - **Approximate Fees:** ₹6.0 Lakhs (Total)
 - **Accepted Entrance Exams:** MAH CET / CAT
 - **Average Placement Package:** **₹28.02 LPA**
@@ -117,7 +117,7 @@ Finding a program that fits your academic profile, budget, and placement goals c
 
 **Get verified profiles analysis and guidance:**
 
-[👉 Book My Counselling Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Counselling Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 Source: Shiksha.com
 
@@ -137,6 +137,6 @@ Yes, SPJIMR is ranked among the top B-schools in India, and its Operations & Sup
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

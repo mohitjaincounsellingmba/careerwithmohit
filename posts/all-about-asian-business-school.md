@@ -68,8 +68,8 @@ state: Delhi NCR
 
 **Final Verdict**: A top choice for students who want a balanced PGDM experience in Noida with strong placement results across auditing, sales, and tech firms.
 
-[👉 Apply to Asian Business School](/inquiry)
-[👉 View More B-Schools in Noida](/colleges)
+[👉 Apply to Asian Business School](/inquiry/)
+[👉 View More B-Schools in Noida](/colleges/)
 
 ---
 
@@ -93,7 +93,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

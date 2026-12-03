@@ -124,7 +124,7 @@ Selection is competitive and relies on national and internal assessment:
 *   **GD Goenka vs. Amity:** Amity has a larger brand, but Goenka offers a more specialized, personalized student-to-faculty ratio in its School of Law.
 *   **GD Goenka vs. Bennett:** Both are premium; Bennett is stronger for "modern digital" law, while Goenka is great for core corporate and civil legal training.
 
-[👉 Apply to GD Goenka Law 2026](/inquiry) | [💬 Chat with an Expert for Law Admissions](/inquiry)
+[👉 Apply to GD Goenka Law 2026](/inquiry/) | [💬 Chat with an Expert for Law Admissions](/inquiry/)
 
 ---
 
@@ -148,6 +148,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

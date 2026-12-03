@@ -81,7 +81,7 @@ state: Delhi NCR
 *   [Top MBA Entrance Exams 2026 Guide](/blog/top-mba-entrance-exams-2026-guide/)
 *   [MICA Ahmedabad Placement Review 2026](/blog/mica-ahmedabad-review-2026/)
 
-[👉 Get Admission Consultation for [BML Munjal University](/colleges/bml-munjal-gurgaon/)!](/inquiry)
+[👉 Get Admission Consultation for [BML Munjal University](/colleges/bml-munjal-gurgaon/)!](/inquiry/)
 
 ---
 
@@ -105,7 +105,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

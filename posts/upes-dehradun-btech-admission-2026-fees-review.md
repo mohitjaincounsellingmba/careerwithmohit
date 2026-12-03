@@ -90,7 +90,7 @@ Plan your admissions with our other North India guides:
 **Confused Between UPES and an NIT?**
 While NITs offer lower fees, UPES provides niche specializations in Energy and AI that are sometimes unavailable in traditional NIT core branches. At **CareerWithMohit**, we help you decide if the specialized premium of UPES is worth your ROI.
 
-[👉 Get Expert Admission Support for UPES!](/inquiry)
+[👉 Get Expert Admission Support for UPES!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is [UPES Dehradun](/colleges/upes-dehradun/) good for Computer Science?**
@@ -111,6 +111,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

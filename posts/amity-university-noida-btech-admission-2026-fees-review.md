@@ -89,7 +89,7 @@ Explore other top engineering options in the NCR:
 **Confused About the Sponsored vs. Non-Sponsored Quota?**
 Amity offers choice-based seat allocation under two categories. At **CareerWithMohit**, we help you decide if the higher investment for a "sponsored" seat is justified for your career goals.
 
-[👉 Get Expert Admission Guidance for Amity Noida!](/inquiry)
+[👉 Get Expert Admission Guidance for Amity Noida!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is Amity Noida the main campus?**
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -123,7 +123,7 @@ The training and placement cell at DTU is centralized, allowing MBA students to 
 If you are looking for a state-university recognized MBA with fantastic ROI, strong alumni connections from the DTU engineering ecosystem, and robust specializations in fields like Business Analytics and Entrepreneurship, DTU (DSM and USME) is a stellar choice. It serves as an excellent alternative for candidates who missed out on the premier IIMs or FMS but still want high-quality education in Delhi.
 
 ---
-[👉 Confused about MBA admissions or CMAC counseling? Connect with Mohit Jain for expert, personalized guidance!](/inquiry)
+[👉 Confused about MBA admissions or CMAC counseling? Connect with Mohit Jain for expert, personalized guidance!](/inquiry/)
 
 ---
 
@@ -147,6 +147,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

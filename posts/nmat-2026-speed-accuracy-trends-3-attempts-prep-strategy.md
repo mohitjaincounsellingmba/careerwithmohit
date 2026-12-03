@@ -118,7 +118,7 @@ To make the most of this policy, schedule your attempts as follows:
 
 To evaluate your readiness, take our [Free NMAT Mock Test](/blog/free-nmat-mock-test-2026-nmims-prep/) or check our [NMAT 2026 Preparation Guide](/blog/nmat-2026-preparation-strategy-240-score/).
 
-[👉 Need help scheduling your NMAT attempts? Speak to our counselling team today!](/inquiry)
+[👉 Need help scheduling your NMAT attempts? Speak to our counselling team today!](/inquiry/)
 
 ---
 
@@ -142,6 +142,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

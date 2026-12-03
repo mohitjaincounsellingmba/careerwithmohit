@@ -82,7 +82,7 @@ Once released, candidates can download their individual response sheets by follo
 
 Since there is **no negative marking** in MHCET, cutoffs for top colleges are always on the higher side. Use our high-accuracy predictor to estimate your percentile based on your correct attempts.
 
-[👉 Use Now: MHCET MBA 2026 Score & Percentile Predictor](/calculator/mhcet-mba-2026)
+[👉 Use Now: MHCET MBA 2026 Score & Percentile Predictor](/calculator/mhcet-mba-2026/)
 
 ### Estimated Cutoffs for Top Maharashtra B-Schools
 
@@ -143,6 +143,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

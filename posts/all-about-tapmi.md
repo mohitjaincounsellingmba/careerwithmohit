@@ -119,7 +119,7 @@ Here is a roundup of what students and alumni have to say:
 
 ---
 
-[👉 Get Free Personal Counselling for TAPMI Admissions](/inquiry) | [💬 Schedule a Call with Mohit Jain](/inquiry)
+[👉 Get Free Personal Counselling for TAPMI Admissions](/inquiry/) | [💬 Schedule a Call with Mohit Jain](/inquiry/)
 
 ---
 
@@ -143,7 +143,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

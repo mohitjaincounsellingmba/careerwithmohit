@@ -156,12 +156,12 @@ Studying for an MBA in Bangalore provides unparalleled corporate immersion that 
 ### Need Independent Advice for Bangalore MBA Admissions?
 Cut through exaggerated marketing claims and get direct, unbiased guidance from Mohit Jain on verified management quota seats and placement realities across Bangalore's premier B-schools.
 
-[👉 Book My B-School Consultation](/inquiry) | [💬 WhatsApp Consultation](https://wa.me/919560020771)
+[👉 Book My B-School Consultation](/inquiry/) | [💬 WhatsApp Consultation](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

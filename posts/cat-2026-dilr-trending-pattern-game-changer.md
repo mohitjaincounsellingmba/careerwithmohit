@@ -126,7 +126,7 @@ If you are looking to boost your DILR score, follow this structured 90-day routi
 
 To test your readiness, check out our [Free CAT Mock Test 2026](/blog/free-cat-mock-test-2026/), compute your estimated percentile using our [CAT Score Calculator 2026](/tools/cat-score-calculator/), and practice real CAT-level DILR sets under timed conditions.
 
-[👉 Need personalized mentoring for CAT 2026? Speak to our admission counselling experts today!](/inquiry)
+[👉 Need personalized mentoring for CAT 2026? Speak to our admission counselling experts today!](/inquiry/)
 
 ---
 
@@ -150,7 +150,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

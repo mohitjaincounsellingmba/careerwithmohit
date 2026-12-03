@@ -141,7 +141,7 @@ Admissions usually start in December and peak by March/April. Management quota s
 **Planning your Bangalore move?**
 Bangalore's B-school landscape is crowded. Avoid getting lost. Mohit Jain provides verified, non-sponsored feedback on every Bangalore B-school.
 
-[👉 Book My Bangalore Admission Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Bangalore Admission Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -151,6 +151,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -149,7 +149,7 @@ Math has the **highest number of questions (40)** and is the primary differentia
 | Mathematics | NCERT, RD Sharma (Concepts), Arihant Objective Math |
 | Aptitude | RS Aggarwal Quantitative Aptitude |
 | English | Wren & Martin (Grammar), Word Power Made Easy (Vocabulary) |
-| Mock Tests | SRMJEEE Previous Year Papers (2019–2025), [careerwithmohit.online free mock test](https://www.careerwithmohit.online/mock-tests) |
+| Mock Tests | SRMJEEE Previous Year Papers (2019–2025), [careerwithmohit.online free mock test](https://www.careerwithmohit.online/mock-tests/) |
 
 ---
 
@@ -236,7 +236,7 @@ Once you crack the exam, you'll go through **counselling and campus/branch allot
 
 **Need personalised guidance on SRM admission or counselling?**
 
-[📞 Book a Free Counselling Session](/inquiry)
+[📞 Book a Free Counselling Session](/inquiry/)
 
 ---
 
@@ -266,6 +266,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

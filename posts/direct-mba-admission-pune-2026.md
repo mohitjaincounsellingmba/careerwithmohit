@@ -153,12 +153,12 @@ Pune provides an optimal cost-to-opportunity ratio that few Indian educational h
 ### Need Independent Advice for Pune MBA Admissions?
 With scores of colleges claiming 100% placements across Hinjewadi and Baner, getting an unbiased profile evaluation ensures you invest in an institution with true industry traction.
 
-[👉 Book a 1-on-1 Consultation with Mohit Jain](/inquiry) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
+[👉 Book a 1-on-1 Consultation with Mohit Jain](/inquiry/) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

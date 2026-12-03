@@ -122,7 +122,7 @@ Graduating from a top college in Delhi NCR opens doors to various booming sector
 
 ## 🔗 Related Resources
 - [Top BBA Colleges in Delhi NCR 2026](/blog/top-bba-colleges-delhi-ncr-2026/)
-- [CUET UG 2026 Score Calculator & Predictor](/calculator/cuet-ug-2026)
+- [CUET UG 2026 Score Calculator & Predictor](/calculator/cuet-ug-2026/)
 - [Top Private MA Colleges in Delhi NCR 2026](/blog/top-private-ma-colleges-delhi-ncr-2026/)
 
 ---
@@ -131,7 +131,7 @@ Graduating from a top college in Delhi NCR opens doors to various booming sector
 
 Navigating the choices between IP University colleges and private universities can be overwhelming. Some colleges are great for journalism, while others excel in PR and advertising. Let our experts guide you.
 
-[👉 Get Free Career & Admission Counselling](/inquiry) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry)
+[👉 Get Free Career & Admission Counselling](/inquiry/) | [💬 Chat with Mohit Jain on WhatsApp](/inquiry/)
 
 ---
 
@@ -155,6 +155,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

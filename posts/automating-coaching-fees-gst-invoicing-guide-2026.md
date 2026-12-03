@@ -131,7 +131,7 @@ Absolutely. Your dashboard should allow you to download a monthly CSV/Excel file
 **Focus on Teaching, Not Bookkeeping.**
 Every hour you spend reconciling bank statements is an hour you’re not spending on your curriculum. Don't let operational friction stop your growth. Mohit Jain provides a **"Financial Operations Audit"**—helping you set up automated gateways and GST systems that run in the background while you focus on scaling your students.
 
-[👉 Automate My Coaching Business](/inquiry/) | [💬 Chat with Mohit](/inquiry)
+[👉 Automate My Coaching Business](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -141,6 +141,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

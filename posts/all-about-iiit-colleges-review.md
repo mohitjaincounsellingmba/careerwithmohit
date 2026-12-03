@@ -100,7 +100,7 @@ The placement statistics of IIIT Hyderabad and IIIT Allahabad routinely match or
 **Our Verdict:** If you are a hardcore tech and coding enthusiast, aim blindly for IIIT Hyderabad or IIIT Allahabad. While you might trade away the massive 500-acre green campus and cultural fests of an old IIT or NIT, you gain a modern curriculum, elite coding peers, and placement packages that are truly staggering. 
 
 ---
-[👉 Torn between a top NIT and an elite IIIT? Contact us to evaluate your JEE Main rank options!](/inquiry)
+[👉 Torn between a top NIT and an elite IIIT? Contact us to evaluate your JEE Main rank options!](/inquiry/)
 
 ---
 
@@ -124,6 +124,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

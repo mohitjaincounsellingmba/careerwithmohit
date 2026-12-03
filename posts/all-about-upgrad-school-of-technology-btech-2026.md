@@ -58,7 +58,7 @@ Here is a comprehensive, unbiased review of upGrad School of Technology B.Tech a
 > 
 > Get expert profile evaluation, explore scholarship eligibility, and select your ideal campus.
 >
-> [👉 Connect with Our Admission Experts & Apply Now](/inquiry)
+> [👉 Connect with Our Admission Experts & Apply Now](/inquiry/)
 
 ---
 
@@ -149,7 +149,7 @@ Admissions to upGrad School of Technology are holistic and aptitude-based.
 
 ---
 
-[👉 Still confused about which partner university campus is right for you? Connect with our career advisors for a free session!](/inquiry)
+[👉 Still confused about which partner university campus is right for you? Connect with our career advisors for a free session!](/inquiry/)
 
 ---
 
@@ -175,6 +175,6 @@ Candidates must be under 20 years of age as of July 2026 to be eligible for admi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

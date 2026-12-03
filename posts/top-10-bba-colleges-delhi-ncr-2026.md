@@ -114,7 +114,7 @@ Galgotias is popular for its dynamic campus environment, modern pedagogy, and st
 - **Highest Package:** ₹8.2 LPA
 - **Key Advantage:** Strong placement drive with over 500 recruiters visiting campus annually.
 
-### 9. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi)
+### 9. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/)
 JIMS Rohini is a well-established GGSIPU institute known for its industry-aligned BBA program and focused placement preparation.
 - **Approximate Annual Fees:** ₹1.2 Lakhs
 - **Entrance Exam:** IPU CET
@@ -184,6 +184,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

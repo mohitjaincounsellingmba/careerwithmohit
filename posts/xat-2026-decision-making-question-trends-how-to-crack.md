@@ -107,7 +107,7 @@ Because the total marks in XAT are relatively low (usually around 100 marks), ge
 
 To learn more about the complete structure of the XAT exam, read our comprehensive guide on [All About XAT Exam](/blog/all-about-xat-exam/) or discover the broader landscape of [MBA Entrance Exams 2026](/blog/mba-entrance-exams-2026-fees-difficulty-conducting-body/).
 
-[👉 Struggling to align your logic with XLRI standards? Speak to our XAT preparation mentors today!](/inquiry)
+[👉 Struggling to align your logic with XLRI standards? Speak to our XAT preparation mentors today!](/inquiry/)
 
 ---
 
@@ -131,6 +131,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

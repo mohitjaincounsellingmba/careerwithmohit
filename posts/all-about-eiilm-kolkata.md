@@ -97,14 +97,14 @@ The college accepts scores from national level entrance examinations including C
 
 **Final Verdict**: [Eastern Institute for Integrated Learning in Management (EIILM)](/colleges/eiilm-kolkata/) is an excellent choice for management aspirants looking for a balanced curriculum, standard return on investment (ROI), and a robust alumni network.
 
-[👉 Apply to Eastern Institute for Integrated Learning in Management (EIILM)](/inquiry) | [👉 Get Free Counselling](/inquiry)
+[👉 Apply to Eastern Institute for Integrated Learning in Management (EIILM)](/inquiry/) | [👉 Get Free Counselling](/inquiry/)
 
 Source: Shiksha.com
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

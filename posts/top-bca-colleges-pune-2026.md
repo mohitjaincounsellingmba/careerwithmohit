@@ -129,7 +129,7 @@ Admissions usually start in **May/June** after the 12th Board results are declar
 **Dreaming of a Software Career in Hinjewadi?**
 Pune's B-school and BCA landscape is vast. Don't be just another name in a batch of 500. Mohit Jain provides a "Pune IT Career Roadmap"—ensuring you pick the college that puts you on the radar of TCS, Infosys, and beyond.
 
-[👉 Book My Pune BCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Pune BCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -139,6 +139,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

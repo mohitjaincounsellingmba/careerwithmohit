@@ -94,7 +94,7 @@ Ensure you check that all personal and academic details are correct on your prov
 **Struggling with College Selection?**
 The competition for top universities and colleges is fierce. At **CareerWithMohit**, we help students navigate the complex world of admissions, providing personalized guidance for MBA, B.Tech, and BBA programs across India.
 
-[👉 Get Expert Career Counselling Now!](/inquiry)
+[👉 Get Expert Career Counselling Now!](/inquiry/)
 
 ---
 
@@ -118,6 +118,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

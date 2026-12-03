@@ -112,7 +112,7 @@ If you are 100% sure you only want to be a **Software Engineer** and don't care 
 **Confused about your B.Tech admission?**
 Don't let marketing ads decide your future. Get an unbiased opinion from experts.
 
-[👉 Book a Career Counselling Session with Mohit Jain!](/inquiry)
+[👉 Book a Career Counselling Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -125,7 +125,7 @@ Don't let marketing ads decide your future. Get an unbiased opinion from experts
 
 ### 🚀 Prepare for Success
 
-Need help with entrance exams? **[Explore Our Premium Mock Test Series](/mock-tests)** for real-time exam simulation and performance tracking.
+Need help with entrance exams? **[Explore Our Premium Mock Test Series](/mock-tests/)** for real-time exam simulation and performance tracking.
 
 ---
 

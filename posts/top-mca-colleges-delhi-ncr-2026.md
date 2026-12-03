@@ -135,7 +135,7 @@ Usually held in **June**. Registrations typically open in February or March of 2
 **Confused between Noida, Gurgaon, or Delhi hubs?**
 Delhi NCR is the biggest IT cluster in the North. Don't waste your degree at a college that big software firms don't recognize. Mohit Jain provides a "NCR Tech Audit"—helping you pick the college that puts you on the radar of HCL, TCS, and the Gurgaon Startup hub.
 
-[👉 Book My Delhi NCR MCA Roadmap](/inquiry) | [💬 Chat with Mohit Jain](/inquiry)
+[👉 Book My Delhi NCR MCA Roadmap](/inquiry/) | [💬 Chat with Mohit Jain](/inquiry/)
 
 
 
@@ -145,6 +145,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

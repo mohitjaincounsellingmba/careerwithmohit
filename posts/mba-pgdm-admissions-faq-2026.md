@@ -150,11 +150,11 @@ For the regular 2-year program, there is no upper age limit. Many people join in
 **Confused about your eligibility or which college fits your score?**
 Don't guess your career. Use our expert tools to find the right path.
 
-[👉 Check your eligibility with our Certification Calculator](/calculator/certification)
-[👉 View Top 100+ MBA Colleges and their Cutoffs](/colleges)
+[👉 Check your eligibility with our Certification Calculator](/calculator/certification/)
+[👉 View Top 100+ MBA Colleges and their Cutoffs](/colleges/)
 
 **Need Personalized Help?**
-[👉 Talk to a Career Expert Now](/inquiry)
+[👉 Talk to a Career Expert Now](/inquiry/)
 
 
 
@@ -179,6 +179,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

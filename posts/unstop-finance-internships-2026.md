@@ -171,7 +171,7 @@ Applying for finance internships on Unstop is simple, intuitive, and completely 
 - [GDPI Interview Topics and Solutions for MBA Admissions 2027–2029](/blog/gdpi-interview-topics-solutions-mba/)
 - [Career Roadmaps for 2026: Success Guide for Freshers](/blog/career-roadmaps-2026/)
 
-[👉 Get Personalised Career Guidance Today!](/inquiry)
+[👉 Get Personalised Career Guidance Today!](/inquiry/)
 
 ---
 
@@ -193,7 +193,7 @@ No, Unstop is a completely free platform for students and job seekers. Employers
 
 ### 🚀 Boost Your Career & Exam Preparation
 
-Looking for expert mentorship to crack your dream finance company or top B-schools? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** for real-time exam simulation and detailed performance analytics.
+Looking for expert mentorship to crack your dream finance company or top B-schools? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** for real-time exam simulation and detailed performance analytics.
 
 
 ## Verified 2027–2029 MBA / PGDM Comparison Matrix

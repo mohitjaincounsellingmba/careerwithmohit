@@ -62,7 +62,7 @@ The [International School of Business & Media](/colleges/international-school-of
 ### **Fee Structure:**
 The total fee for the 2027–29 batch is approximately **₹14.29 Lakhs**. If you are looking for a modernized, freedom-oriented education with strong salary outcomes, ISB&M is a top contender.
 
-[👉 Get a direct consultation for ISB&M Pune admissions!](/inquiry)
+[👉 Get a direct consultation for ISB&M Pune admissions!](/inquiry/)
 
 ---
 
@@ -86,7 +86,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

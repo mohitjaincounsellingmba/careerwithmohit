@@ -60,7 +60,7 @@ Whether you prefer physical classroom learning or the flexibility of interactive
 
 > 🎯 **Planning your CAT 2026 preparation journey?**
 >
-> [👉 Take our Free CAT 2026 Mock Test with AI Percentile Analysis](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Take our Free CAT 2026 Mock Test with AI Percentile Analysis](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
@@ -184,11 +184,11 @@ Yes, thousands of candidates self-study for CAT using standard textbooks (such a
 
 ### 🚀 Ready to Elevate Your CAT Preparation?
 
-> [👉 Take our Free CAT 2026 Full-Length Mock Test & Benchmark Your Score](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Take our Free CAT 2026 Full-Length Mock Test & Benchmark Your Score](https://www.careerwithmohit.online/tools/cat-mock-test/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

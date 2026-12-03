@@ -66,13 +66,13 @@ CUSB has a dedicated placement cell that ensures good corporate and institutiona
 *   [Dr. Harisingh Gour Vishwavidyalaya Review 2026](/blog/dr-harisingh-gour-vishwavidyalaya-dhsgsu-review-2026/)
 *   [Top CUET Universities Guide](/blog/acca-benefits-with-mba-career-guide-2026/)
 
-[👉 Get Admission Consultation for CUSB!](/inquiry)
+[👉 Get Admission Consultation for CUSB!](/inquiry/)
 
 ---
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

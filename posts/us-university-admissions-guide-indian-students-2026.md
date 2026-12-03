@@ -106,7 +106,7 @@ Ohio University offers a quintessential American college experience with a lower
 ## 📞 Personalized US Admission Strategy
 Ready to start your US journey? Don't navigate the complex Common App or Graduate applications alone. 
 
-[👉 Book a Free Consultation with Mohit Jain](/inquiry) | [💬 WhatsApp our Expert Desk](https://wa.me/919560020771)
+[👉 Book a Free Consultation with Mohit Jain](/inquiry/) | [💬 WhatsApp our Expert Desk](https://wa.me/919560020771)
 
 ---
 
@@ -124,6 +124,6 @@ NAAC accreditation grades (like A++, A+, A) evaluate the overall quality of educ
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

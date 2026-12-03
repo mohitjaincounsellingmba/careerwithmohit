@@ -137,7 +137,7 @@ Stay updated with our comprehensive resources as you prepare for the counselling
 **Confused About Your MBBS Admissions & Counselling?**
 Selecting the right medical college based on your NEET score, rank, and budget can be challenging. Let expert counsellor Mohit Jain help you navigate the choice filling, counselling rounds, and secure your admission successfully.
 
-[👉 Get Career Counselling Support](/inquiry) | [💬 Message Mohit on WhatsApp](/inquiry)
+[👉 Get Career Counselling Support](/inquiry/) | [💬 Message Mohit on WhatsApp](/inquiry/)
 
 ---
 
@@ -157,6 +157,6 @@ Source: NTA / Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

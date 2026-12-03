@@ -99,7 +99,7 @@ Here is the list of top-ranked and highly reputed institutions in Jaipur where y
 3. **Visit the Campus First:** Jaipur has many colleges on the outskirts (like the Ajmer Road or Sitapura belt). Always visit the campus, check the AC classrooms, library, and hostel facilities before committing your fee.
 
 ---
-[👉 Ready to secure your direct admission seat? Contact our Career Counselling team for free guidance and campus visit arrangements!](/inquiry)
+[👉 Ready to secure your direct admission seat? Contact our Career Counselling team for free guidance and campus visit arrangements!](/inquiry/)
 
 ---
 
@@ -123,6 +123,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

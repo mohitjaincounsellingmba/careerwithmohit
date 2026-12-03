@@ -61,7 +61,7 @@ state: Delhi NCR
 
 The **AIMA Management Aptitude Test (MAT) May/June 2026** session is a critical gateway for admissions into 600+ top B-Schools in India. Whether you appeared for the **Paper-Based Test (PBT)** on May 31, or are preparing for the **Computer-Based Test (CBT)** on June 14, knowing your score and expected percentile is crucial to shortlisting B-schools.
 
-Using our free **[MAT May 2026 Score Calculator](/tools/mat-score-calculator)**, you can instantly estimate your scaled section scores, composite score (out of 800), and expected percentile band based on your raw attempts.
+Using our free **[MAT May 2026 Score Calculator](/tools/mat-score-calculator/)**, you can instantly estimate your scaled section scores, composite score (out of 800), and expected percentile band based on your raw attempts.
 
 ---
 
@@ -75,7 +75,7 @@ Our online tool eliminates the complexity of scaling. Follow these steps to pred
 4. **View Sectional Scores:** The calculator computes your raw score and estimates your scaled score (ranging from 0 to 200).
 5. **Get Composite Score & Percentile:** Based on the first four sections, the calculator generates your overall composite score (out of 800) and your expected percentile band.
 
-👉 **[Go to MAT Score Calculator Tool →](/tools/mat-score-calculator)**
+👉 **[Go to MAT Score Calculator Tool →](/tools/mat-score-calculator/)**
 
 ---
 
@@ -155,11 +155,11 @@ Different B-schools have varied cutoff scores. Here is a curated list of excelle
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources to check your readiness? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed sectional analytics.
+Looking for more resources to check your readiness? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed sectional analytics.
 
 Need customized advice on college admissions based on your MAT score? Book a free consultation with career coach **Mohit Jain**.
 
-📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry)**
+📞 **[Book a Free Counselling Session → careerwithmohit.online](https://www.careerwithmohit.online/inquiry/)**
 
 
 

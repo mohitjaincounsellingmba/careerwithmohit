@@ -61,7 +61,7 @@ As we move into the 2026-27 session, a degree from [Manipal University Jaipur](/
 | **Starting Fee** | Approx. ₹40,000 - ₹55,000 per semester |
 | **Key Advantage** | Worldwide Brand Recognition + WES Approved |
 
-👉 **[Start Your Enrollment for MUJ Online](/inquiry)**
+👉 **[Start Your Enrollment for MUJ Online](/inquiry/)**
 
 
 
@@ -99,11 +99,11 @@ Yes. All online programs from [Manipal University Jaipur](/colleges/manipal-univ
 
 ## Your Path Forward
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Global Aspirations:** Read about [Top WES-Approved Online Degrees in India](/online-degree-certification).
-- **Consultation:** Not sure which specialization fits your career profile? [Get free professional advice from Mohit Jain!](/inquiry)
+- **Global Aspirations:** Read about [Top WES-Approved Online Degrees in India](/online-degree-certification/).
+- **Consultation:** Not sure which specialization fits your career profile? [Get free professional advice from Mohit Jain!](/inquiry/)
 
 ---
-[👉 Looking for scholarly info or current enrollment deadlines for MUJ Jaipur Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarly info or current enrollment deadlines for MUJ Jaipur Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -128,7 +128,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

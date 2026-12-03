@@ -125,7 +125,7 @@ Given the difficulty level and the increasing number of candidates, we expect th
 **Confused about your NEET score and college options?**
 Mohit Jain provides personalized career counselling for medical aspirants. Whether it's choosing between MBBS/BDS or finding the best college within your budget, we are here to help.
 
-[👉 Book a Post-NEET Counselling Session](/inquiry) | [💬 Chat with Mohit on WhatsApp](/inquiry)
+[👉 Book a Post-NEET Counselling Session](/inquiry/) | [💬 Chat with Mohit on WhatsApp](/inquiry/)
 
 ---
 
@@ -149,6 +149,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

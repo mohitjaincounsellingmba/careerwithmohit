@@ -99,7 +99,7 @@ These questions present a code transformation process. If you can decode the pat
 
 For a comprehensive prep plan, check out our [NMAT 2026 Preparation Guide](/blog/nmat-2026-preparation-strategy-240-score/) and evaluate your current speed using our [Free NMAT Mock Test](/blog/free-nmat-mock-test-2026-nmims-prep/).
 
-[👉 Want to optimize your study plan for NMAT 2026? Speak to our MBA admission guides today!](/inquiry)
+[👉 Want to optimize your study plan for NMAT 2026? Speak to our MBA admission guides today!](/inquiry/)
 
 ---
 
@@ -123,6 +123,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -56,7 +56,7 @@ Let’s review the key highlights of the CUET UG 2026 results, direct download l
 > 🎓 **Confused about your university preferences based on your CUET scores?**
 > Don't let a bad preference sheet ruin your chances of getting into North Campus or top colleges. 
 > 
-> [👉 Book a Free Admission Strategy Session with Mohit Jain!](/inquiry)
+> [👉 Book a Free Admission Strategy Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -137,11 +137,11 @@ Candidates must register separately on the admission portals of their target uni
 **Confused about your choice of college or need help filling your DU CSAS preference sheet?**  
 Choosing the right course-college combination can determine your career path. Mohit Jain’s expert admissions counselling helps you target the best institutions based on your CUET scorecard.
 
-[👉 Book My CUET Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My CUET Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

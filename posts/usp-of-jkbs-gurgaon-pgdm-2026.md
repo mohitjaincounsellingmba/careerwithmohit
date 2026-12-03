@@ -232,7 +232,7 @@ Yes — JKBS offers hostel accommodation for outstation students on its 10-acre 
 
 ---
 
-[👉 Apply to JKBS Gurgaon — Get Free Guidance](/inquiry)  
+[👉 Apply to JKBS Gurgaon — Get Free Guidance](/inquiry/)  
 [👉 Read: JKBS Gurgaon BBA Review 2026](/blog/jkbs-gurgaon-bba-review-2026/)  
 [👉 Best MBA Colleges in Delhi NCR 2026](/blog/best-mba-colleges-in-delhi-2026/)
 
@@ -240,7 +240,7 @@ Yes — JKBS offers hostel accommodation for outstation students on its 10-acre 
 
 ### 🚀 Boost Your MBA Preparation
 
-**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** for real-time exam practice and detailed analytics.
+**[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** for real-time exam practice and detailed analytics.
 
 ---
 

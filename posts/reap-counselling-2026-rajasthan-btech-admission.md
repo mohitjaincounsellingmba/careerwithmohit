@@ -102,12 +102,12 @@ REAP allocates seats based on a strict priority ladder:
 **Choice Filling Tips for REAP 2026**:
 Always put the top government colleges (MBM/RTU/CTAE) in your first few choices, even if your rank is slightly lower. You can always get upgraded in the upward movement rounds.
 
-[👉 Explore Top Rajasthan B.Tech Colleges Here!](/colleges?state=Rajasthan)
+[👉 Explore Top Rajasthan B.Tech Colleges Here!](/colleges/?state=Rajasthan)
 
 **Need Help with REAP Choice Filling?**
 Filling choices correctly is the difference between getting a government seat and a private one. At **CareerWithMohit**, we provide personalized choice-filling lists based on your JEE Main percentile and domicile status.
 
-[👉 Get Expert REAP Counselling Guidance!](/inquiry)
+[👉 Get Expert REAP Counselling Guidance!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Who can apply for REAP 2026?**
@@ -128,6 +128,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

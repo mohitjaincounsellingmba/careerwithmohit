@@ -133,7 +133,7 @@ Ideal for students looking for decent placements with moderate entrance scores.
 - **If you want Insurance or Retail:** **BIMTECH** is the clear leader.
 - **If you want the best ROI:** **IMS Ghaziabad or G.L. Bajaj** offer excellent value for money.
 
-[👉 Still confused about which college fits your percentile? Get a free profile evaluation from Mohit Jain!](/inquiry)
+[👉 Still confused about which college fits your percentile? Get a free profile evaluation from Mohit Jain!](/inquiry/)
 
 ---
 
@@ -157,7 +157,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

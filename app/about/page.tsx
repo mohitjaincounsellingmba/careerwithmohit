@@ -178,7 +178,7 @@ const ECOSYSTEM_TOOLS = [
   {
     name: "Free National Mock Simulators",
     desc: "Full-length mock tests with real exam timers and instant analytics for CAT, XAT, NMAT, SNAP, MAT, ATMA, CMAT, and IELTS.",
-    href: "/cat-mock-test",
+    href: "/tools/cat-mock-test/",
     icon: Laptop,
     cta: "Take Free Test"
   },
@@ -192,14 +192,14 @@ const ECOSYSTEM_TOOLS = [
   {
     name: "B-School ROI & Fee Matrix",
     desc: "Compare tuition fees vs median placement salaries across 650+ verified AICTE and UGC institutions.",
-    href: "/tools/mba-roi-calculator",
+    href: "/tools/",
     icon: TrendingUp,
     cta: "Check ROI"
   },
   {
     name: "Direct Admission & Cutoff Directory",
     desc: "In-depth cutoff archives, quota details, and admission requirements categorized by 8 major regional hubs.",
-    href: "/colleges",
+    href: "/colleges/",
     icon: FileText,
     cta: "Browse Directory"
   }

@@ -88,10 +88,10 @@ If the college is also holding your **Original Certificates** and refusing to re
 The law is on your side. If you are being harassed, act today.
 
 [👉 Download the Latest UGC Refund Circular 2026](/resources/ugc-circular.pdf)
-[👉 Need help drafting a legal notice? Talk to our experts](/inquiry)
+[👉 Need help drafting a legal notice? Talk to our experts](/inquiry/)
 
 **Not sure if your college is actually approved?**
-[👉 Verify College Accreditation Instantly](/colleges)
+[👉 Verify College Accreditation Instantly](/colleges/)
 
 ---
 
@@ -115,6 +115,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -193,7 +193,7 @@ To make an informed choice across the entire IIM hierarchy, explore our detailed
 
 **Scored 90–99 percentile in CAT and confused between IIM BLACKI, New IIMs, and top private B-schools? Get expert counseling tailored to your academic profile.**
 
-[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry)
+[👉 Book a Free Counselling Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -218,6 +218,6 @@ IIM BLACKISM expands the traditional BLACKI group by including **S** (IIM Shillo
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

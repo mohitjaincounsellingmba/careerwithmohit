@@ -105,7 +105,7 @@ As with any Direct Admission route, acting quickly is vital.
 *   [Is Management Quota Legal? Fraud Protection Guide](/blog/management-quota-legality-fraud-protection/)
 *   [B.Tech Admissions FAQ 2026](/blog/btech-admissions-faq-2026/)
 
-[👉 Connect with our expert counselors today for 100% transparent direct admission support in top ECE colleges!](/inquiry)
+[👉 Connect with our expert counselors today for 100% transparent direct admission support in top ECE colleges!](/inquiry/)
 
 ---
 
@@ -129,6 +129,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

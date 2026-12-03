@@ -123,7 +123,7 @@ The admission process is designed to be accessible yet competitive:
 *   **IBMR Gurgaon:** Better for students on a budget who want an integrated management focus and corporate certifications.
 *   **Sushant University:** Better for students who want a more traditional, large-scale campus experience with a higher fee structure.
 
-[👉 Apply to IBMR Gurgaon BCA 2026](/inquiry) | [💬 Get Free IT Career Counselling](/inquiry)
+[👉 Apply to IBMR Gurgaon BCA 2026](/inquiry/) | [💬 Get Free IT Career Counselling](/inquiry/)
 
 ---
 
@@ -147,6 +147,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

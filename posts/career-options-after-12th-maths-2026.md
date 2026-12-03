@@ -91,7 +91,7 @@ Mathematics is the foundation of structural design and stability.
 ### Final Thoughts
 Mathematics is a versatile subject that opens more doors than any other stream. It's not just about solving equations; it's about developing the logical mind that the world of 2026 values above all else.
 
-**Confused about your journey?** Reach out for a [personalized career counselling session](/inquiry)!
+**Confused about your journey?** Reach out for a [personalized career counselling session](/inquiry/)!
 
 ---
 
@@ -114,6 +114,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

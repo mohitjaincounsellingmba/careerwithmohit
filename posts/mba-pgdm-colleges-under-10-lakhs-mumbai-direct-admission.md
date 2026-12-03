@@ -30,7 +30,7 @@ faqs:
       does not differentiate between a merit-student and an institute-level
       entry.
   - question: Which specialization is best to pursue in Mumbai?
-    answer: "Finance and Marketing reign supreme in Mumbai due to the sheer concentration of banks, PE firms, and FMCG headquarters. Operations/SCM is also growing rapidly due to the port and logistics expansion in Navi Mumbai.\n\n**Explore More Insights:**\n*   [\U0001F449 Unbiased Reviews: Why Never Join Galgotias University for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)\n*   [\U0001F449 Confused between PGDM and MMS? Get Your Free Profile Audit!](/inquiry)\n\n*At **CareerWithMohit**, we cut out the noise. Don't fall for flashy advertisements. Stick to the legacy names that deliver real placements.*"
+    answer: "Finance and Marketing reign supreme in Mumbai due to the sheer concentration of banks, PE firms, and FMCG headquarters. Operations/SCM is also growing rapidly due to the port and logistics expansion in Navi Mumbai.\n\n**Explore More Insights:**\n*   [\U0001F449 Unbiased Reviews: Why Never Join Galgotias University for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)\n*   [\U0001F449 Confused between PGDM and MMS? Get Your Free Profile Audit!](/inquiry/)\n\n*At **CareerWithMohit**, we cut out the noise. Don't fall for flashy advertisements. Stick to the legacy names that deliver real placements.*"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -91,8 +91,8 @@ Yes. Your mode of admission is strictly administrative. The placement cell does 
 Finance and Marketing reign supreme in Mumbai due to the sheer concentration of banks, PE firms, and FMCG headquarters. Operations/SCM is also growing rapidly due to the port and logistics expansion in Navi Mumbai.
 
 **Explore More Insights:**
-*   [👉 Unbiased Reviews: Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA](/blog/why-never-join-galgotias-university-for-mba-review)
-*   [👉 Confused between PGDM and MMS? Get Your Free Profile Audit!](/inquiry)
+*   [👉 Unbiased Reviews: Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)
+*   [👉 Confused between PGDM and MMS? Get Your Free Profile Audit!](/inquiry/)
 
 *At **CareerWithMohit**, we cut out the noise. Don't fall for flashy advertisements. Stick to the legacy names that deliver real placements.*
 
@@ -104,7 +104,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

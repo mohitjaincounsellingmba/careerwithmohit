@@ -87,7 +87,7 @@ After the final answer key, the NTA will declare the **NEET UG 2026 Result** and
 ---
 **Confused about your MBBS/BDS options based on your estimated score?** Get a personalized session with our medical admission experts to explore top private and government colleges.
 
-[👉 Book Your Career Counselling Session!](/inquiry)
+[👉 Book Your Career Counselling Session!](/inquiry/)
 
 ---
 
@@ -111,6 +111,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

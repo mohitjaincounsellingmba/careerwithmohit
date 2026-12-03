@@ -191,4 +191,4 @@ For more updates on MBA entrance exams and admissions, read:
 
 ### 🚀 Boost Your Score in the Next Session
 
-Not satisfied with your result? **[Explore Our Free MBA Mock Test Series](/mock-tests)** to practice for MAT September 2026 with real exam-pattern questions and detailed analytics.
+Not satisfied with your result? **[Explore Our Free MBA Mock Test Series](/mock-tests/)** to practice for MAT September 2026 with real exam-pattern questions and detailed analytics.

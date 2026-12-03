@@ -129,7 +129,7 @@ Usually held in **July/August**. Registrations typically open in May/June.
 **Ready to Code your way into the Silicon Valley?**
 Bangalore is the big league. Don't waste your years at a college with zero placement records. Mohit Jain provides a "Bangalore Tech Roadmap"—ensuring you pick the college that actually transforms you into a Software Architect.
 
-[👉 Book My Bangalore MCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Bangalore MCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -139,6 +139,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

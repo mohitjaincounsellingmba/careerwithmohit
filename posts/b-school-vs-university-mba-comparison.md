@@ -113,11 +113,11 @@ The "Best" choice depends on your specific career goals:
 **Confused about which college falls into which category?**
 Our experts have categorized over 1,500 institutes into B-Schools and University Departments to help you compare.
 
-[👉 Compare Fees & Placements of Top 100 Institutes](/colleges)
-[👉 Check your eligibility for Top PGDM Programs](/calculator/certification)
+[👉 Compare Fees & Placements of Top 100 Institutes](/colleges/)
+[👉 Check your eligibility for Top PGDM Programs](/calculator/certification/)
 
 **Need a custom career roadmap?**
-[👉 Talk to our Admission Consultants](/inquiry)
+[👉 Talk to our Admission Consultants](/inquiry/)
 
 ---
 
@@ -148,6 +148,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

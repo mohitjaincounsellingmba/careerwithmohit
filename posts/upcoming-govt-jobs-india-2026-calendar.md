@@ -93,7 +93,7 @@ Competition is at an all-time high. To stay ahead:
 **Need Personal Mentorship?**
 If you are confused between Banking, SSC, or private sector roles, our expert counselors can help you map out your strengths and choose the right path.
 
-[👉 Get One-on-One Career Consultation Today!](/inquiry)
+[👉 Get One-on-One Career Consultation Today!](/inquiry/)
 
 ---
 
@@ -117,6 +117,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -112,7 +112,7 @@ With NBA and AACSB business education member status, Jaipuria offers unified cen
 Consistently ranked among the top industry-linked B-schools by AICTE-CII, NDIM offers dual specializations with very strong corporate interface.
 *   **Key Advantage:** High ROI in central Delhi, offering dual specializations in Marketing, Finance, HR, IT, and Business Analytics.
 
-### 5. [JIMS Rohini ([Jagan Institute of Management Studies](/colleges/jagan-institute-of-management-studies/))](/colleges/jims-rohini), Delhi
+### 5. [JIMS Rohini ([Jagan Institute of Management Studies](/colleges/jagan-institute-of-management-studies/))](/colleges/jims-rohini/), Delhi
 One of the most reputed institutes under GGSIPU and AICTE in Delhi NCR.
 *   **Key Advantage:** Low fees under ₹10 Lakhs with strong placement support (average ₹9.2 LPA), offering one of the highest ROIs in North India.
 
@@ -159,6 +159,6 @@ Candidates with good academic consistency (70%+ in 10th/12th/Graduation), work e
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -238,7 +238,7 @@ export function XatScorecardSolutions({ student, answers, onReset }: XatScorecar
           <div className="pt-2 flex flex-wrap justify-center gap-4">
             <button
               onClick={() => {
-                const text = `I scored ${analytics.mainScore}/75 (${analytics.overallPercentile}%ile) in the XAT Official Mock Test on CareerWithMohit! 🎯 Check your XLRI call chances here: https://www.careerwithmohit.online/tools/mock-test/xat/`;
+                const text = `I scored ${analytics.mainScore}/75 (${analytics.overallPercentile}%ile) in the XAT Official Mock Test on CareerWithMohit! 🎯 Check your XLRI call chances here: https://www.careerwithmohit.online/tools/xat-mock-test/`;
                 window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
               }}
               className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#25D366]/20 transition-all active:scale-95"
@@ -247,7 +247,7 @@ export function XatScorecardSolutions({ student, answers, onReset }: XatScorecar
             </button>
             <button
               onClick={() => {
-                const url = `https://www.careerwithmohit.online/tools/mock-test/xat/`;
+                const url = `https://www.careerwithmohit.online/tools/xat-mock-test/`;
                 window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`, '_blank');
               }}
               className="bg-[#0077B5] hover:bg-[#006097] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#0077B5]/20 transition-all active:scale-95"

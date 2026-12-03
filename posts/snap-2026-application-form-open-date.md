@@ -50,7 +50,7 @@ SNAP is famous for being a speed-based, student-friendly exam. It has a shorter 
 
 > 🎯 **Ace the Speed-Based SNAP Format**
 >
-> [👉 Try Our Free SNAP 2026 Online Mock Test Now](https://www.careerwithmohit.online/tools/snap-mock-test)
+> [👉 Try Our Free SNAP 2026 Online Mock Test Now](https://www.careerwithmohit.online/tools/snap-mock-test/)
 
 ---
 
@@ -120,7 +120,7 @@ The registration fee is expected to be **₹2,250 per attempt**. Additionally, a
 ### Recommended Resources:
 
 * **[Comprehensive SNAP Exam Strategy, Pattern & Syllabus Guide](/blog/all-about-snap-exam/)**
-* **[Honest Comparison of [SIBM Pune](/colleges/sibm-pune/) vs [SCMHRD Pune](/colleges/scmhrd-pune/) Admission & Fees](/blog/all-about-symbiosis-mba-institutes)**
+* **[Honest Comparison of [SIBM Pune](/colleges/sibm-pune/) vs [SCMHRD Pune](/colleges/scmhrd-pune/) Admission & Fees](/blog/all-about-symbiosis-mba-institutes/)**
 * **[Other Top MBA Entrance Exams 2026 Guides](/blog/all-about-omets-mba-entrance-exams-2026/)**
 * **[Top MBA Colleges Accepting 90+ SNAP Percentile](/blog/all-about-sibm-bangalore/)**
 
@@ -130,6 +130,6 @@ The registration fee is expected to be **₹2,250 per attempt**. Additionally, a
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

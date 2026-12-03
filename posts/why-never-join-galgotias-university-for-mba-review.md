@@ -36,7 +36,7 @@ faqs:
       While the university reports higher figures, the realistic average for the
       "mass" student stays between ₹4.5 LPA and ₹6.0 LPA.
   - question: Does Galgotias have good faculty for MBA?
-    answer: "They have qualified faculty, but in a classroom of 60-70 students, the \"student-to-faculty\" engagement is almost zero.\n\n[\U0001F449 Compare Galgotias with High-ROI B-Schools!](/tools/college-comparison)\n\n**Don't Be a Part of the Crowd.**\nAt **CareerWithMohit**, we help you find colleges where you are the priority, not the university’s marketing budget.\n\n[\U0001F449 Get an Independent Audit of Your Choice!](/inquiry)"
+    answer: "They have qualified faculty, but in a classroom of 60-70 students, the \"student-to-faculty\" engagement is almost zero.\n\n[\U0001F449 Compare Galgotias with High-ROI B-Schools!](/tools/college-comparison/)\n\n**Don't Be a Part of the Crowd.**\nAt **CareerWithMohit**, we help you find colleges where you are the priority, not the university’s marketing budget.\n\n[\U0001F449 Get an Independent Audit of Your Choice!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -98,12 +98,12 @@ While the university reports higher figures, the realistic average for the "mass
 **3. Does Galgotias have good faculty for MBA?**
 They have qualified faculty, but in a classroom of 60-70 students, the "student-to-faculty" engagement is almost zero.
 
-[👉 Compare Galgotias with High-ROI B-Schools!](/tools/college-comparison)
+[👉 Compare Galgotias with High-ROI B-Schools!](/tools/college-comparison/)
 
 **Don't Be a Part of the Crowd.**
 At **CareerWithMohit**, we help you find colleges where you are the priority, not the university’s marketing budget.
 
-[👉 Get an Independent Audit of Your Choice!](/inquiry)
+[👉 Get an Independent Audit of Your Choice!](/inquiry/)
 
 
 
@@ -113,7 +113,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

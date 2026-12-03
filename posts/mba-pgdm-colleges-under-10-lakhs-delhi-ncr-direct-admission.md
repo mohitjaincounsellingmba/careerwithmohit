@@ -31,7 +31,7 @@ faqs:
       applying through Management Quota, the institute might require a standard
       donation processing, though AICTE regulates this.
   - question: Are placements the same for direct admission students?
-    answer: "Yes. Once you are part of the program, placements are entirely driven by your skills and academic performance during the MBA/PGDM. Keep in mind that securing direct admission guarantees a seat, not a placement.\n\n**Explore More Insights:**\n*   [\U0001F449 Read: Why Never Join Galgotias University for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)\n*   [\U0001F449 Need Guidance? Book a Free Admission Strategy Call!](/inquiry)\n\n*At **CareerWithMohit**, we evaluate your profile carefully to help you crack the best B-school in Delhi NCR without getting trapped by misleading consultants.*"
+    answer: "Yes. Once you are part of the program, placements are entirely driven by your skills and academic performance during the MBA/PGDM. Keep in mind that securing direct admission guarantees a seat, not a placement.\n\n**Explore More Insights:**\n*   [\U0001F449 Read: Why Never Join Galgotias University for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)\n*   [\U0001F449 Need Guidance? Book a Free Admission Strategy Call!](/inquiry/)\n\n*At **CareerWithMohit**, we evaluate your profile carefully to help you crack the best B-school in Delhi NCR without getting trapped by misleading consultants.*"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -93,8 +93,8 @@ For profile-based direct admission, the fees remain the same. However, if applyi
 Yes. Once you are part of the program, placements are entirely driven by your skills and academic performance during the MBA/PGDM. Keep in mind that securing direct admission guarantees a seat, not a placement.
 
 **Explore More Insights:**
-*   [👉 Read: Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA](/blog/why-never-join-galgotias-university-for-mba-review)
-*   [👉 Need Guidance? Book a Free Admission Strategy Call!](/inquiry)
+*   [👉 Read: Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA](/blog/why-never-join-galgotias-university-for-mba-review/)
+*   [👉 Need Guidance? Book a Free Admission Strategy Call!](/inquiry/)
 
 *At **CareerWithMohit**, we evaluate your profile carefully to help you crack the best B-school in Delhi NCR without getting trapped by misleading consultants.*
 
@@ -106,7 +106,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

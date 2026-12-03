@@ -64,7 +64,7 @@ PIBM (Pune Institute of Business Management) has carved a niche for itself by fo
 ### **Fee Structure:**
 The total fee for the MBA/PGDM program is approx **₹9.45 Lakhs**. For students who are ready to work hard and want a guaranteed industry-ready profile, PIBM is an excellent value-for-money choice.
 
-[👉 Start your journey with [PIBM Pune](/colleges/pibm-pune/). Click for admission help!](/inquiry)
+[👉 Start your journey with [PIBM Pune](/colleges/pibm-pune/). Click for admission help!](/inquiry/)
 
 ---
 
@@ -88,7 +88,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

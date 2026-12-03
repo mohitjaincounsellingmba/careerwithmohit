@@ -97,7 +97,7 @@ XAT is known for its lengthy reading passages and its unique inclusion of an ess
 - [FORE School of Management](/colleges/fore-school-delhi/), New Delhi
 
 ---
-[👉 Struggling with the XAT Decision Making section? Get expert mentoring right here!](/inquiry)
+[👉 Struggling with the XAT Decision Making section? Get expert mentoring right here!](/inquiry/)
 
 ---
 
@@ -121,7 +121,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

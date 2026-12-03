@@ -100,7 +100,7 @@ Yes, JBIMS accepts CAT and CMAT scores for All India Category seats through the 
 - [MAH MBA CET 2026 Exam Guide](/blog/all-about-mah-mba-cet-exam/)
 - [Top 10 High-ROI MBA Colleges in India](/blog/mba-vs-pgdm-difference/)
 
-[👉 Confused about the JBIMS CAP process? Book a session with our Mumbai admission experts!](/inquiry)
+[👉 Confused about the JBIMS CAP process? Book a session with our Mumbai admission experts!](/inquiry/)
 
 
 
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

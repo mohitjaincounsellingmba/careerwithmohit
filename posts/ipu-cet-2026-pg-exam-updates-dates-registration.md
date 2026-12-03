@@ -92,7 +92,7 @@ The university follows a specific hierarchy for admissions into its PG programs:
 Keep checking the official portal **ipu.ac.in** for the latest updates on counseling rounds and merit list declarations.
 
 ---
-[👉 Thinking about MBA from IPU? Talk to our admission counselors for the latest cut-off details and fee structure!](/inquiry)
+[👉 Thinking about MBA from IPU? Talk to our admission counselors for the latest cut-off details and fee structure!](/inquiry/)
 
 
 ## Why Choose IPU for Postgraduation?
@@ -106,7 +106,7 @@ Indraprastha University hosts some of the most budget-friendly yet reputable PG 
 Keep checking the official portal **ipu.ac.in** for the course-specific detailed timetable of the entrance exams and counseling rounds.
 
 ---
-[👉 Thinking about MBA from IPU? Talk to our admission counselors for the latest cut-off details and fee structure!](/inquiry)
+[👉 Thinking about MBA from IPU? Talk to our admission counselors for the latest cut-off details and fee structure!](/inquiry/)
 
 ---
 
@@ -130,6 +130,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -220,7 +220,7 @@ MET 2026 applications are typically open till April–May 2026. Check the [offic
 
 At **CareerWithMohit**, we provide personalised counselling to help you evaluate your options honestly — without any agent bias.
 
-[👉 Book a Free Counselling Session with Mohit Jain Today!](/inquiry)
+[👉 Book a Free Counselling Session with Mohit Jain Today!](/inquiry/)
 
 ---
 
@@ -244,6 +244,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

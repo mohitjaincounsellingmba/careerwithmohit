@@ -75,7 +75,7 @@ The CUET PG 2026 follows a specific marking scheme. Use this formula to get your
 `Total Score = (Number of Correct Answers × 4) - (Number of Incorrect Answers × 1)`
 
 > **Struggling with the manual calculation?** 
-> Use our **[CUET PG 2026 Score Calculator](/calculator/cuet-pg-2026)** to get an instant breakdown of your marks vs percentile!
+> Use our **[CUET PG 2026 Score Calculator](/calculator/cuet-pg-2026/)** to get an instant breakdown of your marks vs percentile!
 
 ---
 
@@ -105,7 +105,7 @@ Once you have your raw score, the real game begins. You need to understand which
 **Need Experts to Handle Your Admission?**
 The post-exam counseling process is often more stressful than the exam itself. From choice filling to document verification, we provide expert guidance to ensure you don't lose your seat.
 
-[👉 Connect with Mohit Jain for Admission Guidance](/inquiry) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
+[👉 Connect with Mohit Jain for Admission Guidance](/inquiry/) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
 
 
 
@@ -116,6 +116,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

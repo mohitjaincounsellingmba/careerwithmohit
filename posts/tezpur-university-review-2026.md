@@ -80,13 +80,13 @@ With a placement rate of around 80%, the Training and Placement Cell is highly a
 *   [Mizoram University Review 2026](/blog/mizoram-university-mzu-review-2026/)
 *   [Top B.Tech Colleges in North East](/blog/top-10-engineering-colleges-india-2026/)
 
-[👉 Get Admission Consultation for Tezpur University!](/inquiry)
+[👉 Get Admission Consultation for Tezpur University!](/inquiry/)
 
 ---
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium CUET & JEE Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium CUET & JEE Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -56,7 +56,7 @@ In this article, we cover the expected CUET UG 2026 result date, the final answe
 > 🎓 **Confused about your university preferences based on expected CUET scores?**
 > Don't let a bad preference sheet ruin your chances of getting into North Campus or top colleges. 
 > 
-> [👉 Book a Free Admission Strategy Session with Mohit Jain!](/inquiry)
+> [👉 Book a Free Admission Strategy Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -123,7 +123,7 @@ This is the most critical phase. You will have to fill in your preferences for c
 
 Struggling to figure out which colleges you can target with your expected CUET score? Let Mohit Jain help you optimize your preference sheets and guide you through the DU CSAS, IPU, and other university admission processes.
 
-[👉 Connect with Mohit Jain for Expert Admissions Advice](/inquiry)
+[👉 Connect with Mohit Jain for Expert Admissions Advice](/inquiry/)
 
 ---
 
@@ -154,6 +154,6 @@ Source: NTA / Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

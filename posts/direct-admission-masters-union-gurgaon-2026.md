@@ -96,7 +96,7 @@ Masters Union is not a traditional university; it offers a Post Graduate Program
 - [Best MBA Colleges in Delhi NCR 2026](/blog/best-mba-colleges-in-delhi-2026/)
 - [Direct MBA Admission India 2026](/blog/direct-mba-admission-india/)
 
-[👉 Ready to join the next generation of founders? Apply to Masters Union with us!](/inquiry)
+[👉 Ready to join the next generation of founders? Apply to Masters Union with us!](/inquiry/)
 
 
 
@@ -106,6 +106,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

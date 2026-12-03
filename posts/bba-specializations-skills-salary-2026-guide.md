@@ -133,7 +133,7 @@ If you are certain about a career in management, the **IPM (Integrated Program i
 *   [Top BBA Colleges in Pune (2026)](/blog/top-bba-colleges-pune-2026/)
 
 **Confused about your career path?**
-[👉 Talk to our experts for a personalized Career Roadmap!](/inquiry)
+[👉 Talk to our experts for a personalized Career Roadmap!](/inquiry/)
 
 ---
 
@@ -157,6 +157,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

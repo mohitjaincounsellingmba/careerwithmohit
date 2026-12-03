@@ -7,12 +7,12 @@ import { Search, Sparkles, ArrowRight, Zap } from "lucide-react";
 import { College4SureLiveCompare } from "./College4SureLiveCompare";
 
 const CITIES = [
-  { name: "Delhi NCR", symbol: "🏛️", landmark: "India Gate", href: "/mba-admissions-by-region/delhi-ncr/" },
-  { name: "Pune", symbol: "🏰", landmark: "Shaniwar Wada", href: "/mba-admissions-by-region/pune/" },
-  { name: "Mumbai", symbol: "🌊", landmark: "Gateway of India", href: "/mba-admissions-by-region/mumbai/" },
-  { name: "Bangalore", symbol: "💻", landmark: "Silicon Valley", href: "/mba-admissions-by-region/bangalore/" },
-  { name: "Kolkata", symbol: "🌉", landmark: "Howrah Bridge", href: "/mba-admissions-by-region/kolkata/" },
-  { name: "Jaipur", symbol: "👑", landmark: "Hawa Mahal", href: "/mba-admissions-by-region/jaipur/" },
+  { name: "Delhi NCR", symbol: "🏛️", landmark: "India Gate", href: "/colleges/mba-colleges-delhi-ncr/" },
+  { name: "Pune", symbol: "🏰", landmark: "Shaniwar Wada", href: "/colleges/mba-colleges-pune/" },
+  { name: "Mumbai", symbol: "🌊", landmark: "Gateway of India", href: "/colleges/mba-colleges-mumbai/" },
+  { name: "Bangalore", symbol: "💻", landmark: "Silicon Valley", href: "/colleges/mba-colleges-bangalore/" },
+  { name: "Kolkata", symbol: "🌉", landmark: "Howrah Bridge", href: "/colleges/mba-colleges-kolkata/" },
+  { name: "Jaipur", symbol: "👑", landmark: "Hawa Mahal", href: "/colleges/mba-colleges-jaipur/" },
   { name: "Greater Noida", symbol: "🏎️", landmark: "Buddh Circuit", href: "/colleges/?location=Greater+Noida" },
   { name: "Faridabad", symbol: "🏭", landmark: "Surajkund Hub", href: "/colleges/?location=Faridabad" },
   { name: "Gurgaon", symbol: "🏙️", landmark: "Cyber Hub", href: "/colleges/?location=Gurgaon" },

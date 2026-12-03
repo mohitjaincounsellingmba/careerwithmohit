@@ -105,7 +105,7 @@ In SNAP, you cannot afford to spend more than **60 seconds on any single questio
 
 To learn more about the exam timeline and registration details, read our complete guide on [All About SNAP Exam](/blog/all-about-snap-exam/) and explore the details of top [Symbiosis MBA Institutes](/blog/all-about-symbiosis-mba-institutes/).
 
-[👉 Confused about how to improve your speed for SNAP? Get advice from our mentoring team today!](/inquiry)
+[👉 Confused about how to improve your speed for SNAP? Get advice from our mentoring team today!](/inquiry/)
 
 ---
 
@@ -129,6 +129,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

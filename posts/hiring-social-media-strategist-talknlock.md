@@ -79,7 +79,7 @@ By using our verified referral link, your profile gets prioritized in the initia
 - [Top 100 MNC Career Links in India](/blog/top-100-mnc-career-links-india/)
 - [How to Crack Technical Interviews in 2026](/blog/gdpi-interview-topics-solutions-mba/)
 
-[👉 Get Personalised Career Guidance Today!](/inquiry)
+[👉 Get Personalised Career Guidance Today!](/inquiry/)
 
 ---
 
@@ -103,6 +103,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

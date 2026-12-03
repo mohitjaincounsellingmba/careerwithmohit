@@ -48,7 +48,7 @@ state: Delhi NCR
 
 Are you aiming for a top-tier MBA or PGDM through the Common University Entrance Test? With the competition intensifying for spots at prestigious institutions like **TISS Mumbai**, **BHU**, and **JNU**, knowing where you stand is crucial.
 
-Our **[CUET PG MBA College Predictor 2026](/tools/cuet-pg-mba-predictor)** is designed to take the guesswork out of your admission journey. Using real-time data and historical trends, it maps your raw score to the most likely university converts.
+Our **[CUET PG MBA College Predictor 2026](/tools/cuet-pg-mba-predictor/)** is designed to take the guesswork out of your admission journey. Using real-time data and historical trends, it maps your raw score to the most likely university converts.
 
 ---
 
@@ -93,10 +93,10 @@ These are your "Dream Colleges" that may be 5-10 marks away. If the difficulty l
 - [CUET PG 2026 Score Calculator: Marks vs Percentile](/blog/cuet-pg-2026-score-calculator-marks-vs-percentile/)
 
 **Ready to see your results?**
-[📊 Open the CUET PG MBA College Predictor](/tools/cuet-pg-mba-predictor)
+[📊 Open the CUET PG MBA College Predictor](/tools/cuet-pg-mba-predictor/)
 
 **Need a personalized admission roadmap?**
-[👉 Book Your Career Counselling Session](/inquiry) | [💬 WhatsApp Support](https://wa.me/919560020771)
+[👉 Book Your Career Counselling Session](/inquiry/) | [💬 WhatsApp Support](https://wa.me/919560020771)
 
 
 
@@ -107,7 +107,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

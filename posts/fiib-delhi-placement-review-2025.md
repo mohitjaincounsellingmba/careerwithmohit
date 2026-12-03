@@ -69,7 +69,7 @@ state: Delhi NCR
 *   [BIMTECH Placement Review 2024-2025](/blog/bimtech-greater-noida-placement-review-2025/)
 *   [MICA Ahmedabad 2026 Placement Review](/blog/mica-ahmedabad-review-2026/)
 
-[👉 Get More Information regarding FIIB Delhi admissions!](/inquiry)
+[👉 Get More Information regarding FIIB Delhi admissions!](/inquiry/)
 
 ---
 
@@ -93,7 +93,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

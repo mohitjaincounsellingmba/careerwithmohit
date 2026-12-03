@@ -231,8 +231,8 @@ You can appear for [XAT](/blog/all-about-xat-exam/), [MAT](/blog/all-about-mat-e
 ### 🎯 Need Direct Guidance for CAT 2026-2027 & Top Colleges in Delhi NCR & Greater Noida?
 Connect directly with **Mohit Jain**, Senior MBA Admissions Consultant. Get your profile evaluated, unlock scholarship options, and secure admission in AICTE-approved top B-schools.
 - **WhatsApp Direct**: [+91 92898 87788](https://wa.me/919289887788)
-- **Book 1-on-1 Profile Call**: [careerwithmohit.online/inquiry](/inquiry)
-- **Practice Mock Exam**: [Free CAT 2026-2027 Mock Test](/mock-tests)
+- **Book 1-on-1 Profile Call**: [careerwithmohit.online/inquiry](/inquiry/)
+- **Practice Mock Exam**: [Free CAT 2026-2027 Mock Test](/mock-tests/)
 
 ---
 

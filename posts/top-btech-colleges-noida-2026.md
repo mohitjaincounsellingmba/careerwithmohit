@@ -208,7 +208,7 @@ JIIT charges approximately ₹2.1 Lakhs per year. Total B.Tech programme cost is
 
 ---
 
-**[👉 Want expert help choosing the best Noida B.Tech college for your rank? Talk to Mohit for FREE!](/inquiry)**
+**[👉 Want expert help choosing the best Noida B.Tech college for your rank? Talk to Mohit for FREE!](/inquiry/)**
 
 
 
@@ -218,6 +218,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

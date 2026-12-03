@@ -127,7 +127,7 @@ Also, ensure you keep track of [B.Tech Admissions FAQ 2026](/blog/btech-admissio
 ## 📞 Need Help with Bangalore Engineering Admissions?
 Choosing between RVCE, BMSCE, and MSRIT can be tough based on your rank and budget. Let our experts guide you.
 
-[👉 Build My Bangalore B.Tech Roadmap](/inquiry) | [💬 Schedule a Profile Evaluation](/inquiry)
+[👉 Build My Bangalore B.Tech Roadmap](/inquiry/) | [💬 Schedule a Profile Evaluation](/inquiry/)
 
 ---
 
@@ -151,6 +151,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -90,7 +90,7 @@ Being based in Delhi, the university has strong ties with local industries and c
 ## 🏆 Final Verdict: A Highly Credible Investment
 The **[Jamia Hamdard](/colleges/jamia-hamdard-delhi/) Online MBA** is a "safe" and high-value choice. It offers the perfect mix of status, affordable pricing, and academic rigor for career advancement in 2026.
 
-[👉 Inquire Today for [Jamia Hamdard](/colleges/jamia-hamdard-delhi/) Online](/inquiry) | [💬 Ask Mohit Jain for Admission Guidance](/inquiry)
+[👉 Inquire Today for [Jamia Hamdard](/colleges/jamia-hamdard-delhi/) Online](/inquiry/) | [💬 Ask Mohit Jain for Admission Guidance](/inquiry/)
 
 ---
 **Related Posts:**
@@ -120,7 +120,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

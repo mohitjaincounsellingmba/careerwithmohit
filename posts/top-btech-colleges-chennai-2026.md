@@ -202,7 +202,7 @@ Government-aided college fees are low (₹50,000–₹1 L/yr). Private deemed un
 
 ---
 
-**[👉 Need expert help choosing a Chennai B.Tech college? Book a FREE counselling session with Mohit!](/inquiry)**
+**[👉 Need expert help choosing a Chennai B.Tech college? Book a FREE counselling session with Mohit!](/inquiry/)**
 
 
 
@@ -212,6 +212,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

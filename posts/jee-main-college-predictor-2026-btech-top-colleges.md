@@ -47,7 +47,7 @@ state: Delhi NCR
 ---
 Are you wondering which engineering college you can get with your JEE Main percentile? With over **12 Lakh students** appearing for the exam, the competition for top-tier institutes like **NITs, IIITs, and DTU** is at an all-time high.
 
-Our **[JEE Main B.Tech College Predictor 2026](/tools/btech-college-predictor)** is built to give you real-time insights into your admission probability. Instead of scrolling through endless PDF cutoff lists, our tool maps your percentile to the most accurate college options in seconds.
+Our **[JEE Main B.Tech College Predictor 2026](/tools/btech-college-predictor/)** is built to give you real-time insights into your admission probability. Instead of scrolling through endless PDF cutoff lists, our tool maps your percentile to the most accurate college options in seconds.
 
 ---
 
@@ -102,10 +102,10 @@ When choosing a B.Tech college, the **location** is just as important as the bra
 ---
 
 **Ready to see your results?**
-[📊 Open the JEE Main B.Tech College Predictor](/tools/btech-college-predictor)
+[📊 Open the JEE Main B.Tech College Predictor](/tools/btech-college-predictor/)
 
 **Need help with your counselling strategy?**
-[👉 Book Your B.Tech Admission Session](/inquiry) | [💬 WhatsApp Support](https://wa.me/919560020771)
+[👉 Book Your B.Tech Admission Session](/inquiry/) | [💬 WhatsApp Support](https://wa.me/919560020771)
 
 ---
 
@@ -129,6 +129,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

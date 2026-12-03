@@ -69,7 +69,7 @@ state: Delhi NCR
 *   [Top MBA Entrance Exams 2026 Guide](/blog/top-mba-entrance-exams-2026-guide/)
 *   [Direct Admission in IMT Ghaziabad Guide](/blog/direct-admission-imt-ghaziabad-institutional-quota-2026/)
 
-[👉 Get Expert Guidance for NDIM Delhi Admissions!](/inquiry)
+[👉 Get Expert Guidance for NDIM Delhi Admissions!](/inquiry/)
 
 ---
 
@@ -93,7 +93,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

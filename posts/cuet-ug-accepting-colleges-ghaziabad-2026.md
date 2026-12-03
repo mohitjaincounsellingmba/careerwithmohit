@@ -79,7 +79,7 @@ Part of the SRM family, accepting CUET for various liberal arts and professional
 *   **Industrial Belt:** Ghaziabad and neighboring areas are heavy on manufacturing and IT industries.
 *   **Academic Cluster:** Access to a large network of professional and engineering colleges.
 
-[👉 Get Ghaziabad CUET Admission Assistance](/inquiry)
+[👉 Get Ghaziabad CUET Admission Assistance](/inquiry/)
 [👉 View Full Citywise University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about which Ghaziabad college fits your profile? Link up with our CUET consultants for free!**
@@ -106,6 +106,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

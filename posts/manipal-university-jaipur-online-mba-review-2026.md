@@ -94,7 +94,7 @@ By choosing the [Manipal University Jaipur](/colleges/manipal-university-jaipur/
 
 If you are serious about advancing your career without pausing your current job, the **[Manipal University Jaipur](/colleges/manipal-university-jaipur/) Online MBA** is an undeniably strong, positive investment in your future. Its blend of flexibility, renowned faculty, and dedicated career guidance creates a perfect ecosystem for success.
 
-[👉 Apply for [Manipal University Jaipur](/colleges/manipal-university-jaipur/) Online MBA](/inquiry) | [💬 Schedule a Details Call with Mohit Jain](/inquiry)
+[👉 Apply for [Manipal University Jaipur](/colleges/manipal-university-jaipur/) Online MBA](/inquiry/) | [💬 Schedule a Details Call with Mohit Jain](/inquiry/)
 
 ---
 
@@ -119,7 +119,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

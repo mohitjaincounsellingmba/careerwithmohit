@@ -64,8 +64,8 @@ state: Delhi NCR
 
 **Final Verdict**: Best for students looking for a specialized, high-intensity B-school experience with a heavy focus on international exposure and premium placements.
 
-[👉 Apply to IBI Greater Noida](/inquiry)
-[👉 View More B-Schools in Greater Noida](/colleges)
+[👉 Apply to IBI Greater Noida](/inquiry/)
+[👉 View More B-Schools in Greater Noida](/colleges/)
 
 ---
 
@@ -89,7 +89,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

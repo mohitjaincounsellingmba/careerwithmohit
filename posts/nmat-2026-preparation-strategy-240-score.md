@@ -105,7 +105,7 @@ NMAT LR is a mix of verbal and analytical reasoning.
 ## 📞 Get Personalized NMAT Mentorship
 Struggling with a plateaued score? Our mentors include NMAT toppers who help you refine your strategy and crack the 240+ barrier.
 
-[👉 Book a Strategy Session](/inquiry) | [💬 WhatsApp our Expert](https://wa.me/919560020771)
+[👉 Book a Strategy Session](/inquiry/) | [💬 WhatsApp our Expert](https://wa.me/919560020771)
 
 ---
 
@@ -124,7 +124,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 ---
 
 ### 🚀 Boost Your Preparation
-Don't leave your NMAT score to chance. **[Explore Our Premium NMAT Mock Test Series 2026](https://www.careerwithmohit.online/tools/nmat-mock-test)** to experience the adaptive test environment and get detailed performance analytics.
+Don't leave your NMAT score to chance. **[Explore Our Premium NMAT Mock Test Series 2026](https://www.careerwithmohit.online/tools/nmat-mock-test/)** to experience the adaptive test environment and get detailed performance analytics.
 
 
 

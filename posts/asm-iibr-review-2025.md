@@ -58,7 +58,7 @@ ASM's Institute of International Business and Research (IIBR) is the specialized
 ### **Fee Structure:**
 The total fee remains similar to the group standards, ranging from **₹6.0 - ₹8.0 Lakhs** for the two-year PGDM course. 
 
-[👉 Learn more about [ASM IIBR](/colleges/asm-iibr/)'s international PGDM program!](/inquiry)
+[👉 Learn more about [ASM IIBR](/colleges/asm-iibr/)'s international PGDM program!](/inquiry/)
 
 ---
 
@@ -82,7 +82,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

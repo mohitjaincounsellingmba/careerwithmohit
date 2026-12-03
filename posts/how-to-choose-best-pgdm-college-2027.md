@@ -78,7 +78,7 @@ Does the college offer specializations in high-demand fields like **Business Ana
 ### 💬 Need Personalized Profiling?
 Don't choose your college based on pamphlets or ads. Schedule a free profile review with Mohit Jain to identify which B-School fits your score, interest, and budget.
 
-[👉 Request Free 1-on-1 Profile Review with Mohit Jain](/mba-pgdm-admission-2027)
+[👉 Request Free 1-on-1 Profile Review with Mohit Jain](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -98,7 +98,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -84,7 +84,7 @@ After the exam, the focus will shift to **JoSAA Counselling** for admissions int
 ---
 **Planning your Engineering Career?** Get expert advice on college selection, branch comparison, and admission guidance from Mohit Jain.
 
-[👉 Book a Counselling Session!](/inquiry)
+[👉 Book a Counselling Session!](/inquiry/)
 
 ---
 
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -124,7 +124,7 @@ Finding a program that fits your academic profile, budget, and placement goals c
 
 **Get verified profiles analysis and guidance:**
 
-[👉 Book My Finance Counselling Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Finance Counselling Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 Source: Shiksha.com
 
@@ -144,6 +144,6 @@ NIBM Pune is established by the Reserve Bank of India (RBI) and is a specialized
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -90,7 +90,7 @@ Explore other top engineering options in Uttarakhand:
 **Confused About the Quantum Interdisciplinary Advantage?**
 Quantum's "Passion Programs" are a major draw for students interested in arts, music, or sports while pursuing a B.Tech degree. At **CareerWithMohit**, we help you decide if an interdisciplinary engineering model is the right fit for your personality.
 
-[👉 Get Expert Admission Guidance for [Quantum University](/colleges/quantum-university-roorkee/)!](/inquiry)
+[👉 Get Expert Admission Guidance for [Quantum University](/colleges/quantum-university-roorkee/)!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. What are Passion Programs at Quantum?**
@@ -111,6 +111,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

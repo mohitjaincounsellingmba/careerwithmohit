@@ -89,7 +89,7 @@ Plan your JEE journey with our other resources:
 **Targeting a Top 100 Rank?**
 Securing a seat in IIT Delhi CSE requires not just hard work, but a strategic approach to the JEE Advanced pattern. At **CareerWithMohit**, we provide branch-priority analysis to help you decide between IIT Delhi core branches and newer IIT CSE branches.
 
-[👉 Get Expert JEE Advanced Counselling Support!](/inquiry)
+[👉 Get Expert JEE Advanced Counselling Support!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. What JEE Advanced rank is needed for IIT Delhi CSE?**
@@ -110,6 +110,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

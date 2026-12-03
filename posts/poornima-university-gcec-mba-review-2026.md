@@ -36,7 +36,7 @@ faqs:
       Students can get up to **9 paper exemptions** out of the 13 required for
       ACCA (UK) certification, saving nearly 2 years of study time.
   - question: What is the intake for the GCEC MBA 2026 batch?
-    answer: "They maintain a selective, smaller batch size to ensure personalized mentorship for startup ideas and placement grooming.\n\n[\U0001F449 Compare GCEC with Other Jaipur B-Schools!](/tools/college-comparison)\n\n**Ready to Build Your Own Empire?**\nAt **CareerWithMohit**, we help you identify the right \"Niche\" colleges that match your specific career goals in Finance or Entrepreneurship.\n\n[\U0001F449 Book a Personalized Admission Audit!](/inquiry)"
+    answer: "They maintain a selective, smaller batch size to ensure personalized mentorship for startup ideas and placement grooming.\n\n[\U0001F449 Compare GCEC with Other Jaipur B-Schools!](/tools/college-comparison/)\n\n**Ready to Build Your Own Empire?**\nAt **CareerWithMohit**, we help you identify the right \"Niche\" colleges that match your specific career goals in Finance or Entrepreneurship.\n\n[\U0001F449 Book a Personalized Admission Audit!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -108,12 +108,12 @@ Students can get up to **9 paper exemptions** out of the 13 required for ACCA (U
 **3. What is the intake for the GCEC MBA 2026 batch?**
 They maintain a selective, smaller batch size to ensure personalized mentorship for startup ideas and placement grooming.
 
-[👉 Compare GCEC with Other Jaipur B-Schools!](/tools/college-comparison)
+[👉 Compare GCEC with Other Jaipur B-Schools!](/tools/college-comparison/)
 
 **Ready to Build Your Own Empire?**
 At **CareerWithMohit**, we help you identify the right "Niche" colleges that match your specific career goals in Finance or Entrepreneurship.
 
-[👉 Book a Personalized Admission Audit!](/inquiry)
+[👉 Book a Personalized Admission Audit!](/inquiry/)
 
 
 
@@ -123,6 +123,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

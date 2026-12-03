@@ -52,7 +52,7 @@ Here is the complete guide to the **CAT 2026 Exam Date, Registration Date, Fee, 
 
 > 🎯 **Aiming for a 99+ Percentile? Test your readiness now!**
 > 
-> [👉 Start Your Free CAT 2026 Mock Test Now](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Start Your Free CAT 2026 Mock Test Now](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
@@ -145,7 +145,7 @@ With the CAT exam scheduled for November, the mid-year window is the perfect tim
 
 **Confused about your MBA options, profile evaluation, or CAT preparation strategy?**
 
-[👉 Get Free Expert Profile Analysis and Career Counselling from Mohit Jain](/inquiry)
+[👉 Get Free Expert Profile Analysis and Career Counselling from Mohit Jain](/inquiry/)
 
 ---
 
@@ -167,6 +167,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

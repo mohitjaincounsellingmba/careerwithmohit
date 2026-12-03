@@ -107,7 +107,7 @@ Unlike Indore, Rohtak and JIPMAT have dedicated LR sections.
 ## 📞 Get Expert IPMAT Mentorship
 Confused between **IIM Indore vs Rohtak**? Or struggling with **higher math**? Our mentors are IIM graduates who have walked this path and can guide you to success.
 
-[👉 Book a Free IPMAT Strategy Call](/inquiry) | [💬 WhatsApp our Expert](https://wa.me/919560020771)
+[👉 Book a Free IPMAT Strategy Call](/inquiry/) | [💬 WhatsApp our Expert](https://wa.me/919560020771)
 
 ---
 
@@ -126,7 +126,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 ---
 
 ### 🚀 Boost Your Preparation
-Ready to test your level? **[Access our Free IPMAT Mock Test Hub](/mock-tests)** to practice with real exam-level questions and time tracking.
+Ready to test your level? **[Access our Free IPMAT Mock Test Hub](/mock-tests/)** to practice with real exam-level questions and time tracking.
 
 
 Source: Shiksha.com

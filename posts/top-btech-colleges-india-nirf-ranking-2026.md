@@ -204,7 +204,7 @@ For CSE and electronics in private sector placements, [BITS Pilani](/colleges/bi
 
 ---
 
-**[👉 Get expert counselling to choose the right B.Tech college for your JEE rank & budget!](/inquiry)**
+**[👉 Get expert counselling to choose the right B.Tech college for your JEE rank & budget!](/inquiry/)**
 
 
 
@@ -214,6 +214,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

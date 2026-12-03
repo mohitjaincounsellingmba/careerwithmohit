@@ -69,7 +69,7 @@ Here are top business schools that offer admissions based on overall profile (10
 ### ⚠️ Warning Regarding Direct Admissions
 Beware of unauthorized consultants claiming to guarantee seats. Always verify the college's AICTE approvals and deal with official representatives.
 
-[👉 Consult Mohit Jain for Direct Admission Profile Review](/mba-pgdm-admission-2027)
+[👉 Consult Mohit Jain for Direct Admission Profile Review](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -89,6 +89,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

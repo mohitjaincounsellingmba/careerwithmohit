@@ -133,12 +133,12 @@ Confused between **Career Point vs MIMT**? Or wondering if a distance degree fro
 
 Our experts help you find the right fit based on your profile, budget, and career goals.
 
-[👉 Book a Free Consultation](/inquiry) | [💬 Chat on WhatsApp](https://wa.me/9199114400)
+[👉 Book a Free Consultation](/inquiry/) | [💬 Chat on WhatsApp](https://wa.me/9199114400)
 
 ---
 
 ### 🚀 Prepare for Management Entrance Exams
-Planning to target top-tier BBA programs across India? **[Access our Free Mock Test Hub](/mock-tests)** to practice for CUET, IPMAT, and more with real-time performance tracking.
+Planning to target top-tier BBA programs across India? **[Access our Free Mock Test Hub](/mock-tests/)** to practice for CUET, IPMAT, and more with real-time performance tracking.
 
 ---
 

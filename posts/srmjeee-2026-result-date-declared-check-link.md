@@ -163,7 +163,7 @@ A: SRM Kattankulathur alone has 10,000+ seats across all branches, making it one
 
 **Need help deciding between SRM and other colleges after your result?**
 
-[📞 Book a Free Counselling Session with Mohit](/inquiry)
+[📞 Book a Free Counselling Session with Mohit](/inquiry/)
 
 ---
 
@@ -192,6 +192,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

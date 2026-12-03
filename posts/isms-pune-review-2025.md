@@ -58,7 +58,7 @@ ISMS (International School of Management Studies) Pune is known for its strong e
 ### **Fee Structure:**
 The total fee for the PGDM program is approximately **₹7.50 Lakhs**. Given the salary benchmarks, it is a highly reliable mid-tier institution for students focusing on Marketing and Finance.
 
-[👉 Get [ISMS Pune](/colleges/isms-pune/) admission assistance and fee details!](/inquiry)
+[👉 Get [ISMS Pune](/colleges/isms-pune/) admission assistance and fee details!](/inquiry/)
 
 ---
 
@@ -82,7 +82,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

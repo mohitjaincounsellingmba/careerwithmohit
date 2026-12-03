@@ -53,7 +53,7 @@ state: Delhi NCR
 > - **Expected Cutoff Thresholds**: 650+ Composite Score (95+%ile) for Tier-1 (PUMBA, Welingkar); 600+ Composite (90+%ile) for BIMTECH and XIME; 520+ Composite (80+%ile) for Jaipuria, JIMS, NDIM.
 > - **Free Practice Engine**: Full 150-question 120-minute CBT mock test available on CareerWithMohit with composite score out of 800.
 
-[MockTestCard title="Take Free September MAT Full-Length CBT Mock Test" link="/tools/mat-mock-test" questions="150 Questions" time="120 Mins"]
+[MockTestCard title="Take Free September MAT Full-Length CBT Mock Test" link="/tools/mat-mock-test/" questions="150 Questions" time="120 Mins"]
 
 The **September MAT 2026 Exam (Management Aptitude Test)** is one of the most strategic national entrance tests for graduates aiming for **MBA and PGDM Admissions 2027–2029**. Conducted by the **All India Management Association (AIMA)**, the September session gives candidates a powerful first-mover advantage to secure admissions and scholarship seats in top-tier private B-Schools before the rush of CAT and XAT.
 
@@ -98,7 +98,7 @@ The **September MAT 2026 Exam (Management Aptitude Test)** is one of the most st
 
 > 🚀 **Test your readiness for September MAT with real CBT countdown simulation!**
 >
-> [👉 **Take Free 150-Question MAT CBT Mock Test Now**](https://careerwithmohit.online/tools/mat-mock-test/)
+> [👉 **Take Free 150-Question MAT CBT Mock Test Now**](https://www.careerwithmohit.online/tools/mat-mock-test/)
 >
 > *Instant Composite Score out of 800 • Percentile Predictor • Step-by-Step Explanations.*
 

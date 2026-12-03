@@ -139,7 +139,7 @@ The 5-year CET is usually in **May**, and the 3-year CET is in **June**.
 **Dreaming of a Legal Career in Fort or BKC?**
 Mumbai is about the hustle. Don't waste your years at a college without a law firm connection. Mohit Jain provides a "Financial District Legal Audit"—helping you pick the college that actually gets you into the offices of AZB, Trilegal, or the Bombay High Court.
 
-[👉 Book My Mumbai Law Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Mumbai Law Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -149,6 +149,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

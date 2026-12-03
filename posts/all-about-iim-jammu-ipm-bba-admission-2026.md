@@ -83,12 +83,12 @@ The intake is approximately 120 seats for the 2027–2029 intake.
 **Confused between IIM Jammu and IIM Bodh Gaya?**
 Both use the JIPMAT exam but have different campus cultures and location advantages. Mohit Jain’s "JIPMAT Preference Guide" helps you rank these colleges correctly during the application process.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

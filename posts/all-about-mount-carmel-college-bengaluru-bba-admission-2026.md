@@ -77,7 +77,7 @@ No, all students must qualify for the entrance test and interview to secure a se
 **Preparing for your first ever College Interview?**
 MCC's interview panel looks for confidence and a clear vision. Mohit Jain’s "BBA Interview Prep" helps you articulate your goals and stand out from the competition.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -89,6 +89,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

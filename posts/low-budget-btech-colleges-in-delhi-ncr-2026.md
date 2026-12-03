@@ -130,7 +130,7 @@ When choosing a low-budget college, pay close attention to the following paramet
 **Need Help Comparing Your Shortlisted B.Tech Colleges?**
 Finding the right balance between budget, location, and placement can be difficult. At **CareerWithMohit**, we evaluate your 12th percentage and JEE Main rank to match you with the highest-ROI colleges in the region.
 
-[👉 Get Free B.Tech Admission Audit & Counselling!](/inquiry)
+[👉 Get Free B.Tech Admission Audit & Counselling!](/inquiry/)
 
 ---
 
@@ -153,6 +153,6 @@ Source: College Portals, Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

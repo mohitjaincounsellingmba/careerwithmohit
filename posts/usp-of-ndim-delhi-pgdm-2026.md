@@ -289,19 +289,19 @@ At **CareerWithMohit**, we've counselled hundreds of students into NDIM, and the
 
 ---
 
-[👉 Apply to NDIM Delhi — Get Free Admission Guidance](/inquiry)
+[👉 Apply to NDIM Delhi — Get Free Admission Guidance](/inquiry/)
 
-[👉 Compare NDIM with Other Top B-Schools](/tools/college-comparison)
+[👉 Compare NDIM with Other Top B-Schools](/tools/college-comparison/)
 
 [👉 Explore Top MBA Colleges in Delhi NCR 2026](/blog/best-mba-colleges-in-delhi-2026/)
 
-[👉 Check Your NDIM Eligibility Using CAT/CMAT Score](/tools/college-comparison)
+[👉 Check Your NDIM Eligibility Using CAT/CMAT Score](/tools/college-comparison/)
 
 ---
 
 ### 🚀 Boost Your MBA Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

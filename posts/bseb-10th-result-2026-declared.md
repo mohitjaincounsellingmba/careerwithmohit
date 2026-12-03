@@ -100,7 +100,7 @@ Ensure that the following details on your provisional result are correct. If you
 **Looking for Career Guidance?**
 Choosing between Science, Commerce, and Arts after 10th can be overwhelming. At **CareerWithMohit**, we help students identify their strengths and map out a successful path towards rewarding careers in MBA, B.Tech, or Government jobs.
 
-[👉 Connect with our expert counselors for free guidance!](/inquiry)
+[👉 Connect with our expert counselors for free guidance!](/inquiry/)
 
 ---
 
@@ -124,6 +124,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

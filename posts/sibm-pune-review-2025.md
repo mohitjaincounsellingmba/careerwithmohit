@@ -35,7 +35,7 @@ faqs:
       The total academic fee for the 2-year MBA program is approximately
       **₹27.77 Lakhs**.
   - question: 'Does [SIBM Pune](/colleges/sibm-pune/) have 100% placements?'
-    answer: "Yes, [SIBM Pune](/colleges/sibm-pune/) consistently achieves **100% placements** with top-tier companies across consulting, finance, and FMCG.\n\n[\U0001F449 Check your [SIBM Pune](/colleges/sibm-pune/) admission chances based on SNAP score!](/inquiry)"
+    answer: "Yes, [SIBM Pune](/colleges/sibm-pune/) consistently achieves **100% placements** with top-tier companies across consulting, finance, and FMCG.\n\n[\U0001F449 Check your [SIBM Pune](/colleges/sibm-pune/) admission chances based on SNAP score!](/inquiry/)"
 location: Pune
 state: Maharashtra
 ---
@@ -89,7 +89,7 @@ The total academic fee for the 2-year MBA program is approximately **₹27.77 La
 ### 4. Does [SIBM Pune](/colleges/sibm-pune/) have 100% placements?
 Yes, [SIBM Pune](/colleges/sibm-pune/) consistently achieves **100% placements** with top-tier companies across consulting, finance, and FMCG.
 
-[👉 Check your [SIBM Pune](/colleges/sibm-pune/) admission chances based on SNAP score!](/inquiry)
+[👉 Check your [SIBM Pune](/colleges/sibm-pune/) admission chances based on SNAP score!](/inquiry/)
 
 
 
@@ -99,6 +99,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

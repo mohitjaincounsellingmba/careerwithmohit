@@ -86,12 +86,12 @@ Located in Tathawade, Akemi is known for its personalized mentoring. It’s a so
 ### 2. [ASM IIBR](/colleges/asm-iibr/) (MBA / PGDM)
 Part of the legacy ASM Group, IIBR offers industry-integrated programs with certifications from AWS, SAP, and Microsoft.
 - **Best For:** IT & Supply Chain Management.
-- **[Read Detailed [ASM IIBR](/colleges/asm-iibr/) Review](/blog/asm-iibr-review-2025)**
+- **[Read Detailed [ASM IIBR](/colleges/asm-iibr/) Review](/blog/asm-iibr-review-2025/)**
 
 ### 3. [RIIM Pune](/colleges/riim-pune/) (MBA / PGDM)
 RIIM is famous for its "Corporate Residency" program and heavy emphasis on soft skills and personality development.
 - **Best For:** High ROI and Sales roles.
-- **[Read Detailed [RIIM Pune](/colleges/riim-pune/) Review](/blog/riim-pune-review-2025)**
+- **[Read Detailed [RIIM Pune](/colleges/riim-pune/) Review](/blog/riim-pune-review-2025/)**
 
 ### 4. [ISMS Pune](/colleges/isms-pune/) (MBA / PGDM)
 ISMS positions itself as an "International" school. While the building is compact, they focus heavily on grooming students for MNC roles.
@@ -143,7 +143,7 @@ While these colleges are great for starting your career, here is what you need t
 **Confused about which Pune college is right for you?** 
 Don't rely on brochures alone. Speak to someone who has visited these campuses and tracked their placements for years.
 
-[👉 Book My Free Career Counseling Session](/inquiry) | [💬 Chat with Mohit on WhatsApp](/inquiry)
+[👉 Book My Free Career Counseling Session](/inquiry/) | [💬 Chat with Mohit on WhatsApp](/inquiry/)
 
 ---
 
@@ -167,7 +167,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

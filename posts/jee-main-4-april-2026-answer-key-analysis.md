@@ -102,7 +102,7 @@ Now that you have completed the April 4 shift, here’s how to plan for your eng
 **Need help with your B.Tech journey?**
 Choosing the right engineering college is a life-changing decision. Get expert guidance and personalized counselling to secure your seat in the best colleges.
 
-[👉 Get Admission Guidance!](/inquiry) | [💬 Talk to Our Expert on WhatsApp](https://wa.me/919560020771)
+[👉 Get Admission Guidance!](/inquiry/) | [💬 Talk to Our Expert on WhatsApp](https://wa.me/919560020771)
 
 ---
 
@@ -126,6 +126,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

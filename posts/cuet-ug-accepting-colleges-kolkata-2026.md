@@ -81,7 +81,7 @@ Offers a wide variety of management and computer application courses.
 *   **Affordability:** Low cost of living compared to Delhi, Mumbai, or Bangalore.
 *   **Education:** A wide array of multidisciplinary and liberal arts courses.
 
-[👉 Get Kolkata CUET Admission Assistance](/inquiry)
+[👉 Get Kolkata CUET Admission Assistance](/inquiry/)
 [👉 View Full Citywise University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about which Kolkata college fits your profile? Link up with our CUET consultants for free!**
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

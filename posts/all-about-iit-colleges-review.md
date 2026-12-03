@@ -97,7 +97,7 @@ IITs attract global tech giants, high-frequency trading (HFT) firms, and top-tie
 **Our Verdict:** There is no debate. If you clear JEE Advanced with a rank good enough for an old IIT or even a core branch in a newer IIT (like Hyderabad, Indore, or BHU), you take it. The ROI, the networking, and the respect commanded by the IIT tag are unparalleled.
 
 ---
-[👉 Thinking about dropping a year for JEE Advanced? Talk to our expert counsellors to plan your strategy!](/inquiry)
+[👉 Thinking about dropping a year for JEE Advanced? Talk to our expert counsellors to plan your strategy!](/inquiry/)
 
 ---
 
@@ -121,7 +121,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

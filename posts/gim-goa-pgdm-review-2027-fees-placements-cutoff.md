@@ -43,7 +43,7 @@ state: Goa
 
 [InquiryCard title="Get Free MBA / PGDM Admission Guidance 2027" description="Compare top tier MBA colleges (fees, CAT/XAT/GMAT cutoffs, placements, profile shortlisting) with expert counselor Mohit Jain." cta="Get Free Counselling" type="admission"]
 
-When management aspirants shortlist premier non-IIM and top-tier private business schools in India, **[Goa Institute of Management (GIM)](/inquiry)** consistently features as a premier target institution. With its established academic credentials, **AACSB, AMBA, NBA Accredited** accreditations, and distinguished **NIRF Management Rank #33 (Top 35 B-Schools in India)**, the institute draws thousands of competitive applicants each admissions season.
+When management aspirants shortlist premier non-IIM and top-tier private business schools in India, **[Goa Institute of Management (GIM)](/inquiry/)** consistently features as a premier target institution. With its established academic credentials, **AACSB, AMBA, NBA Accredited** accreditations, and distinguished **NIRF Management Rank #33 (Top 35 B-Schools in India)**, the institute draws thousands of competitive applicants each admissions season.
 
 However, with escalating educational investments, shifting corporate hiring patterns, and rigorous entrance exam benchmarks, selecting the right business school demands an unvarnished examination of fees, median salary distributions, and campus ground reality. 
 
@@ -192,7 +192,7 @@ The overall average CTC for the institute is ₹15.00 to ₹15.20 LPA, with top 
 
 **Final Verdict**: For aspirants targeting top-tier management education with guaranteed corporate recognition, high faculty standards, and reliable placement trajectories, **Goa Institute of Management (GIM)** stands as an outstanding investment. If your entrance test scores and profile align with the expected cutoffs, submitting an early application will significantly maximize your interview shortlisting prospects.
 
-[👉 Book Free 1-on-1 Profile Counselling with Mohit Jain](/inquiry) | [👉 Explore Premium MBA Mock Test Series 2026](/mock-tests)
+[👉 Book Free 1-on-1 Profile Counselling with Mohit Jain](/inquiry/) | [👉 Explore Premium MBA Mock Test Series 2026](/mock-tests/)
 
 ---
 

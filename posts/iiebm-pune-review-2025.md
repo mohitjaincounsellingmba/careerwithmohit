@@ -58,7 +58,7 @@ state: Delhi NCR
 ### **Fee Structure:**
 The total tuition fee is **₹9.15 Lakhs** for PGDM and **₹11.9 Lakhs** for the specialized SAP integrated program. If you are looking for a tech-heavy management career, IIEBM is a standout choice.
 
-[👉 Learn more about the SAP advantage at IIEBM Pune!](/inquiry)
+[👉 Learn more about the SAP advantage at IIEBM Pune!](/inquiry/)
 
 ---
 
@@ -82,7 +82,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

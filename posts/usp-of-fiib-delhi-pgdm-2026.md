@@ -245,7 +245,7 @@ FIIB typically accepts candidates with 60–75 percentile in CAT/XAT, along with
 
 ---
 
-[👉 Apply to FIIB Delhi — Get Free Admission Guidance](/inquiry)
+[👉 Apply to FIIB Delhi — Get Free Admission Guidance](/inquiry/)
 
 [👉 Compare FIIB with NDIM, FOSTIIMA & More](/blog/all-about-fiib/)
 
@@ -255,7 +255,7 @@ FIIB typically accepts candidates with 60–75 percentile in CAT/XAT, along with
 
 ### 🚀 Boost Your MBA Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

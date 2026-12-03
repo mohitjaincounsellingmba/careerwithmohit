@@ -56,7 +56,7 @@ If you are aiming to start your MBA journey in 2027, keeping track of the **CAT 
 
 > 🎯 **Measure Your Preparation Level Today**
 >
-> [👉 Try Our Free CAT 2026 Full-Length Mock Test Now](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Try Our Free CAT 2026 Full-Length Mock Test Now](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
@@ -156,6 +156,6 @@ You will need a scanned passport-size photograph, your signature, category certi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

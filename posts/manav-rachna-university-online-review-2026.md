@@ -57,7 +57,7 @@ As we move into the 2026-27 academy session, Manav Rachna University Online is a
 | **Starting Fee** | Approx. ₹35,000 - ₹55,000 per semester |
 | **Key Advantage** | High-Quality Technical Heritage + Strongest Faridabad Brand |
 
-👉 **[Launch Your Admission Journey at Manav Rachna University Online](/inquiry)**
+👉 **[Launch Your Admission Journey at Manav Rachna University Online](/inquiry/)**
 
 
 
@@ -95,11 +95,11 @@ Yes. All online programs from Manav Rachna University are **UGC-DEB approved** a
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Faridabad Hub:** Read about the [Top-10 Online MBAs in Haryana](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **Faridabad Hub:** Read about the [Top-10 Online MBAs in Haryana](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for Manav Rachna Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for Manav Rachna Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -124,7 +124,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

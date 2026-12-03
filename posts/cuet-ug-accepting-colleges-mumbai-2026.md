@@ -85,7 +85,7 @@ Integrating CUET scores for plusieurs professional courses and engineering progr
 *   **Specializations:** From Media and Fashion to Marine Engineering and Social Work, Mumbai has it all.
 *   **Campus Life:** Vibrant, inclusive, and cosmopolitan atmosphere.
 
-[👉 Get Mumbai CUET Admission Assistance](/inquiry)
+[👉 Get Mumbai CUET Admission Assistance](/inquiry/)
 [👉 View Full Citywise University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about subject requirements for Mumbai colleges? Link up with our CUET consultants for free!**
@@ -112,7 +112,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

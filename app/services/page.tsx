@@ -20,7 +20,7 @@ const SERVICES = [
     description: "Strategic guidance for top-tier management programs.", 
     color: "bg-blue-50", 
     accent: "text-primary",
-    href: "/colleges"
+    href: "/colleges/"
   },
   { 
     title: "B.Tech Admission", 
@@ -28,7 +28,7 @@ const SERVICES = [
     description: "Engineering admissions consulting for premier institutes.", 
     color: "bg-emerald-50", 
     accent: "text-secondary",
-    href: "/colleges"
+    href: "/colleges/"
   },
   { 
     title: "BBA/BCA Admission", 
@@ -36,7 +36,7 @@ const SERVICES = [
     description: "Foundation mapping for early professional degrees.", 
     color: "bg-amber-50", 
     accent: "text-accent",
-    href: "/colleges"
+    href: "/colleges/"
   },
   { 
     title: "Online MBA", 
@@ -44,7 +44,7 @@ const SERVICES = [
     description: "Navigating flexible, global management education.", 
     color: "bg-purple-50", 
     accent: "text-purple-600",
-    href: "/online-degree-certification"
+    href: "/online-degree-certification/"
   },
   { 
     title: "Abroad Education", 
@@ -52,7 +52,7 @@ const SERVICES = [
     description: "Comprehensive guidance for international university admissions.", 
     color: "bg-rose-50", 
     accent: "text-rose-600",
-    href: "/inquiry"
+    href: "/inquiry/"
   },
   { 
     title: "Internship Support", 
@@ -60,7 +60,7 @@ const SERVICES = [
     description: "Securing high-impact internships to build your profile.", 
     color: "bg-cyan-50", 
     accent: "text-cyan-600",
-    href: "/internships"
+    href: "/internships/"
   },
   { 
     title: "Placement Support", 
@@ -68,7 +68,7 @@ const SERVICES = [
     description: "End-to-end interview prep and placement strategy.", 
     color: "bg-indigo-50", 
     accent: "text-indigo-600",
-    href: "/jobs"
+    href: "/jobs/"
   },
   { 
     title: "Scholarship Support", 
@@ -76,7 +76,7 @@ const SERVICES = [
     description: "Identifying and applying for merit and need-based aid.", 
     color: "bg-fuchsia-50", 
     accent: "text-fuchsia-600",
-    href: "/inquiry"
+    href: "/inquiry/"
   },
 ];
 

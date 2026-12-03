@@ -59,7 +59,7 @@ Here is a comprehensive review of the JKBS Gurgaon PGDM DABI program, covering i
 >
 > Get specialized admission guidance, details on scholarships, and profile screening for the JKBS DABI program.
 > 
-> [👉 Connect with Our Admission Experts Now](/inquiry)
+> [👉 Connect with Our Admission Experts Now](/inquiry/)
 
 ---
 
@@ -148,7 +148,7 @@ JKBS uses a holistic selection matrix designed to evaluate logic, analytical cla
 
 ---
 
-[👉 Still not sure if you have the math background for Data Analytics? Connect with our counselors for a free profile evaluation!](/inquiry)
+[👉 Still not sure if you have the math background for Data Analytics? Connect with our counselors for a free profile evaluation!](/inquiry/)
 
 ---
 
@@ -173,7 +173,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

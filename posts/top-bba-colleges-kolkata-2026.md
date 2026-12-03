@@ -97,7 +97,7 @@ If you seek a corporate job in East India, **NSHM** and **JD Birla** offer great
 ## 📞 Still Deciding on BBA in Kolkata?
 Choosing a college is the first step toward your CEO journey. Let's make sure it's the right one.
 
-[👉 Build My Kolkata Roadmap](/inquiry) | [💬 Schedule a Private Counselling Session](/inquiry)
+[👉 Build My Kolkata Roadmap](/inquiry/) | [💬 Schedule a Private Counselling Session](/inquiry/)
 
 ---
 
@@ -121,6 +121,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

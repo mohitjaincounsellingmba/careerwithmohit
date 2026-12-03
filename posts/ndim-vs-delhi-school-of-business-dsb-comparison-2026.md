@@ -36,7 +36,7 @@ faqs:
       **₹9.5 Lakhs to ₹12.5 Lakhs**, with top performers frequently exceeding
       ₹18 Lakhs.
   - question: Does NDIM have foreign tie-ups?
-    answer: "Yes. NDIM has unique collaborations, including the \"Japan-India Institute for Manufacturing\" (JIM), offering students international perspectives and specialized technical-management training.\n\n[\U0001F449 Compare NDIM with FOSTIIMA and IMI!](/tools/college-comparison)\n\n**Make the Legacy Move.**\nAt **CareerWithMohit**, we help you navigate the noisy MBA market to find an institution that actually builds your future brand.\n\n[\U0001F449 Get Expert Admission Help for NDIM!](/inquiry)"
+    answer: "Yes. NDIM has unique collaborations, including the \"Japan-India Institute for Manufacturing\" (JIM), offering students international perspectives and specialized technical-management training.\n\n[\U0001F449 Compare NDIM with FOSTIIMA and IMI!](/tools/college-comparison/)\n\n**Make the Legacy Move.**\nAt **CareerWithMohit**, we help you navigate the noisy MBA market to find an institution that actually builds your future brand.\n\n[\U0001F449 Get Expert Admission Help for NDIM!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -104,12 +104,12 @@ The average package for the 2027–29 batch is projected to range from **₹9.5 
 **3. Does NDIM have foreign tie-ups?**
 Yes. NDIM has unique collaborations, including the "Japan-India Institute for Manufacturing" (JIM), offering students international perspectives and specialized technical-management training.
 
-[👉 Compare NDIM with FOSTIIMA and IMI!](/tools/college-comparison)
+[👉 Compare NDIM with FOSTIIMA and IMI!](/tools/college-comparison/)
 
 **Make the Legacy Move.**
 At **CareerWithMohit**, we help you navigate the noisy MBA market to find an institution that actually builds your future brand.
 
-[👉 Get Expert Admission Help for NDIM!](/inquiry)
+[👉 Get Expert Admission Help for NDIM!](/inquiry/)
 
 
 
@@ -119,6 +119,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

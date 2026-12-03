@@ -207,7 +207,7 @@ If you are aiming to join Apeejay Business School for the 2027–29 batch, follo
 
 **Apeejay Business School (ASM Dwarka)** successfully combines a **50+ year legacy of academic excellence** with **modern, AI-driven corporate readiness**. With a competitive fee structure (~₹9.70 Lakhs inclusive of a laptop), robust average placement packages (**₹8.30 LPA - ₹8.89 LPA**), and strong ties with top-tier MNCs like Deloitte, EY, and Amazon, it stands out as one of the most reliable ROI management choices in Delhi NCR.
 
-[👉 Build Your Admission Strategy with Mohit Jain](/inquiry) | [💬 WhatsApp our Counseling Desk](https://wa.me/919560020771)
+[👉 Build Your Admission Strategy with Mohit Jain](/inquiry/) | [💬 WhatsApp our Counseling Desk](https://wa.me/919560020771)
 
 ---
 
@@ -239,4 +239,4 @@ Yes, the 2-Year Full-Time PGDM program at ASM Dwarka is approved by AICTE, accre
 
 ### 🚀 Boost Your MBA Preparation
 
-Looking to score high in CAT, XAT, MAT, or CMAT? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking to score high in CAT, XAT, MAT, or CMAT? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.

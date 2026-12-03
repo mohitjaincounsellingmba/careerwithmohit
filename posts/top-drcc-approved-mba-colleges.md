@@ -91,7 +91,7 @@ Delhi NCR boasts the largest concentration of DRCC-eligible private B-schools, o
 *   **[Galgotias University](/colleges/galgotias-university/)** – Greater Noida
 *   **[Sharda University](/colleges/sharda-greater-noida/) (School of Business Studies)** – Greater Noida
 *   **GL Bajaj Institute of Management & Technology** – Greater Noida
-*   **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)** – Greater Noida
+*   **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)** – Greater Noida
 *   **Noida Institute of Engineering & Technology (NIET)** – Greater Noida
 *   **[Bennett University](/colleges/bennett-greater-noida/)** – Greater Noida
 *   **[Lloyd Business School](/colleges/lloyd-business-school-greater-noida/)** – Greater Noida
@@ -198,6 +198,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

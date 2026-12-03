@@ -112,7 +112,7 @@ If you are passionate about news, storytelling, and media production.
 ### Final Thoughts
 Your success in the arts stream depends on your ability to communicate, think critically, and adapt to new digital tools. The possibilities are endless in 2026.
 
-**Confused about which course is right for you?** Drop a message for a [personalized career counselling session](/inquiry)!
+**Confused about which course is right for you?** Drop a message for a [personalized career counselling session](/inquiry/)!
 
 ---
 
@@ -135,6 +135,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

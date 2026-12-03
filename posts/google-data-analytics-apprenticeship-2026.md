@@ -224,7 +224,7 @@ Follow these step-by-step instructions to submit your application securely:
 *   [B.Tech Specializations 2026: Best Branches, High Salary & Future Scope](/blog/btech-specializations-skills-salary-2026-guide/)
 *   [Top 100 MNC Career Links in India](/blog/top-100-mnc-career-links-india/)
 
-[👉 Get Personalised Career Guidance Today!](/inquiry)
+[👉 Get Personalised Career Guidance Today!](/inquiry/)
 
 ---
 
@@ -249,6 +249,6 @@ The apprenticeship is an in-person, full-time program offered across major Googl
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

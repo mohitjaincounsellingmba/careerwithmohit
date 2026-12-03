@@ -35,7 +35,7 @@ faqs:
       Always ask the admission counselor: "Will I have a dedicated placement
       cell for MY campus?"
   - question: Is "Centralized Placement" different from "Pool Placement"?
-    answer: "They are essentially the same. \"Centralized\" means the main campus placement cell manages everyone, which leads to the high-volume competition mentioned above.\n\n[\U0001F449 Check Our Honest College Comparison Tool!](/tools/college-comparison)\n\n**Stop Being a Serial Number.**\nAt **CareerWithMohit**, we help you find \"Independent\" colleges where you get personal attention and honest career growth.\n\n[\U0001F449 Get an Honest Review of Your Shortlisted Colleges!](/inquiry)"
+    answer: "They are essentially the same. \"Centralized\" means the main campus placement cell manages everyone, which leads to the high-volume competition mentioned above.\n\n[\U0001F449 Check Our Honest College Comparison Tool!](/tools/college-comparison/)\n\n**Stop Being a Serial Number.**\nAt **CareerWithMohit**, we help you find \"Independent\" colleges where you get personal attention and honest career growth.\n\n[\U0001F449 Get an Honest Review of Your Shortlisted Colleges!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -121,12 +121,12 @@ As listed above, major names include Amity, Christ, IBS, and Jaipuria. Always as
 **3. Is "Centralized Placement" different from "Pool Placement"?**
 They are essentially the same. "Centralized" means the main campus placement cell manages everyone, which leads to the high-volume competition mentioned above.
 
-[👉 Check Our Honest College Comparison Tool!](/tools/college-comparison)
+[👉 Check Our Honest College Comparison Tool!](/tools/college-comparison/)
 
 **Stop Being a Serial Number.**
 At **CareerWithMohit**, we help you find "Independent" colleges where you get personal attention and honest career growth.
 
-[👉 Get an Honest Review of Your Shortlisted Colleges!](/inquiry)
+[👉 Get an Honest Review of Your Shortlisted Colleges!](/inquiry/)
 
 
 
@@ -136,7 +136,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

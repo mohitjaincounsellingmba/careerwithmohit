@@ -143,7 +143,7 @@ Top Tier-1 applications close by December. Tier-2 and private colleges continue 
 **Planning your Delhi NCR admission?**
 NCR is a jungle of colleges. Some are gold, some are just glass. Mohit Jain provides a verified, data-backed filter for every B-school in the capital region.
 
-[👉 Book My Delhi NCR Admission Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Delhi NCR Admission Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -153,6 +153,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

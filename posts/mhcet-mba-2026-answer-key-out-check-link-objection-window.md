@@ -101,7 +101,7 @@ Since MHCET 2026 Phase 1 was reported to be of moderate difficulty, the cutoffs 
 | **Welingkar, Mumbai** | 99.40+ | 132+ |
 | **COEP, Pune** | 99.20+ | 128+ |
 
-[👉 Check Now: MHCET MBA 2026 Marks vs Percentile Calculator](/calculator/mhcet-mba-2026)
+[👉 Check Now: MHCET MBA 2026 Marks vs Percentile Calculator](/calculator/mhcet-mba-2026/)
 
 ---
 
@@ -151,6 +151,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

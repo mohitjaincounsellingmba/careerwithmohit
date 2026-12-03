@@ -39,7 +39,7 @@ faqs:
 ---
 Scoring a Band 7.0 or higher in the IELTS Academic exam is the golden ticket for students and professionals aiming to study or work in top destinations like the USA, UK, Canada, and Australia. The difference between a Band 6.0 and a 7.5 often comes down to **strategic execution** and familiarity with the exam format.
 
-[MockTestCard title="Free IELTS Academic Full CBT Mock Test 2026" link="/ielts-mock-test" questions="80 Questions" time="165 Mins"]
+[MockTestCard title="Free IELTS Academic Full CBT Mock Test 2026" link="/tools/ielts-mock-test/" questions="80 Questions" time="165 Mins"]
 
 In 2026, university admissions are more competitive than ever, and a high IELTS score is non-negotiable. To help you bridge the gap, we have launched a **[Free IELTS Academic 2026 Mock Test](/blog/best-mock-tests-for-cat-nmat-xat-snap-mba-entrance-2026/)** that simulates the exact exam pressure and question patterns.
 
@@ -49,7 +49,7 @@ Here is your 3-step blueprint to mastering IELTS 2026 using realistic mocks.
 
 > 🚀 **Ready to test your English proficiency?**
 >
-> [👉 Take the Full-Length IELTS 2026 Mock Test Now](/tools/mock-test/ielts)
+> [👉 Take the Full-Length IELTS 2026 Mock Test Now](/tools/ielts-mock-test/)
 
 ---
 
@@ -85,4 +85,4 @@ Yes, all our online mock tests are fully responsive and optimized for mobile, ta
 
 ### 🚀 Boost Your Preparation
 
-Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests)** or check out **[Previous Year Question Papers](/previous-year-papers)** with step-by-step solutions.
+Looking for more test prep resources? **[Explore Our 50+ Free Online Mock Test Series](/mock-tests/)** or check out **[Previous Year Question Papers](/previous-year-papers/)** with step-by-step solutions.

@@ -127,7 +127,7 @@ Usually in **May**, immediately after the CBSE and local board results are decla
 **Planning your Tricity Tech Journey?**
 Chandigarh offers discipline and branding. Don't waste your precious 3 years at a college that doesn't have a software lab. Mohit Jain provides an honest, data-backed audit of Chandigarh tech schools—ensuring you pick a college that is recognized by the global IT world.
 
-[👉 Book My Chandigarh BCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Chandigarh BCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -137,6 +137,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -138,7 +138,7 @@ The Telangana Integrated Common Entrance Test (TS ICET) usually happens in May. 
 **Targeting the Hyderabad Tech Hub?**
 Don't just pick a name from a brochure. Get the ground reality of Hyderabad B-schools—from campus climate to actual placement audit. Mohit Jain provides 1-on-1 verified admission counselling.
 
-[👉 Book My Hyderabad Counselling Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Hyderabad Counselling Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -148,6 +148,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -73,8 +73,8 @@ The Common Admission Test (CAT) is the gateway to India’s top MBA programs. Wi
 | Resource Type | Recommendation |
 |--------------|----------------|
 | **Books** | *How to Prepare for CAT* by Arun Sharma, *Quantitative Aptitude for CAT* by Nishit Sinha, *Word Power Made Easy* (for VARC vocabulary). |
-| **Online Courses** | Unacademy “CAT 2026 Complete Preparation”, BYJU’S CAT Live Classes, or CareerwithMohit’s **[Free MBA Mock Test Series 2026](/mock-tests)** for timed practice. |
-| **Free Mock Tests** | Use the **[Free CAT Mock Test 2026](/mock-tests)** on our site – it mimics the real CAT interface and provides detailed analytics. |
+| **Online Courses** | Unacademy “CAT 2026 Complete Preparation”, BYJU’S CAT Live Classes, or CareerwithMohit’s **[Free MBA Mock Test Series 2026](/mock-tests/)** for timed practice. |
+| **Free Mock Tests** | Use the **[Free CAT Mock Test 2026](/mock-tests/)** on our site – it mimics the real CAT interface and provides detailed analytics. |
 | **Notes & Summaries** | Download our **[CAT 2026 Preparation Strategy & Syllabus](/blog/cat-2026-preparation-strategy-syllabus-dates/)** guide for a quick recap. |
 
 ---
@@ -115,7 +115,7 @@ The Common Admission Test (CAT) is the gateway to India’s top MBA programs. Wi
 ---
 
 ## Call to Action
-Ready to start your CAT 2026 journey? **[Download our free CAT preparation checklist](/inquiry)**, check your potential scores with our **[CAT Score Calculator 2026](/tools/cat-score-calculator/)**, or join the **[Free CAT Mock Test Series 2026](/mock-tests)** to gauge your readiness today.
+Ready to start your CAT 2026 journey? **[Download our free CAT preparation checklist](/inquiry/)**, check your potential scores with our **[CAT Score Calculator 2026](/tools/cat-score-calculator/)**, or join the **[Free CAT Mock Test Series 2026](/mock-tests/)** to gauge your readiness today.
 
 ---
 

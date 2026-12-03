@@ -79,7 +79,7 @@ If a PGDM program is accredited by the **NBA (National Board of Accreditation)**
 ### 🚀 Conclusion: Which should you choose?
 Choose **PGDM** if you want an industry-ready syllabus, dynamic specializations (like FinTech or Digital Marketing), and active corporate internships. Choose **MBA** if you prefer a traditional academic degree or a budget-friendly university-affiliated option.
 
-[💬 Schedule a Career Counseling Session with Mohit Jain](/mba-pgdm-admission-2027)
+[💬 Schedule a Career Counseling Session with Mohit Jain](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -99,6 +99,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

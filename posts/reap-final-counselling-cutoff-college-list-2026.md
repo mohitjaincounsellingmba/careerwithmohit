@@ -147,7 +147,7 @@ Locking your preferences correctly in REAP final counselling can drastically alt
 **Confused About the Choice Locking Order?**
 Locking the wrong colleges can get you stuck in a sub-par institute with low placements. At **CareerWithMohit**, we build custom preference sheets tailored to your domicile status, category, budget, and JEE Main percentile. 
 
-[👉 Get Expert REAP Counselling Guidance!](/inquiry)
+[👉 Get Expert REAP Counselling Guidance!](/inquiry/)
 
 ---
 
@@ -178,6 +178,6 @@ Source: reapraj.com, CEG Rajasthan
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

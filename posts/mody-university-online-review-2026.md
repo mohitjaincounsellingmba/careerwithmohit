@@ -57,7 +57,7 @@ As we move into the 2026-27 academy session, Mody University Online is a top-tie
 | **Starting Fee** | Approx. ₹25,000 - ₹45,000 per semester |
 | **Key Advantage** | High-Quality Academic Heritage + Rajasthan's Best Value Hub |
 
-👉 **[Launch Your Admission Journey at Mody University Online](/inquiry)**
+👉 **[Launch Your Admission Journey at Mody University Online](/inquiry/)**
 
 
 
@@ -95,11 +95,11 @@ Yes. All online programs from Mody University are **UGC-DEB approved** and recog
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [LPU Online 2026](/blog/lpu-online-review-2026/).
-- **Affordable Choice:** Read about the [Top-10 Online MBAs in Rajasthan](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **Affordable Choice:** Read about the [Top-10 Online MBAs in Rajasthan](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Looking for scholarship info or current enrollment deadlines for Mody Online? Talk to our expert counselors today!](/inquiry)
+[👉 Looking for scholarship info or current enrollment deadlines for Mody Online? Talk to our expert counselors today!](/inquiry/)
 
 ---
 
@@ -124,7 +124,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

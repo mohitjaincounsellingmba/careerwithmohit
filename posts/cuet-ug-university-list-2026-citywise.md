@@ -65,7 +65,7 @@ Delhi NCR remains the biggest hub for CUET-based admissions, led by top-tier cen
 
 [👉 Detailed Guide: CUET UG Accepting Colleges in Delhi NCR 2026](/blog/cuet-ug-accepting-colleges-delhi-ncr-2026/)
 
-[👉 Get CUET Counseling for Delhi NCR](/inquiry)
+[👉 Get CUET Counseling for Delhi NCR](/inquiry/)
 
 ---
 
@@ -84,7 +84,7 @@ Mumbai offers a mix of prestigious public institutes and state-of-the-art privat
 
 [👉 Detailed Guide: CUET UG Accepting Colleges in Mumbai 2026](/blog/cuet-ug-accepting-colleges-mumbai-2026/)
 
-[👉 Inquire About Mumbai CUET Admissions](/inquiry)
+[👉 Inquire About Mumbai CUET Admissions](/inquiry/)
 
 ---
 
@@ -98,7 +98,7 @@ Pune, the "Oxford of the East," has several private and deemed universities inte
 
 [👉 Detailed Guide: CUET UG Accepting Colleges in Pune 2026](/blog/cuet-ug-accepting-colleges-pune-2026/)
 
-[👉 Request Counseling for Pune Colleges](/inquiry)
+[👉 Request Counseling for Pune Colleges](/inquiry/)
 
 ---
 
@@ -113,7 +113,7 @@ Jaipur provides some of the best ROI-based private education in North India.
 
 [👉 Detailed Guide: CUET UG Accepting Colleges in Jaipur 2026](/blog/cuet-ug-accepting-colleges-jaipur-2026/)
 
-[👉 Apply to Jaipur Universities via CUET](/inquiry)
+[👉 Apply to Jaipur Universities via CUET](/inquiry/)
 
 ---
 
@@ -128,7 +128,7 @@ The silicon valley of India has a high demand for merit-based admissions through
 
 [👉 Detailed Guide: CUET UG Accepting Colleges in Bangalore 2026](/blog/cuet-ug-accepting-colleges-bangalore-2026/)
 
-[👉 Get Bangalore Admission Guidance](/inquiry)
+[👉 Get Bangalore Admission Guidance](/inquiry/)
 
 ---
 
@@ -139,7 +139,7 @@ The silicon valley of India has a high demand for merit-based admissions through
 
 **Confused about which subject combination to choose for your target university?**
 
-[👉 Connect with our CUET Expert Counsellors for a Free Profile Analysis!](/inquiry)
+[👉 Connect with our CUET Expert Counsellors for a Free Profile Analysis!](/inquiry/)
 
 ---
 
@@ -170,6 +170,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -87,7 +87,7 @@ Explore other top NCR private universities:
 **Confused Between GD Goenka and Amity?**
 GD Goenka is often preferred for its slightly more focused student intake and business-centric campus atmosphere. At **CareerWithMohit**, we help you choose the right private university in Gurugram based on your commuting radius and branch preference.
 
-[👉 Get Expert Admission Guidance for GD Goenka!](/inquiry)
+[👉 Get Expert Admission Guidance for GD Goenka!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is GD Goenka a good college for B.Tech?**
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

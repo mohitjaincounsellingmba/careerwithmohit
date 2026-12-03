@@ -101,12 +101,12 @@ When calculating the Return on Investment for management programs, looking purel
 - **Choose the 1-Year PGPM** if you have **24 to 60 months of corporate work experience**, want to accelerate your career without staying out of the job market for two years, or aim to specialize in strategic Human Resources.
 - **Choose the 2-Year PGDM** if you are a **fresher or have under 2 years of experience**, want a formal AICTE-recognized diploma for government jobs/PhD eligibility, and need a 2-month summer internship to build corporate credentials.
 
-[MockTestCard title="Prepare for SOIL STAT & MBA Aptitude" link="/mock-tests" questions="Mock Test Practice" time="Timed Simulation"]
+[MockTestCard title="Prepare for SOIL STAT & MBA Aptitude" link="/mock-tests/" questions="Mock Test Practice" time="Timed Simulation"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

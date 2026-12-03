@@ -66,8 +66,8 @@ state: Delhi NCR
 
 **Final Verdict**: A top choice for students in Greater Noida who want a prestigious brand name, reliable placements, and a high-quality campus environment.
 
-[👉 Apply to IILM Greater Noida](/inquiry)
-[👉 View More B-Schools in Greater Noida](/colleges)
+[👉 Apply to IILM Greater Noida](/inquiry/)
+[👉 View More B-Schools in Greater Noida](/colleges/)
 
 ---
 
@@ -91,7 +91,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

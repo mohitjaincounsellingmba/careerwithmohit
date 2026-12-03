@@ -269,12 +269,12 @@ Choosing between MAIT, MSIT, EIT, BVCOE, and VIPS depends on your entrance exam 
 
 At **CareerWithMohit**, we provide personalized GGSIPU counselling support, college predictor reports, and management quota admission assistance to help you secure the best seat.
 
-[👉 Get Free GGSIPU Admission & Choice Filling Support](/inquiry) | [👉 Explore All College Reviews](/colleges/ggsipu-delhi/)
+[👉 Get Free GGSIPU Admission & Choice Filling Support](/inquiry/) | [👉 Explore All College Reviews](/colleges/ggsipu-delhi/)
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

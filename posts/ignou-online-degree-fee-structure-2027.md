@@ -103,7 +103,7 @@ For students planning to apply for the 2027 intake session, here is the complete
 
 ## How to Get Admission Guidance
 
-1. Explore the [IGNOU Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/ignou-online).
+1. Explore the [IGNOU Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/ignou-online/).
 2. Connect with Counsellor Mohit Jain for application assistance and subject elective selections.
 
 * **Call Chief Counsellor Mohit Jain**: [+91 95600 20771](tel:+919560020771)
@@ -127,6 +127,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

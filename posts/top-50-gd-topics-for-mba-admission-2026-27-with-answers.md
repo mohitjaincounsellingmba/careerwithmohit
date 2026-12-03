@@ -866,7 +866,7 @@ faqs:
 
 ---
 
-[MockTestCard title="CAT & MBA GD-PI Preparation Toolkit" link="/mock-tests" questions="50 GD Topics + 25 PI Answers" time="Self-Paced"]
+[MockTestCard title="CAT & MBA GD-PI Preparation Toolkit" link="/mock-tests/" questions="50 GD Topics + 25 PI Answers" time="Self-Paced"]
 
 ---
 

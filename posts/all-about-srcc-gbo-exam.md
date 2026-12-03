@@ -94,7 +94,7 @@ Unlike CAT or MAT, the SRCC GBO exam is a **single-college entrance examination*
 - **Placements:** The GBO program acts identically to a premier B-School. SRCC guarantees massive corporate involvement owing to its legendary brand name. Average packages hover around ₹12.50 LPA, with top recruiters like American Express, EY, KPMG, and Gartner.
 
 ---
-[👉 Thinking about applying to SRCC GBO? Let us help you prepare for the intense SRCC GD/PI process!](/inquiry)
+[👉 Thinking about applying to SRCC GBO? Let us help you prepare for the intense SRCC GD/PI process!](/inquiry/)
 
 ---
 
@@ -118,7 +118,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

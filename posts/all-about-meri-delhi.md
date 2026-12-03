@@ -100,14 +100,14 @@ The college accepts scores from national level entrance examinations including I
 
 **Final Verdict**: [MERI Janakpuri (Management Education and Research Institute)](/colleges/meri-delhi/) is an excellent choice for management aspirants looking for a balanced curriculum, standard return on investment (ROI), and a robust alumni network.
 
-[👉 Apply to MERI Janakpuri (Management Education and Research Institute)](/inquiry) | [👉 Get Free Counselling](/inquiry)
+[👉 Apply to MERI Janakpuri (Management Education and Research Institute)](/inquiry/) | [👉 Get Free Counselling](/inquiry/)
 
 Source: Shiksha.com
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

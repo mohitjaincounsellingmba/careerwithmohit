@@ -85,7 +85,7 @@ Explore other top NCR private universities:
 **Confused About the IBM Tie-Up?**
 KRMU's "CSE with IBM" track is one of its most popular programs. At **CareerWithMohit**, we help you decide if a specialized "industry-ready" track is better for your career than a core CSE degree at a traditional college.
 
-[👉 Get Expert Admission Guidance for KR Mangalam University!](/inquiry)
+[👉 Get Expert Admission Guidance for KR Mangalam University!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is KR Mangalam a recognized university?**
@@ -106,6 +106,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

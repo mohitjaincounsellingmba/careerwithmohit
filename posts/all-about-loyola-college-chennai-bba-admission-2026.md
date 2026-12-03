@@ -79,7 +79,7 @@ Loyola has a large hostel for boys. For girls, there are separate arrangements o
 **Worried about the high cutoffs at Loyola?**
 With cutoffs touching 98% in some years, you need a backup plan. Mohit Jain’s "Chennai BBA Audit" helps you identify colleges with similar ROI and placements like MCC or Stella Maris.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -91,6 +91,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

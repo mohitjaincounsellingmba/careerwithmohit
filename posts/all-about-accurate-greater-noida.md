@@ -67,8 +67,8 @@ state: Delhi NCR
 
 **Final Verdict**: A reliable option for students targeting standard corporate roles with an emphasis on discipline and academic rigor in Greater Noida.
 
-[👉 Apply to Accurate Institute](/inquiry)
-[👉 View More B-Schools in Greater Noida](/colleges)
+[👉 Apply to Accurate Institute](/inquiry/)
+[👉 View More B-Schools in Greater Noida](/colleges/)
 
 ---
 
@@ -92,7 +92,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

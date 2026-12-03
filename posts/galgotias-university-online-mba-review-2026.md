@@ -194,13 +194,13 @@ No. Admission is open to fresh graduates and working professionals without any e
 
 ---
 
-[👉 Apply for Galgotias Online MBA – Talk to an Expert](/inquiry) | [💬 WhatsApp Mohit Jain](https://wa.me/919560020771)
+[👉 Apply for Galgotias Online MBA – Talk to an Expert](/inquiry/) | [💬 WhatsApp Mohit Jain](https://wa.me/919560020771)
 
 ---
 
 *Related Reading:*
 - [Best Online MBA Colleges in India 2026](/blog/best-online-mba-colleges-india-2026/)
-- [Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA? (Honest Review)](/blog/why-never-join-galgotias-university-for-mba-review)
+- [Why Never Join [Galgotias University](/colleges/galgotias-university/) for MBA? (Honest Review)](/blog/why-never-join-galgotias-university-for-mba-review/)
 - [Online MBA India 2026: Full Guide](/blog/online-mba-india-2026/)
 
 
@@ -212,7 +212,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

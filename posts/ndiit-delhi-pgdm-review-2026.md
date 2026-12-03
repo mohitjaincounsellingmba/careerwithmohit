@@ -116,7 +116,7 @@ Admission is based on a holistic evaluation of the candidate's profile.
 *   [**PGDM vs MBA: The 2026 Comparison Guide**](/blog/mba-vs-pgdm-2026-ultimate-guide/)
 *   [**IMM Delhi PGDM Review: Is it Worth It?**](/blog/imm-delhi-pgdm-review-2026/)
 
-[👉 Need help with NDIIT Delhi Admission? Talk to our experts!](/inquiry)
+[👉 Need help with NDIIT Delhi Admission? Talk to our experts!](/inquiry/)
 
 ---
 
@@ -141,6 +141,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

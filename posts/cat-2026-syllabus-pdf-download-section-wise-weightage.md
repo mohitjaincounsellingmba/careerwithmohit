@@ -114,12 +114,12 @@ To set your preparation benchmarks, reference the historical raw scores required
 | **90.0+ %ile (Baby IIMs / GIM / FORE)** | **42 – 45 Marks** | 14 – 16 Net Correct |
 | **85.0+ %ile (BIMTECH / TAPMI / LBSIM)** | **34 – 38 Marks** | 12 – 14 Net Correct |
 
-[MockTestCard title="Launch Free CAT Full-Length CBT Simulation" link="/mock-tests" questions="66 Questions" time="120 Mins"]
+[MockTestCard title="Launch Free CAT Full-Length CBT Simulation" link="/mock-tests/" questions="66 Questions" time="120 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

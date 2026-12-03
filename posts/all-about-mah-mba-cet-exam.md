@@ -42,7 +42,7 @@ faqs:
       COEP**. [Check out the full list of Pune colleges and 2026 CET cutoffs
       here.](/colleges/mba-colleges-pune/)
   - question: Can I get a scholarship for MBA via MAH CET?
-    answer: "Yes! Maharashtra domicile students admitted through CAP rounds can apply for **EBC (50% fee waiver)** or **Caste-based (up to 100% waiver)** scholarships via the MahaDBT portal.\n\n[\U0001F449 Read our detailed MAH MBA CET Scholarship Guide 2026](/tools/mhcet-mock-test/)\n\n[\U0001F449 Need help mastering the lightning-fast MAH CET mock tests or the CAP counselling rounds? Book an expert session!](/inquiry)"
+    answer: "Yes! Maharashtra domicile students admitted through CAP rounds can apply for **EBC (50% fee waiver)** or **Caste-based (up to 100% waiver)** scholarships via the MahaDBT portal.\n\n[\U0001F449 Read our detailed MAH MBA CET Scholarship Guide 2026](/tools/mhcet-mock-test/)\n\n[\U0001F449 Need help mastering the lightning-fast MAH CET mock tests or the CAP counselling rounds? Book an expert session!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -142,7 +142,7 @@ Yes! Maharashtra domicile students admitted through CAP rounds can apply for **E
 
 [👉 Read our detailed MAH MBA CET Scholarship Guide 2026](/tools/mhcet-mock-test/)
 
-[👉 Need help mastering the lightning-fast MAH CET mock tests or the CAP counselling rounds? Book an expert session!](/inquiry)
+[👉 Need help mastering the lightning-fast MAH CET mock tests or the CAP counselling rounds? Book an expert session!](/inquiry/)
 
 
 
@@ -152,6 +152,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

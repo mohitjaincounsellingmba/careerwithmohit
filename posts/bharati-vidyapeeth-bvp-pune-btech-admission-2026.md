@@ -92,7 +92,7 @@ Explore other engineering options in Pune:
 **Need Help with the BVP CET Preparation?**
 BVP CET is a time-bound exam that demands high accuracy. At **CareerWithMohit**, we help students understand the exam pattern and provide guidance on choosing the right branch based on your final rank.
 
-[👉 Get Expert Admission Guidance for Bharati Vidyapeeth!](/inquiry)
+[👉 Get Expert Admission Guidance for Bharati Vidyapeeth!](/inquiry/)
 
 ---
 
@@ -116,6 +116,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

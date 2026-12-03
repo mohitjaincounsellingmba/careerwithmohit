@@ -78,7 +78,7 @@ No, it is a profile-linked merit process conducted through the institutional quo
 - [Top MBA Colleges in India 2026 Guide](/blog/acca-benefits-with-mba-career-guide-2026/)
 - [Direct MBA Admission India Master List](/blog/direct-mba-admission-india/)
 
-[👉 Want to join the TAPMI legacy? Speak to our admission experts today!](/inquiry)
+[👉 Want to join the TAPMI legacy? Speak to our admission experts today!](/inquiry/)
 
 
 
@@ -88,7 +88,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -145,11 +145,11 @@ Don't put all your eggs in one basket. **Apply for at least 3 exams**: One "Ambi
 **Confused about your preparation or which exam fits your profile?**
 We are here to guide you from registration to the final interview.
 
-[👉 Use our MBA College Predictor Tool](/calculator/certification)
-[👉 View Full List of 1300+ MBA Colleges & Fees](/colleges)
+[👉 Use our MBA College Predictor Tool](/calculator/certification/)
+[👉 View Full List of 1300+ MBA Colleges & Fees](/colleges/)
 
 **Need Personalized Admission Guidance?**
-[👉 Talk to our MBA Experts Today](/inquiry)
+[👉 Talk to our MBA Experts Today](/inquiry/)
 
 ---
 
@@ -173,7 +173,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

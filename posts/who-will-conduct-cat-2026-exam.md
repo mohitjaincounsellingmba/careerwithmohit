@@ -62,7 +62,7 @@ In this comprehensive guide, we uncover the **convening IIM for CAT 2026**, expl
 
 > 🎯 **Benchmark Your MBA Preparation Today!**
 >
-> [👉 Take Our Free CAT 2026 Full-Length Mock Test & Percentile Predictor](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Take Our Free CAT 2026 Full-Length Mock Test & Percentile Predictor](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
@@ -188,12 +188,12 @@ No major structural deviation is expected. CAT 2026 is expected to retain the 66
 
 ### 🚀 Need Personalized Guidance for CAT 2026 & IIM Admissions?
 
-Unsure which B-schools match your profile and target percentile? **[Speak with Our MBA Career Counsellors Today](/inquiry)** or explore our **[Free CAT Mock Tests](/tools/cat-mock-test)** to kickstart your IIM journey!
+Unsure which B-schools match your profile and target percentile? **[Speak with Our MBA Career Counsellors Today](/inquiry/)** or explore our **[Free CAT Mock Tests](/tools/cat-mock-test/)** to kickstart your IIM journey!
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -39,7 +39,7 @@ faqs:
       its MBA graduates, with top recruiters visiting from the IT, BFSI, and
       Logistics sectors.
   - question: Does NIU accept MAT/CAT?
-    answer: "Yes, NIU accepts CAT, MAT, XAT, and CMAT scores for its MBA program, followed by a personal interview.\n\n[\U0001F449 Compare NIU with Sharda and IILM!](/tools/college-comparison)\n\n**Stop Being a Number. Start Being a Professional.**\nAt **CareerWithMohit**, we help you navigate the noisy Noida market to find an MBA program that actually values YOUR career growth.\n\n[\U0001F449 Get Expert Admission Help for NIU Noida!](/inquiry)"
+    answer: "Yes, NIU accepts CAT, MAT, XAT, and CMAT scores for its MBA program, followed by a personal interview.\n\n[\U0001F449 Compare NIU with Sharda and IILM!](/tools/college-comparison/)\n\n**Stop Being a Number. Start Being a Professional.**\nAt **CareerWithMohit**, we help you navigate the noisy Noida market to find an MBA program that actually values YOUR career growth.\n\n[\U0001F449 Get Expert Admission Help for NIU Noida!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -113,12 +113,12 @@ NIU reports a consistent average package between ₹6.5 LPA and ₹7.5 LPA for i
 **3. Does NIU accept MAT/CAT?**
 Yes, NIU accepts CAT, MAT, XAT, and CMAT scores for its MBA program, followed by a personal interview.
 
-[👉 Compare NIU with Sharda and IILM!](/tools/college-comparison)
+[👉 Compare NIU with Sharda and IILM!](/tools/college-comparison/)
 
 **Stop Being a Number. Start Being a Professional.**
 At **CareerWithMohit**, we help you navigate the noisy Noida market to find an MBA program that actually values YOUR career growth.
 
-[👉 Get Expert Admission Help for NIU Noida!](/inquiry)
+[👉 Get Expert Admission Help for NIU Noida!](/inquiry/)
 
 
 
@@ -128,7 +128,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

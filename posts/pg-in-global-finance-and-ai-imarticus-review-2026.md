@@ -252,13 +252,13 @@ Applicants need a Bachelor's degree in Finance, Commerce, Economics, Business, E
 
 ### 🚀 Ready to Elevate Your Finance & MBA Journey?
 
-> [👉 Take our Free MBA & CAT 2026 Full-Length Mock Test & Benchmark Your Preparation](https://www.careerwithmohit.online/tools/cat-mock-test)
+> [👉 Take our Free MBA & CAT 2026 Full-Length Mock Test & Benchmark Your Preparation](https://www.careerwithmohit.online/tools/cat-mock-test/)
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

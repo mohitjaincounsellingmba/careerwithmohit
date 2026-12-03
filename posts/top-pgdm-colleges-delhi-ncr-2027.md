@@ -183,7 +183,7 @@ Most premier PGDM programs evaluate candidates based on national exam percentile
 
 If you are looking for direct admission under management quota or want to compare selection cutoffs, consulting an expert is highly advised.
 
-[👉 Get Free Delhi NCR PGDM Admission Counselling Now](/mba-pgdm-admission-2027)
+[👉 Get Free Delhi NCR PGDM Admission Counselling Now](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -203,6 +203,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

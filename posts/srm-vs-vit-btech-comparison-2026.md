@@ -284,7 +284,7 @@ Yes, if you're looking at SRM KTR specifically and have realistic career goals i
 
 Still confused between SRM and VIT? Your ideal college depends on your **VITEEE/SRMJEEE rank, budget, career goals, and preferred learning environment**.
 
-[👉 Book a Free 1:1 Session with Mohit Jain – Get Expert Admission Advice](/inquiry)
+[👉 Book a Free 1:1 Session with Mohit Jain – Get Expert Admission Advice](/inquiry/)
 
 [👉 SRM B.Tech 2026: Full Fees, Cutoffs & Campus Guide](/blog/srm-btech-admission-2026-campuses-fees-cutoff-review/)
 
@@ -324,6 +324,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -145,7 +145,7 @@ Admission to the NMIMS Online MBA is merit-based. You don't need a CAT/NMAT scor
 ### **Need Help Choosing the Right College?**
 Confused between NMIMS, Amity, or LPU? Don't make a decision in haste. We help you find the best ROI college based on your profile.
 
-**[👉 Speak to an Honest Consultant Now!](/inquiry)** | **[💬 WhatsApp Us](https://wa.me/919560020771)**
+**[👉 Speak to an Honest Consultant Now!](/inquiry/)** | **[💬 WhatsApp Us](https://wa.me/919560020771)**
 
 ---
 
@@ -170,7 +170,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

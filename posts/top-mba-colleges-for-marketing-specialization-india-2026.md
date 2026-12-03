@@ -131,7 +131,7 @@ In a Tier-2 college, expect ₹6L to ₹9L. In Tier-1 (IIM/MDI/XLRI), freshers s
 **Do You Have the "Marketer" DNA?**
 Marketing isn't just about ads; it's about numbers and empathy. Don't waste your creativity at a finance-heavy college. Mohit Jain provides a "Specialization Audit"—helping you decide if your traits align with a successful Marketing career.
 
-[👉 Book My Marketing Career Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Marketing Career Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -141,7 +141,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

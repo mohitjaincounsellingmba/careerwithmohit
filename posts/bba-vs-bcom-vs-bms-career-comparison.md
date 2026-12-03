@@ -139,7 +139,7 @@ Most BBA/BMS entrance exam forms (IPMAT, CUET) open in **February 2026**. B.Com 
 **Don't Settle for the Wrong Foundation.**
 Your undergraduate degree is the most critical decision of your life. Don't waste your score on a degree that doesn't match your patient-career philosophy. Mohit Jain provides a **"Nomenclatures Audit"**—helping you choose between BBA, BMS, and B.Com based on your 5-year career goal.
 
-[👉 Book My Business Career Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Business Career Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -149,6 +149,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

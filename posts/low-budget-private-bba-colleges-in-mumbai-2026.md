@@ -133,7 +133,7 @@ Finding the right budget private BBA college that matches your profile and caree
 
 **Get professional profile evaluation and admissions guidance:**
 
-[👉 Build My BBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My BBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 Source: Shiksha.com
 
@@ -141,7 +141,7 @@ Source: Shiksha.com
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium Mock Test Series 2026 (CUET/IPU CET Prep)](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium Mock Test Series 2026 (CUET/IPU CET Prep)](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

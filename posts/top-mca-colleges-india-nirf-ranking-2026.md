@@ -133,7 +133,7 @@ Yes. Practically all universities accept B.Sc. graduates (with Maths/Computer Sc
 **Don't Let Your 3-Year Degree Limit Your Potential.**
 An MCA transforms you from a "Computer Assistant" to a "Software Engineer." Don't waste your years at a college where companies don't visit. Mohit Jain provides a "National MCA Shortlist"—helping you pick the brand that actually gets you into the offices of Microsoft and Google.
 
-[👉 Book My National MCA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My National MCA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -143,6 +143,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

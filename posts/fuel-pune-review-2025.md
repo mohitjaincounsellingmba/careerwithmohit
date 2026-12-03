@@ -60,7 +60,7 @@ state: Delhi NCR
 ### **Fee Structure:**
 With a total two-year fee ranging from **₹5.5 Lakhs to ₹8.0 Lakhs**, FUEL is an excellent choice for students looking for high-quality instruction with a mission-driven approach.
 
-[👉 Explore scholarships at [FUEL Business School](/colleges/fuel-business-school/) Pune!](/inquiry)
+[👉 Explore scholarships at [FUEL Business School](/colleges/fuel-business-school/) Pune!](/inquiry/)
 
 ---
 
@@ -84,7 +84,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

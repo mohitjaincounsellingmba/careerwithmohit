@@ -32,7 +32,7 @@ faqs:
       PUMBA and SIBM only take admissions through entrance exams (MAH CET,
       SNAP).
   - question: What is the average package of Balaji Pune?
-    answer: "The average package for Sri Balaji University (BIMM) is approximately **₹8.75 LPA**.\n\n[\U0001F449 Confused about which Pune college fits your profile and budget? Get a free profile evaluation from Mohit Jain!](/inquiry)"
+    answer: "The average package for Sri Balaji University (BIMM) is approximately **₹8.75 LPA**.\n\n[\U0001F449 Confused about which Pune college fits your profile and budget? Get a free profile evaluation from Mohit Jain!](/inquiry/)"
 location: Pune
 state: Maharashtra
 ---
@@ -224,7 +224,7 @@ Some private colleges offer management quota seats, but top colleges like PUMBA 
 ### 4. What is the average package of Balaji Pune?
 The average package for Sri Balaji University (BIMM) is approximately **₹8.75 LPA**.
 
-[👉 Confused about which Pune college fits your profile and budget? Get a free profile evaluation from Mohit Jain!](/inquiry)
+[👉 Confused about which Pune college fits your profile and budget? Get a free profile evaluation from Mohit Jain!](/inquiry/)
 
 
 
@@ -234,6 +234,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

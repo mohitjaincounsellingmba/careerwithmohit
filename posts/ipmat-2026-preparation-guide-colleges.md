@@ -135,7 +135,7 @@ Typically held in **May 2026**, soon after the 12th standard board exams are ove
 **Do You Have the Aptitude for an IIM?**
 IPMAT is about speed, precision, and endurance. Don't waste your attempt on a sub-par strategy. Mohit Jain provides a **"Selection Audit"**—evaluating your raw aptitude and building a study plan that ensures you get the "IIM Tag" before you even graduate.
 
-[👉 Book My IPMAT Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My IPMAT Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -145,7 +145,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -87,11 +87,11 @@ Yes, Maharaja Surajmal Institute has its own hostel facility for both boys and g
 **Aiming for a Top 500 Rank in IPU CET?**
 MSI is the hardest IPU college to get into. Mohit Jain’s "IPU Masterclass" helps you master the Business Aptitude and English sections that are key to breaking into the top 1% of scorers.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

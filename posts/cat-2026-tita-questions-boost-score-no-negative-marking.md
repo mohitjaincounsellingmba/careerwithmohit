@@ -94,7 +94,7 @@ In QA, TITA questions are highly common in Algebra, Arithmetic, and Number Syste
 
 To practice handling TITA questions in real-time, compute your estimated raw score using our [CAT Score Calculator 2026](/tools/cat-score-calculator/) or start preparing with our [10 Tips to Crack CAT Exam 2026](/blog/10-tips-to-crack-cat-exam-2026/).
 
-[👉 Confused about how to balance MCQ and non-MCQ questions? Consult our MBA admission counsellors today!](/inquiry)
+[👉 Confused about how to balance MCQ and non-MCQ questions? Consult our MBA admission counsellors today!](/inquiry/)
 
 ---
 
@@ -118,7 +118,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

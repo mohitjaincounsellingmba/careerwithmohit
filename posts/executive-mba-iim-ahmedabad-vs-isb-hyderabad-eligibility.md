@@ -103,12 +103,12 @@ graph TD
 2. **Quantify Leadership Impact**: Focus your CV bullets on business outcomes (e.g., *"Led cross-functional team of 8 to generate $2.4M in recurring ARR"* rather than listing job duties).
 3. **Achieve a Balanced GMAT Focus Score**: Aim for 80th+ percentile across all three sections (Quantitative, Verbal, and Data Insights) to reassure the admissions committee of your analytical readiness.
 
-[MockTestCard title="Test Your GMAT Focus Readiness with Free CBT Mocks" link="/mock-tests" questions="GMAT Focus Full Length" time="135 Mins"]
+[MockTestCard title="Test Your GMAT Focus Readiness with Free CBT Mocks" link="/mock-tests/" questions="GMAT Focus Full Length" time="135 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

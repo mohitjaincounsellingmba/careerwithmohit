@@ -142,7 +142,7 @@ NO. Government ROI colleges (FMS, JBIMS, PUMBA) have no management quota. Admiss
 **Worried about MBA Debt?**
 Don't fall for the "Expensive = Best" trap. Mohit Jain specializes in finding high-ROI tracks that fit your budget and career goals. Let's find your FMS equivalent.
 
-[👉 Book My ROI Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My ROI Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -152,6 +152,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

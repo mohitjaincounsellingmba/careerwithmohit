@@ -119,12 +119,12 @@ Confused between **PICT vs COEP**? Or wondering about the **Management Quota fee
 
 Our experts help you navigate the CAP rounds and institutional preferences to ensure you get the best possible college for your profile.
 
-[👉 Book a Free Consultation](/inquiry) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
+[👉 Book a Free Consultation](/inquiry/) | [💬 Chat on WhatsApp](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Prepare for Engineering Entrances
-Don't leave your rank to chance. **[Access our Free Engineering Mock Test Hub](/mock-tests)** to practice for MHT CET and JEE Main with real-time analytics.
+Don't leave your rank to chance. **[Access our Free Engineering Mock Test Hub](/mock-tests/)** to practice for MHT CET and JEE Main with real-time analytics.
 
 ---
 

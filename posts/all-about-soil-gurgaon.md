@@ -64,8 +64,8 @@ state: Delhi NCR
 
 **Final Verdict**: SOIL is ideal for those who want a premium, fast-paced environment and are targeting high-paying consultant or managerial roles in top-tier MNCs.
 
-[👉 Apply to SOIL Gurgaon](/inquiry)
-[👉 View More B-Schools in Gurgaon](/colleges)
+[👉 Apply to SOIL Gurgaon](/inquiry/)
+[👉 View More B-Schools in Gurgaon](/colleges/)
 
 ---
 
@@ -89,7 +89,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

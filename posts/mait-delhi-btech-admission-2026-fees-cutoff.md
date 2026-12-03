@@ -88,7 +88,7 @@ Explore other top colleges in Delhi-NCR:
 **Confused Between MAIT and MSIT?**
 While MAIT offers a more relaxed atmosphere and slightly better highest packages, MSIT is preferred for its discipline and Metro connectivity. At **CareerWithMohit**, we help you choose the right IPU college based on your specific JEE Main rank and home state advantage.
 
-[👉 Get Expert IPU Admission Guidance Now!](/inquiry)
+[👉 Get Expert IPU Admission Guidance Now!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is MAIT better than MSIT?**
@@ -109,6 +109,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

@@ -133,14 +133,14 @@ Absolutely. Pune is known as a safe, student-friendly city with a large populati
 ### Useful Links:
 - [Top MHCET MBA Colleges 2026 Guide](/blog/top-mhcet-mba-colleges-pune-2026-cutoffs-fees/)
 - [MBA Admission Without CAT — Is it worth it?](/blog/direct-mba-admission-without-entrance-exam-2026-is-it-worth-it/)
-- [Why [ISMS Pune](/colleges/isms-pune/) is popular for MBA/PGDM 2026](/blog/why-never-join-isms-pune-honest-review-2026)
+- [Why [ISMS Pune](/colleges/isms-pune/) is popular for MBA/PGDM 2026](/blog/why-never-join-isms-pune-honest-review-2026/)
 
 ---
 
 **Confused about which Pune college fits your budget?** 
 Don't gamble with your career. Speak to Mohit Jain for a verified placement report of Pune B-schools.
 
-[👉 Book My Free Strategy Call](/inquiry) | [💬 Chat with Mohit on WhatsApp](/inquiry)
+[👉 Book My Free Strategy Call](/inquiry/) | [💬 Chat with Mohit on WhatsApp](/inquiry/)
 
 
 
@@ -150,6 +150,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

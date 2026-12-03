@@ -366,7 +366,7 @@ export default function MatScoreCalculatorPage() {
               <span>MAT Result Date & Download Guide →</span>
             </Link>
             <Link
-              href="/blog/mba-colleges-accepting-mat-score-delhi-ncr-2027-29/"
+              href="/blog/mba-colleges-accepting-mat-score-delhi-ncr-2026/"
               className="bg-white border-4 border-foreground p-6 font-black hover:bg-amber-50 transition-colors flex items-center justify-between group"
             >
               <span>MBA Colleges Accepting MAT Score →</span>

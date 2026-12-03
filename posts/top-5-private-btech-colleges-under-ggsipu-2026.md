@@ -116,7 +116,7 @@ All seats across these top GGSIPU private colleges are filled through a centrali
 **Confused About the GGSIPU Choice Filling Strategy?**
 Understanding the closing ranks for Delhi vs. Outside Delhi quotas is crucial to securing a seat in the top-tier campuses. At **CareerWithMohit**, we help you draft your GGSIPU preference sheet to maximize your chances of getting your desired engineering branch.
 
-[👉 Get Free GGSIPU Choice Filling & Admission Support!](/inquiry)
+[👉 Get Free GGSIPU Choice Filling & Admission Support!](/inquiry/)
 
 ---
 
@@ -139,6 +139,6 @@ Source: College Portals, GGSIPU Admission Catalog, Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

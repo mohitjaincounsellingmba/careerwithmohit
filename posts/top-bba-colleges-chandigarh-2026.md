@@ -95,7 +95,7 @@ If you have a strong academic record (90%+ in 12th), GDSD College is the best fo
 ## 📞 Need Help Choosing a College in Chandigarh?
 Don't get confused by the marketing! Let's analyze the real placement data and choose the best one for you.
 
-[👉 Build My Chandigarh Roadmap](/inquiry) | [💬 Schedule a Private Session](/inquiry)
+[👉 Build My Chandigarh Roadmap](/inquiry/) | [💬 Schedule a Private Session](/inquiry/)
 
 ---
 
@@ -119,6 +119,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

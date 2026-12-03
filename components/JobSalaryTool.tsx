@@ -173,7 +173,7 @@ export default function JobSalaryTool() {
         </div>
 
         <button 
-          onClick={() => window.location.href = '/jobs'}
+          onClick={() => window.location.href = '/jobs/'}
           className="w-full mt-2 bg-yellow-500 text-black py-4 text-xs font-black uppercase tracking-widest hover:bg-white transition-all shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] active:shadow-none active:translate-x-1 active:translate-y-1"
         >
           Explore Premium Jobs <ArrowRight className="w-4 h-4 ml-2 inline-block" />

@@ -84,13 +84,13 @@ Follow these steps to complete your registration on the official portal:
 ---
 
 ### 📚 Related Resources
-- **[All About ATMA Exam: Pattern & Syllabus](https://www.careerwithmohit.online/posts/all-about-atma-exam)**
-- **[Top MBA Colleges in India 2026](https://www.careerwithmohit.online/posts/best-mba-colleges-india-2026)**
-- **[Top MBA Colleges in Pune Accepting ATMA](https://www.careerwithmohit.online/posts/top-mba-colleges-pune)**
+- **[All About ATMA Exam: Pattern & Syllabus](https://www.careerwithmohit.online/posts/all-about-atma-exam/)**
+- **[Top MBA Colleges in India 2026](https://www.careerwithmohit.online/posts/best-mba-colleges-india-2026/)**
+- **[Top MBA Colleges in Pune Accepting ATMA](https://www.careerwithmohit.online/colleges/mba-colleges-pune/)**
 
 ---
 
-[👉 Confused about which college to choose? Book a One-on-One Counselling Session with Mohit Jain!](/inquiry)
+[👉 Confused about which college to choose? Book a One-on-One Counselling Session with Mohit Jain!](/inquiry/)
 
 ---
 
@@ -114,6 +114,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

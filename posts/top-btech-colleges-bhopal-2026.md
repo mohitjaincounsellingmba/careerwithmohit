@@ -140,7 +140,7 @@ MANIT Bhopal charges approximately ₹1.5 Lakhs per year — making it one of th
 
 ---
 
-**[👉 Need expert help choosing a Bhopal B.Tech college? Book a FREE counselling session with Mohit!](/inquiry)**
+**[👉 Need expert help choosing a Bhopal B.Tech college? Book a FREE counselling session with Mohit!](/inquiry/)**
 
 
 
@@ -150,6 +150,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

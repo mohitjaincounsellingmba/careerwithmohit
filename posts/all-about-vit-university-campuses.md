@@ -106,7 +106,7 @@ VIT boasts centralized placements, meaning students from Chennai, AP, and Bhopal
 **Our Verdict:** [VIT Vellore](/colleges/vit-vellore/) (followed closely by VIT Chennai) is undeniably a Tier-1 private college. If you secure a **Category 1 or Category 2 seat**, the ROI is spectacular. Categories 4 and 5 become very expensive, but the guaranteed high-volume placements still make it a safe bet for a secure IT career.
 
 ---
-[👉 Confused about the VIT Category system and counselling? Get free guidance today!](/inquiry)
+[👉 Confused about the VIT Category system and counselling? Get free guidance today!](/inquiry/)
 
 ---
 
@@ -130,6 +130,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

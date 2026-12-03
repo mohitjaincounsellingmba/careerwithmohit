@@ -68,7 +68,7 @@ These institutions keep tuition fees under ₹10 Lakhs (either total or annual, 
 > - **Eligibility & Selection**: Minimum 50% aggregate in Graduation (45% for reserved categories) plus GD-PI-WAT score.
 > - **ROI & Scholarships**: Merit scholarships ranging from 10% to 50% tuition waiver available for early 2027–29 applicants.
 
-## 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)
+## 1. [GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)
 - **Approximate Fees:** ₹6.2 Lakhs (Total)
 - **Accepted Entrance Exams:** MAT / CMAT / CAT
 - **Average Placement Package:** **₹5.8 LPA**
@@ -100,7 +100,7 @@ Here is a quick snapshot comparing the fee structures and average placements for
 
 | College Name | Entrance Exams | Approximate Fees | Avg Placement Package |
 | :--- | :--- | :--- | :--- |
-| **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims)** | MAT / CMAT / CAT | ₹6.2 Lakhs (Total) | **₹5.8 LPA** |
+| **[GNIOT [Institute of Management Studies](/colleges/institute-of-management-studies/) (GIMS)](/colleges/gniot-institute-of-management-studies-gims/)** | MAT / CMAT / CAT | ₹6.2 Lakhs (Total) | **₹5.8 LPA** |
 | **[Galgotias University](/colleges/galgotias-university/) (MBA Program)** | CUET-PG / CMAT | ₹4.5 Lakhs (Total) | **₹5.2 LPA** |
 | **[GL Bajaj Institute of Technology and Management](/colleges/gl-bajaj-greater-noida/)** | UPSEE / CMAT / CAT | ₹6.0 Lakhs (Total) | **₹6.0 LPA** |
 | **IILM Graduate School of Management** | CAT / MAT / CMAT | ₹7.5 Lakhs (Total) | **₹6.5 LPA** |
@@ -137,7 +137,7 @@ Choosing a budget-friendly MBA college that matches your profile and placement a
 
 **Get professional profile evaluation and admissions guidance:**
 
-[👉 Build My MBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My MBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 Source: Shiksha.com
 
@@ -157,6 +157,6 @@ Yes, because it offers an excellent Return on Investment (ROI). With a total fee
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

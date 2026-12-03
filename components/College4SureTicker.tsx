@@ -5,12 +5,12 @@ import { Phone, Sparkles } from "lucide-react";
 
 export function College4SureTicker() {
   const updates = [
-    { title: "2027–2029 MBA/PGDM Admissions Open", href: "/colleges" },
-    { title: "Free CAT 2026, XAT 2027 & NMAT Full Mock Tests Live", href: "/mock-tests" },
-    { title: "Save up to ₹5,000+ on MBA Application Forms", href: "/mba-application-form-discount" },
-    { title: "Top Online MBA & MCA Entitled Universities 2027", href: "/online-degree-certification" },
-    { title: "Direct 1-on-1 Profile Assessment with Mohit Jain", href: "/book-session" },
-    { title: "Top 770+ Colleges Verified Placement & Fee Audits", href: "/colleges" },
+    { title: "2027–2029 MBA/PGDM Admissions Open", href: "/colleges/" },
+    { title: "Free CAT 2026, XAT 2027 & NMAT Full Mock Tests Live", href: "/mock-tests/" },
+    { title: "Save up to ₹5,000+ on MBA Application Forms", href: "/mba-application-form-discount/" },
+    { title: "Top Online MBA & MCA Entitled Universities 2027", href: "/online-degree-certification/" },
+    { title: "Direct 1-on-1 Profile Assessment with Mohit Jain", href: "/book-session/" },
+    { title: "Top 770+ Colleges Verified Placement & Fee Audits", href: "/colleges/" },
   ];
 
   return (

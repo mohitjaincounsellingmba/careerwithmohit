@@ -154,12 +154,12 @@ Dehradun offers unique educational attributes that distinguish it from crowded m
 ### Need Independent Advice on Dehradun B-School Admissions?
 Make a confident, well-researched decision for your career. Reach out to Mohit Jain for unbiased profile evaluation and verified direct seat availability in Dehradun.
 
-[👉 Book My B-School Strategy Session](/inquiry) | [💬 WhatsApp Consultation](https://wa.me/919560020771)
+[👉 Book My B-School Strategy Session](/inquiry/) | [💬 WhatsApp Consultation](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

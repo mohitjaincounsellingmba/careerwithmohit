@@ -90,7 +90,7 @@ Ranked #1 among the private affiliated colleges of GGSIPU, MAIT is known for its
 * **Pros:** Highly disciplined academic environment, strong corporate relationships, and active campus placements.
 * **Cons:** The environment can feel highly academic and structured, somewhat like a school.
 
-### 3. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi)
+### 3. [Jagan [Institute of Management Studies](/colleges/institute-of-management-studies/) (JIMS), Rohini](/colleges/jagan-institute-of-management-studies-jims-rohini-delhi/)
 JIMS Rohini is highly reputed for its corporate connections, industry-oriented pedagogy, and dedicated placement cell.
 * **Expected CAT Cut-off:** 68 - 75+ Percentile
 * **Expected CMAT Cut-off:** 86 - 90+ Percentile
@@ -219,7 +219,7 @@ BPIBS is a government-aided institute, offering the lowest fee structure across 
 
 > **Confused about which IPU college you will get with your score?**
 >
-> [👉 Book a Free Admission Strategy Call with Mohit](/inquiry)
+> [👉 Book a Free Admission Strategy Call with Mohit](/inquiry/)
 
 ---
 
@@ -237,6 +237,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

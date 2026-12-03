@@ -104,7 +104,7 @@ The May MAT session is typically the last national-level exam scores these insti
 
 ## Final Preparation Advice
 Since the PBT exam is on **May 31**, you have less than a month. Focus on:
-1. **Mock Tests:** Solve at least 5-10 full-length mocks. You can access our **[Free MAT Mock Test Series](/mock-tests)** for practice.
+1. **Mock Tests:** Solve at least 5-10 full-length mocks. You can access our **[Free MAT Mock Test Series](/mock-tests/)** for practice.
 2. **Time Management:** You have 150 minutes for 150 questions. Speed is more important than solving complex equations.
 3. **General Awareness:** While not counted in the merit score by most colleges, it's good to stay updated for the interview rounds later.
 

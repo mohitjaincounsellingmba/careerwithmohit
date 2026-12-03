@@ -50,7 +50,7 @@ In 2026, several globally accredited and UGC-recognized universities now offer *
 >
 > Compare 34+ top online universities on fees, NAAC grades, and courses. Filter and choose the best one.
 >
-> [👉 Compare & Filter Online MBA Colleges Now](/online-degree-certification)
+> [👉 Compare & Filter Online MBA Colleges Now](/online-degree-certification/)
 
 ---
 
@@ -316,7 +316,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

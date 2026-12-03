@@ -85,7 +85,7 @@ For an investment of under ₹1 Lakh, the return is exceptional. Graduates are e
 ## 🏆 Final Verdict: The Best Value Choice
 If you are looking for **maximum accreditation (NAAC A+) at a minimum cost**, **Mody University Online MBA** is arguably the best choice in Rajasthan and beyond.
 
-[👉 Inquire Now for Mody University Online](/inquiry) | [💬 Chat with Mohit Jain for Admission Help](/inquiry)
+[👉 Inquire Now for Mody University Online](/inquiry/) | [💬 Chat with Mohit Jain for Admission Help](/inquiry/)
 
 ---
 **Compare with:**
@@ -115,7 +115,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -65,13 +65,13 @@ The university's placement cell organizes campus drives and skill development wo
 *   [Central University of South Bihar Review 2026](/blog/central-university-of-south-bihar-cusb-review-2026/)
 *   [Top MBA Entrance Exams 2026 Guide](/blog/top-mba-entrance-exams-2026-guide/)
 
-[👉 Get Admission Consultation for DHSGSU!](/inquiry)
+[👉 Get Admission Consultation for DHSGSU!](/inquiry/)
 
 ---
 
 ## 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

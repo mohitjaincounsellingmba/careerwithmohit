@@ -80,7 +80,7 @@ Explore other top engineering options in Jaipur:
 **Confused About the JKLU Research Advantage?**
 JKLU is often preferred for its faculty-student ratio and research-driven environment. At **CareerWithMohit**, we help you decide if a research-focused B.Tech is better for your career than a traditional engineering degree at a high-volume college.
 
-[👉 Get Expert Admission Guidance for JKLU Jaipur!](/inquiry)
+[👉 Get Expert Admission Guidance for JKLU Jaipur!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is JKLU Jaipur tốt for CSE?**
@@ -101,6 +101,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

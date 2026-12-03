@@ -133,7 +133,7 @@ Post M.Tech, you join as a Software Development Engineer (SDE-2), Design Enginee
 **Confused about your career fitment?**
 Don't make this life-altering choice based on general assumptions. Mohit Jain offers a structured **Career Fitment Audit**—evaluating your cognitive patterns, technical inclination, and management potential to point you toward the path that aligns with your long-term success.
 
-[👉 Book My Career Consultation](/inquiry) | [💬 Chat with Mohit on WhatsApp](/inquiry)
+[👉 Book My Career Consultation](/inquiry/) | [💬 Chat with Mohit on WhatsApp](/inquiry/)
 
 ---
 
@@ -151,6 +151,6 @@ Communication skills, problem-solving, team collaboration, adaptability, and emo
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

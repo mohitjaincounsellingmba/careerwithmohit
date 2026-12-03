@@ -83,11 +83,11 @@ BMS is a general management course covering all aspects of business, while BBA(F
 **Need help with your CUET Strategy for SSCBS?**
 Getting into SSCBS requires a 99th percentile strategy. Book a session with Mohit Jain to optimize your subject choices and crack the interview rounds for top internships.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

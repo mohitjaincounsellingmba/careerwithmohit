@@ -84,7 +84,7 @@ While MAKAUT has its own entrance for many courses, some affiliated private coll
 **Planning your MBA in the Cultural Capital?**
 Choosing between a central university like Visva-Bharati and a top private university like Amity is crucial for your career. Get expert advice from our Kolkata admission consultants today!
 
-[👉 Get Kolkata Admission Counseling Now!](/inquiry)
+[👉 Get Kolkata Admission Counseling Now!](/inquiry/)
 
 ---
 
@@ -108,6 +108,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

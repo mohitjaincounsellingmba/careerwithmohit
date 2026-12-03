@@ -71,7 +71,7 @@ GL Bajaj Institute of Management and Research (GLBIMR) at Greater Noida is a pow
 *   [BIMTECH Placement Review 2024-2025](/blog/bimtech-greater-noida-placement-review-2025/)
 *   [NDIM Placement Review 2025](/blog/ndim-placement-review-2025/)
 
-[👉 Get Admission Guidance for GL Bajaj Greater Noida!](/inquiry)
+[👉 Get Admission Guidance for GL Bajaj Greater Noida!](/inquiry/)
 
 ---
 
@@ -95,7 +95,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

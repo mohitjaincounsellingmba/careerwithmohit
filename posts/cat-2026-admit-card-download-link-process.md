@@ -45,7 +45,7 @@ Below is the definitive, step-by-step master guide from senior MBA admission men
 
 > 🎯 **Simulate Your Test Slot Under Real Exam Pressure!**
 > Benchmark your accuracy, pacing, and section switches with our 100% authentic CBT interface.
-> [👉 Attempt the Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test) | [Check CAT Score vs Percentile Predictor](/tools/cat-score-calculator/)
+> [👉 Attempt the Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test/) | [Check CAT Score vs Percentile Predictor](/tools/cat-score-calculator/)
 
 ---
 
@@ -195,7 +195,7 @@ To minimize security delays during frisking and biometric scanning, follow IIM's
 
 ---
 
-[MockTestCard title="CAT 2026 Free Mock Test" link="/tools/cat-mock-test" questions="66" time="120 Mins"]
+[MockTestCard title="CAT 2026 Free Mock Test" link="/tools/cat-mock-test/" questions="66" time="120 Mins"]
 
 ---
 
@@ -260,12 +260,12 @@ Immediately submit a formal grievance to the official CAT helpdesk via email at 
 - [CAT 2026 DILR Trending Pattern: The Ultimate Game Changer](/blog/cat-2026-dilr-trending-pattern-game-changer/)
 - [Top MBA Colleges Accepting CAT 80 to 85 Percentile](/blog/mba-colleges-accepting-cat-cut-off-80-to-85-percentile-2026/)
 - [XAT vs SNAP vs NMAT: Which Exam is Best After CAT?](/blog/xat-vs-snap-vs-nmat-which-is-easier-after-cat-2026/)
-- [Free CAT 2026 Full-Length CBT Mock Test](/tools/cat-mock-test)
+- [Free CAT 2026 Full-Length CBT Mock Test](/tools/cat-mock-test/)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

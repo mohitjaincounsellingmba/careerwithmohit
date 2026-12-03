@@ -58,7 +58,7 @@ For the 2026-27 academy session, Jaipuria Online PGDM stands as a professional, 
 | **Starting Fee** | Approx. ₹35,000 - ₹50,000 per semester |
 | **Key Advantage** | AIU Recognized as Equivalent to an MBA (Valid for PhD & Govt Jobs) |
 
-👉 **[Start Your Premium PGDM at Jaipuria Online](/inquiry)**
+👉 **[Start Your Premium PGDM at Jaipuria Online](/inquiry/)**
 
 
 
@@ -88,11 +88,11 @@ Yes. All online programs from [Jaipuria Institute of Management](/colleges/jaipu
 
 ## Next Step in Your Career
 - **Compare:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [NMIMS Online 2026](/blog/nmims-online-review-2026/).
-- **Accreditation Hub:** Read about [Top-5 Online PGDMs in India](/online-degree-certification).
-- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry)
+- **Accreditation Hub:** Read about [Top-5 Online PGDMs in India](/online-degree-certification/).
+- **Personalized Advice:** Not sure how to pivot your career? [Consult with Mohit Jain today!](/inquiry/)
 
 ---
-[👉 Thinking about Jaipuria? Talk to our expert counselors for a detailed fee breakdown and specialization guide today!](/inquiry)
+[👉 Thinking about Jaipuria? Talk to our expert counselors for a detailed fee breakdown and specialization guide today!](/inquiry/)
 
 ---
 
@@ -117,7 +117,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

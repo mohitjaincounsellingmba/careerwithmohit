@@ -38,7 +38,7 @@ faqs:
       The annual fee for top BBA colleges under IP University (like MAIMS or
       MSIT) ranges from **₹1.0 to 1.2 Lakhs**.
   - question: Can I get direct admission in BBA in Delhi?
-    answer: "Some private colleges offer direct admission based on Class 12 marks, but top-ranked institutes strictly require entrance exam scores.\n\n[\U0001F449 Build My Delhi BBA Roadmap](/inquiry) | [\U0001F4AC Schedule a Private Profile Review](/inquiry)"
+    answer: "Some private colleges offer direct admission based on Class 12 marks, but top-ranked institutes strictly require entrance exam scores.\n\n[\U0001F449 Build My Delhi BBA Roadmap](/inquiry/) | [\U0001F4AC Schedule a Private Profile Review](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -112,7 +112,7 @@ The annual fee for top BBA colleges under IP University (like MAIMS or MSIT) ran
 ### 4. Can I get direct admission in BBA in Delhi?
 Some private colleges offer direct admission based on Class 12 marks, but top-ranked institutes strictly require entrance exam scores.
 
-[👉 Build My Delhi BBA Roadmap](/inquiry) | [💬 Schedule a Private Profile Review](/inquiry)
+[👉 Build My Delhi BBA Roadmap](/inquiry/) | [💬 Schedule a Private Profile Review](/inquiry/)
 
 
 
@@ -122,6 +122,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

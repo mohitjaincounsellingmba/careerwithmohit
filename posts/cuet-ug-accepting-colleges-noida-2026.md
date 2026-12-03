@@ -74,7 +74,7 @@ Known for its management education legacy.
 *   **Specializations:** From Media and Design to Data Science and Bio-technology, Noida has it all.
 *   **Infrastructure:** World-class campuses with global-standard facilities.
 
-[👉 Get Noida CUET Admission Guidance](/inquiry)
+[👉 Get Noida CUET Admission Guidance](/inquiry/)
 [👉 View Full Citywise University List](/blog/central-university-list-india-2026-state-wise/)
 
 **Confused about Amity vs NIU? Talk to our CUET consultants today!**
@@ -101,6 +101,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

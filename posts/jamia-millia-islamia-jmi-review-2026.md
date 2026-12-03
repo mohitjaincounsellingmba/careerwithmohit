@@ -84,7 +84,7 @@ While JMI offers hostel accommodation, it is quite competitive due to limited av
 *   [University of Delhi (DU) Review 2026](/blog/university-of-delhi-du-review-2026/)
 *   [Jawaharlal Nehru University (JNU) Review 2026](/blog/jawaharlal-nehru-university-jnu-review-2026/)
 
-[👉 Need guidance for JMI Admissions? Book a Consultation!](/inquiry)
+[👉 Need guidance for JMI Admissions? Book a Consultation!](/inquiry/)
 
 ---
 
@@ -104,4 +104,4 @@ Many competitive exams deduct marks for wrong answers (e.g., -1 or -0.25). Candi
 
 ### 🚀 Boost Your Preparation
 
-Don't leave your admission to chance! **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests)** to score high and secure your spot at JMI.
+Don't leave your admission to chance! **[Explore Our Premium CUET Mock Test Series 2026](/mock-tests/)** to score high and secure your spot at JMI.

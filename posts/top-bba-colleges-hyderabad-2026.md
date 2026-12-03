@@ -96,7 +96,7 @@ Here are the **Top BBA Colleges in Hyderabad for 2026**.
 ## 📞 Confused About BBA in Hyderabad?
 Woxsen or IBS? Budget or Brand? Let's analyze your profile and find the perfect match.
 
-[👉 Build My Hyderabad Roadmap](/inquiry) | [💬 Schedule a Profile Review Session](/inquiry)
+[👉 Build My Hyderabad Roadmap](/inquiry/) | [💬 Schedule a Profile Review Session](/inquiry/)
 
 ---
 
@@ -120,6 +120,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

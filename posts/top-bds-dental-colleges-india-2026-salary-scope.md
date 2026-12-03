@@ -129,7 +129,7 @@ Dental officers in the **Army Dental Corps** are commissioned officers with sala
 **Do You Have the Precision of a Surgeon?**
 Dentistry is where art meets medicine. Don't settle for a sub-par college. Mohit Jain provides a **"Dental Excellence Audit"**—helping you choose between top government hubs and elite private universities with high-tech labs.
 
-[👉 Book My Dental Career Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Dental Career Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -139,7 +139,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

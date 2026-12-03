@@ -155,12 +155,12 @@ Jaipur offers distinct strategic advantages over tier-1 metros that often go unn
 ### Need Personalized Guidance on Jaipur B-School Admissions?
 Make an informed, data-driven decision for your business education. Contact Mohit Jain for unbiased profile shortlisting and verified direct seat availability in Jaipur.
 
-[👉 Book My Admission Strategy Call](/inquiry) | [💬 WhatsApp Support](https://wa.me/919560020771)
+[👉 Book My Admission Strategy Call](/inquiry/) | [💬 WhatsApp Support](https://wa.me/919560020771)
 
 ---
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

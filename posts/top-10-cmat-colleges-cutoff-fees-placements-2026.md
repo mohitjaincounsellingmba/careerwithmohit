@@ -292,7 +292,7 @@ For top-tier colleges in Maharashtra, CMAT is the gateway exam. MAT is better fo
 
 **Your CMAT score is only the first step.** The real game is GD-PI preparation, college selection strategy, and application timing. Mohit Jain has helped 500+ students convert CMAT scores into top B-school admissions — from JBIMS to GIM.
 
-[👉 Book a Free CMAT College Selection Session](/inquiry) | [💬 Chat on WhatsApp](/inquiry)
+[👉 Book a Free CMAT College Selection Session](/inquiry/) | [💬 Chat on WhatsApp](/inquiry/)
 
 
 
@@ -302,6 +302,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

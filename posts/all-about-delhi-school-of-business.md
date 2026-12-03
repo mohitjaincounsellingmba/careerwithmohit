@@ -65,8 +65,8 @@ state: Delhi NCR
 
 **Final Verdict**: DSB is an excellent option for students targeting corporate roles in North Delhi who value a premium, academically-rigorous environment.
 
-[👉 Apply to DSB Delhi](/inquiry)
-[👉 View More B-Schools in Delhi](/colleges)
+[👉 Apply to DSB Delhi](/inquiry/)
+[👉 View More B-Schools in Delhi](/colleges/)
 
 ---
 
@@ -90,7 +90,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

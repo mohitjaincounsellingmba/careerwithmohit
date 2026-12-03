@@ -105,7 +105,7 @@ graph TD
 
 For a review of other speed-based exams that take place around this time, read our guide on the [NMAT Speed & Accuracy Trends](/blog/nmat-2026-speed-accuracy-trends-3-attempts-prep-strategy/) or prepare using our [Free NMAT Mock Test](/blog/free-nmat-mock-test-2026-nmims-prep/).
 
-[👉 Unsure about your exam-day strategy? Speak to our MBA admission experts for last-minute guidance!](/inquiry)
+[👉 Unsure about your exam-day strategy? Speak to our MBA admission experts for last-minute guidance!](/inquiry/)
 
 ---
 
@@ -129,6 +129,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

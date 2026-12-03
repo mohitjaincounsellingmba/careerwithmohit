@@ -73,8 +73,8 @@ state: Delhi NCR
 
 **Final Verdict**: IILM is a safe and prestigious choice for students who want a balanced MBA experience with reliable placement support and a strong alumni network.
 
-[👉 Apply to IILM University](/inquiry)
-[👉 View More B-Schools in Delhi NCR](/colleges)
+[👉 Apply to IILM University](/inquiry/)
+[👉 View More B-Schools in Delhi NCR](/colleges/)
 
 ---
 
@@ -98,7 +98,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

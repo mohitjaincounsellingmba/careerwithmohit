@@ -199,7 +199,7 @@ In this expanded guide, we provide **20 trending GD topics for 2026** with struc
 **Need personalized GDPI coaching to crack IIM or Top Private B-schools?**
 Don't leave your selection to chance. Our experts provide mock interviews and feedback tailored for 2026 admissions.
 
-[**Inquiry Now for GDPI 2026 Coaching**](/inquiry) | [**Explore Career Roadmaps**](/blog/5-year-llb-vs-3-year-llb-which-is-better-for-your-career-2026/)
+[**Inquiry Now for GDPI 2026 Coaching**](/inquiry/) | [**Explore Career Roadmaps**](/blog/5-year-llb-vs-3-year-llb-which-is-better-for-your-career-2026/)
 
 ---
 
@@ -223,6 +223,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

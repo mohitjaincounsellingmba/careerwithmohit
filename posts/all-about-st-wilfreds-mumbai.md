@@ -96,14 +96,14 @@ The college accepts scores from national level entrance examinations including M
 
 **Final Verdict**: [St. Wilfred’s Institute of Management](/colleges/st-wilfreds-mumbai/) is an excellent choice for management aspirants looking for a balanced curriculum, standard return on investment (ROI), and a robust alumni network.
 
-[👉 Apply to St. Wilfred’s Institute of Management](/inquiry) | [👉 Get Free Counselling](/inquiry)
+[👉 Apply to St. Wilfred’s Institute of Management](/inquiry/) | [👉 Get Free Counselling](/inquiry/)
 
 Source: Shiksha.com
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

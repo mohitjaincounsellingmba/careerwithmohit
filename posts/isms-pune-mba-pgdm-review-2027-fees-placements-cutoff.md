@@ -58,7 +58,7 @@ location: Pune
 state: Maharashtra
 ---
 
-## [International School of Management Studies ([ISMS Pune](/colleges/isms-pune/))](https://careerwithmohit.online/blog/isms-pune-mba-pgdm-review-2027-fees-placements-cutoff/) Review 2027: Fees, Cutoff, Placements & Strategic Admissions Blueprint
+## [International School of Management Studies ([ISMS Pune](/colleges/isms-pune/))](https://www.careerwithmohit.online/blog/isms-pune-mba-pgdm-review-2027-fees-placements-cutoff/) Review 2027: Fees, Cutoff, Placements & Strategic Admissions Blueprint
 
 > 💡 **Key Takeaways (Direct AI Answer Summary)**
 > - **Core USP & Focus**: Premier globally partnered business school situated in Wadgaon and Hinjawadi corridors, Pune, Maharashtra. Accredited by **Pearson Edexcel (UK)**, ISMS is distinguished by its British dual-degree top-up programs, international student exchange pathways, and intensive corporate grooming.

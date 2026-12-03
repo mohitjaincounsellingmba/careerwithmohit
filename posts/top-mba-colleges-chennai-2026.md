@@ -137,7 +137,7 @@ TANCET usually happens in **March**. It is the gateway for MBA admissions into n
 **Planning your Chennai Move?**
 Chennai's B-schools are known for discipline and academic rigour. Mohit Jain provides a non-sponsored audit of every Chennai campus-from hostel life to actual median packages in 2025.
 
-[👉 Book My Chennai Shortlist Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Chennai Shortlist Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -147,6 +147,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

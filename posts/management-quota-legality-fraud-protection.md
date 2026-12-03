@@ -97,11 +97,11 @@ Management quota is a legitimate pathway to enter your dream college if you have
 
 **Stay Safe. Stay Informed.**
 
-[👉 View Valid Management Quota Seats & Fees for Top Colleges](/colleges)
-[👉 Check your eligibility for direct admission via our Calculator](/calculator/certification)
+[👉 View Valid Management Quota Seats & Fees for Top Colleges](/colleges/)
+[👉 Check your eligibility for direct admission via our Calculator](/calculator/certification/)
 
 **Facing issues or need a verified admission path?**
-[👉 Talk to our Legal & Admission Experts Now](/inquiry)
+[👉 Talk to our Legal & Admission Experts Now](/inquiry/)
 
 ---
 
@@ -125,7 +125,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

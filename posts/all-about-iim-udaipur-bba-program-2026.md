@@ -140,7 +140,7 @@ Before enrolling, it is crucial to set realistic expectations regarding career s
 
 ---
 
-[👉 Still deciding if an online BBA is right for you? Connect with our counsellors for a free profiling session!](/inquiry)
+[👉 Still deciding if an online BBA is right for you? Connect with our counsellors for a free profiling session!](/inquiry/)
 
 ---
 
@@ -165,7 +165,7 @@ If you choose to exit after 3 years, you will receive a regular Bachelor of Busi
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -127,7 +127,7 @@ Usually starts in **June/July** after the 12th board results are announced.
 **Ready to start your code journey in the Manchester of the South?**
 Coimbatore offers authority and mechanical depth. Don't waste your years at a college without an industrial tie-up. Mohit Jain provides a "Coimbatore Tech Audit"—helping you pick the college that puts you on the radar of L&T, Bosch, and the global IT giants.
 
-[👉 Book My Coimbatore Tech Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Coimbatore Tech Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -137,6 +137,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

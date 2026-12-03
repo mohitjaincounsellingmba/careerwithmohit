@@ -46,7 +46,7 @@ state: Delhi NCR
 ---
 Millions of students across India prepare tirelessly for the CUET UG exam. Once the exam is over, the immediate question on everyone's mind is simple: "What will my final score and percentile be?" 
 
-If you are eager to know your admission chances, using our official [NTA CUET UG Score Calculator](/calculator/cuet-ug-2026) early on is a smart move. In this comprehensive guide, we will break down the **CUET UG 2026 marking scheme**, discuss how to use the **CUET response sheet to calculate marks**, and explain the much-debated **CUET normalization process**.
+If you are eager to know your admission chances, using our official [NTA CUET UG Score Calculator](/calculator/cuet-ug-2026/) early on is a smart move. In this comprehensive guide, we will break down the **CUET UG 2026 marking scheme**, discuss how to use the **CUET response sheet to calculate marks**, and explain the much-debated **CUET normalization process**.
 
 ---
 
@@ -107,7 +107,7 @@ Banaras Hindu University (BHU) is another heavily targeted institution. The **CU
 ## 🔍 Try Our CUET Score Predictor 2026
 
 Don't stay in the dark until the final results day! Our official **CUET Score Predictor 2026** helps you eliminate anxiety by converting your raw scores into realistic percentiles. 
-Whether you're targeting Delhi University, BHU, or JMI, head over to the **[CUET UG 2026 Score Calculator](/calculator/cuet-ug-2026)** to find your predicted rank today!
+Whether you're targeting Delhi University, BHU, or JMI, head over to the **[CUET UG 2026 Score Calculator](/calculator/cuet-ug-2026/)** to find your predicted rank today!
 
 ---
 
@@ -121,7 +121,7 @@ Whether you're targeting Delhi University, BHU, or JMI, head over to the **[CUET
 ## 📞 Career Counselling Guidance
 Navigating the exact course cut-offs, normalization processes, and preference sheets (like DU CSAS) is complex. If you need clarity on your admission chances:
 
-[💬 Schedule a Career Counselling Session](/inquiry) | [👉 Explore Top Universities](/colleges)
+[💬 Schedule a Career Counselling Session](/inquiry/) | [👉 Explore Top Universities](/colleges/)
 
 ---
 
@@ -145,6 +145,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

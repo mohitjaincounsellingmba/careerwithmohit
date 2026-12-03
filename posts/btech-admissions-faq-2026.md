@@ -128,11 +128,11 @@ Check these three pillars:
 **Confused about your JEE rank or which engineering branch fits your profile?**
 Our tools are designed to give you clarity and confidence.
 
-[👉 Use our Career Roadmap Calculator to plan your 4 years](/calculator/career-roadmap)
-[👉 Explore Top Engineering Colleges & Cutoffs](/colleges)
+[👉 Use our Career Roadmap Calculator to plan your 4 years](/calculator/career-roadmap/)
+[👉 Explore Top Engineering Colleges & Cutoffs](/colleges/)
 
 **Need Personal Mentorship?**
-[👉 Talk to our Engineering Experts Now](/inquiry)
+[👉 Talk to our Engineering Experts Now](/inquiry/)
 
 
 
@@ -157,6 +157,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

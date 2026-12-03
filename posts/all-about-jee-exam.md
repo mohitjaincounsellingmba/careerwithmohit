@@ -38,7 +38,7 @@ faqs:
       Board exams (65% for SC/ST) or be in the top 20 percentile of their
       respective boards to be eligible for NIT/IIT admissions.
   - question: How many attempts are allowed for JEE Advanced?
-    answer: "Candidates can attempt JEE Advanced a maximum of **two times in two consecutive years**.\n\n[\U0001F449 Looking for expert guidance to navigate your B.Tech admissions? Connect with our counsellors today!](/inquiry)"
+    answer: "Candidates can attempt JEE Advanced a maximum of **two times in two consecutive years**.\n\n[\U0001F449 Looking for expert guidance to navigate your B.Tech admissions? Connect with our counsellors today!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -99,7 +99,7 @@ Candidates must usually secure at least **75% marks** in their Class 12 Board ex
 ### 4. How many attempts are allowed for JEE Advanced?
 Candidates can attempt JEE Advanced a maximum of **two times in two consecutive years**.
 
-[👉 Looking for expert guidance to navigate your B.Tech admissions? Connect with our counsellors today!](/inquiry)
+[👉 Looking for expert guidance to navigate your B.Tech admissions? Connect with our counsellors today!](/inquiry/)
 
 
 
@@ -109,6 +109,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

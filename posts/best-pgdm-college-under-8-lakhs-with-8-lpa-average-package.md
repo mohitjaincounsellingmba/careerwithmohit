@@ -85,12 +85,12 @@ graph TD
 2. **Review Batch Size**: Colleges with under 240 students ensure personalized placement attention. Be cautious of institutes with 800+ students where placement cells struggle to place the bottom 30% of the batch.
 3. **Location Advantage**: Colleges in **Delhi NCR, Mumbai, and Pune** benefit from proximity to multinational headquarters, enabling regular guest lectures, live corporate consulting projects, and higher conversion into Pre-Placement Offers (PPOs).
 
-[MockTestCard title="Prepare for CMAT & MAT to Target High-ROI Colleges" link="/mock-tests" questions="Full Length" time="180 Mins"]
+[MockTestCard title="Prepare for CMAT & MAT to Target High-ROI Colleges" link="/mock-tests/" questions="Full Length" time="180 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

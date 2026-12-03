@@ -97,7 +97,7 @@ Here are the **Top BBA Colleges in Dehradun for 2026**.
 ## 📞 Get Expert Guidance for Dehradun Admissions
 Need help with UPES or Graphic Era applications? Let's connect and secure your seat today.
 
-[👉 Build My Roadmap for Dehradun](/inquiry) | [💬 Schedule a Session](/inquiry)
+[👉 Build My Roadmap for Dehradun](/inquiry/) | [💬 Schedule a Session](/inquiry/)
 
 ---
 
@@ -121,6 +121,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

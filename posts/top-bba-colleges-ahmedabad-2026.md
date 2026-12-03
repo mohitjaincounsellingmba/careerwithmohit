@@ -112,14 +112,14 @@ For top-tier colleges like Nirma and AU, the average package ranges from ₹6L t
 ### Useful Links:
 - [Top BBA Colleges in India 2026](/blog/top-bba-colleges-india-2026/)
 - [BBA vs B.Com — Future Career Comparison](/blog/bba-vs-bcom-vs-bms-career-comparison/)
-- [Admission in [Nirma University](/colleges/nirma-university/) — IPMAT Guide](/blog/ipmat-2026-preparation-guide-colleges)
+- [Admission in [Nirma University](/colleges/nirma-university/) — IPMAT Guide](/blog/ipmat-2026-preparation-guide-colleges/)
 
 ---
 
 **Do You Have the Business Spirit for the Manchester of the East?**
 Ahmedabad is about resilience and scaling. Don't waste your score on a college without a stable industry link. Mohit Jain provides an **"Ahmedabad Management Audit"**—helping you pick the college that puts you on the radar of Adani, Reliance, and the global GIFT City firms.
 
-[👉 Book My Ahmedabad BBA Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Ahmedabad BBA Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -129,6 +129,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

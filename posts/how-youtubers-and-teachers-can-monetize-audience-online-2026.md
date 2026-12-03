@@ -102,11 +102,11 @@ Choose a platform that supports native live chat inside the app. This allows you
 **Empower Your Students. Own Your Platform.**
 Start treating your educational channel like a real enterprise. Connect with our experts today to outline a monetization strategy that puts you in full control.
 
-[👉 Book My Digital Academy Demo](/inquiry/) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Digital Academy Demo](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

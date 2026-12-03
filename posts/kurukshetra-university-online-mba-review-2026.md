@@ -87,7 +87,7 @@ With its strong brand presence across Haryana, Delhi, and Punjab, a degree from 
 ## 🏆 Final Verdict: A Trusted Legacy
 The **Kurukshetra University Online MBA** is the perfect choice for those who prioritize **trust, accreditation, and affordability**. It is a safe and dignified path to a masters degree in 2026.
 
-[👉 Apply for KUK Online MBA](/inquiry) | [💬 WhatsApp Mohit Jain for Admission Guidance](/inquiry)
+[👉 Apply for KUK Online MBA](/inquiry/) | [💬 WhatsApp Mohit Jain for Admission Guidance](/inquiry/)
 
 ---
 **See Also:**
@@ -117,7 +117,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

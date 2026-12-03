@@ -59,7 +59,7 @@ Here is an in-depth review of the JKBS Gurgaon PGDM in FinTech, covering its uni
 >
 > Get exclusive admission counseling, fee updates, and profile evaluation for JKBS Gurgaon.
 > 
-> [👉 Connect with Our Admission Experts Now](/inquiry)
+> [👉 Connect with Our Admission Experts Now](/inquiry/)
 
 ---
 
@@ -144,7 +144,7 @@ JKBS follows a multi-stage selection process to select students with analytical 
 
 ---
 
-[👉 Still not sure if FinTech is the right MBA specialization for you? Connect with our expert advisors for a free profile review!](/inquiry)
+[👉 Still not sure if FinTech is the right MBA specialization for you? Connect with our expert advisors for a free profile review!](/inquiry/)
 
 ---
 
@@ -169,7 +169,7 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

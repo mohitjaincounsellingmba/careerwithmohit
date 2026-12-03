@@ -132,7 +132,7 @@ For Tier-1 colleges (COEP, PICT), the average package ranges from ₹12L to ₹1
 **Planning your Tech Career in the Oxford of the East?**
 Pune is about discipline and depth. Don't waste your score on a college without an industrial tie-up. Mohit Jain provides a "Pune Tech Audit"—helping you pick the college that matches your goals for global IT or core manufacturing.
 
-[👉 Book My Pune Tech Roadmap](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My Pune Tech Roadmap](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -143,6 +143,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

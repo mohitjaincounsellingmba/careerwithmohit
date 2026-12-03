@@ -131,7 +131,7 @@ Here is a catalog of top-rated, fully approved PGDM colleges in India for the 20
 ### 🚀 2027 Admission Deadlines & Selection
 Most AICTE approved programs accept CAT, XAT, MAT, CMAT, or ATMA scores. Many colleges also offer final merit seats directly. Get full information on vacant quota availability.
 
-[👉 Access Official AICTE PGDM Admission Portal](/mba-pgdm-admission-2027)
+[👉 Access Official AICTE PGDM Admission Portal](/mba-pgdm-admission-2027/)
 
 ---
 
@@ -151,6 +151,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

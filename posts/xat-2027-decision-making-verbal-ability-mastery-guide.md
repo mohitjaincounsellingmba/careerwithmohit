@@ -54,7 +54,7 @@ In this masterclass guide for **XAT 2027**, we break down core ethical principle
 
 > 🎯 **Master XAT 2027 DM & VALA with Real Past Papers & Mock Tests!**
 >
-> [👉 Access Free XAT DM Mocks & Sectional Practice Tests](/mock-tests)
+> [👉 Access Free XAT DM Mocks & Sectional Practice Tests](/mock-tests/)
 
 ---
 
@@ -184,11 +184,11 @@ Even if you narrowly miss XLRI cutoffs, XAT opens doors to premier management in
 ### Need Customized XAT Mentorship & Strategy?
 
 * 📞 **XAT Prep Guidance Hotline:** Connect with mentor **Mohit Jain** for personalized section-wise prep strategy.
-* 📋 **[Download Free XAT DM Solved Question Bank PDF](/mock-tests)** featuring 50+ business case studies.
+* 📋 **[Download Free XAT DM Solved Question Bank PDF](/mock-tests/)** featuring 50+ business case studies.
 
 ---
 
 ### Boost Your Preparation
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

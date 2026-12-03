@@ -36,7 +36,7 @@ faqs:
       standard for Finance MBAs. It is highly demanded during S/4HANA cloud
       transformations.
   - question: Can I learn SAP during my MBA?
-    answer: "Yes. Many colleges have institutional tie-ups where you can take the certification exam at a subsidized rate during your 2nd year.\n\n[\U0001F449 Compare Colleges with Best SAP Tie-ups!](/tools/college-comparison)\n\n**Don't Just Manage. Optimize.**\nAt **CareerWithMohit**, we help you choose the right PGDM specializations and certifications that lead directly to high-package placements.\n\n[\U0001F449 Book a Personalized Career Audit Today!](/inquiry)"
+    answer: "Yes. Many colleges have institutional tie-ups where you can take the certification exam at a subsidized rate during your 2nd year.\n\n[\U0001F449 Compare Colleges with Best SAP Tie-ups!](/tools/college-comparison/)\n\n**Don't Just Manage. Optimize.**\nAt **CareerWithMohit**, we help you choose the right PGDM specializations and certifications that lead directly to high-package placements.\n\n[\U0001F449 Book a Personalized Career Audit Today!](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -107,12 +107,12 @@ It is not "mandatory," but if you are aiming for a role in a Tier-1 MNC like Del
 **3. Can I learn SAP during my MBA?**
 Yes. Many colleges have institutional tie-ups where you can take the certification exam at a subsidized rate during your 2nd year.
 
-[👉 Compare Colleges with Best SAP Tie-ups!](/tools/college-comparison)
+[👉 Compare Colleges with Best SAP Tie-ups!](/tools/college-comparison/)
 
 **Don't Just Manage. Optimize.**
 At **CareerWithMohit**, we help you choose the right PGDM specializations and certifications that lead directly to high-package placements.
 
-[👉 Book a Personalized Career Audit Today!](/inquiry)
+[👉 Book a Personalized Career Audit Today!](/inquiry/)
 
 
 
@@ -122,6 +122,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

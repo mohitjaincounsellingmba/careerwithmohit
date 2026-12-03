@@ -112,7 +112,7 @@ The biggest enemy in a re-test is **burnout and frustration**.
 **Need a personalized study plan for the NEET re-test?**
 Mohit Jain offers one-on-one career counselling and strategy sessions for medical aspirants. We help you identify your weak points and build a roadmap to your dream medical college.
 
-[👉 Book a Strategy Session with Mohit](/inquiry) | [💬 Chat with us on WhatsApp](/inquiry)
+[👉 Book a Strategy Session with Mohit](/inquiry/) | [💬 Chat with us on WhatsApp](/inquiry/)
 
 ---
 
@@ -136,6 +136,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

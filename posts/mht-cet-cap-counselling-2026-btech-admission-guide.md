@@ -80,12 +80,12 @@ state: Maharashtra
 **Pro Tip for MHT-CET 2026**:
 Maharashtra has many autonomous institutes (COEP, VJTI, ICT) which have their own academic calendar and very high placement reputations. If your rank is good, prioritize these even if they are outside your home district.
 
-[👉 Check Top Maharashtra B.Tech Colleges & Reviews Here!](/colleges?state=Maharashtra)
+[👉 Check Top Maharashtra B.Tech Colleges & Reviews Here!](/colleges/?state=Maharashtra)
 
 **Confused About the CAP Selection?**
 The MHT-CET "State Merit Number" system is very specific. At **CareerWithMohit**, we help you decide which order of preferences to fill based on your percentile and domicile status.
 
-[👉 Get Expert MHT-CET Counselling Guidance!](/inquiry)
+[👉 Get Expert MHT-CET Counselling Guidance!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Can I get COEP through JEE Main score?**
@@ -106,6 +106,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

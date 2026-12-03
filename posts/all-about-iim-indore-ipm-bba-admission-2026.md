@@ -82,12 +82,12 @@ There are approximately 150 seats available for the 2027–2029 intake.
 **Struggling with Higher Math for IPMAT?**
 IIM Indore’s exam is known for its tough Math section. Mohit Jain’s "IPM 100" program helps you master the shortcuts needed to clear the sectional cutoffs.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

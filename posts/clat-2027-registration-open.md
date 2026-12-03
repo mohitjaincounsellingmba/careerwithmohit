@@ -131,7 +131,7 @@ After successful payment, your CLAT 2027 registration is complete. Download the 
 ## 📞 Need Help with Law Admissions?
 Are you confused about which NLU to target or how to structure your CLAT preparation strategy? We are here to guide you through the process.
 
-[👉 Book a Law Career Counselling Session with Mohit Jain](/inquiry) | [💬 Chat with Our Admission Experts](/inquiry)
+[👉 Book a Law Career Counselling Session with Mohit Jain](/inquiry/) | [💬 Chat with Our Admission Experts](/inquiry/)
 
 ---
 
@@ -150,6 +150,6 @@ The application fee for General/OBC/PWD/NRI/PIO/OCI candidates is usually ₹4,0
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium CLAT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium CLAT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

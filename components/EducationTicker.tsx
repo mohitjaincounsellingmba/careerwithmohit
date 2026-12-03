@@ -21,7 +21,7 @@ const ALERTS: AlertItem[] = [
     badgeColor: "bg-amber-400 text-slate-950 font-extrabold",
     text: "Top 55+ MBA/PGDM Colleges Direct & Merit Applications Open",
     linkText: "Check Form Discounts (Save ₹5k+)",
-    href: "/mba-application-form-discount",
+    href: "/mba-application-form-discount/",
   },
   {
     id: 2,
@@ -29,7 +29,7 @@ const ALERTS: AlertItem[] = [
     badgeColor: "bg-emerald-400 text-slate-950 font-extrabold",
     text: "CAT 2026, XAT 2027, NMAT & SNAP Full-Length CBT Tests Live",
     linkText: "Attempt Free Mock Now",
-    href: "/mock-tests",
+    href: "/mock-tests/",
   },
   {
     id: 3,
@@ -37,7 +37,7 @@ const ALERTS: AlertItem[] = [
     badgeColor: "bg-blue-400 text-slate-950 font-extrabold",
     text: "Free 30-Min Face-to-Face Video Session with Mohit Jain (IIM-B Certified)",
     linkText: "Book Slot on Meet",
-    href: "/book-session",
+    href: "/book-session/",
   },
   {
     id: 4,
@@ -45,7 +45,7 @@ const ALERTS: AlertItem[] = [
     badgeColor: "bg-purple-400 text-slate-950 font-extrabold",
     text: "UGC-DEB Approved Online MBA & MCA Programs with EMI from ₹3,500/mo",
     linkText: "Compare 40+ Universities",
-    href: "/online-degree-certification",
+    href: "/online-degree-certification/",
   },
 ];
 

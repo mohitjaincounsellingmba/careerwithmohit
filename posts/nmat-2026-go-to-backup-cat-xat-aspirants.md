@@ -104,7 +104,7 @@ To integrate NMAT with your CAT and XAT prep:
 
 To get started, take our [Free NMAT Mock Test 2026](/blog/free-nmat-mock-test-2026-nmims-prep/) or learn more about other [MBA Entrance Exams 2026](/blog/mba-entrance-exams-2026-fees-difficulty-conducting-body/).
 
-[👉 Unsure how to balance NMAT speed prep with CAT accuracy prep? Talk to our mentors today!](/inquiry)
+[👉 Unsure how to balance NMAT speed prep with CAT accuracy prep? Talk to our mentors today!](/inquiry/)
 
 ---
 
@@ -128,6 +128,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

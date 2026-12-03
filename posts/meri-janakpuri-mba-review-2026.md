@@ -117,7 +117,7 @@ Admission to the MERI MBA program is competitive and follows the GGSIPU guidelin
 *   High ROI with decent placements.
 *   A discipline-focused environment in the heart of Delhi.
 
-[👉 Apply for Admission in MERI Janakpuri 2026](/inquiry)
+[👉 Apply for Admission in MERI Janakpuri 2026](/inquiry/)
 
 ---
 
@@ -126,7 +126,7 @@ Admission to the MERI MBA program is competitive and follows the GGSIPU guidelin
 *   [Direct MBA Admission in India 2026](/blog/direct-mba-admission-india/)
 *   [All About CMAT Exam 2026](/blog/all-about-cmat-exam/)
 
-[💬 Still Confused? Book a Private Counseling Session with Mohit Jain](/inquiry)
+[💬 Still Confused? Book a Private Counseling Session with Mohit Jain](/inquiry/)
 
 ---
 
@@ -150,6 +150,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

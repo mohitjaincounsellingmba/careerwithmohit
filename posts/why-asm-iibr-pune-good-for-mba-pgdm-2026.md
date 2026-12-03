@@ -91,7 +91,7 @@ While both programs are strong, we generally recommend the **PGDM** at IIBR for 
 **Need a Direct Comparison?**
 Deciding between [ASM IIBR](/colleges/asm-iibr/) and other Pune options like RIIM or ISMS? Our expert counselors provide a side-by-side comparison of placements, hidden costs, and student culture.
 
-[👉 Talk to our [ASM IIBR](/colleges/asm-iibr/) Expert Counselor today!](/inquiry)
+[👉 Talk to our [ASM IIBR](/colleges/asm-iibr/) Expert Counselor today!](/inquiry/)
 
 ---
 
@@ -115,6 +115,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

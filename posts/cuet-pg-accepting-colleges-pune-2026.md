@@ -86,7 +86,7 @@ While D.Y. Patil often has its own entrance tests, many of its constituent units
 **Planning your MBA in Pune?**
 Our Pune admission experts can help you compare colleges like Indira vs. PCU vs. Alard to find the best fit for your career goals.
 
-[👉 Get Pune Admission Counseling Now!](/inquiry)
+[👉 Get Pune Admission Counseling Now!](/inquiry/)
 
 ---
 
@@ -110,7 +110,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -127,11 +127,11 @@ If a college refuses to pay or delays it beyond the stipulated time:
 **Don't let your money get stuck.**
 Make informed decisions and use our tools to verify college reputations before you pay.
 
-[👉 Verify AICTE/UGC Approval for Top 100 Colleges](/colleges)
-[👉 Plan your budget with our admission calculators](/calculator/certification)
+[👉 Verify AICTE/UGC Approval for Top 100 Colleges](/colleges/)
+[👉 Plan your budget with our admission calculators](/calculator/certification/)
 
 **Need assistance with a refund issue?**
-[👉 Consult our Experts for Guidance](/inquiry)
+[👉 Consult our Experts for Guidance](/inquiry/)
 
 ---
 
@@ -155,6 +155,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

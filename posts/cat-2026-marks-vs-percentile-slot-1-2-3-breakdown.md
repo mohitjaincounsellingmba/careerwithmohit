@@ -109,7 +109,7 @@ To verify your exact slot adjustment, paste your response sheet in our [CAT Slot
 | **DILR** | 20 Qs | 60 Marks | **32+ Marks** (11 net Qs) | **24 Marks** (8 net Qs) | **19 Marks** (7 net Qs) | **14 Marks** (5 net Qs) |
 | **QA** | 22 Qs | 66 Marks | **35+ Marks** (12 net Qs) | **26 Marks** (9 net Qs) | **20 Marks** (7 net Qs) | **15 Marks** (5 net Qs) |
 
-[MockTestCard title="Take Free CAT Full CBT Mock Test" link="/mock-tests/cat" questions="66" time="120 Mins"]
+[MockTestCard title="Take Free CAT Full CBT Mock Test" link="/tools/cat-mock-test/" questions="66" time="120 Mins"]
 
 ---
 

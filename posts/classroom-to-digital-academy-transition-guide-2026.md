@@ -127,7 +127,7 @@ Actually, yes. If you are from education hubs like **Kota, Pune, or Delhi**, lev
 **Don't Let Your Geography Limit Your Legacy.**
 The world needs your teaching style. Don't waste your expertise on a small classroom when the whole country is ready to learn from you. Mohit Jain provides a **"Digital Transformation Audit"**—helping you move from "Tuition Center" to "National Brand" by building the hybrid infrastructure and branded app that scales your results in 2026.
 
-[👉 Digitize My Coaching Center](/inquiry/) | [💬 Chat with Mohit](/inquiry)
+[👉 Digitize My Coaching Center](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 
 
 
@@ -137,6 +137,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

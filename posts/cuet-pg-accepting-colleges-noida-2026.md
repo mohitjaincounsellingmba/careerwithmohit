@@ -89,7 +89,7 @@ Many growing private universities in the city use CUET PG to diversify their stu
 **Confused between Amity vs. JIIT?**
 Choosing the right Noida college requires balancing your career specialization with the campus culture. Get expert advice today!
 
-[👉 Get Noida Admission Counseling Now!](/inquiry)
+[👉 Get Noida Admission Counseling Now!](/inquiry/)
 
 ---
 
@@ -113,7 +113,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

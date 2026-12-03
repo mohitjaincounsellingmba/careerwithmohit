@@ -55,7 +55,7 @@ state: Delhi NCR
 | **Starting Fee** | Approx. ₹35,000 - ₹55,000 per semester |
 | **Key Advantage** | Strongest Placement Record in North India |
 
-👉 **[Start Your Enrollment for CU Online](/inquiry)**
+👉 **[Start Your Enrollment for CU Online](/inquiry/)**
 
 
 
@@ -93,11 +93,11 @@ Absolutely. All online programs from Chandigarh University are **UGC-DEB approve
 
 ## Your Path Forward
 - **Compare Options:** Check [Amity Online 2026](/blog/amity-university-online-review-2026/) vs [Jain University Online 2026](/blog/jain-university-online-mba-review-2026/).
-- **Placement Guide:** Read our report on [Online MBA Placements in India](/online-degree-certification).
-- **Consultation:** Not sure which specialization to pick? [Get a free session with Mohit Jain!](/inquiry)
+- **Placement Guide:** Read our report on [Online MBA Placements in India](/online-degree-certification/).
+- **Consultation:** Not sure which specialization to pick? [Get a free session with Mohit Jain!](/inquiry/)
 
 ---
-[👉 Talk to our experts to get the latest scholarship details for Chandigarh University!](/inquiry)
+[👉 Talk to our experts to get the latest scholarship details for Chandigarh University!](/inquiry/)
 
 ---
 
@@ -122,7 +122,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

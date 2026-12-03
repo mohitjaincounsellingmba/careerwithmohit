@@ -38,7 +38,7 @@ faqs:
       The fees vary widely, from **₹8 Lakhs to ₹18 Lakhs**, depending on the
       college's brand, location, and placement record.
   - question: Are placements same for direct admission students?
-    answer: "Yes, once you are admitted, there is **no difference** between regular and management quota students in terms of curriculum, faculty, or placements.\n\n**Confused about which college is right for your profile?**\nOur experts help you navigate the management quota process with 100% transparency.\n\n[\U0001F449 Get Free Counselling](/inquiry) | [\U0001F4AC Book Private Session](/inquiry)"
+    answer: "Yes, once you are admitted, there is **no difference** between regular and management quota students in terms of curriculum, faculty, or placements.\n\n**Confused about which college is right for your profile?**\nOur experts help you navigate the management quota process with 100% transparency.\n\n[\U0001F449 Get Free Counselling](/inquiry/) | [\U0001F4AC Book Private Session](/inquiry/)"
 location: Delhi NCR
 state: Delhi NCR
 ---
@@ -156,7 +156,7 @@ Yes, once you are admitted, there is **no difference** between regular and manag
 **Confused about which college is right for your profile?**
 Our experts help you navigate the management quota process with 100% transparency.
 
-[👉 Get Free Counselling](/inquiry) | [💬 Book Private Session](/inquiry)
+[👉 Get Free Counselling](/inquiry/) | [💬 Book Private Session](/inquiry/)
 
 
 
@@ -166,6 +166,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

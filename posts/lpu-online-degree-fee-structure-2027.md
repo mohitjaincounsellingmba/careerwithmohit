@@ -116,7 +116,7 @@ Yes. LPU Online offers fee concessions and scholarships under the following cate
 
 ## How to Apply for Admissions
 
-1. Check program details on our [LPU Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/lovely-professional-university-lpu-online).
+1. Check program details on our [LPU Online Directory Page](https://www.careerwithmohit.online/online-degree-certification/lovely-professional-university-lpu-online/).
 2. Connect with Counsellor Mohit Jain for official scholarship verification and zero-cost EMI assistance.
 
 * **Call Chief Counsellor Mohit Jain**: [+91 95600 20771](tel:+919560020771)
@@ -140,6 +140,6 @@ An MBA is a degree awarded by universities affiliated with UGC, whereas a PGDM i
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

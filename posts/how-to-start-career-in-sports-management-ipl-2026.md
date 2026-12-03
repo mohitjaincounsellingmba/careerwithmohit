@@ -137,7 +137,7 @@ Don't wait for the IPL to call you. Start by volunteering for local marathons, i
 **Need help choosing the right Sports Management college?**
 Our counsellors can help you find the best program based on your profile and career goals!
 
-[👉 Book a Free Career Counselling Session Today!](/inquiry)
+[👉 Book a Free Career Counselling Session Today!](/inquiry/)
 [👉 View Full List of MBA Specializations & Scopes](/blog/bba-specializations-skills-salary-2026-guide/)
 
 ---
@@ -169,6 +169,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

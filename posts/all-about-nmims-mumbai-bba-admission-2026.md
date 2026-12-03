@@ -86,12 +86,12 @@ The Mumbai campus (ASMSOC) is the flagship and most sought-after campus, followe
 **Worried about the NPAT Speed Challenge?**
 NPAT is all about answering 120 questions in 100 minutes. Mohit Jain’s "NPAT Speed-Up" masterclass teaches you how to skip the time-wasters and focus on high-scoring zones.
 
-[👉 Book My BBA Strategy Session](/inquiry) | [💬 Chat with Mohit](/inquiry)
+[👉 Book My BBA Strategy Session](/inquiry/) | [💬 Chat with Mohit](/inquiry/)
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

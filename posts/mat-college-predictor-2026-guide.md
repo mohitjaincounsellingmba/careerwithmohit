@@ -46,7 +46,7 @@ state: Delhi NCR
 ---
 Are you confused about which MBA colleges you can get with your MAT percentile? You’re not alone. With over **600+ B-schools** accepting MAT scores, finding the perfect match manually is nearly impossible. 
 
-That’s why we built the **[AIMA MAT College Predictor 2026](/tools/mat-college-predictor)**—a first-of-its-kind tool designed to map your scores to real-world admission probabilities.
+That’s why we built the **[AIMA MAT College Predictor 2026](/tools/mat-college-predictor/)**—a first-of-its-kind tool designed to map your scores to real-world admission probabilities.
 
 ---
 
@@ -107,10 +107,10 @@ AIMA divides participating institutes into four zones. Our predictor allows you 
 ---
 
 **Ready to see your results?**
-[📊 Try the MAT College Predictor Now](/tools/mat-college-predictor)
+[📊 Try the MAT College Predictor Now](/tools/mat-college-predictor/)
 
 **Need a specialized admission strategy?**
-[👉 Book Your Career Counselling Session](/inquiry) | [💬 WhatsApp Support](https://wa.me/919560020771)
+[👉 Book Your Career Counselling Session](/inquiry/) | [💬 WhatsApp Support](https://wa.me/919560020771)
 
 ---
 
@@ -134,7 +134,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

@@ -219,7 +219,7 @@ This is where the two colleges diverge the most:
 
 Every student has a unique JEE rank, budget, and career goal. At **CareerWithMohit**, we map your specific profile to the college that gives you the best return — not just the most popular name.
 
-**[👉 Get a Free College Selection Counselling Session!](/inquiry)** | **[💬 WhatsApp Our Experts](https://wa.me/919560020771)**
+**[👉 Get a Free College Selection Counselling Session!](/inquiry/)** | **[💬 WhatsApp Our Experts](https://wa.me/919560020771)**
 
 ---
 
@@ -248,6 +248,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

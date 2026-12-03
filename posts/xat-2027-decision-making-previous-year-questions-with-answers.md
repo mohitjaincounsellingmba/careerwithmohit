@@ -107,12 +107,12 @@ graph TD
 4. **Master the Analytical Sets**: Do not skip the 1–2 numerical DM sets involving basic profit-and-loss or capacity math; they offer 100% objective, trap-free marks.
 5. **Practice Timed Past Papers (2018–2026)**: Decision Making reasoning patterns repeat annually. Practicing authentic past XLRI papers is the only proven method to calibrate your mind to XLRI's official answer keys.
 
-[MockTestCard title="Take a Free Full-Length XAT CBT Mock Test" link="/mock-tests" questions="XAT Full Length" time="210 Mins"]
+[MockTestCard title="Take a Free Full-Length XAT CBT Mock Test" link="/mock-tests/" questions="XAT Full Length" time="210 Mins"]
 
 ---
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

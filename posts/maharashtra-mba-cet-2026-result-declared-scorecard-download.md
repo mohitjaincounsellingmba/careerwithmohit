@@ -122,7 +122,7 @@ Since there is **no negative marking** in MAH MBA CET, the cutoffs for top colle
 | 80–100 | 95.00–98.00 | Mid-tier Mumbai/Pune colleges |
 | Below 80 | Below 95 | Consider CMAT/ATMA score-based colleges |
 
-👉 **[Use Our Free MHCET MBA Score Calculator to Check Your Exact Percentile →](/calculator/mhcet-mba-2026)**
+👉 **[Use Our Free MHCET MBA Score Calculator to Check Your Exact Percentile →](/calculator/mhcet-mba-2026/)**
 
 ---
 
@@ -164,7 +164,7 @@ Here is your **action plan** after checking your Maharashtra MBA CET 2026 result
 ### ✅ If Your Score is Below 90 Percentile:
 - Don't panic. Use your CMAT, ATMA, or MAT score to apply to private colleges.
 - Explore [MBA colleges under ₹5 Lakhs in Maharashtra](/blog/mba-pgdm-colleges-under-10-lakhs-pune-direct-admission/).
-- Book a **[Free Counselling Session with Mohit Jain](/inquiry)** to explore all options.
+- Book a **[Free Counselling Session with Mohit Jain](/inquiry/)** to explore all options.
 
 ---
 
@@ -209,7 +209,7 @@ Maharashtra State (MS) candidates have access to **85% of seats**, while OMS (Ou
 
 Your Maharashtra CET 2026 scorecard is just the beginning. The real challenge is picking the **right college based on your score, budget, career goals, and category**.
 
-[**Book a Free Counselling Session with Mohit Jain**](/inquiry) — MBA Admission Expert with 10+ years of experience guiding students into JBIMS, SIMSREE, PUMBA, and top private B-schools in Maharashtra.
+[**Book a Free Counselling Session with Mohit Jain**](/inquiry/) — MBA Admission Expert with 10+ years of experience guiding students into JBIMS, SIMSREE, PUMBA, and top private B-schools in Maharashtra.
 
 **Related Posts:**
 - [All About MAH MBA CET Exam — Pattern, Syllabus & Cutoffs](/blog/all-about-mah-mba-cet-exam/)
@@ -217,7 +217,7 @@ Your Maharashtra CET 2026 scorecard is just the beginning. The real challenge is
 - [Best MBA Colleges in Mumbai 2026](/blog/best-mba-colleges-in-mumbai-2026/)
 - [Best MBA Colleges in Pune 2026](/blog/best-mba-colleges-in-pune-2026/)
 - [MAH MBA CET Scholarship Guide 2026](/blog/mah-mba-cet-scholarship-2026-eligibility-application-process/)
-- [MHCET MBA Score Calculator & Rank Predictor](/calculator/mhcet-mba-2026)
+- [MHCET MBA Score Calculator & Rank Predictor](/calculator/mhcet-mba-2026/)
 
 ---
 
@@ -225,7 +225,7 @@ Your Maharashtra CET 2026 scorecard is just the beginning. The real challenge is
 
 Don't wait for official estimates — use our **free MHCET MBA 2026 Score Calculator** to instantly predict your percentile and see which colleges you can target.
 
-**[👉 Try the Free MHCET MBA 2026 Score Calculator](/calculator/mhcet-mba-2026)**
+**[👉 Try the Free MHCET MBA 2026 Score Calculator](/calculator/mhcet-mba-2026/)**
 
 ---
 
@@ -234,6 +234,6 @@ Source: State CET Cell Maharashtra (cetcell.mahacet.org), Shiksha.com, CollegeDu
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

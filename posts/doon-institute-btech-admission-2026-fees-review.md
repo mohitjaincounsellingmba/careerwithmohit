@@ -67,7 +67,7 @@ Explore other top engineering options in Uttarakhand:
 **Confused About the Various 'Doon' Institutions?**
 Dehradun has multiple institutes with the 'Doon' name. At **CareerWithMohit**, we help you distinguish between the State Government's Doon University and private institutes like DIET to ensure you apply to the right one for your B.Tech goals.
 
-[👉 Get Expert Admission Guidance for Doon Institute!](/inquiry)
+[👉 Get Expert Admission Guidance for Doon Institute!](/inquiry/)
 
 ### **Frequently Asked Questions (FAQ)**
 **1. Is Doon Institute affordable?**
@@ -88,6 +88,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

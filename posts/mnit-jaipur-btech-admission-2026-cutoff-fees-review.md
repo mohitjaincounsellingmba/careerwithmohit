@@ -99,7 +99,7 @@ Looking for more engineering insights? Check out our other popular guides:
 **Confused About Home State vs. Other State Quota?**
 Rajasthan students have a significant advantage through the Home State quota at [MNIT Jaipur](/colleges/mnit-jaipur/). If you are struggling to decide between [MNIT Jaipur](/colleges/mnit-jaipur/) and an older NIT like Rourkela, our expert counselors at **CareerWithMohit** can help you analyze branch superiority vs. location advantage.
 
-[👉 Get Expert Admission Guidance for [MNIT Jaipur](/colleges/mnit-jaipur/)!](/inquiry)
+[👉 Get Expert Admission Guidance for [MNIT Jaipur](/colleges/mnit-jaipur/)!](/inquiry/)
 
 ---
 
@@ -123,6 +123,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

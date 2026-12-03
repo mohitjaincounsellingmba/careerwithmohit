@@ -97,7 +97,7 @@ Here are the **Top BBA Colleges in Greater Noida for 2026**.
 ## 📞 Get Expert Guidance for Greater Noida Admissions
 Don't get lost in Knowledge Park! Let's find the one college that aligns with your career goals.
 
-[👉 Build My Greater Noida Roadmap](/inquiry) | [💬 Schedule a Career Counselling Session](/inquiry)
+[👉 Build My Greater Noida Roadmap](/inquiry/) | [💬 Schedule a Career Counselling Session](/inquiry/)
 
 ---
 
@@ -121,6 +121,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---

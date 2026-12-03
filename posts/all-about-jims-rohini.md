@@ -88,7 +88,7 @@ The total academic fee for the 2-year PGDM program (2027–29 batch) at JIMS Roh
 
 **Final Verdict**: JIMS Rohini is the go-to institute for serious aspirants targeting top-tier consulting, finance, or tech roles in North India.
 
-[👉 Apply to JIMS Rohini](/inquiry) | [👉 Get Free Counselling](/inquiry)
+[👉 Apply to JIMS Rohini](/inquiry/) | [👉 Get Free Counselling](/inquiry/)
 
 
 
@@ -98,7 +98,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

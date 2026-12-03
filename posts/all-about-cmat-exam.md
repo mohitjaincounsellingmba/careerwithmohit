@@ -101,7 +101,7 @@ Nearly 1,000+ AICTE-approved B-Schools accept CMAT. The top tier includes:
 - IFMR Graduate School of Business (Krea University)
 
 ---
-[👉 Want to maximize your CMAT score to guarantee a top college? Book an expert counseling session now!](/inquiry)
+[👉 Want to maximize your CMAT score to guarantee a top college? Book an expert counseling session now!](/inquiry/)
 
 ---
 
@@ -125,7 +125,7 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 

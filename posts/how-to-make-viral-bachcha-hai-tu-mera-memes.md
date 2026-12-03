@@ -91,7 +91,7 @@ In the world of admissions, we see this meme everywhere:
 **Want to Build a Career in Social Media?**
 The digital space is changing fast. Whether it’s AI meme creation or advanced SEO, knowing the "pulse" of the internet is the key to high-paying roles.
 
-[👉 Connect with our Digital Career Counselors!](/inquiry)
+[👉 Connect with our Digital Career Counselors!](/inquiry/)
 
 ---
 
@@ -115,6 +115,6 @@ Source: Shiksha.com
 
 ### 🚀 Boost Your Preparation
 
-Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Premium MBA Mock Test Series 2026](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
