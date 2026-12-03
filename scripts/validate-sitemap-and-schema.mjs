@@ -26,7 +26,7 @@ redirectsCsv.split('\n').forEach(line => {
 
 urlMatches.forEach(url => {
   // Check protocol
-  if (!url.startsWith('https://careerwithmohit.online/')) {
+  if (!url.startsWith('https://www.careerwithmohit.online/')) {
     sitemapErrors.push(`Invalid domain or protocol in sitemap: ${url}`);
   }
   // Check trailing slash
@@ -48,19 +48,19 @@ if (sitemapErrors.length === 0) {
 
 // Check key ranking URLs in sitemap
 const checkUrls = [
-  'https://careerwithmohit.online/',
-  'https://careerwithmohit.online/blog/fee-refund-policy-aicte-ugc-2026/',
-  'https://careerwithmohit.online/blog/top-healthcare-management-colleges-india-2026/',
-  'https://careerwithmohit.online/blog/cat-2026-whatsapp-group-links-top-coaching/',
-  'https://careerwithmohit.online/blog/how-to-recover-college-fee-refund-legal-action/',
-  'https://careerwithmohit.online/blog/btech-colleges-under-5-lakhs-budget-2026/',
-  'https://careerwithmohit.online/blog/jaypee-noida-jiit-btech-admission-2026-fees-cutoff/',
-  'https://careerwithmohit.online/blog/bba-colleges-without-maths-eligibility-2026/',
-  'https://careerwithmohit.online/blog/direct-admission-mnit-jaipur-btech-2026/',
-  'https://careerwithmohit.online/blog/bihar-student-credit-card-mba-colleges/',
-  'https://careerwithmohit.online/blog/daiict-gandhinagar-btech-admission-2026-fees-cutoff-review/',
-  'https://careerwithmohit.online/blog/central-university-list-india-2026-state-wise/',
-  'https://careerwithmohit.online/blog/top-mca-colleges-hyderabad-2026/'
+  'https://www.careerwithmohit.online/',
+  'https://www.careerwithmohit.online/blog/fee-refund-policy-aicte-ugc-2026/',
+  'https://www.careerwithmohit.online/blog/top-healthcare-management-colleges-india-2026/',
+  'https://www.careerwithmohit.online/blog/cat-2026-whatsapp-group-links-top-coaching/',
+  'https://www.careerwithmohit.online/blog/how-to-recover-college-fee-refund-legal-action/',
+  'https://www.careerwithmohit.online/blog/btech-colleges-under-5-lakhs-budget-2026/',
+  'https://www.careerwithmohit.online/blog/jaypee-noida-jiit-btech-admission-2026-fees-cutoff/',
+  'https://www.careerwithmohit.online/blog/bba-colleges-without-maths-eligibility-2026/',
+  'https://www.careerwithmohit.online/blog/direct-admission-mnit-jaipur-btech-2026/',
+  'https://www.careerwithmohit.online/blog/bihar-student-credit-card-mba-colleges/',
+  'https://www.careerwithmohit.online/blog/daiict-gandhinagar-btech-admission-2026-fees-cutoff-review/',
+  'https://www.careerwithmohit.online/blog/central-university-list-india-2026-state-wise/',
+  'https://www.careerwithmohit.online/blog/top-mca-colleges-hyderabad-2026/'
 ];
 
 console.log('\nChecking Ranking Canonical URLs in sitemap.xml:');

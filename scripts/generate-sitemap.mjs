@@ -1,38 +1,36 @@
 import fs from 'fs';
 import path from 'path';
 
-console.log('🗺️ Generating clean, complete production sitemap.xml...');
+console.log('🗺️ Generating unified, 100% indexable production sitemap...');
 
-const baseUrl = 'https://www.careerwithmohit.online';
-const staticBaseline = '2026-11-20T00:00:00.000Z';
+const BASE_URL = 'https://www.careerwithmohit.online';
+const STATIC_BASELINE = '2026-11-20T00:00:00.000Z';
+const MAX_URLS_PER_SITEMAP = 50000;
 
-// Load all redirect sources from _redirects and REDIRECT_MAP.csv
+// 1. Load all redirect sources from functions/_middleware.ts & public/_redirects
 const redirectSources = new Set();
 try {
-  const redirectsPath = path.join(process.cwd(), 'public', '_redirects');
-  if (fs.existsSync(redirectsPath)) {
-    const lines = fs.readFileSync(redirectsPath, 'utf8').split('\n');
-    for (const line of lines) {
-      const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith('#')) continue;
-      const [from] = trimmed.split(/\s+/);
-      if (from && !from.includes('*')) {
-        const clean = from.toLowerCase().replace(/\/$/, '');
+  const mwPath = path.join(process.cwd(), 'functions', '_middleware.ts');
+  if (fs.existsSync(mwPath)) {
+    const mw = fs.readFileSync(mwPath, 'utf8');
+    const match = mw.match(/const REDIRECT_MAP: Record<string, string> = (\{[\s\S]*?\});/);
+    if (match) {
+      const mapObj = JSON.parse(match[1]);
+      for (const k of Object.keys(mapObj)) {
+        const clean = k.toLowerCase().replace(/\/$/, '') || '/';
         redirectSources.add(clean);
         redirectSources.add(clean + '/');
       }
     }
   }
-
-  const csvPath = path.join(process.cwd(), 'REDIRECT_MAP.csv');
-  if (fs.existsSync(csvPath)) {
-    const lines = fs.readFileSync(csvPath, 'utf8').split('\n');
-    for (const line of lines) {
+  const redirectsPath = path.join(process.cwd(), 'public', '_redirects');
+  if (fs.existsSync(redirectsPath)) {
+    for (const line of fs.readFileSync(redirectsPath, 'utf8').split('\n')) {
       const trimmed = line.trim();
-      if (!trimmed || trimmed.startsWith('Old URL')) continue;
-      const [from] = trimmed.split(',');
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const [from] = trimmed.split(/\s+/);
       if (from && !from.includes('*')) {
-        const clean = from.replace(baseUrl, '').toLowerCase().replace(/\/$/, '');
+        const clean = from.toLowerCase().replace(/\/$/, '') || '/';
         redirectSources.add(clean);
         redirectSources.add(clean + '/');
       }
@@ -42,170 +40,162 @@ try {
   console.warn('Warning loading redirects:', e.message);
 }
 
-console.log(`Loaded ${redirectSources.size} redirect paths to protect sitemap against redirects.`);
-
-const allEntries = [];
-const seenUrls = new Set();
-
-function addUrl(pathname, lastmod, changefreq = 'weekly', priority = '0.8') {
-  let clean = pathname.trim();
-  if (!clean.startsWith('/')) clean = '/' + clean;
-  if (!clean.endsWith('/')) clean = clean + '/';
-
-  const lower = clean.toLowerCase();
-  const lowerNoSlash = lower.slice(0, -1);
-  if (redirectSources.has(lower) || redirectSources.has(lowerNoSlash)) {
-    return; // Do not submit redirected URLs
-  }
-
-  const fullUrl = `${baseUrl}${clean === '/' ? '/' : clean}`;
-  if (seenUrls.has(fullUrl)) return;
-  seenUrls.add(fullUrl);
-
-  allEntries.push({
-    url: fullUrl,
-    lastmod: lastmod || staticBaseline,
-    changefreq,
-    priority
-  });
-}
-
-// 1. Static routes
-const staticRoutes = [
-  ['/', 'daily', '1.0'],
-  ['/blog/', 'daily', '0.95'],
-  ['/colleges/', 'daily', '0.95'],
-  ['/about/', 'weekly', '0.75'],
-  ['/book-session/', 'weekly', '0.9'],
-  ['/news/', 'weekly', '0.75'],
-  ['/tools/', 'weekly', '0.9'],
-  ['/tools/cat-score-calculator/', 'daily', '0.95'],
-  ['/tools/xat-score-calculator-2027/', 'weekly', '0.9'],
-  ['/tools/ats-resume-builder/', 'weekly', '0.9'],
-  ['/tools/cat-mock-test/', 'weekly', '0.9'],
-  ['/tools/nmat-mock-test/', 'weekly', '0.9'],
-  ['/tools/mhcet-mock-test/', 'weekly', '0.9'],
-  ['/tools/btech-college-predictor/', 'weekly', '0.9'],
-  ['/tools/cuet-pg-mba-predictor/', 'weekly', '0.9'],
-  ['/tools/college-comparison/', 'weekly', '0.9'],
-  ['/tools/accreditation-checker/', 'weekly', '0.8'],
-  ['/tools/hashtag-generator/', 'weekly', '0.8'],
-  ['/tools/govt-exams-mock-test/', 'weekly', '0.9'],
-  ['/mba-application-form-discount/', 'weekly', '0.95'],
-  ['/mba-pgdm-admission-2027/', 'weekly', '0.95'],
-  ['/mba-pgdm-admissions-by-region/', 'weekly', '0.95'],
-  ['/top-tier-mba-colleges/', 'weekly', '0.95'],
-  ['/colleges/compare/', 'weekly', '0.9'],
-  ['/colleges/top-engineering-colleges-in-delhi/', 'weekly', '0.9'],
-  ['/colleges/mba-colleges-delhi-ncr/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-mumbai/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-bangalore/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-pune/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-hyderabad/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-kolkata/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-ahmedabad/', 'weekly', '0.95'],
-  ['/colleges/mba-colleges-jaipur/', 'weekly', '0.95'],
-  ['/community/', 'weekly', '0.75'],
-  ['/services/', 'weekly', '0.75'],
-  ['/privacy/', 'monthly', '0.5'],
-  ['/terms/', 'monthly', '0.5'],
-  ['/inquiry/', 'weekly', '0.8'],
-  ['/mock-tests/', 'weekly', '0.85'],
-  ['/scholarships-2026/', 'weekly', '0.85'],
-  ['/skill-assessment-certificate/', 'weekly', '0.85'],
-  ['/calculator/career-roadmap/', 'weekly', '0.85'],
-  ['/calculator/certification/', 'weekly', '0.85'],
-  ['/calculator/cuet-pg-2026/', 'weekly', '0.85'],
-  ['/calculator/cuet-ug-2026/', 'weekly', '0.85'],
-  ['/calculator/jee-main-2026/', 'weekly', '0.85'],
-  ['/calculator/mhcet-mba-2026/', 'weekly', '0.85'],
-  ['/online-degree-certification/', 'weekly', '0.9'],
-  ['/online-degree-certification/online-mba/', 'weekly', '0.9'],
-  ['/online-degree-certification/online-bba/', 'weekly', '0.9'],
-  ['/online-degree-certification/online-mca/', 'weekly', '0.9'],
-  ['/online-degree-certification/online-bca/', 'weekly', '0.9'],
-  ['/online-degree-certification/online-bcom/', 'weekly', '0.85'],
-  ['/online-degree-certification/online-mcom/', 'weekly', '0.85'],
-  ['/online-degree-certification/online-bsc/', 'weekly', '0.85'],
-  ['/online-degree-certification/online-ma/', 'weekly', '0.85'],
-  ['/online-degree-certification/online-ba/', 'weekly', '0.85'],
-  ['/online-degree-certification/online-pgdm/', 'weekly', '0.9'],
-  ['/online-degree-certification/online-data-science/', 'weekly', '0.9'],
-  ['/online-degree-certification/cheapest-online-mba/', 'weekly', '0.9'],
-  ['/online-degree-certification/1-year-online-mba/', 'weekly', '0.9'],
-  ['/online-degree-certification/distance-vs-online-degree/', 'weekly', '0.85'],
-  ['/abroad-education/', 'weekly', '0.9']
-];
-
-for (const [route, freq, prio] of staticRoutes) {
-  const lastmod = route === '/tools/cat-score-calculator/' ? '2026-11-30T00:00:00.000Z' : staticBaseline;
-  addUrl(route, lastmod, freq, prio);
-}
-
-// 2. Active blog posts (all 5,354 posts)
+// 2. Load accurate lastmod metadata for posts and colleges
+const postLastmod = new Map();
+const noindexPosts = new Set();
 const postsDir = path.join(process.cwd(), 'posts');
-const postFiles = fs.readdirSync(postsDir).filter(f => f.endsWith('.md'));
-console.log(`Scanning ${postFiles.length} blog posts in posts/...`);
-
-for (const file of postFiles) {
-  const slug = file.replace(/\.md$/, '');
-  const filePath = path.join(postsDir, file);
-  let lastmod = staticBaseline;
-  try {
-    const content = fs.readFileSync(filePath, 'utf8');
-    const dateMatch = content.match(/^lastUpdated:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m) || content.match(/^date:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
-    if (dateMatch) {
-      lastmod = new Date(dateMatch[1]).toISOString();
-    }
-  } catch {}
-
-  addUrl(`/blog/${slug}/`, lastmod, 'monthly', '0.8');
+if (fs.existsSync(postsDir)) {
+  for (const file of fs.readdirSync(postsDir)) {
+    if (!file.endsWith('.md')) continue;
+    const slug = file.replace(/\.md$/, '');
+    try {
+      const content = fs.readFileSync(path.join(postsDir, file), 'utf8');
+      if (/^noindex:\s*true/m.test(content)) {
+        noindexPosts.add(slug.toLowerCase());
+      }
+      const dateMatch =
+        content.match(/^lastUpdated:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m) ||
+        content.match(/^date:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
+      if (dateMatch) {
+        const parsed = new Date(dateMatch[1]);
+        if (!Number.isNaN(parsed.getTime())) {
+          postLastmod.set(slug.toLowerCase(), parsed.toISOString());
+        }
+      }
+    } catch {}
+  }
 }
 
-// 3. Active colleges (all 780 colleges)
+const collegeLastmod = new Map();
 const collegesDir = path.join(process.cwd(), 'colleges');
-const collegeFiles = fs.readdirSync(collegesDir).filter(f => f.endsWith('.md'));
-console.log(`Scanning ${collegeFiles.length} colleges in colleges/...`);
-
-for (const file of collegeFiles) {
-  const slug = file.replace(/\.md$/, '');
-  const filePath = path.join(collegesDir, file);
-  let lastmod = staticBaseline;
-  try {
-    const stat = fs.statSync(filePath);
-    lastmod = stat.mtime.toISOString();
-  } catch {}
-
-  addUrl(`/colleges/${slug}/`, lastmod, 'monthly', '0.85');
+if (fs.existsSync(collegesDir)) {
+  for (const file of fs.readdirSync(collegesDir)) {
+    if (!file.endsWith('.md')) continue;
+    const slug = file.replace(/\.md$/, '');
+    try {
+      const stat = fs.statSync(path.join(collegesDir, file));
+      collegeLastmod.set(slug.toLowerCase(), stat.mtime.toISOString());
+    } catch {}
+  }
 }
 
-// 4. Exam resources
-['cat', 'xat', 'cmat', 'snap', 'nmat', 'mah-mba-cet', 'cuet-pg'].forEach(exam => {
-  addUrl(`/resources/${exam}/`, staticBaseline, 'monthly', '0.8');
-});
-
-// Construct XML
-let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
-xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
-
-for (const item of allEntries) {
-  xml += '  <url>\n';
-  xml += `    <loc>${item.url}</loc>\n`;
-  xml += `    <lastmod>${item.lastmod}</lastmod>\n`;
-  xml += `    <changefreq>${item.changefreq}</changefreq>\n`;
-  xml += `    <priority>${item.priority}</priority>\n`;
-  xml += '  </url>\n';
+function getMetadataForPath(pagePath) {
+  if (pagePath === '/') return { lastmod: STATIC_BASELINE, changefreq: 'daily', priority: '1.0' };
+  if (pagePath === '/blog/' || pagePath === '/colleges/' || pagePath === '/tools/cat-score-calculator/') {
+    return { lastmod: STATIC_BASELINE, changefreq: 'daily', priority: '0.95' };
+  }
+  if (pagePath.startsWith('/calculator/') || pagePath.startsWith('/tools/')) {
+    return { lastmod: STATIC_BASELINE, changefreq: 'weekly', priority: '0.9' };
+  }
+  if (pagePath.startsWith('/online-degree-certification/') || pagePath.startsWith('/abroad-education/') || pagePath.startsWith('/colleges/mba-colleges-')) {
+    return { lastmod: STATIC_BASELINE, changefreq: 'weekly', priority: '0.85' };
+  }
+  if (pagePath.startsWith('/blog/')) {
+    const slug = pagePath.slice('/blog/'.length).replace(/\/$/, '').toLowerCase();
+    return { lastmod: postLastmod.get(slug) || STATIC_BASELINE, changefreq: 'monthly', priority: '0.8' };
+  }
+  if (pagePath.startsWith('/colleges/')) {
+    const slug = pagePath.slice('/colleges/'.length).replace(/\/$/, '').toLowerCase();
+    return { lastmod: collegeLastmod.get(slug) || STATIC_BASELINE, changefreq: 'monthly', priority: '0.85' };
+  }
+  if (pagePath === '/privacy/' || pagePath === '/terms/') {
+    return { lastmod: STATIC_BASELINE, changefreq: 'monthly', priority: '0.5' };
+  }
+  return { lastmod: STATIC_BASELINE, changefreq: 'weekly', priority: '0.8' };
 }
 
-xml += '</urlset>\n';
+// 3. Scan built out/ directory so 100% of sitemap URLs are verified 200-OK, non-noindex, non-redirecting
+const outDir = path.join(process.cwd(), 'out');
+if (!fs.existsSync(outDir)) {
+  console.error('❌ out/ directory does not exist. Run next build before generating sitemap.');
+  process.exit(1);
+}
 
-const publicSitemapPath = path.join(process.cwd(), 'public', 'sitemap.xml');
-fs.writeFileSync(publicSitemapPath, xml, 'utf8');
-console.log(`✅ Saved ${publicSitemapPath} with ${allEntries.length} 100% 200 OK indexable URLs.`);
+const entries = [];
+const seen = new Set();
 
-// Also copy to out/sitemap.xml if out/ exists
-const outSitemapPath = path.join(process.cwd(), 'out', 'sitemap.xml');
-if (fs.existsSync(path.dirname(outSitemapPath))) {
-  fs.writeFileSync(outSitemapPath, xml, 'utf8');
-  console.log(`✅ Synced ${outSitemapPath}`);
+function scanOutHtml(dir, relCur = '') {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    const rel = relCur ? `${relCur}/${entry.name}` : entry.name;
+    if (entry.isDirectory()) {
+      if (entry.name.startsWith('_') || entry.name === 'admin' || entry.name === '404' || entry.name === 'api') continue;
+      scanOutHtml(full, rel);
+    } else if (entry.name === 'index.html') {
+      let pagePath = '/' + rel.replace(/index\.html$/, '');
+      if (!pagePath.endsWith('/')) pagePath += '/';
+      const lower = pagePath.toLowerCase();
+      const lowerNoSlash = lower.length > 1 ? lower.slice(0, -1) : lower;
+
+      if (lower === '/search/' || lower === '/404/' || lower === '/_not-found/' || lower.startsWith('/admin/')) continue;
+      if (redirectSources.has(lower) || redirectSources.has(lowerNoSlash)) continue;
+
+      if (lower.startsWith('/blog/')) {
+        const slug = lower.slice('/blog/'.length).replace(/\/$/, '');
+        if (noindexPosts.has(slug)) continue;
+      }
+
+      // Inspect <head> for noindex or non-self canonical
+      const fd = fs.openSync(full, 'r');
+      const buf = Buffer.alloc(32768);
+      const bytes = fs.readSync(fd, buf, 0, 32768, 0);
+      fs.closeSync(fd);
+      const head = buf.toString('utf8', 0, bytes);
+
+      const robotsM =
+        head.match(/<meta[^>]+name=["']robots["'][^>]+content=["']([^"']+)["']/i) ||
+        head.match(/<meta[^>]+content=["']([^"']+)["'][^>]+name=["']robots["']/i);
+      if (robotsM && robotsM[1].toLowerCase().includes('noindex')) continue;
+
+      const fullUrl = `${BASE_URL}${pagePath}`;
+      if (seen.has(fullUrl)) continue;
+      seen.add(fullUrl);
+
+      const meta = getMetadataForPath(pagePath);
+      entries.push({ url: fullUrl, ...meta });
+    }
+  }
+}
+
+scanOutHtml(outDir);
+entries.sort((a, b) => Number(b.priority) - Number(a.priority) || a.url.localeCompare(b.url));
+
+function buildUrlsetXml(chunk) {
+  let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
+  xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+  for (const item of chunk) {
+    xml += '  <url>\n';
+    xml += `    <loc>${item.url}</loc>\n`;
+    xml += `    <lastmod>${item.lastmod}</lastmod>\n`;
+    xml += `    <changefreq>${item.changefreq}</changefreq>\n`;
+    xml += `    <priority>${item.priority}</priority>\n`;
+    xml += '  </url>\n';
+  }
+  xml += '</urlset>\n';
+  return xml;
+}
+
+const publicDir = path.join(process.cwd(), 'public');
+if (entries.length <= MAX_URLS_PER_SITEMAP) {
+  const xml = buildUrlsetXml(entries);
+  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), xml, 'utf8');
+  fs.writeFileSync(path.join(outDir, 'sitemap.xml'), xml, 'utf8');
+  console.log(`✅ Generated single sitemap.xml with ${entries.length} verified 200-OK indexable canonical URLs.`);
+} else {
+  const chunks = [];
+  for (let i = 0; i < entries.length; i += MAX_URLS_PER_SITEMAP) {
+    chunks.push(entries.slice(i, i + MAX_URLS_PER_SITEMAP));
+  }
+  let indexXml = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+  chunks.forEach((chunk, idx) => {
+    const filename = `sitemap-${idx + 1}.xml`;
+    const xml = buildUrlsetXml(chunk);
+    fs.writeFileSync(path.join(publicDir, filename), xml, 'utf8');
+    fs.writeFileSync(path.join(outDir, filename), xml, 'utf8');
+    indexXml += `  <sitemap>\n    <loc>${BASE_URL}/${filename}</loc>\n    <lastmod>${new Date().toISOString()}</lastmod>\n  </sitemap>\n`;
+  });
+  indexXml += '</sitemapindex>\n';
+  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), indexXml, 'utf8');
+  fs.writeFileSync(path.join(outDir, 'sitemap.xml'), indexXml, 'utf8');
+  console.log(`✅ Generated sitemap index + ${chunks.length} sub-sitemaps covering ${entries.length} URLs.`);
 }

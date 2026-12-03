@@ -428,7 +428,7 @@ function generateHtmlForPaper(paper, questions) {
   ${gkQs.map((q, idx) => renderQuestion(q, idx)).join('')}
 
   <div class="footer">
-    Compiled by CareerWithMohit | Official Counseling & Mentorship Hub | Visit: https://careerwithmohit.online | Email: mohitjaincounselling@gmail.com
+    Compiled by CareerWithMohit | Official Counseling & Mentorship Hub | Visit: https://www.careerwithmohit.online | Email: mohitjaincounselling@gmail.com
   </div>
 
 </body>

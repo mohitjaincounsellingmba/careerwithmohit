@@ -293,7 +293,7 @@ If you enter SIDTM Pune with realistic expectations—recognizing that it is not
 **Mohit Jain**: The batch consists of approximately 70% engineering graduates and 30% graduates from commerce, management, computer applications, and science backgrounds. Around 55% of the batch has prior work experience, while 45% are fresh graduates.
 
 ### Q5: How can I connect with Mohit Jain for direct counselling for SIDTM?
-**Mohit Jain**: You can submit an inquiry through the interactive card on this page or visit the official career counseling portal at [careerwithmohit.online](https://careerwithmohit.online/) to schedule a direct profile evaluation and admission roadmap session.
+**Mohit Jain**: You can submit an inquiry through the interactive card on this page or visit the official career counseling portal at [careerwithmohit.online](https://www.careerwithmohit.online/) to schedule a direct profile evaluation and admission roadmap session.
 
 ---
 

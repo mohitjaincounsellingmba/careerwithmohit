@@ -49,7 +49,7 @@ function resolveInFile(filePath) {
       const regex3 = new RegExp(`(https:\\/\\/careerwithmohit\\.online)(${from})\\/?([\\s"'\\)\\?#])`, 'gi');
       content = content.replace(regex3, (m, p1, p2, p3) => {
         totalLinksReplaced++;
-        return `https://careerwithmohit.online${to}${p3}`;
+        return `https://www.careerwithmohit.online${to}${p3}`;
       });
     }
   }

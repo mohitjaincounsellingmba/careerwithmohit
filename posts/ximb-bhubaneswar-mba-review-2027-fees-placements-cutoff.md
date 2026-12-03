@@ -265,7 +265,7 @@ XIMB is among the most dependable and prestigious management institutions in Ind
 **Mohit Jain**: Yes. The MBA-BM program is fully residential. All students reside on campus to facilitate late-night group assignments, simulation labs, and academic collaboration.
 
 ### Q5: How can I connect with Mohit Jain for direct admission counseling for XIMB?
-**Mohit Jain**: Fill out the inquiry card on this review or visit [careerwithmohit.online](https://careerwithmohit.online/) to schedule a comprehensive one-on-one strategy session.
+**Mohit Jain**: Fill out the inquiry card on this review or visit [careerwithmohit.online](https://www.careerwithmohit.online/) to schedule a comprehensive one-on-one strategy session.
 
 ---
 

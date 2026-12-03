@@ -12,11 +12,18 @@ export function College4SureSeoLinks() {
     { name: "👑 MBA Colleges in Jaipur", href: "/colleges/mba-colleges-jaipur/" },
     { name: "🪁 MBA Colleges in Ahmedabad", href: "/colleges/mba-colleges-ahmedabad/" },
     { name: "🌉 MBA Colleges in Kolkata", href: "/colleges/mba-colleges-kolkata/" },
-    { name: "🏎️ MBA Colleges in Noida", href: "/colleges/?location=Noida" },
-    { name: "🏙️ MBA Colleges in Gurgaon", href: "/colleges/?location=Gurgaon" },
+    { name: "🏎️ MBA Colleges in Noida & Greater Noida", href: "/colleges/mba-colleges-delhi-ncr/" },
+    { name: "🏙️ Top Engineering Colleges in Delhi", href: "/colleges/top-engineering-colleges-in-delhi/" },
   ];
 
   const toolsAndExams = [
+    { name: "CAT 2026 Score & Percentile Calculator", href: "/tools/cat-score-calculator/" },
+    { name: "CUET UG 2026 Score Calculator", href: "/calculator/cuet-ug-2026/" },
+    { name: "CUET PG 2027 Score & Rank Predictor", href: "/calculator/cuet-pg-2026/" },
+    { name: "MAH MBA CET 2027 Score Calculator", href: "/calculator/mhcet-mba-2026/" },
+    { name: "JEE Main 2026 Score & Rank Predictor", href: "/calculator/jee-main-2026/" },
+    { name: "XAT 2027 Score Calculator", href: "/tools/xat-score-calculator-2027/" },
+    { name: "All Calculators & Predictors Hub", href: "/calculator/" },
     { name: "Free CAT 2026 Mock Test", href: "/tools/cat-mock-test/" },
     { name: "Free XAT 2027 Mock Test", href: "/tools/xat-mock-test/" },
     { name: "Free NMAT 2026 Practice Test", href: "/tools/nmat-mock-test/" },
@@ -30,14 +37,14 @@ export function College4SureSeoLinks() {
   ];
 
   const latestReviews = [
+    { name: "⚖️ AICTE & UGC Fee Refund Policy 2026", href: "/blog/fee-refund-policy-aicte-ugc-2026/" },
+    { name: "🛡️ Recover College Fee Refund (Legal Guide)", href: "/blog/how-to-recover-college-fee-refund-legal-action/" },
+    { name: "🎓 B.Tech Colleges Under 5 Lakhs (2026)", href: "/blog/btech-colleges-under-5-lakhs-budget-2026/" },
     { name: "🎯 IIM Calcutta MBA Review 2027", href: "/blog/iim-calcutta-mba-review-2027-fees-placements-cutoff/" },
     { name: "⭐ IIM Ahmedabad MBA Review 2027", href: "/blog/iim-ahmedabad-mba-review-2027-fees-placements-cutoff/" },
     { name: "📝 FMS Delhi SOP & Form Guide 2027", href: "/blog/fms-delhi-sop-application-form-2027-guide-samples/" },
     { name: "🏆 IIM Amritsar MBA Review 2027", href: "/blog/iim-amritsar-mba-review-2027-fees-placements-cutoff/" },
     { name: "📈 IIM Bodh Gaya MBA Review 2027", href: "/blog/iim-bodh-gaya-mba-review-2027-fees-placements-cutoff/" },
-    { name: "🎓 IILM University Greater Noida Review 2027", href: "/blog/iilm-university-greater-noida-mba-pgdm-review-2027-fees-placements-cutoff/" },
-    { name: "💼 FORE School Delhi PGDM Review 2027", href: "/blog/fore-school-delhi-pgdm-review-2027-fees-placements-cutoff/" },
-    { name: "📊 BIMTECH Greater Noida PGDM Review 2027", href: "/blog/bimtech-greater-noida-pgdm-review-2027-fees-placements-cutoff/" },
     { name: "📚 Explore All 2027 Admissions Guides →", href: "/blog/" },
   ];
 

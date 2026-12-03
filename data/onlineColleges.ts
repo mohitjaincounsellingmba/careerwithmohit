@@ -909,7 +909,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Self-Paced)',
     approvals: 'UGC-DEB, AICTE, NAAC A++',
     whatsapp: '919560020771',
-    slug: 'ignou-online-degree-review-2026',
+    slug: 'ignou-online-degree-fee-structure-2027',
     specializations: {
       'MBA': ['General Management', 'Human Resource Management', 'Marketing Management', 'Financial Management', 'Operations Management'],
       'MCA': ['General MCA'],
@@ -938,7 +938,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Live + Self-Paced)',
     approvals: 'UGC-DEB, AICTE, NAAC A+',
     whatsapp: '919560020771',
-    slug: 'sharda-university-online-degree-review-2026',
+    slug: 'sharda-university-online-mba-review-2026',
     specializations: {
       'MA': ['English', 'Political Science', 'Sociology'],
       'MBA': ['Marketing', 'Finance', 'Human Resources', 'International Business', 'Operations'],
@@ -966,7 +966,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Live Sessions)',
     approvals: 'UGC-DEB, AICTE, NAAC A',
     whatsapp: '919560020771',
-    slug: 'gla-university-online-degree-review-2026',
+    slug: 'gla-university-mathura-online-mba-review-2026',
     specializations: {
       'MA': ['English', 'Economics'],
       'MBA': ['Marketing', 'Finance', 'Human Resources', 'Operations'],
@@ -993,7 +993,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Live + Recorded)',
     approvals: 'UGC-DEB, AICTE, NAAC A+',
     whatsapp: '919560020771',
-    slug: 'graphic-era-university-online-degree-review-2026',
+    slug: '',
     specializations: {
       'MA': ['English', 'Economics'],
       'MBA': ['Marketing', 'Finance', 'HR', 'Information Technology'],
@@ -1020,7 +1020,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (ODL Mode)',
     approvals: 'UGC-DEB, NAAC A+',
     whatsapp: '919560020771',
-    slug: 'mysore-university-online-degree-review-2026',
+    slug: '',
     specializations: {
       'MA': ['English', 'Economics', 'History', 'Political Science', 'Sociology'],
       'MBA': ['Marketing', 'Finance', 'HR', 'Operations'],
@@ -1048,7 +1048,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Live + Self-Paced)',
     approvals: 'UGC-DEB, AICTE, NAAC A+',
     whatsapp: '919560020771',
-    slug: 'mangalayatan-university-online-degree-review-2026',
+    slug: '',
     specializations: {
       'MBA': ['Marketing', 'Finance', 'HR', 'Information Technology', 'Operations'],
       'BBA': ['General Management'],
@@ -1102,7 +1102,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Live + Recorded)',
     approvals: 'UGC-DEB, NAAC A++, NIRF, AIU',
     whatsapp: '919560020771',
-    slug: 'jamia-millia-islamia-jmi-online-review-2026',
+    slug: 'jamia-millia-islamia-jmi-online-fee-structure-2027',
     specializations: {
       'MA': ['English', 'Hindi', 'Urdu', 'History', 'Political Science', 'Sociology', 'Public Administration'],
       'BBA': ['General Management'],
@@ -1128,7 +1128,7 @@ export const COLLEGES: College[] = [
     mode: 'Online / Blended',
     approvals: 'UGC-DEB, NAAC A++, AIU',
     whatsapp: '919560020771',
-    slug: 'delhi-university-sol-online-degree-review-2026',
+    slug: '',
     specializations: {
       'MA': ['English', 'Hindi', 'History', 'Political Science', 'Sanskrit'],
       'MBA': ['Financial Management', 'Marketing Management', 'HR Management'],
@@ -1155,7 +1155,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Live + Self-Paced)',
     approvals: 'UGC-DEB, NAAC A+, AICTE, NIRF',
     whatsapp: '919560020771',
-    slug: 'suresh-gyan-vihar-university-online-review-2026',
+    slug: 'suresh-gyan-vihar-university-jaipur-review-2026',
     specializations: {
       'MBA': ['Marketing', 'Finance', 'Human Resource Management', 'Healthcare Management', 'Supply Chain Management'],
       'MA': ['English', 'History', 'Political Science', 'Sociology', 'Economics'],
@@ -1181,7 +1181,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Recorded + Live Doubt Sessions)',
     approvals: 'UGC-DEB, NAAC A+, NIRF',
     whatsapp: '919560020771',
-    slug: 'annamalai-university-online-degree-review-2026',
+    slug: '',
     specializations: {
       'MA': ['English', 'Sociology', 'Economics', 'History', 'Public Administration'],
       'MBA': ['General Management', 'E-Business', 'Financial Management'],
@@ -1206,7 +1206,7 @@ export const COLLEGES: College[] = [
     mode: 'Online (Self-Paced)',
     approvals: 'UGC-DEB, NAAC A',
     whatsapp: '919560020771',
-    slug: 'subharti-university-online-review-2026',
+    slug: '',
     specializations: {
       'MA': ['English', 'Hindi', 'History', 'Political Science', 'Sociology', 'Education'],
       'MBA': ['Marketing', 'Finance', 'Human Resource Management'],

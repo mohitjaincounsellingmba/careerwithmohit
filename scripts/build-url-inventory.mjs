@@ -54,7 +54,7 @@ function countLinksInFiles(dir, prefix) {
     for (const m of matches) {
       let target = m[2];
       if (!target.endsWith("/")) target += "/";
-      const fullUrl = `https://careerwithmohit.online${target}`;
+      const fullUrl = `https://www.careerwithmohit.online${target}`;
       internalInboundCounts.set(fullUrl, (internalInboundCounts.get(fullUrl) || 0) + 1);
     }
   }
@@ -69,7 +69,7 @@ const allUrlEntries = new Map();
 function evaluateUrl(urlStr) {
   let u = urlStr;
   let hops = 0;
-  let current = u.replace("https://careerwithmohit.online", "").toLowerCase();
+  let current = u.replace("https://www.careerwithmohit.online", "").toLowerCase();
   if (!current.startsWith("/")) current = "/" + current;
   const maxHops = 5;
 
@@ -88,7 +88,7 @@ function evaluateUrl(urlStr) {
     }
   }
 
-  const finalUrl = `https://careerwithmohit.online${current}`;
+  const finalUrl = `https://www.careerwithmohit.online${current}`;
   let status = 200;
   if (hops > 0) {
     status = 301;
@@ -124,7 +124,7 @@ for (const u of protectedStaticUrls) allUrlEntries.set(u, { source: "Protected S
 
 // 2. Add all current posts
 for (const p of activePosts) {
-  const u = `https://careerwithmohit.online/blog/${p}/`;
+  const u = `https://www.careerwithmohit.online/blog/${p}/`;
   if (!allUrlEntries.has(u)) {
     allUrlEntries.set(u, { source: "Current Live Post", had_impressions_pre_14sept: "no", category: "B" });
   }
@@ -132,7 +132,7 @@ for (const p of activePosts) {
 
 // 3. Add all current colleges
 for (const c of activeColleges) {
-  const u = `https://careerwithmohit.online/colleges/${c}/`;
+  const u = `https://www.careerwithmohit.online/colleges/${c}/`;
   if (!allUrlEntries.has(u)) {
     allUrlEntries.set(u, { source: "Current Live College", had_impressions_pre_14sept: "no", category: "B" });
   }
@@ -141,7 +141,7 @@ for (const c of activeColleges) {
 // 4. Add all redirect sources from REDIRECT_MAP
 for (const [fromPath, toPath] of Object.entries(redirectMap)) {
   const normFrom = fromPath.startsWith("/") ? fromPath : "/" + fromPath;
-  const u = `https://careerwithmohit.online${normFrom}${normFrom.endsWith("/") ? "" : "/"}`;
+  const u = `https://www.careerwithmohit.online${normFrom}${normFrom.endsWith("/") ? "" : "/"}`;
   if (!allUrlEntries.has(u)) {
     allUrlEntries.set(u, { source: "Edge Redirect Rule", had_impressions_pre_14sept: "no", category: "C" });
   }
@@ -149,7 +149,7 @@ for (const [fromPath, toPath] of Object.entries(redirectMap)) {
 
 // 5. Add archived duplicates
 for (const a of archivedPosts) {
-  const u = `https://careerwithmohit.online/blog/${a}/`;
+  const u = `https://www.careerwithmohit.online/blog/${a}/`;
   if (!allUrlEntries.has(u)) {
     allUrlEntries.set(u, { source: "Archived Duplicate", had_impressions_pre_14sept: "no", category: "C" });
   }
@@ -162,7 +162,7 @@ const statusCounts = { 200: 0, 301: 0, 404: 0, 410: 0 };
 
 for (const [url, info] of allUrlEntries.entries()) {
   const { status, finalUrl, hops } = evaluateUrl(url);
-  const inSitemap = status === 200 && (url.startsWith("https://careerwithmohit.online/blog/") || url.startsWith("https://careerwithmohit.online/colleges/") || protectedStaticUrls.has(url)) ? "yes" : "no";
+  const inSitemap = status === 200 && (url.startsWith("https://www.careerwithmohit.online/blog/") || url.startsWith("https://www.careerwithmohit.online/colleges/") || protectedStaticUrls.has(url)) ? "yes" : "no";
   const internalIn = internalInboundCounts.get(url) || 0;
   const canonical = status === 200 ? url : finalUrl;
   const metaRobots = status === 200 ? "index, follow" : "noindex";

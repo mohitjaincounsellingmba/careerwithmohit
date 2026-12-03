@@ -32,7 +32,7 @@ const rows = ['URL,Status Pre-Recovery,Status Post-Recovery,Final URL,Canonical 
 let statusAfterCounts = { 200: 0, 301: 0, 404: 0 };
 
 for (const url of allGoldenUrls) {
-  let cleanPath = url.replace('https://careerwithmohit.online', '').toLowerCase();
+  let cleanPath = url.replace('https://www.careerwithmohit.online', '').toLowerCase();
   if (!cleanPath.startsWith('/')) cleanPath = '/' + cleanPath;
 
   // Simulate edge redirect lookup
@@ -46,7 +46,7 @@ for (const url of allGoldenUrls) {
 
   if (redirectTarget) {
     statusAfter = 301;
-    finalUrl = `https://careerwithmohit.online${redirectTarget.endsWith('/') ? redirectTarget : redirectTarget + '/'}`;
+    finalUrl = `https://www.careerwithmohit.online${redirectTarget.endsWith('/') ? redirectTarget : redirectTarget + '/'}`;
     actionTaken = `Single-hop 301 to Canonical Destination (${redirectTarget})`;
   } else {
     // Verify file exists

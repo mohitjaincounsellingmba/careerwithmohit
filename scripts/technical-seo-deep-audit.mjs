@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const APP_DIR = path.join(process.cwd(), 'app');
 const POSTS_DIR = path.join(process.cwd(), 'posts');
 const COLLEGES_DIR = path.join(process.cwd(), 'colleges');
@@ -55,7 +55,7 @@ console.log('🤖 2. ROBOTS, MANIFEST & AI CRAWLER AUDIT');
 const robotsPath = path.join(APP_DIR, 'robots.ts');
 if (fs.existsSync(robotsPath)) {
   const robots = fs.readFileSync(robotsPath, 'utf8');
-  if (robots.includes("sitemap: 'https://careerwithmohit.online/sitemap.xml'")) {
+  if (robots.includes("sitemap: 'https://www.careerwithmohit.online/sitemap.xml'")) {
     findings.passed.push('robots.ts points directly to canonical sitemap.xml.');
   } else {
     findings.warnings.push('robots.ts sitemap URL might not match canonical base URL.');
@@ -80,8 +80,8 @@ console.log('🏛️ 3. SITEWIDE METADATA & SCHEMA.ORG AUDIT');
 const layoutPath = path.join(APP_DIR, 'layout.tsx');
 if (fs.existsSync(layoutPath)) {
   const layout = fs.readFileSync(layoutPath, 'utf8');
-  if (layout.includes('metadataBase: new URL("https://careerwithmohit.online")')) {
-    findings.passed.push('Root layout defines metadataBase with https://careerwithmohit.online');
+  if (layout.includes('metadataBase: new URL("https://www.careerwithmohit.online")')) {
+    findings.passed.push('Root layout defines metadataBase with https://www.careerwithmohit.online');
   } else {
     findings.errors.push('Root layout missing metadataBase.');
   }

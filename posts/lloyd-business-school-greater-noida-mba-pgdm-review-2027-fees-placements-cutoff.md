@@ -321,7 +321,7 @@ Lloyd Business School is located in Knowledge Park II, within walking distance o
 Yes. Lloyd Business School accepts CUET-PG, MAT, CMAT, CAT, and ATMA scores for its management programs.
 
 ### Q5: How can I connect with Mohit Jain for admission counseling at Lloyd?
-You can book a 1-on-1 counseling session with Mohit Jain via [careerwithmohit.online](https://careerwithmohit.online) for personalized advice on program selection, fee structures, and application procedures.
+You can book a 1-on-1 counseling session with Mohit Jain via [careerwithmohit.online](https://www.careerwithmohit.online/) for personalized advice on program selection, fee structures, and application procedures.
 
 ---
 

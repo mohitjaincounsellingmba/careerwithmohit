@@ -220,6 +220,7 @@ const topAliases = [
   ['/blog/top-cuet-universities-guide', '/blog/central-university-list-india-2026-state-wise/'],
   ['/blog/jklu-vs-vgu-jaipur-selection-guide', '/blog/jk-lakshmipat-university-jklu-jaipur-review-2026/'],
   ['/blog/neet-physics-preparation-tips', '/blog/neet-2026-exam-strategy-guide/'],
+  ['/blog/empi-delhi-mba-pgdm-review-2027-fees-placements-cutoff', '/blog/empi-chattarpur-review-2026/'],
   ['/blog/iiebm-pune-mba-pgdm-review-2027-fees-placements-cutoff', '/blog/iiebm-pune-review-2025/'],
   ['/blog/iilm-delhi-mba-pgdm-review-2027-fees-placements-cutoff', '/blog/all-about-iilm-delhi/'],
   ['/blog/iilm-university-gurgaon-mba-admission-2027-29', '/blog/iilm-university-gurugram-greater-noida-review-2026/'],

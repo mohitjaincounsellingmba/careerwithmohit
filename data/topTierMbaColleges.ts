@@ -277,7 +277,7 @@ export const TOP_TIER_MBA_COLLEGES: TopTierMbaCollege[] = [
     exams: ["NMAT"],
     isIim: false,
     website: "https://www.nmimsbangalore.org",
-    slug: "blog/nmims-bangalore-mba-review-2027-fees-placements-cutoff"
+    slug: "blog/nmims-bangalore-review-2026"
   },
   {
     name: "NMIMS Navi Mumbai",
@@ -423,7 +423,7 @@ export const TOP_TIER_MBA_COLLEGES: TopTierMbaCollege[] = [
     exams: ["SNAP"],
     isIim: false,
     website: "https://www.sibmbangalore.edu.in",
-    slug: "blog/sibm-bangalore-mba-review-2027-fees-placements-cutoff"
+    slug: "blog/sibm-bangalore-review-2026"
   },
   {
     name: "SIIB Pune",
@@ -447,7 +447,7 @@ export const TOP_TIER_MBA_COLLEGES: TopTierMbaCollege[] = [
     exams: ["SNAP"],
     isIim: false,
     website: "https://www.sibmnoida.edu.in",
-    slug: "blog/sibm-noida-mba-review-2027-fees-placements-cutoff"
+    slug: "blog/sibm-noida-review-2026"
   },
   {
     name: "SIDTM Pune",

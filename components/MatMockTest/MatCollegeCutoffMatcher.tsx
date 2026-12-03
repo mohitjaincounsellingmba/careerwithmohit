@@ -35,7 +35,7 @@ const MAT_COLLEGES_DATA: CollegeData[] = [
   },
   {
     name: 'Welingkar Institute of Management (WeSchool)',
-    slug: 'welingkar-mumbai',
+    slug: 'welingkar-bangalore',
     city: 'Mumbai / Bengaluru',
     state: 'Maharashtra / Karnataka',
     tier: '95+ %ile',
@@ -90,7 +90,7 @@ const MAT_COLLEGES_DATA: CollegeData[] = [
   },
   {
     name: 'JIMS (Jagan Institute of Management Studies)',
-    slug: 'jims-kalkaji-delhi',
+    slug: 'jims-kalkaji',
     city: 'Rohini / Kalkaji (Delhi)',
     state: 'Delhi NCR',
     tier: '80-89 %ile',

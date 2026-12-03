@@ -273,7 +273,7 @@ SSBF Pune offers an attractive proposition for candidates targeting a banking an
 **Mohit Jain**: Yes. Freshers constitute approximately 50–55% of each cohort at SSBF. The college provides comprehensive foundational coursework in banking, financial systems, and accounting to ensure smooth onboarding for all backgrounds.
 
 ### Q5: How can I connect with Mohit Jain for direct counseling for SSBF Pune?
-**Mohit Jain**: Submit your details using the inquiry card on this review or visit [careerwithmohit.online](https://careerwithmohit.online/) to schedule a direct profile evaluation, SNAP strategy, and interview preparation session.
+**Mohit Jain**: Submit your details using the inquiry card on this review or visit [careerwithmohit.online](https://www.careerwithmohit.online/) to schedule a direct profile evaluation, SNAP strategy, and interview preparation session.
 
 ---
 

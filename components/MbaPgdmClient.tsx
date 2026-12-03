@@ -654,8 +654,8 @@ function getReviewSlug(name: string): string | null {
       name.toLowerCase().includes(col.name.toLowerCase()) ||
       col.name.toLowerCase().includes(name.toLowerCase())
   );
-  if (c) {
-    return `${c.universitySlug}-mba-pgdm-review-2027-fees-placements-cutoff`;
+  if (c && c.slug) {
+    return c.slug.replace(/^\/?blog\//, '').replace(/\/$/, '');
   }
   return null;
 }

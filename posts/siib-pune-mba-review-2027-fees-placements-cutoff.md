@@ -287,7 +287,7 @@ SIIB Pune remains an exceptional, industry-trusted brand for students seeking a 
 **Mohit Jain**: Yes. Through the Symbiosis Centre for International Education (SCIE), SIIB students have access to semester exchange and dual-degree pathways with prestigious partner universities in Germany, France, the UK, and the USA.
 
 ### Q5: How can I connect with Mohit Jain for direct admission counseling for SIIB Pune?
-**Mohit Jain**: You can fill out the interactive inquiry form on this review or visit [careerwithmohit.online](https://careerwithmohit.online/) to schedule a comprehensive one-on-one strategy session.
+**Mohit Jain**: You can fill out the interactive inquiry form on this review or visit [careerwithmohit.online](https://www.careerwithmohit.online/) to schedule a comprehensive one-on-one strategy session.
 
 ---
 

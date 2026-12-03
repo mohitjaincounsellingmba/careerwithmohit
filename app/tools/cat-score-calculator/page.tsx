@@ -957,7 +957,7 @@ export default function CatScoreCalculatorPage() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <Link
-                  href="/mba-pgdm-admissions-by-region/delhi-ncr/"
+                  href="/colleges/mba-colleges-delhi-ncr/"
                   className="p-5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
                 >
                   <div className="flex items-center justify-between mb-2">
@@ -974,7 +974,7 @@ export default function CatScoreCalculatorPage() {
                 </Link>
 
                 <Link
-                  href="/mba-pgdm-admissions-by-region/mumbai/"
+                  href="/colleges/mba-colleges-mumbai/"
                   className="p-5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
                 >
                   <div className="flex items-center justify-between mb-2">
@@ -991,7 +991,7 @@ export default function CatScoreCalculatorPage() {
                 </Link>
 
                 <Link
-                  href="/mba-pgdm-admissions-by-region/bangalore/"
+                  href="/colleges/mba-colleges-bangalore/"
                   className="p-5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-emerald-50/60 hover:border-emerald-300 transition-all group"
                 >
                   <div className="flex items-center justify-between mb-2">
@@ -1008,7 +1008,7 @@ export default function CatScoreCalculatorPage() {
                 </Link>
 
                 <Link
-                  href="/mba-pgdm-admissions-by-region/pune/"
+                  href="/colleges/mba-colleges-pune/"
                   className="p-5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-purple-50/60 hover:border-purple-300 transition-all group"
                 >
                   <div className="flex items-center justify-between mb-2">
@@ -1025,7 +1025,7 @@ export default function CatScoreCalculatorPage() {
                 </Link>
 
                 <Link
-                  href="/mba-pgdm-admissions-by-region/hyderabad/"
+                  href="/colleges/mba-colleges-hyderabad/"
                   className="p-5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-rose-50/60 hover:border-rose-300 transition-all group"
                 >
                   <div className="flex items-center justify-between mb-2">
@@ -1042,7 +1042,7 @@ export default function CatScoreCalculatorPage() {
                 </Link>
 
                 <Link
-                  href="/mba-pgdm-admissions-by-region/kolkata/"
+                  href="/colleges/mba-colleges-kolkata/"
                   className="p-5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-blue-50/60 hover:border-blue-300 transition-all group"
                 >
                   <div className="flex items-center justify-between mb-2">

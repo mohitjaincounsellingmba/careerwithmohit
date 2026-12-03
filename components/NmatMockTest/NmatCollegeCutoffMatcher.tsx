@@ -51,7 +51,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'NMIMS Hyderabad',
-    slug: 'nmims-hyderabad',
+    
     city: 'Hyderabad',
     state: 'Telangana',
     tier: '215-229 Scaled',
@@ -65,7 +65,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'NMIMS Navi Mumbai',
-    slug: 'nmims-navi-mumbai',
+    
     city: 'Navi Mumbai',
     state: 'Maharashtra',
     tier: '215-229 Scaled',
@@ -79,7 +79,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'NMIMS Indore',
-    slug: 'nmims-indore',
+    
     city: 'Indore',
     state: 'Madhya Pradesh',
     tier: '200-214 Scaled',
@@ -93,7 +93,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'XIM University (XIMB), Bhubaneswar',
-    slug: 'xim-university-bhubaneswar',
+    slug: 'ximb-bhubaneswar',
     city: 'Bhubaneswar',
     state: 'Odisha',
     tier: '215-229 Scaled',
@@ -122,7 +122,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'TAPMI Manipal',
-    slug: 'tapmi-manipal',
+    slug: 'tapmi-bangalore',
     city: 'Manipal',
     state: 'Karnataka',
     tier: '200-214 Scaled',
@@ -136,7 +136,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'SDA Bocconi Asia Center',
-    slug: 'sda-bocconi-mumbai',
+    
     city: 'Mumbai',
     state: 'Maharashtra',
     tier: '200-214 Scaled',
@@ -179,7 +179,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'Welingkar Institute of Management (WeSchool)',
-    slug: 'welingkar-mumbai',
+    slug: 'welingkar-bangalore',
     city: 'Mumbai',
     state: 'Maharashtra',
     tier: '200-214 Scaled',
@@ -254,7 +254,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'Bennett University (Times Group)',
-    slug: 'bennett-university-greater-noida',
+    slug: 'bennett-greater-noida',
     city: 'Greater Noida',
     state: 'Delhi NCR',
     tier: '160-179 Scaled',
@@ -269,7 +269,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'Shiv Nadar University',
-    slug: 'shiv-nadar-university',
+    
     city: 'Greater Noida',
     state: 'Delhi NCR',
     tier: '180-199 Scaled',
@@ -298,7 +298,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'ITM Business School',
-    slug: 'itm-navi-mumbai',
+    
     city: 'Navi Mumbai',
     state: 'Maharashtra',
     tier: '160-179 Scaled',
@@ -313,7 +313,7 @@ const NMAT_COLLEGES_DATA: NmatCollegeData[] = [
   },
   {
     name: 'Jindal Global Business School (OP Jindal)',
-    slug: 'jindal-global-business-school',
+    
     city: 'Sonipat',
     state: 'Delhi NCR',
     tier: '160-179 Scaled',

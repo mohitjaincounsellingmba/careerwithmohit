@@ -324,7 +324,7 @@ MERI Janakpuri is located within walking distance of the Janakpuri West Metro St
 Yes. MERI Janakpuri accepts CAT and CMAT scores alongside the GGSIPU CET exam.
 
 ### Q5: How can I connect with Mohit Jain for admission counseling at MERI?
-You can book a 1-on-1 counseling session with Mohit Jain via [careerwithmohit.online](https://careerwithmohit.online) for personalized advice on IPU counseling steps, choice filling, and management seats.
+You can book a 1-on-1 counseling session with Mohit Jain via [careerwithmohit.online](https://www.careerwithmohit.online/) for personalized advice on IPU counseling steps, choice filling, and management seats.
 
 ---
 

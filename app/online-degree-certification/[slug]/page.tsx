@@ -589,7 +589,7 @@ export default async function OnlineDegreeSubpage({ params }: { params: Promise<
             '@type': 'ListItem',
             position: index + 1,
             name: c.name,
-            url: c.slug ? `${BASE_URL}/blog/${c.slug}` : PAGE_URL,
+            url: c.slug ? `${BASE_URL}/blog/${c.slug}/` : PAGE_URL,
           })),
         },
         {
@@ -818,7 +818,7 @@ export default async function OnlineDegreeSubpage({ params }: { params: Promise<
             '@type': 'ListItem',
             position: index + 1,
             name: c.name,
-            url: c.slug ? `${BASE_URL}/blog/${c.slug}` : PAGE_URL,
+            url: c.slug ? `${BASE_URL}/blog/${c.slug}/` : PAGE_URL,
           })),
         },
         {

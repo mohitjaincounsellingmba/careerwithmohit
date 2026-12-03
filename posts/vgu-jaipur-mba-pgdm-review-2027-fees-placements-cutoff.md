@@ -282,7 +282,7 @@ Vivekananda Global University Jaipur is an attractive, low-risk option for manag
 **Mohit Jain**: Yes. Candidates scoring between 50 and 65 percentile in national tests, or those appearing for the university's VGUCET test, are eligible for profile-based personal interviews.
 
 ### Q5: How can I connect with Mohit Jain for direct admission guidance at VGU Jaipur?
-**Mohit Jain**: Fill out the inquiry card on this review or visit [careerwithmohit.online](https://careerwithmohit.online/) to schedule a direct profile evaluation and discuss scholarships and admission strategies.
+**Mohit Jain**: Fill out the inquiry card on this review or visit [careerwithmohit.online](https://www.careerwithmohit.online/) to schedule a direct profile evaluation and discuss scholarships and admission strategies.
 
 ---
 

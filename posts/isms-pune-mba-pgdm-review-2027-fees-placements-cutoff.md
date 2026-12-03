@@ -301,7 +301,7 @@ To further boost campus employability, students participate in value-added works
 **Mohit Jain**: Yes. Candidates can apply through scores in MAH CET, MAT, CMAT, XAT, or ATMA during the institutional merit counseling process.
 
 ### Q5: How can I connect with Mohit Jain for direct admission counseling at ISMS Pune?
-**Mohit Jain**: Fill out the inquiry card on this review or visit [careerwithmohit.online](https://careerwithmohit.online/) to schedule a comprehensive one-on-one strategy session.
+**Mohit Jain**: Fill out the inquiry card on this review or visit [careerwithmohit.online](https://www.careerwithmohit.online/) to schedule a comprehensive one-on-one strategy session.
 
 ---
 

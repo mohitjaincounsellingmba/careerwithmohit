@@ -13,8 +13,14 @@ export function Breadcrumbs({ customTitle, skipJsonLd = false }: BreadcrumbsProp
     const pathname = usePathname();
     const pathSegments = pathname.split("/").filter((segment) => segment !== "");
 
+    const NON_ROUTABLE_PARENTS: Record<string, string> = {
+        "/resources/": "/previous-year-papers/",
+        "/tools/mock-test/": "/mock-tests/",
+    };
+
     const breadcrumbs = pathSegments.map((segment, index) => {
-        const href = `/${pathSegments.slice(0, index + 1).join("/")}/`;
+        const rawHref = `/${pathSegments.slice(0, index + 1).join("/")}/`;
+        const href = NON_ROUTABLE_PARENTS[rawHref] || rawHref;
         const isCurrentPage = index === pathSegments.length - 1;
         const label = isCurrentPage && customTitle
             ? customTitle

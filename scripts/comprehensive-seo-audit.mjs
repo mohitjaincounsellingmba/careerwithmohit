@@ -101,7 +101,7 @@ let sitemapRedirects = 0;
 let sitemap404s = 0;
 
 for (const loc of locMatches) {
-  const pathname = loc.replace('https://careerwithmohit.online', '').toLowerCase();
+  const pathname = loc.replace('https://www.careerwithmohit.online', '').toLowerCase();
   const norm = pathname.replace(/\/$/, '');
   if (redirectsSet.has(norm) || redirectsSet.has(norm + '/')) {
     sitemapRedirects++;
@@ -153,7 +153,7 @@ console.log('\n[5/5] Auditing robots.txt...');
 const robotsPath = path.join(process.cwd(), 'app', 'robots.ts');
 const robotsContent = fs.readFileSync(robotsPath, 'utf8');
 const allowsContent = robotsContent.includes("allow: '/'");
-const hasSitemap = robotsContent.includes("sitemap: 'https://careerwithmohit.online/sitemap.xml'");
+const hasSitemap = robotsContent.includes("sitemap: 'https://www.careerwithmohit.online/sitemap.xml'");
 const blocksAssets = robotsContent.includes('_next') || robotsContent.includes('css') || robotsContent.includes('js');
 
 console.log(`  - Allows Valuable Content: ${allowsContent ? 'YES' : 'NO'}`);

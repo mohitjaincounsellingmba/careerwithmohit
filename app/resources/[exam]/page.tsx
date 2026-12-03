@@ -147,7 +147,7 @@ export default async function ResourcePage({ params }: PageProps) {
         "@type": "CollectionPage",
         "name": `${exam.name} Question Papers and Solutions`,
         "description": exam.description,
-        "url": `https://www.careerwithmohit.online/resources/${examKey}`,
+        "url": `https://www.careerwithmohit.online/resources/${examKey}/`,
         "mainEntity": {
             "@type": "ItemList",
             "itemListElement": exam.papers.map((paper, index) => ({
@@ -172,19 +172,19 @@ export default async function ResourcePage({ params }: PageProps) {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "Home",
-                "item": "https://www.careerwithmohit.online",
+                "item": "https://www.careerwithmohit.online/",
             },
             {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Previous Year Papers",
-                "item": "https://www.careerwithmohit.online/previous-year-papers",
+                "item": "https://www.careerwithmohit.online/previous-year-papers/",
             },
             {
                 "@type": "ListItem",
                 "position": 3,
                 "name": exam.name,
-                "item": `https://www.careerwithmohit.online/resources/${examKey}`,
+                "item": `https://www.careerwithmohit.online/resources/${examKey}/`,
             },
         ],
     };
