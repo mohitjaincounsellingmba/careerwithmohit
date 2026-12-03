@@ -3,7 +3,7 @@ import path from 'path';
 
 console.log('🗺️ Generating clean, complete production sitemap.xml...');
 
-const baseUrl = 'https://careerwithmohit.online';
+const baseUrl = 'https://www.careerwithmohit.online';
 const staticBaseline = '2026-11-20T00:00:00.000Z';
 
 // Load all redirect sources from _redirects and REDIRECT_MAP.csv
@@ -79,7 +79,7 @@ const staticRoutes = [
   ['/book-session/', 'weekly', '0.9'],
   ['/news/', 'weekly', '0.75'],
   ['/tools/', 'weekly', '0.9'],
-  ['/tools/cat-score-calculator/', 'weekly', '0.95'],
+  ['/tools/cat-score-calculator/', 'daily', '0.95'],
   ['/tools/xat-score-calculator-2027/', 'weekly', '0.9'],
   ['/tools/ats-resume-builder/', 'weekly', '0.9'],
   ['/tools/cat-mock-test/', 'weekly', '0.9'],
@@ -138,7 +138,8 @@ const staticRoutes = [
 ];
 
 for (const [route, freq, prio] of staticRoutes) {
-  addUrl(route, staticBaseline, freq, prio);
+  const lastmod = route === '/tools/cat-score-calculator/' ? '2026-11-30T00:00:00.000Z' : staticBaseline;
+  addUrl(route, lastmod, freq, prio);
 }
 
 // 2. Active blog posts (all 5,354 posts)

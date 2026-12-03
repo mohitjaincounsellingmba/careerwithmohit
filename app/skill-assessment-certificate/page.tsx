@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { SkillAssessmentApp } from '@/components/SkillAssessmentApp';
 
 export const metadata: Metadata = {
-  title: 'MBA & PGDM Specialization Skill Assessment & Certification 2026-2027 | CareerWithMohit',
+  title: { absolute: 'MBA & PGDM Specialization Skill Assessment & Certification 2026-2027 | CareerWithMohit' },
   description: 'Attempt certified skill assessments for MBA & PGDM students across 10 specializations: Human Resource, Finance, Marketing, Digital Marketing, Operations & Logistics, FinTech, Agri Business, Healthcare, Pharma, and Business Analytics. Negative marking (+1.0 / -0.33), 25 minutes, instant verified certificate signed by Mohit Jain.',
   keywords: [
     'mba skill assessment certificate',
@@ -21,12 +21,12 @@ export const metadata: Metadata = {
     'careerwithmohit mba certifications'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/skill-assessment-certificate/',
+    canonical: 'https://www.careerwithmohit.online/skill-assessment-certificate/',
   },
   openGraph: {
     title: 'MBA & PGDM Specialization Skill Assessment & Certificate 2026–2027 | CareerWithMohit',
     description: 'Verify your MBA competence across 10 high-growth specializations: HR, Finance, Marketing, Digital Marketing, Operations & Logistics, FinTech, Agri-Business, Healthcare, Pharma, and Business Analytics. Negative marking, 25 minutes, instant verifiable digital certificate.',
-    url: 'https://careerwithmohit.online/skill-assessment-certificate',
+    url: 'https://www.careerwithmohit.online/skill-assessment-certificate',
     siteName: 'CareerWithMohit',
     type: 'website',
     locale: 'en_IN',
@@ -57,7 +57,7 @@ export default function SkillAssessmentCertificatePage() {
     provider: {
       '@type': 'Organization',
       name: 'CareerWithMohit',
-      url: 'https://careerwithmohit.online',
+      url: 'https://www.careerwithmohit.online',
     },
     hasPart: [
       { '@type': 'Question', name: 'Strategic Human Resource Management & HR Analytics' },
@@ -81,19 +81,19 @@ export default function SkillAssessmentCertificatePage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://careerwithmohit.online',
+        item: 'https://www.careerwithmohit.online',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Resources',
-        item: 'https://careerwithmohit.online/resources',
+        item: 'https://www.careerwithmohit.online/resources',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'MBA Skill Assessments & Certifications',
-        item: 'https://careerwithmohit.online/skill-assessment-certificate',
+        item: 'https://www.careerwithmohit.online/skill-assessment-certificate',
       },
     ],
   };

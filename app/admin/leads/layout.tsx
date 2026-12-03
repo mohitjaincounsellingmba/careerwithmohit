@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Admin Leads Dashboard | CareerWithMohit",
+  title: { absolute: "Admin Leads Dashboard | CareerWithMohit" },
   robots: {
     index: false,
     follow: false,

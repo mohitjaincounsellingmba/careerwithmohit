@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { AcademicCalculatorsClient } from "@/components/AcademicCalculatorsClient";
 
 export const metadata: Metadata = {
-  title: "Academic Calculators | Free CGPA to Percentage, SGPA to CGPA & Grade Converter | CareerWithMohit",
+  title: { absolute: "Academic Calculators | Free CGPA to Percentage, SGPA to CGPA & Grade Converter | CareerWithMohit" },
   description: "Free online academic calculators for CBSE & college students: Convert CGPA to percentage (9.5x / 10x), compute semester SGPA to CGPA with credits, and convert UGC letter grades to percentages accurately.",
   keywords: [
     "academic calculator", "cgpa to percentage calculator", "sgpa to cgpa calculator",
@@ -10,12 +10,12 @@ export const metadata: Metadata = {
     "semester credit calculator", "free student calculators 2027"
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/tools/academic-calculators/",
+    canonical: "https://www.careerwithmohit.online/tools/academic-calculators/",
   },
   openGraph: {
     title: "Academic Calculators | CGPA to Percentage & SGPA Calculator | CareerWithMohit",
     description: "Free student calculators: Convert CGPA to percentage, compute SGPA to CGPA, and map university letter grades to percentages.",
-    url: "https://careerwithmohit.online/tools/academic-calculators/",
+    url: "https://www.careerwithmohit.online/tools/academic-calculators/",
     siteName: "CareerWithMohit",
     type: "website",
     locale: "en_IN",
@@ -41,7 +41,7 @@ export default function AcademicCalculatorsPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Academic Calculators (CGPA, SGPA & Grade Converter)",
-    "url": "https://careerwithmohit.online/tools/academic-calculators",
+    "url": "https://www.careerwithmohit.online/tools/academic-calculators",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "All",
     "offers": {
@@ -83,19 +83,19 @@ export default function AcademicCalculatorsPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online",
+        "item": "https://www.careerwithmohit.online",
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Tools",
-        "item": "https://careerwithmohit.online/tools",
+        "item": "https://www.careerwithmohit.online/tools",
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Academic Calculators",
-        "item": "https://careerwithmohit.online/tools/academic-calculators",
+        "item": "https://www.careerwithmohit.online/tools/academic-calculators",
       },
     ],
   };

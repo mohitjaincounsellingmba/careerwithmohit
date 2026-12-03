@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: "Free XAT Mock Test 2027 | CareerWithMohit",
+  title: { absolute: "Free XAT Mock Test 2027 | CareerWithMohit" },
   alternates: {
-    canonical: "https://careerwithmohit.online/tools/xat-mock-test/",
+    canonical: "https://www.careerwithmohit.online/tools/xat-mock-test/",
   },
   };
 

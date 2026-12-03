@@ -417,7 +417,7 @@ const csvLines = ['Old URL,New URL,Status Code,Type'];
 for (const [from, dest] of Object.entries(combinedMap)) {
   const isRecovered = from.includes('fee-refund') || from.includes('healthcare');
   const type = isRecovered ? 'Ranking URL Recovery' : (from.startsWith('/blog/') ? 'Blog Slug Migration' : 'Site Alias');
-  csvLines.push(`https://careerwithmohit.online${from},https://careerwithmohit.online${dest},301,${type}`);
+  csvLines.push(`https://www.careerwithmohit.online${from},https://www.careerwithmohit.online${dest},301,${type}`);
 }
 const csvPath = path.join(process.cwd(), 'REDIRECT_MAP.csv');
 fs.writeFileSync(csvPath, csvLines.join('\n') + '\n', 'utf8');
@@ -482,20 +482,20 @@ export const onRequest: PagesFunction = async (context) => {
 
   // If www or non-apex domain on production
   if (!isApex && hostname.endsWith('careerwithmohit.online')) {
-    const canonicalUrl = \`https://careerwithmohit.online\${finalPath}\${url.search}\`;
+    const canonicalUrl = \`https://www.careerwithmohit.online\${finalPath}\${url.search}\`;
     return Response.redirect(canonicalUrl, 301);
   }
 
   // If http on production
   if (!isHttps && !hostname.includes('localhost') && !hostname.includes('127.0.0.1')) {
-    const canonicalUrl = \`https://careerwithmohit.online\${finalPath}\${url.search}\`;
+    const canonicalUrl = \`https://www.careerwithmohit.online\${finalPath}\${url.search}\`;
     return Response.redirect(canonicalUrl, 301);
   }
 
   // If pathname changed due to redirect map or missing trailing slash
   if (isPathChanged) {
     const canonicalOrigin = (hostname.endsWith('careerwithmohit.online'))
-      ? 'https://careerwithmohit.online'
+      ? 'https://www.careerwithmohit.online'
       : url.origin;
     const destinationUrl = new URL(finalPath, canonicalOrigin);
     if (destinationUrl.toString() !== url.toString()) {

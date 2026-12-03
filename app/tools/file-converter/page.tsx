@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Free Online File Converter – Word to PDF, PNG to JPG, JSON to CSV | CareerWithMohit',
+  title: { absolute: 'Free Online File Converter – Word to PDF, PNG to JPG, JSON to CSV | CareerWithMohit' },
   description: 'Convert files instantly for free – Word to PDF, PDF to Excel, PNG to JPG, JPG to PNG, JSON to CSV, TXT to PDF. 100% private, runs locally in your browser. No uploads, no sign-up.',
   keywords: [
     'free file converter', 'word to pdf', 'pdf to excel', 'png to jpg', 'jpg to png',
@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     'image converter online free', 'secure file conversion', 'no upload converter'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/tools/file-converter/',
+    canonical: 'https://www.careerwithmohit.online/tools/file-converter/',
   },
   openGraph: {
     title: 'Free Online File Converter | CareerWithMohit',
     description: 'Convert Word, PDF, PNG, JPG, JSON and TXT files instantly — 100% free & private. Files never leave your device.',
-    url: 'https://careerwithmohit.online/tools/file-converter',
+    url: 'https://www.careerwithmohit.online/tools/file-converter',
     siteName: 'CareerWithMohit',
     type: 'website',
     locale: 'en_IN',
@@ -35,7 +35,7 @@ export default function FileConverterPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Free Online Client-Side File Converter",
-    "url": "https://careerwithmohit.online/tools/file-converter",
+    "url": "https://www.careerwithmohit.online/tools/file-converter",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "All",
     "offers": {

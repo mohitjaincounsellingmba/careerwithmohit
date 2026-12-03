@@ -32,7 +32,7 @@ import {
 import MbaFormDiscountCalculator from '@/components/MbaFormDiscountCalculator';
 import { MBA_FORM_COLLEGES } from '@/data/mbaFormDiscountsData';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const PAGE_PATH = '/mba-application-form-discount/';
 const PAGE_URL = `${BASE_URL}${PAGE_PATH}`;
 

@@ -22,7 +22,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { NewsClient } from "@/components/NewsClient";
 
 export const metadata = {
-  title: "Latest Education & Career News 2026-2027 | Admission Updates & Exam Alerts | CareerWithMohit",
+  title: { absolute: "Latest Education & Career News 2026-2027 | Admission Updates & Exam Alerts | CareerWithMohit" },
   description:
     "Stay updated with the latest higher education news, MBA/PGDM 2027 admission alerts, CAT/XAT/JEE exam notifications, answer keys, and career counselling updates from CareerWithMohit.",
   keywords: [
@@ -39,13 +39,13 @@ export const metadata = {
     "AICTE PGDM news"
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/news/",
+    canonical: "https://www.careerwithmohit.online/news/",
   },
   openGraph: {
     title: "Latest Education & Career News 2026-2027 | CareerWithMohit",
     description:
       "Stay informed with real-time higher education updates, exam notifications, and admission alerts.",
-    url: "https://careerwithmohit.online/news/",
+    url: "https://www.careerwithmohit.online/news/",
     siteName: "CareerWithMohit",
     type: "website",
     locale: "en_IN",
@@ -76,13 +76,13 @@ export default function NewsPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://careerwithmohit.online/",
+        item: "https://www.careerwithmohit.online/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "News",
-        item: "https://careerwithmohit.online/news/",
+        item: "https://www.careerwithmohit.online/news/",
       },
     ],
   };
@@ -93,7 +93,7 @@ export default function NewsPage() {
     name: "Education & Career News Updates 2026-2027",
     description:
       "Latest education news, admission alerts, exam notifications, and career growth insights.",
-    url: "https://careerwithmohit.online/news/",
+    url: "https://www.careerwithmohit.online/news/",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: NEWS_ITEMS.map((item, index) => ({
@@ -104,7 +104,7 @@ export default function NewsPage() {
           headline: item.title,
           description: item.excerpt,
           datePublished: item.date,
-          url: `https://careerwithmohit.online${item.link}`,
+          url: `https://www.careerwithmohit.online${item.link}`,
         },
       })),
     },

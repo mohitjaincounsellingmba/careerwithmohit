@@ -32,7 +32,7 @@ export function AiOverviewBox({
   const handleCopySummary = () => {
     const textToCopy = `📌 ${cleanTitle} - AI Overview & Quick Facts\n\n${summaryText}\n\n${
       bulletPoints.length > 0 ? bulletPoints.map((b) => `• ${b}`).join("\n") + "\n\n" : ""
-    }${facts.map((f) => `${f.label}: ${f.value}`).join("\n")}\n\nSource: https://careerwithmohit.online/`;
+    }${facts.map((f) => `${f.label}: ${f.value}`).join("\n")}\n\nSource: https://www.careerwithmohit.online/`;
 
     navigator.clipboard.writeText(textToCopy);
     setCopied(true);

@@ -47,7 +47,7 @@ let missingPosts = 0;
 let redirectedProtectedPosts = 0;
 
 for (const u of postUrls) {
-  const slug = u.replace('https://careerwithmohit.online/blog/', '').replace(/\/$/, '');
+  const slug = u.replace('https://www.careerwithmohit.online/blog/', '').replace(/\/$/, '');
   if (!activePostSlugs.has(slug)) {
     errors.push(`PROTECTED POST MISSING (404): ${slug}`);
     missingPosts++;
@@ -63,7 +63,7 @@ for (const u of postUrls) {
 let missingColleges = 0;
 let redirectedProtectedColleges = 0;
 for (const u of collegeUrls) {
-  const slug = u.replace('https://careerwithmohit.online/colleges/', '').replace(/\/$/, '');
+  const slug = u.replace('https://www.careerwithmohit.online/colleges/', '').replace(/\/$/, '');
   if (!activeCollegeSlugs.has(slug)) {
     errors.push(`PROTECTED COLLEGE MISSING (404): ${slug}`);
     missingColleges++;
@@ -107,12 +107,12 @@ for (const file of fs.readdirSync(postsDir)) {
 // Check 4: Canonical Configuration Audit
 console.log('[4/6] Auditing canonical generator scripts...');
 const blogPageTsx = fs.readFileSync(path.join(process.cwd(), 'app', 'blog', '[slug]', 'page.tsx'), 'utf8');
-if (!blogPageTsx.includes('canonical: `https://careerwithmohit.online/blog/${slug}/`')) {
+if (!blogPageTsx.includes('canonical: `https://www.careerwithmohit.online/blog/${slug}/`')) {
   errors.push('CANONICAL MISMATCH: app/blog/[slug]/page.tsx must generate absolute self-referencing trailing-slash canonical!');
 }
 
 const collegePageTsx = fs.readFileSync(path.join(process.cwd(), 'app', 'colleges', '[slug]', 'page.tsx'), 'utf8');
-if (!collegePageTsx.includes('canonical: `https://careerwithmohit.online/colleges/${slug}/`')) {
+if (!collegePageTsx.includes('canonical: `https://www.careerwithmohit.online/colleges/${slug}/`')) {
   errors.push('CANONICAL MISMATCH: app/colleges/[slug]/page.tsx must generate absolute self-referencing trailing-slash canonical!');
 }
 

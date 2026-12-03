@@ -24,12 +24,12 @@ import { ABROAD_COLLEGES } from '@/data/abroadColleges';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const PAGE_PATH = '/abroad-education/';
 const PAGE_URL = `${BASE_URL}${PAGE_PATH}`;
 
 export const metadata: Metadata = {
-  title: 'Study Abroad 2027: Top Global Universities, Fees, Visas & Scholarships | CareerWithMohit',
+  title: { absolute: 'Study Abroad 2027: Top Global Universities, Fees, Visas & Scholarships | CareerWithMohit' },
   description:
     'Explore and compare 380+ accredited universities and global MBA programs across the UK, USA, Canada, Australia, Germany, Ireland, and Europe for 2027. Compare fees in INR, WES/AACSB recognition, post-study work permits, and get free admission guidance.',
   keywords: [

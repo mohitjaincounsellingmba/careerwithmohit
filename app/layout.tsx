@@ -34,7 +34,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://careerwithmohit.online"),
+  metadataBase: new URL("https://www.careerwithmohit.online"),
   title: {
     default: "Mohit Jain | Career Counselling & MBA Admissions Expert 2027",
     template: "%s | CareerWithMohit",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://careerwithmohit.online/",
+    url: "https://www.careerwithmohit.online/",
     siteName: "CareerWithMohit",
     title: "Mohit Jain | Career Counselling & MBA Admissions Expert 2027",
     description: "Expert career guidance and MBA / PGDM admissions consulting for top-tier B-schools & 2027 admissions.",
@@ -87,9 +87,6 @@ export const metadata: Metadata = {
   },
 
 
-  alternates: {
-    canonical: "https://careerwithmohit.online/",
-  },
   robots: {
     index: true,
     follow: true,
@@ -124,16 +121,16 @@ export default function RootLayout({
   const personData = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": "https://careerwithmohit.online/#person-mohit-jain",
+    "@id": "https://www.careerwithmohit.online/#person-mohit-jain",
     "name": "Mohit Jain",
-    "url": "https://careerwithmohit.online/about/",
-    "image": "https://careerwithmohit.online/logo.webp",
+    "url": "https://www.careerwithmohit.online/about/",
+    "image": "https://www.careerwithmohit.online/logo.webp",
     "jobTitle": "Chief Career Counsellor & MBA Admissions Strategist",
     "description": "Expert career mentor and MBA admissions consultant with credentials from IIM Bangalore and FMS Delhi. Guiding students for CAT 2026, XAT 2027, top-tier B-schools, and direct admissions.",
     "worksFor": {
       "@type": "EducationalOrganization",
       "name": "CareerWithMohit",
-      "url": "https://careerwithmohit.online"
+      "url": "https://www.careerwithmohit.online/"
     },
     "alumniOf": [
       {
@@ -193,12 +190,12 @@ export default function RootLayout({
   const organizationData = {
     "@context": "https://schema.org",
     "@type": ["EducationalOrganization", "LocalBusiness"],
-    "@id": "https://careerwithmohit.online/#organization",
+    "@id": "https://www.careerwithmohit.online/#organization",
     "name": "CareerWithMohit",
     "alternateName": "Career with Mohit Admissions Consulting",
-    "url": "https://careerwithmohit.online",
-    "logo": "https://careerwithmohit.online/logo.webp",
-    "image": "https://careerwithmohit.online/og-image.webp",
+    "url": "https://www.careerwithmohit.online/",
+    "logo": "https://www.careerwithmohit.online/logo.webp",
+    "image": "https://www.careerwithmohit.online/og-image.webp",
     "telephone": "+91-9560020771",
     "founder": {
       "@type": "Person",
@@ -334,18 +331,18 @@ export default function RootLayout({
   const websiteData = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://careerwithmohit.online/#website",
+    "@id": "https://www.careerwithmohit.online/#website",
     "name": "CareerWithMohit",
     "alternateName": "Career with Mohit Admissions & Career Counselling",
-    "url": "https://careerwithmohit.online",
+    "url": "https://www.careerwithmohit.online/",
     "publisher": {
-      "@id": "https://careerwithmohit.online/#organization"
+      "@id": "https://www.careerwithmohit.online/#organization"
     },
     "potentialAction": {
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://careerwithmohit.online/search/?q={search_term_string}"
+        "urlTemplate": "https://www.careerwithmohit.online/search/?q={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     },
@@ -380,7 +377,7 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://api.counterapi.dev" />
         <link rel="alternate" type="application/rss+xml" title="CareerWithMohit Blog" href="/feed.xml" />
-        <link rel="author" href="https://careerwithmohit.online/about/" />
+        <link rel="author" href="https://www.careerwithmohit.online/about/" />
         <link rel="help" href="/llms.txt" />
         <JsonLd data={personData} />
         <JsonLd data={organizationData} />

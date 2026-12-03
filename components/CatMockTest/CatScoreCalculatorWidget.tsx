@@ -59,7 +59,7 @@ export function CatScoreCalculatorWidget() {
   }, [varcScore, dilrScore, qaScore]);
 
   const handleShareScore = () => {
-    const shareText = `🎯 My CAT Mock Test Raw Score is ${calculated.totalRawScore}/198 (${calculated.percentile} %ile) on CareerWithMohit! 🚀 Target B-School: ${calculated.targetColleges[0]}. Calculate your CAT score & IIM eligibility here: https://careerwithmohit.online/tools/cat-mock-test/`;
+    const shareText = `🎯 My CAT Mock Test Raw Score is ${calculated.totalRawScore}/198 (${calculated.percentile} %ile) on CareerWithMohit! 🚀 Target B-School: ${calculated.targetColleges[0]}. Calculate your CAT score & IIM eligibility here: https://www.careerwithmohit.online/tools/cat-mock-test/`;
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
   };
 

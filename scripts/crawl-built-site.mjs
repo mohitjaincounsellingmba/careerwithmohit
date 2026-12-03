@@ -90,8 +90,8 @@ for (const { full, rel } of htmlFiles) {
   if (canonical) {
     try {
       const cUrl = new URL(canonical);
-      // Canonical should equal https://careerwithmohit.online + pagePath
-      const expectedCanonical = `https://careerwithmohit.online${pagePath}`;
+      // Canonical should equal https://www.careerwithmohit.online + pagePath
+      const expectedCanonical = `https://www.careerwithmohit.online${pagePath}`;
       // Allow intentional redirects or alternates
       if (canonical !== expectedCanonical && !noindexPages.some(p => p.pagePath === pagePath)) {
         canonicalMismatches.push({ pagePath, canonical, expectedCanonical });
@@ -111,10 +111,10 @@ for (const { full, rel } of htmlFiles) {
     if (href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('javascript:')) return;
 
     let targetPath = href.split('#')[0].split('?')[0];
-    if (targetPath.startsWith('https://careerwithmohit.online')) {
-      targetPath = targetPath.replace('https://careerwithmohit.online', '');
-    } else if (targetPath.startsWith('http://careerwithmohit.online')) {
-      targetPath = targetPath.replace('http://careerwithmohit.online', '');
+    if (targetPath.startsWith('https://www.careerwithmohit.online')) {
+      targetPath = targetPath.replace('https://www.careerwithmohit.online', '');
+    } else if (targetPath.startsWith('https://www.careerwithmohit.online')) {
+      targetPath = targetPath.replace('https://www.careerwithmohit.online', '');
     }
 
     if (!targetPath.startsWith('/')) return;

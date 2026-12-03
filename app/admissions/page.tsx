@@ -5,12 +5,12 @@ import { getSortedPostsData } from '@/lib/markdown';
 import { AdmissionsClient } from '@/components/AdmissionsClient';
 import { JsonLd } from '@/components/JsonLd';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const PAGE_PATH = '/admissions/';
 const PAGE_URL = `${BASE_URL}${PAGE_PATH}`;
 
 export const metadata: Metadata = {
-  title: 'Admissions Portal 2027: Compare Top Colleges, Fees & Cutoffs | CareerWithMohit',
+  title: { absolute: 'Admissions Portal 2027: Compare Top Colleges, Fees & Cutoffs | CareerWithMohit' },
   description:
     'Comprehensive Admissions Hub for 2027-2029 batch. Search 600+ top MBA, PGDM, B.Tech, and BBA colleges across India. Compare verified fees, placements, cutoffs, and get free 1-on-1 counseling with Mohit Jain.',
   keywords: [

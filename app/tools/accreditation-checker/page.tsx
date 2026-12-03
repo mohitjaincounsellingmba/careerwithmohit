@@ -5,19 +5,19 @@ import type { Metadata } from 'next';
 import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'Accreditation & Approval Checker 2026-2027 | AICTE, UGC, AIU, BCI & NAAC Auditor | CareerWithMohit',
+  title: { absolute: 'Accreditation & Approval Checker 2026-2027 | AICTE, UGC, AIU, BCI & NAAC Auditor | CareerWithMohit' },
   description: 'Instantly verify AICTE, UGC, AIU, BCI (Law), COA (Architecture), PCI (Pharmacy) and NAAC accreditation for all degree programs. Check approved campus lists with validity 2026-2027.',
   keywords: [
     'AIU approved PGDM list', 'AICTE approval checker', 'BCI approved law colleges', 
     'COA architecture list', 'PCI pharmacy approved colleges', 'UGC approved universities', 'NAAC grade lookup'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/tools/accreditation-checker/',
+    canonical: 'https://www.careerwithmohit.online/tools/accreditation-checker/',
   },
   openGraph: {
     title: 'Accreditation & Approval Checker | CareerWithMohit',
     description: 'Instantly verify AICTE, UGC, AIU, and NAAC accreditation for universities & colleges across India.',
-    url: 'https://careerwithmohit.online/tools/accreditation-checker',
+    url: 'https://www.careerwithmohit.online/tools/accreditation-checker',
     siteName: 'CareerWithMohit',
     type: 'website',
     locale: 'en_IN',
@@ -36,7 +36,7 @@ export default function AccreditationCheckerPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "College Accreditation & Regulatory Approval Checker",
-    "url": "https://careerwithmohit.online/tools/accreditation-checker",
+    "url": "https://www.careerwithmohit.online/tools/accreditation-checker",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "All",
     "offers": {

@@ -319,7 +319,7 @@ export function PagesManageSection({ totalViews, totalClicks }: PagesManageSecti
   };
 
   const handleCopyUrl = (path: string) => {
-    const fullUrl = `https://careerwithmohit.online${path}`;
+    const fullUrl = `https://www.careerwithmohit.online${path}`;
     navigator.clipboard.writeText(fullUrl);
     setCopiedPath(path);
     setTimeout(() => setCopiedPath(null), 2000);
@@ -652,7 +652,7 @@ export function PagesManageSection({ totalViews, totalClicks }: PagesManageSecti
                 <div className="w-4 h-4 rounded-full bg-amber-500 flex items-center justify-center text-[9px] font-bold text-slate-950">M</div>
                 <div className="flex flex-col leading-none">
                   <span className="font-semibold text-slate-800">CareerWithMohit</span>
-                  <span className="text-[10px] text-slate-500">https://careerwithmohit.online{inspectPage.path}</span>
+                  <span className="text-[10px] text-slate-500">https://www.careerwithmohit.online{inspectPage.path}</span>
                 </div>
               </div>
 

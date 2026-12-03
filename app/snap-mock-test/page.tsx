@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: "Free SNAP Mock Test 2027 | CareerWithMohit",
+  title: { absolute: "Free SNAP Mock Test 2027 | CareerWithMohit" },
   alternates: {
-    canonical: "https://careerwithmohit.online/tools/snap-mock-test/",
+    canonical: "https://www.careerwithmohit.online/tools/snap-mock-test/",
   },
   };
 

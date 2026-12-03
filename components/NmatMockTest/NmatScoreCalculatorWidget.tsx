@@ -72,7 +72,7 @@ export function NmatScoreCalculatorWidget() {
   }, [langRaw, quantRaw, logicRaw]);
 
   const handleShareScore = () => {
-    const shareText = `🎯 My NMAT Mock Projected Scaled Score is ${calculated.totalScaledScore}/360 (${calculated.percentile} %ile) on CareerWithMohit! 🚀 Target B-School: ${calculated.targetColleges[0]}. Calculate your NMAT score & NMIMS eligibility here: https://careerwithmohit.online/tools/nmat-mock-test/`;
+    const shareText = `🎯 My NMAT Mock Projected Scaled Score is ${calculated.totalScaledScore}/360 (${calculated.percentile} %ile) on CareerWithMohit! 🚀 Target B-School: ${calculated.targetColleges[0]}. Calculate your NMAT score & NMIMS eligibility here: https://www.careerwithmohit.online/tools/nmat-mock-test/`;
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
   };
 

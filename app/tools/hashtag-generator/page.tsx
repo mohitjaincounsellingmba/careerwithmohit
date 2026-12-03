@@ -4,16 +4,16 @@ import { Hash, Zap, Globe, Target, Share2, TrendingUp, HelpCircle } from 'lucide
 import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: "Trending Social Media Hashtag Generator 2026-2027 | YouTube, LinkedIn, Instagram | CareerWithMohit",
+  title: { absolute: "Trending Social Media Hashtag Generator 2026-2027 | YouTube, LinkedIn, Instagram | CareerWithMohit" },
   description: "Boost your reach with our AI-powered Hashtag Generator. Specialized trending hashtags for YouTube, LinkedIn, Instagram, and Facebook in the Education and Career niche.",
   keywords: ["hashtag generator 2026", "trending hashtags education", "youtube tags generator", "linkedin hashtags for careers", "instagram hashtags for students", "reach 10x audience"],
   alternates: {
-    canonical: "https://careerwithmohit.online/tools/hashtag-generator/",
+    canonical: "https://www.careerwithmohit.online/tools/hashtag-generator/",
   },
   openGraph: {
     title: "Trending Social Media Hashtag Generator | CareerWithMohit",
     description: "Generate viral hashtags for YouTube, LinkedIn, Instagram, and Career posts with one click.",
-    url: "https://careerwithmohit.online/tools/hashtag-generator/",
+    url: "https://www.careerwithmohit.online/tools/hashtag-generator/",
     siteName: "CareerWithMohit",
     type: "website",
     locale: "en_IN",
@@ -55,7 +55,7 @@ export default function HashtagGeneratorPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Trending Social Media Hashtag Generator",
-    "url": "https://careerwithmohit.online/tools/hashtag-generator",
+    "url": "https://www.careerwithmohit.online/tools/hashtag-generator",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "All",
     "offers": {

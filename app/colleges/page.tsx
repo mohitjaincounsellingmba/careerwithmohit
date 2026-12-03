@@ -21,7 +21,7 @@ export const metadata = {
     'JEE Advanced cutoff 2027', 'direct admission engineering MBA 2027', 'Mohit Jain career counseling'
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/colleges/",
+    canonical: "https://www.careerwithmohit.online/colleges/",
   },
   other: {
     'geo.region': 'IN',
@@ -33,11 +33,11 @@ export const metadata = {
     title: 'Top Colleges in India 2027: Search MBA, PGDM & B.Tech Fees, Cutoffs & Placements',
     description: 'Explore verified data on top colleges across all Indian states. Compare fees, placements, rankings & cutoffs for 2027 admissions with AI-powered search.',
     type: 'website',
-    url: 'https://careerwithmohit.online/colleges',
+    url: 'https://www.careerwithmohit.online/colleges',
     siteName: 'CareerWithMohit',
     images: [
       {
-        url: 'https://careerwithmohit.online/og-image.webp',
+        url: 'https://www.careerwithmohit.online/og-image.webp',
         width: 1200,
         height: 630,
         alt: 'Top Colleges in India 2027 - CareerWithMohit',
@@ -48,7 +48,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Top MBA, PGDM & B.Tech Colleges in India 2027 | College Search Engine',
     description: 'Explore verified data on top colleges across India. Compare fees, rankings & placements.',
-    images: ['https://careerwithmohit.online/og-image.webp'],
+    images: ['https://www.careerwithmohit.online/og-image.webp'],
   },
 };
 
@@ -60,12 +60,12 @@ export default function CollegesPage() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "CareerWithMohit College Search Portal",
-    "url": "https://careerwithmohit.online/colleges",
+    "url": "https://www.careerwithmohit.online/colleges",
     "potentialAction": {
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://careerwithmohit.online/colleges?search={search_term_string}"
+        "urlTemplate": "https://www.careerwithmohit.online/colleges?search={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     }
@@ -80,13 +80,13 @@ export default function CollegesPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online"
+        "item": "https://www.careerwithmohit.online"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Colleges Directory",
-        "item": "https://careerwithmohit.online/colleges"
+        "item": "https://www.careerwithmohit.online/colleges"
       }
     ]
   };
@@ -97,7 +97,7 @@ export default function CollegesPage() {
     "@type": "CollectionPage",
     "name": "Top MBA, PGDM, B.Tech & UG Colleges in India 2027",
     "description": `Comprehensive pan-India directory of ${colleges.length}+ top verified colleges and universities covering all Indian states with fees, placement data, entrance cutoffs, and admission details for 2027.`,
-    "url": "https://careerwithmohit.online/colleges",
+    "url": "https://www.careerwithmohit.online/colleges",
     "mainEntity": {
       "@type": "ItemList",
       "numberOfItems": colleges.length,
@@ -105,7 +105,7 @@ export default function CollegesPage() {
         "@type": "ListItem",
         "position": index + 1,
         "name": college.name,
-        "url": `https://careerwithmohit.online/colleges/${college.slug}`,
+        "url": `https://www.careerwithmohit.online/colleges/${college.slug}`,
       })),
     },
   };
@@ -115,8 +115,8 @@ export default function CollegesPage() {
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
     "name": "CareerWithMohit College Advisory",
-    "url": "https://careerwithmohit.online/colleges",
-    "logo": "https://careerwithmohit.online/logo.webp",
+    "url": "https://www.careerwithmohit.online/colleges",
+    "logo": "https://www.careerwithmohit.online/logo.webp",
     "description": "Pan-India college directory, MBA/PGDM & B.Tech admission counseling, cutoffs analysis, and ROI evaluation by IIM-B certified mentor Mohit Jain.",
     "areaServed": {
       "@type": "Country",
@@ -196,7 +196,7 @@ export default function CollegesPage() {
         "name": "How can I book free 1-on-1 college admission guidance with Mohit Jain?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Students can book free 1-on-1 counseling by visiting our inquiry page (https://careerwithmohit.online/inquiry) or directly messaging on WhatsApp (+91 95600 20771) for personalized college shortlisting based on budget, percentile, and career goals."
+          "text": "Students can book free 1-on-1 counseling by visiting our inquiry page (https://www.careerwithmohit.online/inquiry) or directly messaging on WhatsApp (+91 95600 20771) for personalized college shortlisting based on budget, percentile, and career goals."
         }
       }
     ]

@@ -135,18 +135,39 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!college) return {};
 
+  const slugLabels: Record<string, string> = {
+    'christ-university-school-of-business-and-management': 'Delhi NCR Campus',
+    'christ-university-school-of-business-and-management-bengaluru': 'Bengaluru Campus',
+    'christ-university-school-of-business-and-management-pune': 'Pune Lavasa Campus',
+    'iilm-academy-of-higher-learning': 'Lucknow Campus',
+    'iilm-jaipur': 'Jaipur Campus',
+    'iilm-delhi': 'Lodhi Road, Delhi',
+    'iilm-institute-for-higher-education': 'New Delhi Campus',
+    'isbr-bangalore': 'Electronic City, Bangalore',
+    'isbr-business-school': 'Bengaluru Campus',
+    'jaipuria-institute-of-management': 'Ghaziabad Campus',
+    'jaipuria-institute-of-management-indore': 'Indore Campus',
+    'jaipuria-institute-of-management-jaipur': 'Jaipur Campus',
+    'jaipuria-institute-of-management-lucknow': 'Lucknow Campus',
+    'jaipuria-institute-of-management-noida': 'Noida Campus',
+    'kirloskar-institute-of-management': 'Harihar Campus',
+    'kirloskar-institute-of-management-pune': 'Pune Campus',
+  };
+  const campusSuffix = slugLabels[slug] ? ` (${slugLabels[slug]})` : '';
+  const displayTitleName = `${college.name}${campusSuffix}`;
+
   let title: string;
   let description: string;
 
   if (college.category === "Management") {
-    title = `${college.name} MBA Fees, Cutoff & Placement 2027`;
-    description = `${college.name} (${college.location}): MBA/PGDM fees ${college.fees}, avg package ${college.avg_placement}, NIRF rank ${college.ranking}, cutoffs & 2027 admission guide.`;
+    title = `${displayTitleName} MBA Fees, Cutoff & Placement 2027`;
+    description = `${displayTitleName} (${college.location}): MBA/PGDM fees ${college.fees}, avg package ${college.avg_placement}, NIRF rank ${college.ranking}, cutoffs & 2027 admission guide.`;
   } else if (college.category === "Engineering") {
-    title = `${college.name} B.Tech Fees, Cutoff & Placement 2027`;
-    description = `${college.name} (${college.location}): B.Tech fees ${college.fees}, avg package ${college.avg_placement}, JEE cutoffs, rankings & 2027 admission guide.`;
+    title = `${displayTitleName} B.Tech Fees, Cutoff & Placement 2027`;
+    description = `${displayTitleName} (${college.location}): B.Tech fees ${college.fees}, avg package ${college.avg_placement}, JEE cutoffs, rankings & 2027 admission guide.`;
   } else {
-    title = `${college.name} Fees, Placement & Admission 2027`;
-    description = `${college.name} (${college.location}): Fees ${college.fees}, avg package ${college.avg_placement}, courses, entrance exams & 2027 admission guide.`;
+    title = `${displayTitleName} Fees, Placement & Admission 2027`;
+    description = `${displayTitleName} (${college.location}): Fees ${college.fees}, avg package ${college.avg_placement}, courses, entrance exams & 2027 admission guide.`;
   }
 
   const keywords = getCategoryKeywords(college);
@@ -157,17 +178,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     keywords: [...keywords, `${college.location} Colleges`, "MBA Admissions 2027", "Direct Admission India"],
     alternates: {
-      canonical: `https://careerwithmohit.online/colleges/${slug}/`,
+      canonical: `https://www.careerwithmohit.online/colleges/${slug}/`,
     },
     openGraph: {
       title: `${college.name} – Fees, Placement, Admission 2027 | CareerWithMohit`,
       description,
       type: "article",
-      url: `https://careerwithmohit.online/colleges/${slug}/`,
+      url: `https://www.careerwithmohit.online/colleges/${slug}/`,
       siteName: "CareerWithMohit",
       images: [
         {
-          url: "https://careerwithmohit.online/og-image.webp",
+          url: "https://www.careerwithmohit.online/og-image.webp",
           width: 1200,
           height: 630,
           alt: `${college.name} Admission & Review`,
@@ -178,7 +199,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       card: "summary_large_image",
       title: `${college.name} – Fees, Placement, Admission 2027`,
       description,
-      images: ["https://careerwithmohit.online/og-image.webp"],
+      images: ["https://www.careerwithmohit.online/og-image.webp"],
     },
     other: {
       "geo.region": geoInfo.regionCode,
@@ -216,8 +237,8 @@ export default async function CollegeDetailPage({ params }: PageProps) {
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
     "name": college.name,
-    "url": `https://careerwithmohit.online/colleges/${slug}/`,
-    "logo": college.logo ? (college.logo.startsWith('http') ? college.logo : `https://careerwithmohit.online${college.logo}`) : "https://careerwithmohit.online/logo.webp",
+    "url": `https://www.careerwithmohit.online/colleges/${slug}/`,
+    "logo": college.logo ? (college.logo.startsWith('http') ? college.logo : `https://www.careerwithmohit.online${college.logo}`) : "https://www.careerwithmohit.online/logo.webp",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": college.location,
@@ -244,7 +265,7 @@ export default async function CollegeDetailPage({ params }: PageProps) {
     "provider": {
       "@type": "EducationalOrganization",
       "name": college.name,
-      "url": `https://careerwithmohit.online/colleges/${slug}/`
+      "url": `https://www.careerwithmohit.online/colleges/${slug}/`
     },
     "offers": {
       "@type": "Offer",
@@ -292,19 +313,19 @@ export default async function CollegeDetailPage({ params }: PageProps) {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online/"
+        "item": "https://www.careerwithmohit.online/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Colleges",
-        "item": "https://careerwithmohit.online/colleges/"
+        "item": "https://www.careerwithmohit.online/colleges/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": college.name,
-        "item": `https://careerwithmohit.online/colleges/${slug}/`
+        "item": `https://www.careerwithmohit.online/colleges/${slug}/`
       }
     ]
   };

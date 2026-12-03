@@ -8,7 +8,7 @@ export const metadata = {
   description: 'Read verified 2027 MBA admission updates, college fee structures, placement audits, cutoff predictions & career guidance articles with expert Mohit Jain.',
   keywords: ['MBA blog', 'career counselling blog', 'MBA admission 2027', 'PGDM admission 2027', 'degree admission 2027', 'MBA admission tips', 'PGDM admission guide', 'career guidance articles', 'B-school insights 2027', 'Mohit Jain blog'],
   alternates: {
-    canonical: "https://careerwithmohit.online/blog/",
+    canonical: "https://www.careerwithmohit.online/blog/",
   },
   openGraph: {
     title: 'MBA / PGDM Admission 2027 Blog | CareerWithMohit',
@@ -36,13 +36,13 @@ export default function BlogPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online/"
+        "item": "https://www.careerwithmohit.online/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog",
-        "item": "https://careerwithmohit.online/blog"
+        "item": "https://www.careerwithmohit.online/blog/"
       }
     ]
   };

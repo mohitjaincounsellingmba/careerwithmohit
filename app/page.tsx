@@ -56,16 +56,16 @@ export const metadata: Metadata = {
     "Noida", "Ghaziabad", "Pune", "Mumbai", "Bangalore", "Jaipur", "Delhi NCR"
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/",
+    canonical: "https://www.careerwithmohit.online/",
     languages: {
-      "en-IN": "https://careerwithmohit.online/",
-      "x-default": "https://careerwithmohit.online/",
+      "en-IN": "https://www.careerwithmohit.online/",
+      "x-default": "https://www.careerwithmohit.online/",
     },
   },
   openGraph: {
     title: "Top Colleges & MBA Admissions in India | CareerWithMohit",
     description: "Compare 770+ verified colleges on fees and placements. Practice free CBT mock tests, track exam dates, and get 1-on-1 MBA guidance with Mohit Jain.",
-    url: "https://careerwithmohit.online/",
+    url: "https://www.careerwithmohit.online/",
     siteName: "CareerWithMohit",
     type: "website",
     locale: "en_IN",

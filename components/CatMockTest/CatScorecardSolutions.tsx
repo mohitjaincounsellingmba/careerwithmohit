@@ -57,7 +57,7 @@ export function CatScorecardSolutions({ student, answers, onReset }: CatScorecar
   const [copied, setCopied] = useState(false);
 
   const handleCopyLink = () => {
-    navigator.clipboard.writeText('https://careerwithmohit.online/tools/cat-mock-test/');
+    navigator.clipboard.writeText('https://www.careerwithmohit.online/tools/cat-mock-test/');
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -264,7 +264,7 @@ export function CatScorecardSolutions({ student, answers, onReset }: CatScorecar
           <div className="pt-2 flex flex-wrap justify-center gap-3">
             <button
               onClick={() => {
-                const text = `🎯 I scored ${analytics.totalScore}/204 (${analytics.overallPercentile}%ile) in the CAT 2026 Full CBT Mock Test on CareerWithMohit! 🚀 Target B-School: IIM Ahmedabad / Bangalore / FMS Delhi. Can you beat my score? Take the free 68 Qs CBT test here: https://careerwithmohit.online/tools/cat-mock-test/`;
+                const text = `🎯 I scored ${analytics.totalScore}/204 (${analytics.overallPercentile}%ile) in the CAT 2026 Full CBT Mock Test on CareerWithMohit! 🚀 Target B-School: IIM Ahmedabad / Bangalore / FMS Delhi. Can you beat my score? Take the free 68 Qs CBT test here: https://www.careerwithmohit.online/tools/cat-mock-test/`;
                 window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
               }}
               className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-5 py-3 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#25D366]/20 transition-all active:scale-95 hover:scale-105"
@@ -273,8 +273,8 @@ export function CatScorecardSolutions({ student, answers, onReset }: CatScorecar
             </button>
             <button
               onClick={() => {
-                const text = `🎯 I scored ${analytics.totalScore}/204 (${analytics.overallPercentile}%ile) in the CAT 2026 Full CBT Mock Test on CareerWithMohit! Attempt free here: https://careerwithmohit.online/tools/cat-mock-test/`;
-                window.open(`https://t.me/share/url?url=https://careerwithmohit.online/tools/cat-mock-test/&text=${encodeURIComponent(text)}`, '_blank');
+                const text = `🎯 I scored ${analytics.totalScore}/204 (${analytics.overallPercentile}%ile) in the CAT 2026 Full CBT Mock Test on CareerWithMohit! Attempt free here: https://www.careerwithmohit.online/tools/cat-mock-test/`;
+                window.open(`https://t.me/share/url?url=https://www.careerwithmohit.online/tools/cat-mock-test/&text=${encodeURIComponent(text)}`, '_blank');
               }}
               className="bg-[#229ED9] hover:bg-[#1b8ec3] text-white px-5 py-3 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#229ED9]/20 transition-all active:scale-95 hover:scale-105"
             >
@@ -282,7 +282,7 @@ export function CatScorecardSolutions({ student, answers, onReset }: CatScorecar
             </button>
             <button
               onClick={() => {
-                const url = `https://careerwithmohit.online/tools/cat-mock-test/`;
+                const url = `https://www.careerwithmohit.online/tools/cat-mock-test/`;
                 window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`, '_blank');
               }}
               className="bg-[#0077B5] hover:bg-[#006097] text-white px-5 py-3 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#0077B5]/20 transition-all active:scale-95 hover:scale-105"

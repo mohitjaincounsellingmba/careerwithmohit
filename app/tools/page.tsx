@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     'mba admission 2027', 'pgdm admission 2027', 'degree admission 2027'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/tools/',
+    canonical: 'https://www.careerwithmohit.online/tools/',
   },
   openGraph: {
     title: 'Free Online Tools Hub: Converters & Calculators | CareerWithMohit',
     description: 'Access 20+ free tools: file converters, exam calculators, CBT mock tests, and college predictors.',
     type: 'website',
-    url: 'https://careerwithmohit.online/tools/',
+    url: 'https://www.careerwithmohit.online/tools/',
     siteName: 'CareerWithMohit',
     images: [
       {
@@ -66,7 +66,7 @@ const TOOL_CATEGORIES = [
     accentColor: 'bg-accent',
     icon: Calculator,
     tools: [
-      { name: 'CAT 2026 Score Calculator', desc: 'Response sheet check & 2027 MBA percentile', href: '/tools/cat-score-calculator', badge: 'Popular', color: 'text-amber-600' },
+      { name: 'CAT 2026 Score Calculator', desc: 'Response sheet check & 2027 MBA percentile', href: '/tools/cat-score-calculator/', badge: 'Popular', color: 'text-amber-600' },
       { name: 'Sept MAT Score Calculator & Checker', desc: 'September MAT composite score (out of 800) & percentile', href: '/tools/mat-score-calculator', badge: 'Popular', color: 'text-green-600' },
       { name: 'XAT 2027 Calculator', desc: 'Get XAT score and percentile estimate', href: '/tools/xat-score-calculator-2027', badge: null, color: 'text-orange-600' },
       { name: 'JEE Main Predictor', desc: 'Predict rank based on JEE score', href: '/calculator/jee-main-2026', badge: null, color: 'text-red-600' },
@@ -131,7 +131,7 @@ export default function ToolsHubPage() {
     "@type": "CollectionPage",
     "name": "Free Higher Education Tools and Calculators Hub",
     "description": "20+ free online educational calculators, CBT mock test platforms, and file utilities.",
-    "url": "https://careerwithmohit.online/tools"
+    "url": "https://www.careerwithmohit.online/tools"
   };
 
   const breadcrumbSchema = {
@@ -142,13 +142,13 @@ export default function ToolsHubPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online",
+        "item": "https://www.careerwithmohit.online",
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Tools",
-        "item": "https://careerwithmohit.online/tools",
+        "item": "https://www.careerwithmohit.online/tools",
       },
     ],
   };

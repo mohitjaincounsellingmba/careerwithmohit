@@ -13,7 +13,7 @@ import { College4SureTicker } from '@/components/College4SureTicker';
 import { College4SureSeoLinks } from '@/components/College4SureSeoLinks';
 import { COLLEGES } from '@/data/onlineColleges';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const PARENT_PATH = '/online-degree-certification';
 
 // ── Course SEO & Copy Configurations ──────────────────────────────────────────
@@ -500,13 +500,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
           url: PAGE_URL,
           siteName: 'CareerWithMohit',
           type: 'website',
-          images: [{ url: 'https://careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: title }],
+          images: [{ url: 'https://www.careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: title }],
         },
         twitter: {
           card: 'summary_large_image',
           title,
           description: desc,
-          images: ['https://careerwithmohit.online/og-image.webp'],
+          images: ['https://www.careerwithmohit.online/og-image.webp'],
         }
       };
     }
@@ -527,13 +527,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         url: PAGE_URL,
         siteName: 'CareerWithMohit',
         type: 'website',
-        images: [{ url: 'https://careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: title }],
+        images: [{ url: 'https://www.careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: title }],
       },
       twitter: {
         card: 'summary_large_image',
         title,
         description: desc,
-        images: ['https://careerwithmohit.online/og-image.webp'],
+        images: ['https://www.careerwithmohit.online/og-image.webp'],
       }
     };
   }

@@ -37,13 +37,13 @@ export function Breadcrumbs({ customTitle, skipJsonLd = false }: BreadcrumbsProp
                 "@type": "ListItem",
                 "position": 1,
                 "name": "Home",
-                "item": "https://careerwithmohit.online/"
+                "item": "https://www.careerwithmohit.online/"
             },
             ...breadcrumbs.map((breadcrumb, index) => ({
                 "@type": "ListItem",
                 "position": index + 2,
                 "name": breadcrumb.label,
-                "item": `https://careerwithmohit.online${breadcrumb.href}`
+                "item": `https://www.careerwithmohit.online${breadcrumb.href}`
             }))
         ]
     };

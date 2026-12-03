@@ -4,7 +4,7 @@ export const dynamic = 'force-static';
 
 export async function GET() {
   const posts = getSortedPostsData().slice(0, 50);
-  const siteUrl = 'https://careerwithmohit.online';
+  const siteUrl = 'https://www.careerwithmohit.online';
 
   const feedItems = posts.map((post) => {
     return `

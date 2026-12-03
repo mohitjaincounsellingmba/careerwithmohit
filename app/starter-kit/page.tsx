@@ -23,16 +23,16 @@ export const metadata: Metadata = {
     'gdpi preparation topics pdf'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/starter-kit/',
+    canonical: 'https://www.careerwithmohit.online/starter-kit/',
   },
   openGraph: {
     title: 'Free MBA Preparation Kit & Campus Placement Interview Guide (2027–2029) | Download PDF',
     description: 'Get free instant PDF access to MBA entrance exam syllabuses, percentile cutoffs, Big 4/BFSI placement selection rounds & real interview questions.',
-    url: 'https://careerwithmohit.online/starter-kit',
+    url: 'https://www.careerwithmohit.online/starter-kit',
     siteName: 'CareerWithMohit',
     images: [
       {
-        url: 'https://careerwithmohit.online/og-image.webp',
+        url: 'https://www.careerwithmohit.online/og-image.webp',
         width: 1200,
         height: 630,
         alt: 'Free MBA Preparation Kit & Campus Placement Selection Guide 2027–2029',
@@ -56,7 +56,7 @@ export default function StarterKitPage() {
     provider: {
       '@type': 'Organization',
       name: 'CareerWithMohit',
-      url: 'https://careerwithmohit.online',
+      url: 'https://www.careerwithmohit.online',
     },
     offers: {
       '@type': 'Offer',

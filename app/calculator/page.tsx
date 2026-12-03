@@ -3,10 +3,10 @@ import Link from "next/link";
 import { Calculator, ArrowRight, Award, Compass, GraduationCap, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Academic & Admission Calculators 2026-2027 | Free Student Tools | CareerWithMohit",
+  title: { absolute: "Academic & Admission Calculators 2026-2027 | Free Student Tools | CareerWithMohit" },
   description: "Free online academic and admission calculators: CGPA to percentage converter, CUET UG & PG score calculators, JEE Main rank estimator, and MBA percentile predictors.",
   alternates: {
-    canonical: "https://careerwithmohit.online/calculator/",
+    canonical: "https://www.careerwithmohit.online/calculator/",
   },
 };
 

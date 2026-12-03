@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   alternates: {
-    canonical: "https://careerwithmohit.online/tools/mat-score-calculator/",
+    canonical: "https://www.careerwithmohit.online/tools/mat-score-calculator/",
   },
 };
 

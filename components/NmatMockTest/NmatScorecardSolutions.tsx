@@ -229,7 +229,7 @@ export function NmatScorecardSolutions({ student, answers, onReset }: NmatScorec
           <div className="pt-2 flex flex-wrap justify-center gap-4">
             <button
               onClick={() => {
-                const text = `I just scored ${analytics.nmatScaledScore}/360 (${analytics.overallPercentile}%ile) in the NMAT 2026 Mock Test on CareerWithMohit! 🎯 Test your NMIMS preparation here: https://careerwithmohit.online/tools/nmat-mock-test`;
+                const text = `I just scored ${analytics.nmatScaledScore}/360 (${analytics.overallPercentile}%ile) in the NMAT 2026 Mock Test on CareerWithMohit! 🎯 Test your NMIMS preparation here: https://www.careerwithmohit.online/tools/nmat-mock-test`;
                 window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
               }}
               className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#25D366]/20 transition-all active:scale-95"
@@ -238,7 +238,7 @@ export function NmatScorecardSolutions({ student, answers, onReset }: NmatScorec
             </button>
             <button
               onClick={() => {
-                const url = `https://careerwithmohit.online/tools/nmat-mock-test`;
+                const url = `https://www.careerwithmohit.online/tools/nmat-mock-test`;
                 window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`, '_blank');
               }}
               className="bg-[#0077B5] hover:bg-[#006097] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#0077B5]/20 transition-all active:scale-95"

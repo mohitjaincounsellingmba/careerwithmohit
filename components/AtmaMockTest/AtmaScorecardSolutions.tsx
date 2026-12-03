@@ -222,7 +222,7 @@ export function AtmaScorecardSolutions({ student, answers, onReset }: AtmaScorec
           <div className="pt-2 flex flex-wrap justify-center gap-4">
             <button
               onClick={() => {
-                const text = `I just scored ${analytics.totalScore}/180 (${analytics.percentile}%ile) in the ATMA 2026 Full CBT Mock Test on CareerWithMohit! 🎯 Check your JBIMS & PUMBA cutoff readiness: https://careerwithmohit.online/tools/mock-test/atma/`;
+                const text = `I just scored ${analytics.totalScore}/180 (${analytics.percentile}%ile) in the ATMA 2026 Full CBT Mock Test on CareerWithMohit! 🎯 Check your JBIMS & PUMBA cutoff readiness: https://www.careerwithmohit.online/tools/mock-test/atma/`;
                 window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
               }}
               className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#25D366]/20 transition-all active:scale-95"
@@ -231,7 +231,7 @@ export function AtmaScorecardSolutions({ student, answers, onReset }: AtmaScorec
             </button>
             <button
               onClick={() => {
-                const url = `https://careerwithmohit.online/tools/mock-test/atma/`;
+                const url = `https://www.careerwithmohit.online/tools/mock-test/atma/`;
                 window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`, '_blank');
               }}
               className="bg-[#0077B5] hover:bg-[#006097] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#0077B5]/20 transition-all active:scale-95"

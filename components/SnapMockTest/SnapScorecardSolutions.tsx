@@ -226,7 +226,7 @@ export function SnapScorecardSolutions({ student, answers, onReset }: SnapScorec
           <div className="pt-2 flex flex-wrap justify-center gap-4">
             <button
               onClick={() => {
-                const text = `I scored ${analytics.totalScore}/60 (${analytics.overallPercentile}%ile) in the SNAP Official Mock Test on CareerWithMohit! 🎯 Test your SIBM Pune chances here: https://careerwithmohit.online/tools/mock-test/snap/`;
+                const text = `I scored ${analytics.totalScore}/60 (${analytics.overallPercentile}%ile) in the SNAP Official Mock Test on CareerWithMohit! 🎯 Test your SIBM Pune chances here: https://www.careerwithmohit.online/tools/mock-test/snap/`;
                 window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
               }}
               className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#25D366]/20 transition-all active:scale-95"
@@ -235,7 +235,7 @@ export function SnapScorecardSolutions({ student, answers, onReset }: SnapScorec
             </button>
             <button
               onClick={() => {
-                const url = `https://careerwithmohit.online/tools/mock-test/snap/`;
+                const url = `https://www.careerwithmohit.online/tools/mock-test/snap/`;
                 window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`, '_blank');
               }}
               className="bg-[#0077B5] hover:bg-[#006097] text-white px-6 py-3.5 rounded-2xl font-black text-xs uppercase tracking-widest flex items-center gap-2 shadow-lg shadow-[#0077B5]/20 transition-all active:scale-95"

@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     "degree admission 2027"
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/top-tier-mba-colleges/"
+    canonical: "https://www.careerwithmohit.online/top-tier-mba-colleges/"
   },
   openGraph: {
     title: "Top Tier MBA Colleges in India 2027: Fees, Cutoffs & Placements | CareerWithMohit",
     description: "Compare verified fees, cutoffs, and placements for all IIMs and elite SNAP, NMAT, and XAT accepting business schools in India for 2027–2029.",
     type: "website",
-    url: "https://careerwithmohit.online/top-tier-mba-colleges/"
+    url: "https://www.careerwithmohit.online/top-tier-mba-colleges/"
   }
 };
 
@@ -42,7 +42,7 @@ export default function TopTierMbaPage() {
       "@type": "ListItem",
       "position": index + 1,
       "name": college.name,
-      "url": college.slug ? `https://careerwithmohit.online/${college.slug}/` : college.website
+      "url": college.slug ? `https://www.careerwithmohit.online/${college.slug}/` : college.website
     }))
   };
 
@@ -54,13 +54,13 @@ export default function TopTierMbaPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online"
+        "item": "https://www.careerwithmohit.online"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Top Tier MBA Colleges",
-        "item": "https://careerwithmohit.online/top-tier-mba-colleges"
+        "item": "https://www.careerwithmohit.online/top-tier-mba-colleges"
       }
     ]
   };

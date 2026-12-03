@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "PGDM admission guidance Google Meet"
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/book-session/",
+    canonical: "https://www.careerwithmohit.online/book-session/",
   },
   openGraph: {
     title: "Book Free Face-to-Face Video Counselling on Google Meet | CareerWithMohit",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://careerwithmohit.online/og-image.webp",
+        url: "https://www.careerwithmohit.online/og-image.webp",
         width: 1200,
         height: 630,
         alt: "Book Free Face-to-Face MBA Counselling Session - Mohit Jain",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Book Free Face-to-Face Video Counselling on Google Meet | CareerWithMohit",
     description: "Schedule your free 30-minute 1-on-1 face-to-face MBA & career counselling video session with Mohit Jain on Google Meet.",
-    images: ["https://careerwithmohit.online/og-image.webp"],
+    images: ["https://www.careerwithmohit.online/og-image.webp"],
   },
 };
 
@@ -49,13 +49,13 @@ export default function BookSessionPage() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": "https://careerwithmohit.online/book-session/#service",
+        "@id": "https://www.careerwithmohit.online/book-session/#service",
         "name": "Free 1-on-1 MBA & Career Counselling Session",
         "provider": {
           "@type": "Person",
           "name": "Mohit Jain",
           "jobTitle": "Chief MBA Admissions Strategist & Mentor",
-          "url": "https://careerwithmohit.online/about"
+          "url": "https://www.careerwithmohit.online/about"
         },
         "description": "30-minute free online face-to-face counselling session with mentor Mohit Jain on Google Meet for MBA/PGDM college selection, cutoff strategy, fee ROI audit, and profile review.",
         "offers": {
@@ -67,7 +67,7 @@ export default function BookSessionPage() {
         "areaServed": "India",
         "availableChannel": {
           "@type": "ServiceChannel",
-          "serviceUrl": "https://careerwithmohit.online/book-session/",
+          "serviceUrl": "https://www.careerwithmohit.online/book-session/",
           "servicePhone": "+919560020771"
         }
       },
@@ -78,13 +78,13 @@ export default function BookSessionPage() {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://careerwithmohit.online/"
+            "item": "https://www.careerwithmohit.online/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Book Free Session",
-            "item": "https://careerwithmohit.online/book-session/"
+            "item": "https://www.careerwithmohit.online/book-session/"
           }
         ]
       },

@@ -53,13 +53,13 @@ export const metadata: Metadata = {
     'how to score 99 percentile in CAT'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/tools/cat-mock-test/',
+    canonical: 'https://www.careerwithmohit.online/tools/cat-mock-test/',
   },
   openGraph: {
     title: 'Free CAT Mock Test 2026/27 | 68 Qs CBT Practice & IIM Call Predictor',
     description: 'Realistic 68-Question CAT CBT Simulation with 40-minute sectional timers, raw score calculator out of 198, percentile predictor, and step-by-step solutions.',
     type: 'website',
-    url: 'https://careerwithmohit.online/tools/cat-mock-test',
+    url: 'https://www.careerwithmohit.online/tools/cat-mock-test',
     siteName: 'CareerWithMohit',
     images: [
       {
@@ -153,7 +153,7 @@ export default function CatMockTestToolPage() {
           "@type": "Person",
           "name": "Mohit Jain",
           "jobTitle": "Senior MBA Admissions Consultant",
-          "url": "https://careerwithmohit.online/about"
+          "url": "https://www.careerwithmohit.online/about"
         }
       },
       {
@@ -199,19 +199,19 @@ export default function CatMockTestToolPage() {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://careerwithmohit.online/"
+            "item": "https://www.careerwithmohit.online/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Free Mock Tests",
-            "item": "https://careerwithmohit.online/mock-tests"
+            "item": "https://www.careerwithmohit.online/mock-tests"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "CAT Mock Test",
-            "item": "https://careerwithmohit.online/tools/cat-mock-test"
+            "item": "https://www.careerwithmohit.online/tools/cat-mock-test"
           }
         ]
       }

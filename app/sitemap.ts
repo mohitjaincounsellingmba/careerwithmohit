@@ -9,7 +9,7 @@ import { COLLEGES } from '@/data/onlineColleges';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://careerwithmohit.online';
+  const baseUrl = 'https://www.careerwithmohit.online';
 
   const posts = getSortedPostsData();
   const latestPostDate = posts.length > 0 && posts[0].date ? new Date(posts[0].date) : new Date('2026-11-01');
@@ -44,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         if (!trimmed || trimmed.startsWith('Old URL')) return;
         const [from] = trimmed.split(',');
         if (from && !from.includes('*')) {
-          const clean = from.replace('https://careerwithmohit.online', '').toLowerCase().replace(/\/$/, '');
+          const clean = from.replace('https://www.careerwithmohit.online', '').toLowerCase().replace(/\/$/, '');
           redirectSources.add(clean);
           redirectSources.add(clean + '/');
         }

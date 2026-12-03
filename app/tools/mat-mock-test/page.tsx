@@ -49,13 +49,13 @@ export const metadata: Metadata = {
     'MAT test series free online'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/tools/mat-mock-test/',
+    canonical: 'https://www.careerwithmohit.online/tools/mat-mock-test/',
   },
   openGraph: {
     title: 'Free MAT Mock Test 2026/27 (Dec Exam) | 150 Qs CBT Practice & Score /800',
     description: '150 Official Questions, 120 Minutes, 5 Timed Sections with Instant Scaled Composite Score out of 800, Percentile Predictor, and Step-by-Step Solutions.',
     type: 'website',
-    url: 'https://careerwithmohit.online/tools/mat-mock-test',
+    url: 'https://www.careerwithmohit.online/tools/mat-mock-test',
     siteName: 'CareerWithMohit',
     images: [
       {
@@ -141,7 +141,7 @@ export default function MatMockTestToolPage() {
           "@type": "Person",
           "name": "Mohit Jain",
           "jobTitle": "Senior MBA Admissions Consultant",
-          "url": "https://careerwithmohit.online/about"
+          "url": "https://www.careerwithmohit.online/about"
         }
       },
       {
@@ -197,19 +197,19 @@ export default function MatMockTestToolPage() {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://careerwithmohit.online/"
+            "item": "https://www.careerwithmohit.online/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Free Mock Tests",
-            "item": "https://careerwithmohit.online/mock-tests"
+            "item": "https://www.careerwithmohit.online/mock-tests"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "December MAT Mock Test",
-            "item": "https://careerwithmohit.online/tools/mat-mock-test"
+            "item": "https://www.careerwithmohit.online/tools/mat-mock-test"
           }
         ]
       }

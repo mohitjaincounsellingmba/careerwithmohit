@@ -132,7 +132,7 @@ let sitemapRedirectedUrls = 0;
 let sitemap404Urls = 0;
 
 sitemapUrls.forEach(url => {
-  if (!url.startsWith('https://careerwithmohit.online/')) sitemapNonCanonical++;
+  if (!url.startsWith('https://www.careerwithmohit.online/')) sitemapNonCanonical++;
   if (!url.endsWith('/')) sitemapMissingTrailingSlash++;
 
   const u = new URL(url);
@@ -230,7 +230,7 @@ for (const { full, rel } of htmlFiles) {
 
   // Canonical check
   if (canonical) {
-    const expectedCanonical = `https://careerwithmohit.online${pagePath}`;
+    const expectedCanonical = `https://www.careerwithmohit.online${pagePath}`;
     if (canonical === expectedCanonical) {
       validCanonicalsCount++;
     } else {
@@ -301,7 +301,7 @@ for (const p of topPages) {
   const $ = cheerio.load(html);
   const robots = $('meta[name="robots"]').attr('content') || 'all';
   const canonical = $('link[rel="canonical"]').attr('href') || '';
-  const expectedCanonical = `https://careerwithmohit.online${p}`;
+  const expectedCanonical = `https://www.careerwithmohit.online${p}`;
   const isNoindex = robots.toLowerCase().includes('noindex');
   const canonicalOk = canonical === expectedCanonical;
 

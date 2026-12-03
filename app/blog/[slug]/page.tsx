@@ -569,13 +569,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     postDescription = (lastSpace > 120 ? truncated.substring(0, lastSpace) : truncated) + "...";
   }
 
-  const postUrl = `https://careerwithmohit.online/blog/${slug}/`;
+  const postUrl = `https://www.careerwithmohit.online/blog/${slug}/`;
   const cleanedKeywords = (postData.keywords || []).map(kw => cleanMarkdown(kw));
 
   // Dynamic OG image: ensure absolute URL
-  let ogImageUrl = postData.image || "https://careerwithmohit.online/og-image.webp";
+  let ogImageUrl = postData.image || "https://www.careerwithmohit.online/og-image.webp";
   if (ogImageUrl.startsWith("/")) {
-    ogImageUrl = `https://careerwithmohit.online${ogImageUrl}`;
+    ogImageUrl = `https://www.careerwithmohit.online${ogImageUrl}`;
   }
 
   const geoResult = detectGeoFocus(postData.title || "", postData.content || "", postData.keywords || [], (postData as any).location);
@@ -629,7 +629,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       images: [ogImageUrl],
     },
     alternates: {
-      canonical: `https://careerwithmohit.online/blog/${slug}/`,
+      canonical: `https://www.careerwithmohit.online/blog/${slug}/`,
     },
     ...(postData.noindex ? {
       robots: {
@@ -660,8 +660,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   const cleanedTitle = cleanMarkdown(postData.title);
   const articleImage = postData.image 
-    ? (postData.image.startsWith('http') ? postData.image : `https://careerwithmohit.online${postData.image}`)
-    : `https://careerwithmohit.online/og-image.webp`;
+    ? (postData.image.startsWith('http') ? postData.image : `https://www.careerwithmohit.online${postData.image}`)
+    : `https://www.careerwithmohit.online/og-image.webp`;
 
   const geoResult = detectGeoFocus(postData.title || "", postData.content || "", postData.keywords || [], (postData as any).location);
 
@@ -676,10 +676,10 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     // TODO: Verify every credential claim (IIM Bangalore, FMS Delhi, certifications) against official certificates and documents before promoting in schema.
     "author": {
       "@type": "Person",
-      "@id": "https://careerwithmohit.online/#person-mohit-jain",
+      "@id": "https://www.careerwithmohit.online/#person-mohit-jain",
       "name": "Mohit Jain",
       "jobTitle": "Founder & Chief MBA Admissions Strategist",
-      "url": "https://careerwithmohit.online/about/",
+      "url": "https://www.careerwithmohit.online/about/",
       "sameAs": [
         "https://www.linkedin.com/in/mohitjaincounselling/",
         "https://www.youtube.com/@careerwithmohit",
@@ -691,7 +691,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
       "name": "CareerWithMohit",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://careerwithmohit.online/logo.webp"
+        "url": "https://www.careerwithmohit.online/logo.webp"
       }
     },
     "inLanguage": "en-IN",
@@ -708,7 +708,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://careerwithmohit.online/blog/${slug}/`
+      "@id": `https://www.careerwithmohit.online/blog/${slug}/`
     }
   };
 
@@ -733,19 +733,19 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://careerwithmohit.online/"
+        "item": "https://www.careerwithmohit.online/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog",
-        "item": "https://careerwithmohit.online/blog/"
+        "item": "https://www.careerwithmohit.online/blog/"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": cleanedTitle,
-        "item": `https://careerwithmohit.online/blog/${slug}/`
+        "item": `https://www.careerwithmohit.online/blog/${slug}/`
       }
     ]
   };
@@ -1075,7 +1075,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 if (targetHref.endsWith('.md')) {
                   targetHref = targetHref.slice(0, -3);
                 }
-                const isInternal = targetHref.startsWith('/') || targetHref.startsWith('https://careerwithmohit.online');
+                const isInternal = targetHref.startsWith('/') || targetHref.startsWith('https://www.careerwithmohit.online');
                 if (isInternal && !targetHref.endsWith('/') && !targetHref.includes('?') && !targetHref.includes('#') && !targetHref.includes('.')) {
                   targetHref += '/';
                 }
@@ -1152,9 +1152,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
         {/* SOCIAL SHARE & PINTEREST PIN WIDGET */}
         <SocialShareButtons
-          url={`https://careerwithmohit.online/blog/${slug}/`}
+          url={`https://www.careerwithmohit.online/blog/${slug}/`}
           title={cleanedTitle}
-          imageUrl={postData.image ? (postData.image.startsWith('http') ? postData.image : `https://careerwithmohit.online${postData.image}`) : "https://careerwithmohit.online/og-image.webp"}
+          imageUrl={postData.image ? (postData.image.startsWith('http') ? postData.image : `https://www.careerwithmohit.online${postData.image}`) : "https://www.careerwithmohit.online/og-image.webp"}
           description={postData.description || `Expert MBA & Career Guidance by Mohit Jain for ${cleanedTitle}`}
         />
 

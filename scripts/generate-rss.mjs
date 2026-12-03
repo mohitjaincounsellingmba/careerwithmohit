@@ -4,7 +4,7 @@ import matter from 'gray-matter';
 
 const POSTS_DIR = path.join(process.cwd(), 'posts');
 const PUBLIC_DIR = path.join(process.cwd(), 'public');
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 
 function generateRss() {
   if (!fs.existsSync(POSTS_DIR)) return;

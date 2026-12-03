@@ -65,7 +65,7 @@ export function MatScoreCalculatorWidget() {
   }, [langScore, intelScore, daScore, mathScore, gkScore]);
 
   const handleShareScore = () => {
-    const shareText = `🎯 My December MAT Mock Scaled Score is ${calculated.compositeScore}/800 (${calculated.percentile} %ile) on CareerWithMohit! 🚀 Target MBA 2027: ${calculated.targetColleges[0]}. Calculate your MAT score & MBA admission eligibility here: https://careerwithmohit.online/tools/mat-mock-test/`;
+    const shareText = `🎯 My December MAT Mock Scaled Score is ${calculated.compositeScore}/800 (${calculated.percentile} %ile) on CareerWithMohit! 🚀 Target MBA 2027: ${calculated.targetColleges[0]}. Calculate your MAT score & MBA admission eligibility here: https://www.careerwithmohit.online/tools/mat-mock-test/`;
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
   };
 

@@ -13,7 +13,7 @@ interface SocialShareButtonsProps {
 export function SocialShareButtons({
   url,
   title,
-  imageUrl = "https://careerwithmohit.online/og-image.webp",
+  imageUrl = "https://www.careerwithmohit.online/og-image.webp",
   description = "Check out this guide by Mohit Jain (Career Counselling & MBA Admissions Strategist)."
 }: SocialShareButtonsProps) {
   const [copied, setCopied] = useState(false);

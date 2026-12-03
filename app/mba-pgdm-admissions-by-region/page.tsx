@@ -4,12 +4,12 @@ import { getCollegesForGeoHub } from '@/lib/geoColleges';
 import { CollegeMetadata } from '@/lib/colleges';
 import MbaPgdmAdmissionsByRegionClient from '@/components/MbaPgdmAdmissionsByRegionClient';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const PAGE_PATH = '/mba-pgdm-admissions-by-region/';
 const PAGE_URL = `${BASE_URL}${PAGE_PATH}`;
 
 export const metadata: Metadata = {
-  title: 'Explore MBA & PGDM Admissions by Region (2027–2029): Top 8 Hubs, Cutoffs & Fees | CareerWithMohit',
+  title: { absolute: 'Explore MBA & PGDM Admissions by Region (2027–2029): Top 8 Hubs, Cutoffs & Fees | CareerWithMohit' },
   description:
     'Compare top MBA & PGDM colleges across Delhi NCR, Mumbai, Bangalore, Pune, Hyderabad, Kolkata, Ahmedabad & Jaipur for the 2027–2029 batch. Review fees, average placements, and regional cutoffs.',
   keywords: [

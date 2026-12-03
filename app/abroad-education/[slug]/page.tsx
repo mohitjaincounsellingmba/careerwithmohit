@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: dest.title,
       description: dest.description,
       alternates: {
-        canonical: `https://careerwithmohit.online/abroad-education/${slug}/`,
+        canonical: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
       },
       keywords: [
         `study in ${dest.country}`,
@@ -51,8 +51,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       openGraph: {
         title: dest.h1,
         description: dest.description,
-        url: `https://careerwithmohit.online/abroad-education/${slug}/`,
-        images: ['https://careerwithmohit.online/og-abroad-education.png'],
+        url: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
+        images: ['https://www.careerwithmohit.online/og-abroad-education.png'],
       },
     };
   }
@@ -67,9 +67,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${college.name} Fees & Admission 2027`,
+    title: `${college.name} (${college.location}) Fees & Admission 2027`,
     alternates: {
-      canonical: `https://careerwithmohit.online/abroad-education/${slug}/`,
+      canonical: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
     },
     description: `Explore admissions, fees (${college.fee}), programs, and accreditations (${college.accreditation}) for ${college.name} located in ${college.location}. Get expert admission assistance for 2027.`,
     keywords: [
@@ -82,9 +82,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `mba study abroad 2027`
     ],
     openGraph: {
-      title: `${college.name} Admissions 2027`,
-      description: `Complete guide on fees, accreditations, and programs at ${college.name} for 2027.`,
-      images: ['https://careerwithmohit.online/og-abroad-education.png'],
+      title: `${college.name} (${college.location}) Admissions 2027`,
+      description: `Complete guide on fees, accreditations, and programs at ${college.name} (${college.location}) for 2027.`,
+      images: ['https://www.careerwithmohit.online/og-abroad-education.png'],
     },
   };
 }
@@ -101,13 +101,13 @@ export default async function CollegePage({ params }: Props) {
       '@type': 'WebPage',
       name: dest.h1,
       description: dest.description,
-      url: `https://careerwithmohit.online/abroad-education/${slug}/`,
+      url: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://careerwithmohit.online/' },
-          { '@type': 'ListItem', position: 2, name: 'Abroad Education', item: 'https://careerwithmohit.online/abroad-education/' },
-          { '@type': 'ListItem', position: 3, name: dest.country, item: `https://careerwithmohit.online/abroad-education/${slug}/` }
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.careerwithmohit.online/' },
+          { '@type': 'ListItem', position: 2, name: 'Abroad Education', item: 'https://www.careerwithmohit.online/abroad-education/' },
+          { '@type': 'ListItem', position: 3, name: dest.country, item: `https://www.careerwithmohit.online/abroad-education/${slug}/` }
         ]
       }
     };
@@ -147,7 +147,7 @@ export default async function CollegePage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'CollegeOrUniversity',
     name: college.name,
-    url: `https://careerwithmohit.online/abroad-education/${slug}/`,
+    url: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
     location: {
       '@type': 'Place',
       name: college.location,
@@ -168,19 +168,19 @@ export default async function CollegePage({ params }: Props) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://careerwithmohit.online/',
+        item: 'https://www.careerwithmohit.online/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Abroad Education',
-        item: 'https://careerwithmohit.online/abroad-education/',
+        item: 'https://www.careerwithmohit.online/abroad-education/',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: college.name,
-        item: `https://careerwithmohit.online/abroad-education/${slug}/`,
+        item: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
       },
     ],
   };

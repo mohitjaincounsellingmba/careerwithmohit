@@ -54,13 +54,13 @@ export const metadata: Metadata = {
     'how to score 240 in NMAT 2026'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/tools/nmat-mock-test/',
+    canonical: 'https://www.careerwithmohit.online/tools/nmat-mock-test/',
   },
   openGraph: {
     title: 'Free NMAT Mock Test 2026/27 | 108 Qs CBT Practice & NMIMS Call Predictor',
     description: 'Realistic 108-Question NMAT CBT Simulation with sectional timers, scaled score calculator out of 360, zero negative marking, and step-by-step solutions.',
     type: 'website',
-    url: 'https://careerwithmohit.online/tools/nmat-mock-test',
+    url: 'https://www.careerwithmohit.online/tools/nmat-mock-test',
     siteName: 'CareerWithMohit',
     images: [
       {
@@ -154,7 +154,7 @@ export default function NmatMockTestToolPage() {
           "@type": "Person",
           "name": "Mohit Jain",
           "jobTitle": "Senior MBA Admissions Consultant",
-          "url": "https://careerwithmohit.online/about"
+          "url": "https://www.careerwithmohit.online/about"
         }
       },
       {
@@ -200,19 +200,19 @@ export default function NmatMockTestToolPage() {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://careerwithmohit.online/"
+            "item": "https://www.careerwithmohit.online/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Free Mock Tests",
-            "item": "https://careerwithmohit.online/mock-tests"
+            "item": "https://www.careerwithmohit.online/mock-tests"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "NMAT Mock Test",
-            "item": "https://careerwithmohit.online/tools/nmat-mock-test"
+            "item": "https://www.careerwithmohit.online/tools/nmat-mock-test"
           }
         ]
       }

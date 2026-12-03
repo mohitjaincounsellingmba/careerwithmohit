@@ -13,7 +13,7 @@ import { College4SureTicker } from '@/components/College4SureTicker';
 import { College4SureSeoLinks } from '@/components/College4SureSeoLinks';
 import { COLLEGES } from '@/data/onlineColleges';
 
-const BASE_URL = 'https://careerwithmohit.online';
+const BASE_URL = 'https://www.careerwithmohit.online';
 const PAGE_PATH = '/online-degree-certification/';
 const PAGE_URL = `${BASE_URL}${PAGE_PATH}`;
 

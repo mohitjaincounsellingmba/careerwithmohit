@@ -3,7 +3,7 @@ import { CertificationsClient } from '@/components/CertificationsClient';
 import { CERTIFICATIONS_DATA } from '@/data/certificationsData';
 
 export const metadata: Metadata = {
-  title: 'Free & Professional Certification Courses 2026-2027 | LearnVern & IIDE | CareerWithMohit',
+  title: { absolute: 'Free & Professional Certification Courses 2026-2027 | LearnVern & IIDE | CareerWithMohit' },
   description: 'Explore free and premium online certification courses in Python, Digital Marketing, Advanced Excel, Machine Learning, and AI. Boost your resume with certified skills.',
   keywords: [
     'free certification courses', 'python tutorial course', 'digital marketing certification',
@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     'online certifications india 2027', 'resume booster courses', 'career certification guide'
   ],
   alternates: {
-    canonical: 'https://careerwithmohit.online/certifications/',
+    canonical: 'https://www.careerwithmohit.online/certifications/',
   },
   openGraph: {
     title: 'Free & Professional Certification Courses 2026-2027 | CareerWithMohit',
     description: 'Explore curated free & premium certifications in Python, AI, Digital Marketing, and Financial Analysis to accelerate your career.',
-    url: 'https://careerwithmohit.online/certifications',
+    url: 'https://www.careerwithmohit.online/certifications',
     siteName: 'CareerWithMohit',
     type: 'website',
     locale: 'en_IN',
@@ -71,13 +71,13 @@ export default function CertificationsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://careerwithmohit.online',
+        item: 'https://www.careerwithmohit.online',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Certifications',
-        item: 'https://careerwithmohit.online/certifications',
+        item: 'https://www.careerwithmohit.online/certifications',
       },
     ],
   };

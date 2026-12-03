@@ -70,14 +70,14 @@ export const metadata: Metadata = {
     "mba colleges accepting cat score 2026"
   ],
   alternates: {
-    canonical: "https://careerwithmohit.online/tools/cat-score-calculator/",
+    canonical: "https://www.careerwithmohit.online/tools/cat-score-calculator/",
   },
   openGraph: {
     title: "CAT 2026 Score Calculator & Response Sheet Percentile Predictor",
     description:
       "Calculate your CAT 2026 score & percentile instantly from your official response sheet URL or source. Accurate Slot 1, 2, 3 scaling & IIM call predictor.",
     type: "website",
-    url: "https://careerwithmohit.online/tools/cat-score-calculator/",
+    url: "https://www.careerwithmohit.online/tools/cat-score-calculator/",
     siteName: "CareerWithMohit",
     locale: "en_IN",
     images: [
@@ -175,7 +175,7 @@ export default function CatScoreCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "CAT 2026 Score Calculator & Response Sheet Percentile Predictor",
-    url: "https://careerwithmohit.online/tools/cat-score-calculator/",
+    url: "https://www.careerwithmohit.online/tools/cat-score-calculator/",
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["#direct-ai-answer-summary", "#marks-vs-percentile", "#faq-section"],
@@ -186,12 +186,12 @@ export default function CatScoreCalculatorPage() {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "CAT 2026 Score Calculator & Response Sheet Percentile Predictor",
-    url: "https://careerwithmohit.online/tools/cat-score-calculator/",
+    url: "https://www.careerwithmohit.online/tools/cat-score-calculator/",
     applicationCategory: "EducationalApplication",
     applicationSubCategory: "CAT Score Calculator, Response Sheet Checker & IIM Percentile Predictor",
     operatingSystem: "All (Web, iOS, Android, macOS, Windows, Linux)",
     softwareVersion: "2026.3",
-    screenshot: "https://careerwithmohit.online/og-image.webp",
+    screenshot: "https://www.careerwithmohit.online/og-image.webp",
     datePublished: "2026-08-15T00:00:00+05:30",
     dateModified: "2026-11-30T09:30:00+05:30",
     offers: {
@@ -209,7 +209,7 @@ export default function CatScoreCalculatorPage() {
     creator: {
       "@type": "Person",
       name: "Mohit Jain",
-      url: "https://careerwithmohit.online/about",
+      url: "https://www.careerwithmohit.online/about",
       sameAs: [
         "https://www.linkedin.com/in/mohitjainmba",
         "https://api.whatsapp.com/send/?phone=919560020771"
@@ -272,19 +272,19 @@ export default function CatScoreCalculatorPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://careerwithmohit.online/",
+        item: "https://www.careerwithmohit.online/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Tools",
-        item: "https://careerwithmohit.online/tools/",
+        item: "https://www.careerwithmohit.online/tools/",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "CAT Score Calculator 2026",
-        item: "https://careerwithmohit.online/tools/cat-score-calculator/",
+        item: "https://www.careerwithmohit.online/tools/cat-score-calculator/",
       },
     ],
   };
@@ -294,7 +294,7 @@ export default function CatScoreCalculatorPage() {
     "@type": "ItemPage",
     name: "CAT 2026 Score Calculator & Response Sheet Checker",
     description: "Comprehensive CAT 2026 score calculation, answer key analysis, slot normalization guide, and 2027 MBA admission percentile predictor.",
-    url: "https://careerwithmohit.online/tools/cat-score-calculator/",
+    url: "https://www.careerwithmohit.online/tools/cat-score-calculator/",
     datePublished: "2026-08-15T00:00:00+05:30",
     dateModified: "2026-11-30T09:30:00+05:30",
     about: [
@@ -318,7 +318,7 @@ export default function CatScoreCalculatorPage() {
       "@type": "Person",
       name: "Mohit Jain",
       jobTitle: "Founder & Lead MBA Admissions Consultant",
-      url: "https://careerwithmohit.online",
+      url: "https://www.careerwithmohit.online",
       sameAs: [
         "https://www.linkedin.com/in/mohitjainmba",
         "https://api.whatsapp.com/send/?phone=919560020771"
@@ -327,8 +327,8 @@ export default function CatScoreCalculatorPage() {
     publisher: {
       "@type": "EducationalOrganization",
       name: "CareerWithMohit",
-      url: "https://careerwithmohit.online",
-      logo: "https://careerwithmohit.online/og-image.webp",
+      url: "https://www.careerwithmohit.online",
+      logo: "https://www.careerwithmohit.online/og-image.webp",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Delhi NCR",
