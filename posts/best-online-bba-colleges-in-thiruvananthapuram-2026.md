@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Best Online BBA Colleges in Thiruvananthapuram 2026: Reviews, Fees &
   Placements

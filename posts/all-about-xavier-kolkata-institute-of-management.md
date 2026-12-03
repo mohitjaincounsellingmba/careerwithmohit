@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Kolkata Institute of Management PGDM Admission Review 2026: Placements,
   Fees & Cutoff

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Tiruchirappalli Business School PGDM Admission Review 2026:
   Placements, Fees & Cutoff

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 'Top BBA Colleges Under 5 Lakhs in Kolkata 2026: Fees & Placements'
 date: '2026-06-20'
 category: BBA Admissions

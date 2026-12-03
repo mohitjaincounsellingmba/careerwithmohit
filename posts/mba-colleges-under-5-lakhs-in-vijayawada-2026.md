@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 'Top MBA Colleges Under 5 Lakhs in Vijayawada 2026: Fees & Placements'
 date: '2026-06-05'
 category: MBA Admissions

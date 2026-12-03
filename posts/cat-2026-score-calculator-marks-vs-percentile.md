@@ -46,7 +46,7 @@ state: Delhi NCR
 
 The Common Admission Test (CAT) is the primary gateway to secure admission into the 21 Indian Institutes of Management (IIMs) and over 1,200 other premier business schools in India, including [FMS Delhi](/colleges/fms-delhi/), [SPJIMR Mumbai](/colleges/spjimr-mumbai/), and [MDI Gurgaon](/colleges/mdi-gurgaon/). Right after stepping out of the exam hall, the most pressing question on every aspirant's mind is: *What will my raw score and percentile be based on my attempts?*
 
-Since CAT uses a multi-slot system with varying difficulty levels, converting raw marks directly to percentiles is complex. Using our free online **[CAT 2026 Score Calculator](/tools/cat-score-calculator)**, you can instantly estimate your raw marks, scaled scores, and overall expected percentile.
+Since CAT uses a multi-slot system with varying difficulty levels, converting raw marks directly to percentiles is complex. Using our free online **[CAT 2026 Score Calculator](/tools/cat-score-calculator/)**, you can instantly estimate your raw marks, scaled scores, and overall expected percentile.
 
 ---
 
@@ -60,7 +60,7 @@ Our online tool is built using the exact rotational evaluation algorithms of pas
 4. **Input TITA Correct Responses:** Type in your correct TITA (Type In The Answer) responses (which earn +3 marks and carry 0 negative marks for wrong answers).
 5. **Get Sectional & Overall Percentile:** The calculator instantly shows your raw section scores, overall raw score, estimated scaled score, and overall percentile band.
 
-👉 **[Go to CAT 2026 Score Calculator Tool →](/tools/cat-score-calculator)**
+👉 **[Go to CAT 2026 Score Calculator Tool →](/tools/cat-score-calculator/)**
 
 ---
 

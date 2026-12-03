@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Amity Ahmedabad Business School PGDM Admission Review 2026: Placements, Fees &
   Cutoff

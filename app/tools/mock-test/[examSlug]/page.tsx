@@ -13,10 +13,17 @@ import { notFound } from 'next/navigation';
 
 export const dynamicParams = false;
 
+const EXCLUDED_MOCK_TEST_SLUGS = new Set([
+  'cat', 'nmat', 'bitsat', 'jee-main', 'jee-advanced', 'atma',
+  'xat', 'gmat', 'snap', 'mat', 'ielts', 'duolingo', 'srmjee',
+]);
+
 export async function generateStaticParams() {
-  return EXAM_CONFIGS.map((config) => ({
-    examSlug: config.slug,
-  }));
+  return EXAM_CONFIGS
+    .filter((config) => !EXCLUDED_MOCK_TEST_SLUGS.has(config.slug))
+    .map((config) => ({
+      examSlug: config.slug,
+    }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ examSlug: string }> }): Promise<Metadata> {

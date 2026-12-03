@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Amity Vadodara Institute of Professional Studies PGDM Admission Review 2026:
   Placements, Fees & Cutoff

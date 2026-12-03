@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Sharda Proddatur Institute of Business Studies PGDM Admission Review 2026:
   Placements, Fees & Cutoff

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Suryadatta Institute of Management & Mass Communication PGDM Admission Review
   2026: Placements, Fees & Cutoff

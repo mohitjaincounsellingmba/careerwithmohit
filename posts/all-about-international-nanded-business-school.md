@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "International Nanded Business School PGDM Admission Review 2026: Placements, Fees & Cutoff"
 date: "2026-06-25"
 category: "MBA"

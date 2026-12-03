@@ -45,7 +45,7 @@ Below is the definitive, step-by-step master guide from senior MBA admission men
 
 > 🎯 **Simulate Your Test Slot Under Real Exam Pressure!**
 > Benchmark your accuracy, pacing, and section switches with our 100% authentic CBT interface.
-> [👉 Attempt the Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test) | [Check CAT Score vs Percentile Predictor](/tools/cat-score-calculator)
+> [👉 Attempt the Free CAT 2026 Full-Length Mock Test](/tools/cat-mock-test) | [Check CAT Score vs Percentile Predictor](/tools/cat-score-calculator/)
 
 ---
 

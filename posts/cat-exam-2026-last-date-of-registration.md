@@ -57,7 +57,7 @@ Every year, over 3.3 lakh MBA aspirants register for CAT. However, thousands of 
 
 > 🎯 **Planning your percentile strategy?**
 >
-> [👉 Take our Free CAT 2026 Full-Length Mock Test](https://www.careerwithmohit.online/tools/cat-mock-test) | [Check CAT Score vs Percentile Predictor](/tools/cat-score-calculator)
+> [👉 Take our Free CAT 2026 Full-Length Mock Test](https://www.careerwithmohit.online/tools/cat-mock-test) | [Check CAT Score vs Percentile Predictor](/tools/cat-score-calculator/)
 
 ---
 
@@ -198,7 +198,7 @@ CAT 2026 will be conducted on **November 29, 2026 (Sunday)** in three computer-b
 * [All About CAT Exam: Pattern, Syllabus & Top Cutoffs](/blog/all-about-cat-exam/)
 * [All About IIM Colleges: Placements, Fees & Selection 2026](/blog/all-about-iim-colleges-placements-fees-selection-2026/)
 * [Free CAT 2026 Online Full-Length Mock Test](/tools/cat-mock-test)
-* [CAT Score Calculator & Percentile Predictor 2026](/tools/cat-score-calculator)
+* [CAT Score Calculator & Percentile Predictor 2026](/tools/cat-score-calculator/)
 * [Need Direct MBA Admission Guidance? Book a Free Counselling Call](/inquiry)
 
 ---

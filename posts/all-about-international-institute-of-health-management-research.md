@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   International Institute of Health Management Research PGDM Admission Review
   2026: Placements, Fees & Cutoff

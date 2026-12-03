@@ -116,7 +116,7 @@ The sectional order was strictly locked as **VARC ➔ DILR ➔ QA**, with no swi
 
 **QA Key Takeaway**: Speed was pressured by the length of the questions rather than abstract theorems. Candidates who cherry-picked the 10–12 cleanest Arithmetic and Algebra questions secured a 98+ sectional percentile without touching complex geometry.
 
-[MockTestCard title="Calculate CAT 2026 Slot 1 Normalized Score" link="/tools/cat-score-calculator" questions="66" time="Instant Check"]
+[MockTestCard title="Calculate CAT 2026 Slot 1 Normalized Score" link="/tools/cat-score-calculator/" questions="66" time="Instant Check"]
 
 ---
 

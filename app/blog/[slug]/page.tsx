@@ -1180,7 +1180,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {(() => {
-              const allPosts = getSortedPostsData();
+              const allPosts = getSortedPostsData().filter(p => !p.noindex);
               const sameCat = allPosts.filter(p => (p.category || 'General & Career Guide') === (postData.category || 'General & Career Guide'));
               const postList = sameCat.length >= 4 ? sameCat : allPosts;
               const currentIndex = postList.findIndex(p => p.slug === slug);

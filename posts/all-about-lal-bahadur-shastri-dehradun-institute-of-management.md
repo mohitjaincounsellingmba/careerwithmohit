@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Lal Bahadur Shastri Dehradun Institute of Management PGDM Admission Review
   2026: Placements, Fees & Cutoff

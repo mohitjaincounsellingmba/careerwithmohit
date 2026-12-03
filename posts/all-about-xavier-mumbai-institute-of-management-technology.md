@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Mumbai Institute of Management & Technology PGDM Admission Review 2026:
   Placements, Fees & Cutoff

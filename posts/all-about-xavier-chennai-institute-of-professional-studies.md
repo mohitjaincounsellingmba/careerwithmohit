@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Chennai Institute of Professional Studies PGDM Admission Review 2026:
   Placements, Fees & Cutoff

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Bangalore Institute of Management & Technology PGDM Admission Review
   2026: Placements, Fees & Cutoff

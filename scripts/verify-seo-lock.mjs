@@ -92,17 +92,37 @@ for (const [from, to] of Object.entries(redirectMap)) {
   }
 }
 
-// Check 3: Unexpected noindex on Content Pages
+// Check 3: Unexpected noindex on Content Pages (allowed ONLY on programmatic city-template posts)
 console.log('[3/6] Auditing content files for accidental noindex tags...');
+const PROGRAMMATIC_NOINDEX_RE = /^(best-online-bba-colleges-in-|best-online-bca-colleges-in-|best-executive-mba-colleges-in-|bba-colleges-under-5-lakhs-in-|mba-colleges-under-5-lakhs-in-|all-about-(?:amity|galgotias|international|lal-bahadur-shastri|national|sharda|suryadatta|symbiosis|xavier)-)/;
+const REAL_CAMPUS_EXCEPTIONS = new Set([
+  'all-about-amity-mumbai.md',
+  'all-about-amity-university-noida-bba-admission-2026.md',
+  'all-about-galgotias-university.md',
+  'all-about-international-institute-of-business-studies.md',
+  'all-about-international-management-and-analytics-school-kolkata.md',
+  'all-about-international-school-of-business-media-bangalore.md',
+  'all-about-international-school-of-business-media-pune.md',
+  'all-about-international-school-of-business-media.md',
+  'all-about-symbiosis-mba-institutes.md',
+  'all-about-xavier-institute-of-management-entrepreneurship-chennai.md',
+  'all-about-xavier-institute-of-management-entrepreneurship-kochi.md',
+]);
 let noindexFound = 0;
+let programmaticNoindexCount = 0;
 for (const file of fs.readdirSync(postsDir)) {
   if (!file.endsWith('.md')) continue;
   const content = fs.readFileSync(path.join(postsDir, file), 'utf8');
   if (/^noindex:\s*true/m.test(content)) {
-    errors.push(`ACCIDENTAL NOINDEX FOUND in posts/${file}`);
-    noindexFound++;
+    if (PROGRAMMATIC_NOINDEX_RE.test(file) && !REAL_CAMPUS_EXCEPTIONS.has(file)) {
+      programmaticNoindexCount++;
+    } else {
+      errors.push(`ACCIDENTAL NOINDEX FOUND in posts/${file}`);
+      noindexFound++;
+    }
   }
 }
+console.log(`  ℹ️ Programmatic city-template posts intentionally noindexed: ${programmaticNoindexCount}`);
 
 // Check 4: Canonical Configuration Audit
 console.log('[4/6] Auditing canonical generator scripts...');

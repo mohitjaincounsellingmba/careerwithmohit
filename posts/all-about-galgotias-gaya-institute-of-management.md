@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Gaya Institute of Management PGDM Admission Review 2026: Placements,
   Fees & Cutoff

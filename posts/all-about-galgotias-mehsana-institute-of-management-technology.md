@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Mehsana Institute of Management & Technology PGDM Admission Review
   2026: Placements, Fees & Cutoff

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Sharda Nandurbar Business School PGDM Admission Review 2026: Placements, Fees
   & Cutoff

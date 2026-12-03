@@ -130,7 +130,7 @@ Profile Audit  Branch Selection    Early Leadership    Tech & Software  Intl. Vi
 ```
 
 ### A. MBA & PGDM (Postgraduate Management)
-- **Top Entrance Exams**: [CAT](/tools/cat-score-calculator), [XAT](/blog/all-about-xat-exam/), [SNAP](/blog/all-about-snap-exam/), [NMAT](/blog/all-about-nmat-exam/), [CMAT](/blog/all-about-cmat-exam/), [MAT](/blog/all-about-mat-exam/), [MAH MBA CET](/blog/all-about-mah-mba-cet-exam/), and ATMA.
+- **Top Entrance Exams**: [CAT](/tools/cat-score-calculator/), [XAT](/blog/all-about-xat-exam/), [SNAP](/blog/all-about-snap-exam/), [NMAT](/blog/all-about-nmat-exam/), [CMAT](/blog/all-about-cmat-exam/), [MAT](/blog/all-about-mat-exam/), [MAH MBA CET](/blog/all-about-mah-mba-cet-exam/), and ATMA.
 - **Key Deliverables in Counselling**:
   - Profile strength evaluation (10th/12th/Graduation percentages + Work Experience).
   - Categorizing B-Schools into **Dream, Reach, and Safe** tiers.
@@ -340,7 +340,7 @@ STAGE 6: Final Seat Acceptance, Scholarship & Loan Guidance
 2. **Direct Interaction with Mohit Jain**: You receive dedicated personal guidance directly from experienced senior mentors rather than generic tele-callers.
 3. **Scholarship & Financial Aid Optimization**: We help deserving candidates unlock merit-based, state-sponsored, and corporate scholarships saving lakhs in tuition fees.
 4. **All-India & Global Coverage**: With strong on-ground insight into colleges across Pune, Mumbai, Delhi NCR, Greater Noida, Ghaziabad, Jaipur, and Bangalore, our reach is truly pan-India.
-5. **Real-Time Exam Tools & Resources**: Benefit from proprietary tools like our [CAT Score Calculator](/tools/cat-score-calculator) and comprehensive mock test series.
+5. **Real-Time Exam Tools & Resources**: Benefit from proprietary tools like our [CAT Score Calculator](/tools/cat-score-calculator/) and comprehensive mock test series.
 
 ---
 

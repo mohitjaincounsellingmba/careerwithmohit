@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Best Executive MBA Colleges in Kalyan-Dombivli 2026: Reviews, Fees &
   Placements

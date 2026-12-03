@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Sharda Bilaspur Business School PGDM Admission Review 2026: Placements, Fees &
   Cutoff

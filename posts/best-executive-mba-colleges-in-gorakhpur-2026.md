@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 'Best Executive MBA Colleges in Gorakhpur 2026: Reviews, Fees & Placements'
 date: '2026-06-25'
 category: MBA

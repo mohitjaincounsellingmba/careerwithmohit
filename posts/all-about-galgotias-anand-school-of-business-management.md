@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Anand School of Business & Management PGDM Admission Review 2026:
   Placements, Fees & Cutoff

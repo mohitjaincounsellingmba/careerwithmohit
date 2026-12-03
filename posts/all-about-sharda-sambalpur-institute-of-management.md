@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Sharda Sambalpur Institute of Management PGDM Admission Review 2026:
   Placements, Fees & Cutoff

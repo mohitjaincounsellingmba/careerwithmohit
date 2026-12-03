@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Sharda Udgir Institute of Professional Studies PGDM Admission Review 2026:
   Placements, Fees & Cutoff

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   International Secunderabad School of Business & Management PGDM Admission
   Review 2026: Placements, Fees & Cutoff

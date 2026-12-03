@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Junagadh Institute of Professional Studies PGDM Admission Review
   2026: Placements, Fees & Cutoff

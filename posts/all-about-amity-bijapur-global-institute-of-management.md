@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Amity Bijapur Global Institute of Management PGDM Admission Review 2026: Placements, Fees & Cutoff"
 date: "2026-06-25"
 category: "MBA"

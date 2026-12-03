@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Jaipur Business School PGDM Admission Review 2026: Placements, Fees &
   Cutoff

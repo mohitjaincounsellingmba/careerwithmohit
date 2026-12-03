@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Best Executive MBA Colleges in Tiruchirappalli 2026: Reviews, Fees &
   Placements

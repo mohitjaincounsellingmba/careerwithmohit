@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Navi Mumbai Institute of Business Studies PGDM Admission Review 2026:
   Placements, Fees & Cutoff

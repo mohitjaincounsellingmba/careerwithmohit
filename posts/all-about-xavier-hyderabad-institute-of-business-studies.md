@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Xavier Hyderabad Institute of Business Studies PGDM Admission Review 2026:
   Placements, Fees & Cutoff

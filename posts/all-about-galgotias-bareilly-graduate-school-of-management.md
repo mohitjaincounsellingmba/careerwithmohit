@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Bareilly Graduate School of Management PGDM Admission Review 2026:
   Placements, Fees & Cutoff

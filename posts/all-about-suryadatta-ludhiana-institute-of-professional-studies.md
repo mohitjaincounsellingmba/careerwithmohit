@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Suryadatta Ludhiana Institute of Professional Studies PGDM Admission Review
   2026: Placements, Fees & Cutoff

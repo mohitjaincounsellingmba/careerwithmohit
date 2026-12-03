@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Symbiosis Parbhani School of Business & Management PGDM Admission Review 2026: Placements, Fees & Cutoff"
 date: "2026-06-25"
 category: "MBA"

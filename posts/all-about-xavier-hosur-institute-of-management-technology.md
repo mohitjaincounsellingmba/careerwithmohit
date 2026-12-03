@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Xavier Hosur Institute of Management & Technology PGDM Admission Review 2026: Placements, Fees & Cutoff"
 date: "2026-06-25"
 category: "MBA"

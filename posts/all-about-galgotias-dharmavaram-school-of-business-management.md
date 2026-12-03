@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Dharmavaram School of Business & Management PGDM Admission Review
   2026: Placements, Fees & Cutoff

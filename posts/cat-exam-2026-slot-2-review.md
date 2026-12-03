@@ -117,7 +117,7 @@ The sectional sequence followed the non-negotiable computer-based test order: **
 
 **QA Key Takeaway**: Speed was governed by question filtering. Skipping long-winded word problems in the first pass and capturing 10–12 clean questions ensured a 97+ sectional percentile.
 
-[MockTestCard title="Calculate CAT 2026 Slot 2 Normalized Score" link="/tools/cat-score-calculator" questions="66" time="Instant Check"]
+[MockTestCard title="Calculate CAT 2026 Slot 2 Normalized Score" link="/tools/cat-score-calculator/" questions="66" time="Instant Check"]
 
 ---
 

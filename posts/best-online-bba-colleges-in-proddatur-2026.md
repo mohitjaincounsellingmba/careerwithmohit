@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 'Best Online BBA Colleges in Proddatur 2026: Reviews, Fees & Placements'
 date: '2026-06-25'
 category: Online Degrees

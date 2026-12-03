@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: >-
   Galgotias Bokaro Institute of Management & Technology PGDM Admission Review
   2026: Placements, Fees & Cutoff
