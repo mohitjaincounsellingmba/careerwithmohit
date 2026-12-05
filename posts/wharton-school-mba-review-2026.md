@@ -2,8 +2,8 @@
 title: 'The Wharton School MBA Review 2026: Fees in INR, Placements & Admission'
 date: '2026-04-14'
 description: >-
-  Pursuing an MBA from a global top-tier business school is a transformative
-  career milestone. Check fees, cutoffs, placements & expert admission tips.
+  The Wharton School MBA Review 2026: Fees in INR, Placements & Admission —
+  verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - The Wharton School MBA 2026
   - The Wharton School MBA fees in INR

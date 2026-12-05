@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  GNIOT Institute of Management Studies (GIMS) PGDM Admission Review 2026:
+  Placements, Fees & — 2027 guide & cutoffs.
 keywords:
   - gniot institute of management studies (gims) review 2026
   - gniot institute of management studies (gims) pgdm placements

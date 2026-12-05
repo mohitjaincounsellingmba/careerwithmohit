@@ -160,21 +160,33 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   let description: string;
 
   if (college.category === "Management") {
-    title = `${displayTitleName} MBA Fees, Cutoff & Placement 2027`;
-    description = `${displayTitleName} (${college.location}): MBA/PGDM fees ${college.fees}, avg package ${college.avg_placement}, NIRF rank ${college.ranking}, cutoffs & 2027 admission guide.`;
+    title = displayTitleName.length > 35
+      ? `${displayTitleName} MBA Fees & Cutoff 2027`
+      : `${displayTitleName} MBA Fees, Cutoff & Placement 2027`;
+    description = `${displayTitleName} (${college.location}): MBA/PGDM fees ${college.fees}, avg package ${college.avg_placement}, rank ${college.ranking} & 2027 admissions.`;
   } else if (college.category === "Engineering") {
-    title = `${displayTitleName} B.Tech Fees, Cutoff & Placement 2027`;
-    description = `${displayTitleName} (${college.location}): B.Tech fees ${college.fees}, avg package ${college.avg_placement}, JEE cutoffs, rankings & 2027 admission guide.`;
+    title = displayTitleName.length > 35
+      ? `${displayTitleName} B.Tech Fees & Cutoff 2027`
+      : `${displayTitleName} B.Tech Fees, Cutoff & Placement 2027`;
+    description = `${displayTitleName} (${college.location}): B.Tech fees ${college.fees}, avg package ${college.avg_placement}, JEE cutoffs & 2027 admissions.`;
   } else {
-    title = `${displayTitleName} Fees, Placement & Admission 2027`;
-    description = `${displayTitleName} (${college.location}): Fees ${college.fees}, avg package ${college.avg_placement}, courses, entrance exams & 2027 admission guide.`;
+    title = displayTitleName.length > 35
+      ? `${displayTitleName} Fees & Admission 2027`
+      : `${displayTitleName} Fees, Placement & Admission 2027`;
+    description = `${displayTitleName} (${college.location}): Fees ${college.fees}, avg package ${college.avg_placement}, courses & 2027 admission guide.`;
+  }
+
+  if (description.length > 160) {
+    const truncated = description.slice(0, 157);
+    const lastSpace = truncated.lastIndexOf(" ");
+    description = (lastSpace > 120 ? truncated.slice(0, lastSpace) : truncated) + "...";
   }
 
   const keywords = getCategoryKeywords(college);
   const geoInfo = getCollegeGeo(college.location);
 
   return {
-    title,
+    title: title.length > 52 ? { absolute: title } : title,
     description,
     keywords: [...keywords, `${college.location} Colleges`, "MBA Admissions 2027", "Direct Admission India"],
     alternates: {

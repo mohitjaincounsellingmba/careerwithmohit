@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Hari Shankar Singhania School of Business, JK Lakshmipat University PGDM
+  Admission Review 2026: Placements, Fees & — 2027 guide & cutoffs.
 keywords:
   - >-
     hari shankar singhania school of business, jk lakshmipat university review

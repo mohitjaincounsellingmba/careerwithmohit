@@ -3,9 +3,8 @@ title: 'Poornima University PGDM Admission Review 2026: Placements, Fees & Cutof
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Poornima University PGDM Admission Review 2026: Placements, Fees & Cutoff —
+  verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - poornima university review 2026
   - poornima university pgdm placements

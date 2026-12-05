@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: `${BASE_URL}/og-abroad-education.png`,
+        url: `${BASE_URL}/og-image.webp`,
         width: 1200,
         height: 630,
         alt: 'Top Global MBA & Study Abroad 2027 - CareerWithMohit',
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     title: 'Study Abroad Admissions 2027 | CareerWithMohit',
     description:
       'Compare 380+ global universities in UK, USA, Canada, Australia & Europe. Fees, WES/AACSB approvals. Free counselling by Mohit Jain.',
-    images: [`${BASE_URL}/og-abroad-education.png`],
+    images: [`${BASE_URL}/og-image.webp`],
     creator: '@careerwithmohit',
   },
 };

@@ -15,14 +15,8 @@ export default function AdminLeadsPage() {
   useEffect(() => {
     const token = getAdminSession();
     if (!isSessionValid(token)) {
-      // Also check legacy session
-      const legacy = sessionStorage.getItem("admin_auth");
-      if (legacy === "true") {
-        setIsAuthenticated(true);
-      } else {
-        setIsAuthenticated(false);
-        router.replace("/admin/login");
-      }
+      setIsAuthenticated(false);
+      router.replace("/admin/login");
     } else {
       setIsAuthenticated(true);
     }

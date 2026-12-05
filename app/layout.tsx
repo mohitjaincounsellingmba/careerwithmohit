@@ -352,9 +352,7 @@ export default function RootLayout({
   return (
     <html lang="en-IN" className={`${bricolage.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}>
       <head>
-        {/* Google Tag (gtag.js & Google Tag Manager) for Google Ads */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NFXN63W2" />
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NFXN63W2" />
+        {/* Google Tag Manager & pre-initialized gtag queue */}
         <script
           id="google-tag-init"
           dangerouslySetInnerHTML={{
@@ -364,14 +362,11 @@ export default function RootLayout({
                 'gtm.start': new Date().getTime(),
                 event: 'gtm.js'
               });
-              function gtag(){dataLayer.push(arguments);}
-              window.gtag = gtag;
-              gtag('js', new Date());
-              gtag('config', 'GTM-NFXN63W2');
-              gtag('config', 'AW-18483191132');
+              window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
             `,
           }}
         />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NFXN63W2" />
         <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />

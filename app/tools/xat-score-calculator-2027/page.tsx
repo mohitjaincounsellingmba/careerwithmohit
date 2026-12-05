@@ -43,7 +43,16 @@ export const metadata: Metadata = {
     title: "XAT Score Calculator 2027 – Predict Percentile & Expected Score",
     description:
       "Use the XAT Score Calculator 2027 to predict your percentile, estimate marks, analyze response sheets, and check expected XLRI cutoffs instantly.",
+    url: "https://www.careerwithmohit.online/tools/xat-score-calculator-2027/",
+    siteName: "CareerWithMohit",
     type: "website",
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "XAT Score Calculator 2027" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "XAT Score Calculator 2027 – Predict Percentile & Expected Score",
+    description: "Predict your XAT 2027 percentile and check expected XLRI cutoffs.",
+    images: ["/og-image.webp"],
   },
 };
 

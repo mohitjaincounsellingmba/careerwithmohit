@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Asian Business School (ABS) PGDM Admission Review 2026: Placements, Fees &
+  Cutoff — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - asian business school (abs) review 2026
   - asian business school (abs) pgdm placements

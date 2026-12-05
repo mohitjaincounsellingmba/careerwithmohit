@@ -45,7 +45,16 @@ export const metadata: Metadata = {
     openGraph: {
         title: "CUET PG 2027 Score Calculator & Rank Predictor",
         description: "Free CUET PG 2027 score calculator. Predict your raw score, percentile, and rank. Compare cutoffs for DU, JNU, BHU, TISS & more.",
+        url: "https://www.careerwithmohit.online/calculator/cuet-pg-2026/",
+        siteName: "CareerWithMohit",
         type: "website",
+        images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "CUET PG 2027 Score Calculator" }],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "CUET PG 2027 Score Calculator & Rank Predictor",
+        description: "Free CUET PG 2027 score calculator and percentile predictor.",
+        images: ["/og-image.webp"],
     },
 };
 

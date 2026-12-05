@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  I.T.S - School of Management PGDM Admission Review 2026: Placements, Fees &
+  Cutoff — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - i.t.s - school of management review 2026
   - i.t.s - school of management pgdm placements

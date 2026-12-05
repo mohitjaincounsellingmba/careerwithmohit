@@ -4,9 +4,8 @@ title: >-
   Powerhouse
 date: '2026-08-15'
 description: >-
-  Complete IIT Kanpur Industrial and Management Engineering (IME) MBA Placement
-  Report 2025. Explore roles in Analytics, FinTech, Operations, fees & CAT
-  cutoff.
+  IIT Kanpur (IME) MBA Placement Report 2027–29: Analytics, FinTech & Operations
+  Powerhouse — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - iit kanpur ime mba placement report 2027–29
   - iit kanpur mba average package 2027–29

@@ -44,7 +44,16 @@ export const metadata: Metadata = {
     title: "Sept MAT Score Calculator & Checker | Composite Score & Percentile Predictor",
     description:
       "Free September MAT Score Calculator & Checker. Instantly calculate your composite score (out of 800) and expected percentile for MBA admissions.",
+    url: "https://www.careerwithmohit.online/tools/mat-score-calculator/",
+    siteName: "CareerWithMohit",
     type: "website",
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "MAT Score Calculator & Checker" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MAT Score Calculator & Checker | Composite Score & Percentile Predictor",
+    description: "Calculate your MAT composite score out of 800 and expected percentile.",
+    images: ["/og-image.webp"],
   },
   alternates: {
     canonical: "https://www.careerwithmohit.online/tools/mat-score-calculator/",

@@ -28,7 +28,15 @@ export const metadata: Metadata = {
     title: "Top Tier MBA Colleges in India 2027: Fees, Cutoffs & Placements | CareerWithMohit",
     description: "Compare verified fees, cutoffs, and placements for all IIMs and elite SNAP, NMAT, and XAT accepting business schools in India for 2027–2029.",
     type: "website",
-    url: "https://www.careerwithmohit.online/top-tier-mba-colleges/"
+    url: "https://www.careerwithmohit.online/top-tier-mba-colleges/",
+    siteName: "CareerWithMohit",
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "Top Tier MBA Colleges in India 2027" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Top Tier MBA Colleges in India 2027: Fees & Cutoffs",
+    description: "Compare verified fees, cutoffs, and placements for all IIMs and elite B-schools in India.",
+    images: ["/og-image.webp"],
   }
 };
 

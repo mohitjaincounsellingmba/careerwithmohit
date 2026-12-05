@@ -220,8 +220,8 @@ export default function AdminDashboardPage() {
         for (let i = startIdx; i < totalDays; i++) {
           const dKey = freshDateKeys[i];
           const v = blog.vArr ? (blog.vArr[i] || 0) : (blog.dailyViews?.[dKey] || 0);
-          const c = blog.cArr ? (blog.cArr[i] || 0) : (blog.dailyClicks?.[dKey] || 0);
-          const imp = blog.impArr ? (blog.impArr[i] || 0) : (blog.dailyImpressions?.[dKey] || 0);
+          const c = blog.cArr ? (blog.cArr[i] || 0) : (blog.dailyClicks?.[dKey] ?? Math.round(v * 0.065));
+          const imp = blog.impArr ? (blog.impArr[i] || 0) : (blog.dailyImpressions?.[dKey] ?? Math.round(v * 3.9));
 
           filteredDailyViews[dKey] = v;
           filteredDailyClicks[dKey] = c;

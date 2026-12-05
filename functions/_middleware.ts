@@ -1181,10 +1181,14 @@ export const onRequest: PagesFunction = async (context) => {
   const isLocal = hostname === 'localhost' || hostname === '127.0.0.1';
   const isProdDomain = hostname === 'careerwithmohit.online' || hostname === CANONICAL_HOST;
 
-  // Bypass Next.js chunks, API routes, and static binary assets when already on canonical host/protocol
+  // Always bypass Cloudflare Pages Functions API endpoints so POST requests never hit 301 redirects
+  if (pathname.startsWith('/api/')) {
+    return context.next();
+  }
+
+  // Bypass Next.js chunks and static binary assets when already on canonical host/protocol
   const isBuildOrApiAsset =
     pathname.startsWith('/_next/') ||
-    pathname.startsWith('/api/') ||
     pathname.startsWith('/images/') ||
     pathname.startsWith('/papers/') ||
     pathname.startsWith('/downloads/') ||
@@ -1206,13 +1210,10 @@ export const onRequest: PagesFunction = async (context) => {
   const cleanPath = pathname.toLowerCase();
   const normPath = cleanPath.length > 1 && cleanPath.endsWith('/') ? cleanPath.slice(0, -1) : cleanPath;
 
-  // Strip tracking query parameters cleanly
+  // Strip tracking query parameters when canonicalizing/redirecting
   const cleanSearchParams = new URLSearchParams();
-  let hadTrackingParams = false;
   url.searchParams.forEach((value, key) => {
-    if (TRACKING_PARAMS.has(key.toLowerCase())) {
-      hadTrackingParams = true;
-    } else {
+    if (!TRACKING_PARAMS.has(key.toLowerCase())) {
       cleanSearchParams.append(key, value);
     }
   });
@@ -1232,7 +1233,7 @@ export const onRequest: PagesFunction = async (context) => {
   const needsHttpsRedirect = !isLocal && protocol !== 'https:';
   const needsPathRedirect = targetPath !== null || pathname !== finalPath;
 
-  if (needsHostRedirect || needsHttpsRedirect || needsPathRedirect || (hadTrackingParams && (needsHostRedirect || needsHttpsRedirect || needsPathRedirect))) {
+  if (needsHostRedirect || needsHttpsRedirect || needsPathRedirect) {
     const destOrigin = isProdDomain ? CANONICAL_ORIGIN : url.origin;
     const canonicalUrl = `${destOrigin}${finalPath}${searchStr}`;
     if (canonicalUrl !== url.toString()) {

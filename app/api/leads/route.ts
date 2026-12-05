@@ -1,9 +1,17 @@
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
-import { isCalculatorOrToolLead, ACTIVEPIECES_INQUIRY_WEBHOOK_URL, ACTIVEPIECES_TOOLS_WEBHOOK_URL } from "@/lib/leads";
+import { isCalculatorOrToolLead } from "@/lib/leads";
+import { isAdminRequestAuthorized } from "@/lib/server-admin-auth";
 
 export const dynamic = "force-static";
+
+const ACTIVEPIECES_INQUIRY_WEBHOOK_URL =
+  process.env.ACTIVEPIECES_INQUIRY_WEBHOOK ||
+  "https://cloud.activepieces.com/api/v1/webhooks/h3HoLiVtxuydbGOfr11F3";
+const ACTIVEPIECES_TOOLS_WEBHOOK_URL =
+  process.env.ACTIVEPIECES_GENERAL_WEBHOOK ||
+  "https://cloud.activepieces.com/api/v1/webhooks/wjKhP0jGALa4bmUVYcw5F";
 
 const leadsDataPath = path.join(process.cwd(), "data", "leads.json");
 
@@ -28,6 +36,9 @@ function writeLeadsFile(leads: any[]) {
 }
 
 export async function GET(request: Request) {
+  if (!(await isAdminRequestAuthorized(request))) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const leads = readLeadsFile();
     return NextResponse.json(leads, { status: 200 });
@@ -96,6 +107,9 @@ export async function POST(request: Request) {
 }
 
 export async function PATCH(request: Request) {
+  if (!(await isAdminRequestAuthorized(request))) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const body = await request.json();
     const { id, status, notes } = body;
@@ -122,6 +136,9 @@ export async function PATCH(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  if (!(await isAdminRequestAuthorized(request))) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get("id");

@@ -523,9 +523,9 @@ export default function FileConverter() {
               <UploadCloud className="w-8 h-8 text-white" />
             </div>
             <div>
-              <h1 className="text-3xl md:text-5xl font-black uppercase tracking-tighter leading-none mb-1">
+              <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter leading-none mb-1">
                 FREE FILE <span className="text-primary italic">CONVERTER</span>
-              </h1>
+              </h2>
               <p className="text-sm font-bold uppercase tracking-widest text-slate-500">
                 100% Free • Privacy-First Local Sandboxing • No Server Uploads
               </p>

@@ -3,9 +3,9 @@ title: 'MBA Colleges Accepting MAT Score in Chennai 2026: Fees & ROI'
 date: '2026-06-05'
 category: MBA Admissions
 description: >-
-  The Management Aptitude Test (MAT) is one of the most widely accepted MBA
-  entrance exams in India. Check fees, cutoffs, placements & expert admission
-  tips.
+  MBA Colleges Accepting MAT Score in Chennai 2026: Fees & ROI. Explore verified
+  fees, cutoffs, eligibility, placements & 2027 admission guidance by Mohit
+  Jain.
 keywords:
   - MBA Colleges Accepting MAT Score in Chennai
   - great lakes chennai mat cutoff

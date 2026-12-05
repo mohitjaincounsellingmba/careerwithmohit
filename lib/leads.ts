@@ -1,4 +1,5 @@
 import { db } from "@/lib/firebase";
+import { getAdminSession } from "@/lib/admin-auth";
 import { collection, doc, setDoc, getDocs, updateDoc, deleteDoc, onSnapshot, query, orderBy, limit } from "firebase/firestore";
 
 export interface LeadItem {
@@ -30,9 +31,6 @@ export interface LeadItem {
 
 const LOCAL_STORAGE_KEY = "cwm_captured_leads_v1";
 const BROADCAST_CHANNEL_NAME = "cwm_leads_sync_channel";
-
-export const ACTIVEPIECES_INQUIRY_WEBHOOK_URL = "https://cloud.activepieces.com/api/v1/webhooks/h3HoLiVtxuydbGOfr11F3";
-export const ACTIVEPIECES_TOOLS_WEBHOOK_URL = "https://cloud.activepieces.com/api/v1/webhooks/wjKhP0jGALa4bmUVYcw5F";
 
 export function isCalculatorOrToolLead(lead: {
   category?: string;
@@ -247,76 +245,14 @@ export async function submitLead(payload: Record<string, unknown>): Promise<{ su
     }
   }
 
-  // 3. Flat payload for Activepieces & Google Sheets webhook integration
-  const flatPayload: Record<string, string> = {
-    id,
-    name,
-    Name: name,
-    number,
-    phone: number,
-    Phone: number,
-    mobile: number,
-    Mobile: number,
-    email,
-    Email: email,
-    location,
-    Location: location,
-    category: category || "inquiry",
-    Category: category || "inquiry",
-    source,
-    Source: source,
-    course,
-    Course: course,
-    college,
-    College: college,
-    score: cleanLead.score !== undefined ? String(cleanLead.score) : "",
-    Score: cleanLead.score !== undefined ? String(cleanLead.score) : "",
-    percentile: cleanLead.percentile !== undefined ? String(cleanLead.percentile) : "",
-    Percentile: cleanLead.percentile !== undefined ? String(cleanLead.percentile) : "",
-    slot: cleanLead.slot || "",
-    message: cleanLead.message || "",
-    Message: cleanLead.message || "",
-    timestamp: `${dateStr} ${timeStr}`,
-    Timestamp: timestamp,
-    Date: dateStr,
-    Time: timeStr,
-  };
-
-  if (cleanLead.details) {
-    for (const [k, v] of Object.entries(cleanLead.details)) {
-      if (typeof v === "string" || typeof v === "number") {
-        flatPayload[k] = String(v);
-      }
-    }
-  }
-
-  // 4. Send to Next.js / Cloudflare API endpoint with trailing slash
+  // 3. Send to server / Cloudflare Pages API endpoint (which forwards securely to Activepieces)
   try {
-    fetch("/api/leads/", {
+    fetch("/api/leads", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(cleanLead),
-    }).catch(() => {
-      fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(cleanLead),
-      }).catch(() => {});
-    });
-  } catch (e) {}
-
-  // 5. Forward to designated Activepieces Webhook for Google Sheets synchronization
-  const targetWebhook = isCalculatorOrToolLead(cleanLead)
-    ? ACTIVEPIECES_TOOLS_WEBHOOK_URL
-    : ACTIVEPIECES_INQUIRY_WEBHOOK_URL;
-
-  try {
-    fetch(targetWebhook, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(flatPayload),
     }).catch(() => {});
-  } catch (err) {}
+  } catch (e) {}
 
   return { success: true, id };
 }
@@ -336,25 +272,28 @@ export async function fetchAllLeads(seedLeads: LeadItem[] = []): Promise<LeadIte
     }
   });
 
-  // 2. Fetch directly from Server API (/api/leads/)
+  // 2. Fetch directly from Server API (/api/leads) when authenticated
   if (typeof window !== "undefined") {
     try {
-      const res = await fetch(`/api/leads/?t=${Date.now()}`).catch(() =>
-        fetch(`/api/leads?t=${Date.now()}`)
-      );
-      if (res && res.ok) {
-        const serverLeads = await res.json();
-        if (Array.isArray(serverLeads)) {
-          serverLeads.forEach((l) => {
-            if (l && l.id) {
-              leadMap.set(l.id, {
-                ...leadMap.get(l.id),
-                ...l,
-                category: l.category || categorizeSource(l.source),
-                status: l.status || "New",
-              });
-            }
-          });
+      const token = getAdminSession();
+      if (token) {
+        const res = await fetch(`/api/leads?t=${Date.now()}`, {
+          headers: { Authorization: `Bearer ${token}` },
+        }).catch(() => null);
+        if (res && res.ok) {
+          const serverLeads = await res.json();
+          if (Array.isArray(serverLeads)) {
+            serverLeads.forEach((l) => {
+              if (l && l.id) {
+                leadMap.set(l.id, {
+                  ...leadMap.get(l.id),
+                  ...l,
+                  category: l.category || categorizeSource(l.source),
+                  status: l.status || "New",
+                });
+              }
+            });
+          }
         }
       }
     } catch (e) {

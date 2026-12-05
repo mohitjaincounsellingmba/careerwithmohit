@@ -36,12 +36,14 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     siteName: 'CareerWithMohit',
     type: 'website',
+    images: [{ url: `${BASE_URL}/og-image.webp`, width: 1200, height: 630, alt: 'MBA PGDM Admissions by Region - CareerWithMohit' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Explore MBA & PGDM Admissions by Region (2027–2029)',
     description:
       'Compare premier PGDM/MBA institutes across major Indian cities for 2027–2029: Delhi NCR, Mumbai, Bangalore, Pune, and more.',
+    images: [`${BASE_URL}/og-image.webp`],
   },
   robots: {
     index: true,

@@ -73,8 +73,7 @@ export async function POST(request: Request) {
       success: true,
       deliveredLive: smsSent,
       provider: providerName,
-      otp: generatedOtp,
-      message: smsSent ? 'OTP SMS delivered to your phone' : 'Mock OTP generated (SMS gateway not configured)'
+      message: smsSent ? 'OTP SMS delivered to your phone' : 'OTP generated (SMS gateway not configured)'
     });
   } catch (error: unknown) {
     const errorMsg = error instanceof Error ? error.message : 'Internal server error';

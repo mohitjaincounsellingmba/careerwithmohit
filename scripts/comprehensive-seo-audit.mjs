@@ -120,7 +120,8 @@ for (const loc of locMatches) {
     }
   } else if (pathname.startsWith('/colleges/')) {
     const slug = pathname.replace('/colleges/', '').replace(/\/$/, '');
-    if (!activeColleges.has(slug) && !pathname.includes('mba-colleges-') && !pathname.includes('compare') && !pathname.includes('top-engineering')) {
+    const outCollegeHtml = path.join(process.cwd(), 'out', 'colleges', slug, 'index.html');
+    if (!activeColleges.has(slug) && !fs.existsSync(outCollegeHtml) && !pathname.includes('mba-colleges-') && !pathname.includes('compare') && !pathname.includes('top-engineering')) {
       sitemap404s++;
       failures.push(`Sitemap contains missing 404 college: ${loc}`);
     }

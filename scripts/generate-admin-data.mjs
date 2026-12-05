@@ -523,7 +523,7 @@ function buildAdminDataset() {
     return {
       slug,
       title,
-      description,
+      description: description.slice(0, 160),
       date,
       category,
       totalViews,
@@ -531,11 +531,7 @@ function buildAdminDataset() {
       totalImpressions: impressions,
       ctr: impressions > 0 ? ((clicks / impressions) * 100).toFixed(1) + '%' : '0.0%',
       vArr,
-      cArr,
-      impArr,
       hViewsArr,
-      hClicksArr,
-      hImpArr,
       wordCount,
       estimatedReadTimeMinutes: Math.max(1, Math.round(wordCount / 200)),
       seoScore,
@@ -669,8 +665,8 @@ function buildAdminDataset() {
       avgWordCount,
       thinContentCount,
       comprehensiveCount,
-      totalLeads: leadsData.length,
-      totalSubscribers: subscribersData.length,
+      totalLeads: 0,
+      totalSubscribers: 0,
       totalMockTests: MOCK_TESTS_CATALOG.length
     },
     seoAudit: {
@@ -689,8 +685,8 @@ function buildAdminDataset() {
       totalIndexedPages: blogs.length + indexedColleges.length + 150
     },
     mockTests: MOCK_TESTS_CATALOG,
-    leads: leadsData,
-    subscribers: subscribersData,
+    leads: [],
+    subscribers: [],
     dailyTopics: dailyTopicsData,
     recentCommits,
     sampleDiffs,

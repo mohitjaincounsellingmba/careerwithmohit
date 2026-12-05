@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         title: dest.h1,
         description: dest.description,
         url: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
-        images: ['https://www.careerwithmohit.online/og-abroad-education.png'],
+        images: ['https://www.careerwithmohit.online/og-image.webp'],
       },
     };
   }
@@ -66,12 +66,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return { title: 'College Not Found | CareerWithMohit' };
   }
 
+  const rawShortTitle = `${college.name} (${college.location}) Fees & Admission 2027`;
+  const titleObj =
+    rawShortTitle.length <= 54
+      ? rawShortTitle
+      : { absolute: rawShortTitle.length <= 72 ? rawShortTitle : `${college.name} Fees & Admission 2027` };
+  const rawDesc = `Explore ${college.name} (${college.location}) fees (${college.fee}), programs & ${college.accreditation} accreditation for 2027 admissions.`;
+  const desc = rawDesc.length <= 160 ? rawDesc : rawDesc.slice(0, 157).replace(/\s+\S*$/, "") + "...";
+  const pageUrl = `https://www.careerwithmohit.online/abroad-education/${slug}/`;
+
   return {
-    title: `${college.name} (${college.location}) Fees & Admission 2027`,
+    title: titleObj,
     alternates: {
-      canonical: `https://www.careerwithmohit.online/abroad-education/${slug}/`,
+      canonical: pageUrl,
     },
-    description: `Explore admissions, fees (${college.fee}), programs, and accreditations (${college.accreditation}) for ${college.name} located in ${college.location}. Get expert admission assistance for 2027.`,
+    description: desc,
     keywords: [
       `${college.name} admissions 2027`,
       `${college.name} fees for Indian students`,
@@ -83,8 +92,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ],
     openGraph: {
       title: `${college.name} (${college.location}) Admissions 2027`,
-      description: `Complete guide on fees, accreditations, and programs at ${college.name} (${college.location}) for 2027.`,
-      images: ['https://www.careerwithmohit.online/og-abroad-education.png'],
+      description: desc,
+      url: pageUrl,
+      siteName: 'CareerWithMohit',
+      type: 'website',
+      images: [{ url: 'https://www.careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: `${college.name} Admissions 2027` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${college.name} (${college.location}) Admissions 2027`,
+      description: desc,
+      images: ['https://www.careerwithmohit.online/og-image.webp'],
     },
   };
 }

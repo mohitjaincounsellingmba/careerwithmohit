@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Iilm Institute for Higher Education Lodhi Road New Delhi PGDM Admission
+  2027–2029: Fees & — 2027 guide & cutoffs.
 keywords:
   - iilm institute for higher education review 2026
   - iilm institute for higher education pgdm placements

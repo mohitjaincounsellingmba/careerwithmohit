@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  MERI Janakpuri (Management Education and Research Institute) PGDM Admission
+  Review 2026: Placements, Fees & — 2027 guide & cutoffs.
 keywords:
   - meri janakpuri (management education and research institute) review 2026
   - meri janakpuri (management education and research institute) pgdm placements

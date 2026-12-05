@@ -60,16 +60,15 @@ export function DeferredAnalytics() {
         dangerouslySetInnerHTML={{
           __html: `
             window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            window.gtag = gtag;
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}', {
+            window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+            window.gtag('js', new Date());
+            window.gtag('config', '${GA_ID}', {
               page_location: window.location.href,
               page_path: window.location.pathname,
               page_title: document.title,
               send_page_view: false
             });
-            gtag('config', '${ADS_ID}');
+            window.gtag('config', '${ADS_ID}');
           `,
         }}
       />

@@ -28,7 +28,16 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Predict Your CUET PG MBA University | 2026 Admission Guide",
         description: "Check which top Central Universities are within your reach based on your CUET PG 2026 score. Accurate TISS/BHU/DU predictor.",
+        url: "https://www.careerwithmohit.online/tools/cuet-pg-mba-predictor/",
+        siteName: "CareerWithMohit",
         type: "website",
+        images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "CUET PG 2026 MBA College Predictor" }],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "Predict Your CUET PG MBA University | 2026 Admission Guide",
+        description: "Check which top Central Universities are within your reach based on your CUET PG 2026 score.",
+        images: ["/og-image.webp"],
     },
 };
 

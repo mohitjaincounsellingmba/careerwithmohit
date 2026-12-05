@@ -15,7 +15,7 @@ export function RealTimeTrafficTab({ blogs, pages }: RealTimeTrafficTabProps) {
   const [liveLocations, setLiveLocations] = useState<any[]>([]);
   const [autoRefresh, setAutoRefresh] = useState(true);
   const [lastUpdated, setLastUpdated] = useState<string>("");
-  const [gaStatus, setGaStatus] = useState<any>({ gaId: "G-448JRKP87B", gaAdsId: "AW-18052249575", status: "Active & Synced" });
+  const [gaStatus, setGaStatus] = useState<any>({ gaId: "G-448JRKP87B", gaAdsId: "AW-18483191132", status: "Active & Synced" });
 
   // Fetch real-time telemetry from live API endpoint
   const fetchLiveTelemetry = async () => {

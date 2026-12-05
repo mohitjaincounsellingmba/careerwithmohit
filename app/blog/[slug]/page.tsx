@@ -601,7 +601,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   return {
-    title: postTitle,
+    title: postTitle.length > 52 ? { absolute: postTitle } : postTitle,
     description: postDescription,
     keywords: postKeywords,
     openGraph: {

@@ -2,8 +2,8 @@
 title: 'Amity University, Jaipur Review 2026: Placements, Fees, Courses & Admission'
 date: '2026-08-03'
 description: >-
-  Selecting the right university is one of the most pivotal decisions in a
-  student's academic and professional journey.
+  Amity University, Jaipur Review 2026: Placements, Fees, Courses & Admission —
+  verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - Amity University Jaipur review 2026
   - Amity University Jaipur placements 2026

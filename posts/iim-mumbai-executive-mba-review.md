@@ -2,8 +2,8 @@
 title: IIM Mumbai (formerly NITIE) Executive MBA Review
 date: '2026-07-22'
 description: >-
-  In this review, we break down everything you need to know: fees, admission
-  cutoffs, placements, pros, cons, and our honest expert verdict.
+  IIM Mumbai (formerly NITIE) Executive MBA Review. Explore verified fees,
+  cutoffs, eligibility, placements & 2027 admission guidance by Mohit Jain.
 keywords:
   - IIM Mumbai (formerly NITIE) executive mba
   - IIM Mumbai (formerly NITIE) executive mba review

@@ -68,7 +68,14 @@ export const metadata: Metadata = {
 
 export default function AdmissionsPortalPage() {
   const colleges = getAllColleges();
-  const allBlogs = getSortedPostsData();
+  const latestBlogs = getSortedPostsData()
+    .slice(0, 4)
+    .map((p) => ({
+      slug: p.slug,
+      title: p.title,
+      date: p.date,
+      description: p.description,
+    }));
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -114,7 +121,7 @@ export default function AdmissionsPortalPage() {
           </div>
         }
       >
-        <AdmissionsClient colleges={colleges} posts={allBlogs} />
+        <AdmissionsClient colleges={colleges} posts={latestBlogs} />
       </Suspense>
     </>
   );

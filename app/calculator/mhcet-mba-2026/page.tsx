@@ -38,7 +38,16 @@ export const metadata: Metadata = {
     openGraph: {
         title: "MHCET MBA 2027 Score Calculator & Rank Predictor",
         description: "Free MHCET MBA 2027 score calculator. Predict your marks, percentile, and rank for JBIMS, SIMSREE & more.",
+        url: "https://www.careerwithmohit.online/calculator/mhcet-mba-2026/",
+        siteName: "CareerWithMohit",
         type: "website",
+        images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "MHCET MBA 2027 Score Calculator" }],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "MHCET MBA 2027 Score Calculator & Rank Predictor",
+        description: "Free MHCET MBA 2027 score calculator and percentile predictor.",
+        images: ["/og-image.webp"],
     },
 };
 

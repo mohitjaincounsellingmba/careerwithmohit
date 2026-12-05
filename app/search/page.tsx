@@ -11,7 +11,16 @@ export const metadata = {
 };
 
 export default function SearchPage() {
-  const posts = getSortedPostsData();
+  const posts = getSortedPostsData()
+    .filter((p) => !p.noindex)
+    .map((p) => ({
+      slug: p.slug,
+      title: p.title,
+      date: p.date,
+      description: p.description ? p.description.slice(0, 180) : "",
+      keywords: Array.isArray(p.keywords) ? p.keywords.slice(0, 5) : [],
+      category: p.category,
+    }));
   const colleges = getAllColleges();
 
   return (

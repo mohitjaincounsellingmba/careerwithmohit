@@ -9,8 +9,6 @@ export function AnalyticsTracker() {
   useEffect(() => {
     if (!pathname || pathname.startsWith("/admin")) return;
 
-    let interval: NodeJS.Timeout;
-
     const runTracker = () => {
       // Get or create persistent visitor session ID
       let sessionId = "";
@@ -25,7 +23,7 @@ export function AnalyticsTracker() {
       }
 
       // Detect blog post slug from pathname
-      let blogSlug = null;
+      let blogSlug: string | null = null;
       if (pathname.startsWith("/blog/")) {
         blogSlug = pathname.replace("/blog/", "").replace(/\/$/, "");
       } else if (pathname.startsWith("/posts/")) {
@@ -52,7 +50,7 @@ export function AnalyticsTracker() {
         }
       }
 
-      // 2. Ping Telemetry & Register Active Session
+      // 2. Register Active Session locally + send lightweight telemetry ping
       const now = Date.now();
       try {
         const raw = localStorage.getItem("cwm_active_sessions_v1");
@@ -60,7 +58,6 @@ export function AnalyticsTracker() {
         if (raw) {
           try { sessions = JSON.parse(raw); } catch (e) {}
         }
-        // Prune sessions older than 45 seconds
         for (const [id, s] of Object.entries(sessions)) {
           if (s.lastSeen < now - 45000) {
             delete sessions[id];
@@ -73,6 +70,27 @@ export function AnalyticsTracker() {
           const bc = new BroadcastChannel("cwm_telemetry_channel");
           bc.postMessage({ type: "pageview", sessionId, path: pathname, title, timestamp: now });
           bc.close();
+        }
+      } catch (e) {}
+
+      try {
+        const payload = {
+          sessionId,
+          type: "pageview",
+          path: pathname,
+          blogSlug,
+          title,
+        };
+        if (navigator.sendBeacon) {
+          const blob = new Blob([JSON.stringify(payload)], { type: "application/json" });
+          navigator.sendBeacon("/api/track", blob);
+        } else {
+          fetch("/api/track", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            keepalive: true,
+          }).catch(() => {});
         }
       } catch (e) {}
     };

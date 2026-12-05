@@ -54,12 +54,14 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     siteName: 'CareerWithMohit',
     type: 'website',
+    images: [{ url: `${BASE_URL}/og-image.webp`, width: 1200, height: 630, alt: 'MBA PGDM Direct Admission 2027 - CareerWithMohit' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'MBA/PGDM DIRECT ADMISSION COLLEGES (2027–2029)',
     description:
       'Compare AICTE & AIU approved PGDM/MBA colleges across major business hubs including Delhi NCR, Pune, Bangalore, Mumbai, Dehradun & Jaipur. Free counselling by Mohit Jain.',
+    images: [`${BASE_URL}/og-image.webp`],
     creator: '@careerwithmohit',
   },
   robots: {

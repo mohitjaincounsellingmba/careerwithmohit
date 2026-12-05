@@ -8,6 +8,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.careerwithmohit.online/calculator/",
   },
+  openGraph: {
+    title: "Academic & Admission Calculators 2026-2027 | CareerWithMohit",
+    description: "Free online academic and admission calculators: CGPA to percentage converter, CUET UG & PG score calculators, JEE Main rank estimator, and MBA percentile predictors.",
+    url: "https://www.careerwithmohit.online/calculator/",
+    siteName: "CareerWithMohit",
+    type: "website",
+    locale: "en_IN",
+    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "Academic & Admission Calculators - CareerWithMohit" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Academic & Admission Calculators 2026-2027 | CareerWithMohit",
+    description: "Free online academic and admission calculators for CGPA, CUET, JEE Main, and MBA percentiles.",
+    images: ["/og-image.webp"],
+  },
 };
 
 export default function CalculatorHubPage() {

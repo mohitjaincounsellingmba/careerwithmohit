@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { readdir, rm, stat } from "node:fs/promises";
 import path from "node:path";
 
@@ -24,4 +25,12 @@ async function walk(directory) {
 }
 
 await walk(outputDirectory);
+
+// Remove static out/api stubs so Cloudflare Pages Functions (functions/api/*) are never shadowed.
+const outApiDir = path.join(outputDirectory, "api");
+if (existsSync(outApiDir)) {
+  await rm(outApiDir, { recursive: true, force: true });
+  console.log("Removed static out/api stubs so runtime Cloudflare Pages Functions handle /api/* requests.");
+}
+
 console.log(`Removed ${removedFiles.toLocaleString()} optional navigation payloads (${(removedBytes / 1024 / 1024).toFixed(1)} MiB).`);

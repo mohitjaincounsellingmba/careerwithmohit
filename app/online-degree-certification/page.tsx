@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: `${BASE_URL}/og-online-degree.png`,
+        url: `${BASE_URL}/og-image.webp`,
         width: 1200,
         height: 630,
         alt: 'Top Online Degrees & UGC Approved Universities in India 2027',
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     title: 'Top Online Degrees in India 2027: UGC Approved Universities | CareerWithMohit',
     description:
       'Compare 40+ UGC-DEB approved online universities in India. Fees from ₹20,000. Free counselling by Mohit Jain.',
-    images: [`${BASE_URL}/og-online-degree.png`],
+    images: [`${BASE_URL}/og-image.webp`],
     creator: '@careerwithmohit',
   },
   robots: {

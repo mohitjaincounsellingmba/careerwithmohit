@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Institute of Rural Management PGDM Admission Review 2026: Placements, Fees &
+  Cutoff — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - institute of rural management review 2026
   - institute of rural management pgdm placements

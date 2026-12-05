@@ -28,9 +28,18 @@ export const metadata: Metadata = {
         "MHT CET vs JEE Main college predictor",
     ],
     openGraph: {
-        title: "JEEMain 2026 College Predictor | Which B.Tech College Will I Get?",
+        title: "JEE Main 2026 College Predictor | Which B.Tech College Will I Get?",
         description: "Predict your engineering college based on your JEE Main 2026 expected percentile. Get insights for admission in top Govt and Private B.Tech institutes.",
+        url: "https://www.careerwithmohit.online/tools/btech-college-predictor/",
+        siteName: "CareerWithMohit",
         type: "website",
+        images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "JEE Main 2026 B.Tech College Predictor" }],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "JEE Main 2026 College Predictor | B.Tech Admission Predictor",
+        description: "Predict your engineering college based on your JEE Main 2026 expected percentile.",
+        images: ["/og-image.webp"],
     },
 };
 

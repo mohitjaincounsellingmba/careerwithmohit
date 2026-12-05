@@ -3,9 +3,8 @@ title: 'Lloyd Business School PGDM Admission Review 2026: Placements, Fees & Cut
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Lloyd Business School PGDM Admission Review 2026: Placements, Fees & Cutoff —
+  verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - lloyd business school review 2026
   - lloyd business school pgdm placements

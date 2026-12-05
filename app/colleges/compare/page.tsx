@@ -56,7 +56,16 @@ export default function ComparePage() {
   return (
     <>
       <JsonLd data={softwareSchema} />
-      <Suspense fallback={<main className="min-h-screen bg-slate-50" />}>
+      <Suspense
+        fallback={
+          <main className="min-h-screen bg-slate-50 px-4 py-28">
+            <section className="mx-auto max-w-3xl rounded-[2.5rem] border border-slate-200 bg-white p-12 text-center shadow-xl">
+              <h1 className="text-3xl font-black tracking-tight text-slate-900">Compare colleges side-by-side</h1>
+              <p className="mt-4 text-slate-500">Choose up to four colleges from the directory to compare fees, placements, rankings, and accepted exams.</p>
+            </section>
+          </main>
+        }
+      >
         <CollegeCompareClient colleges={getAllColleges()} />
       </Suspense>
     </>

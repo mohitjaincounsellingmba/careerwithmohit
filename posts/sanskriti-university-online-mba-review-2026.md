@@ -3,8 +3,8 @@ title: 'Sanskriti University Online MBA Review 2026: Placements, Fees & Admissio
 date: '2026-03-26'
 category: Online MBA
 description: >-
-  In the rapidly evolving landscape of higher education, online degrees have
-  become a pivotal tool for career elevation.
+  Sanskriti University Online MBA Review 2026: Placements, Fees & Admission —
+  verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - Sanskriti University online MBA review
   - Sanskriti University Online MBA placements

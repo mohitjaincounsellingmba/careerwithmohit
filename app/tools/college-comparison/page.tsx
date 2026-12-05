@@ -25,7 +25,16 @@ export const metadata: Metadata = {
     openGraph: {
         title: "MBA College Comparison Calculator",
         description: "Compare top MBA/PGDM colleges in India side-by-side. Compare fees, placements, and cutoffs instantly.",
+        url: "https://www.careerwithmohit.online/tools/college-comparison/",
+        siteName: "CareerWithMohit",
         type: "website",
+        images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "MBA College Comparison Calculator" }],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "MBA College Comparison Calculator",
+        description: "Compare top MBA/PGDM colleges in India side-by-side.",
+        images: ["/og-image.webp"],
     },
 };
 

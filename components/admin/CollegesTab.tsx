@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
+import { getAdminSession } from "@/lib/admin-auth";
 import {
   GraduationCap,
   Plus,
@@ -176,7 +177,12 @@ export function CollegesTab({ colleges: initialColleges = [] }: CollegesTabProps
 
     try {
       // 1. Try API route (dev server)
-      const res = await fetch(`/api/admin/colleges?t=${Date.now()}`).catch(() => null);
+      const token = getAdminSession();
+      const res = token
+        ? await fetch(`/api/admin/colleges?t=${Date.now()}`, {
+            headers: { Authorization: `Bearer ${token}` },
+          }).catch(() => null)
+        : null;
       if (res && res.ok) {
         const data = await res.json();
         if (data.colleges && data.colleges.length > 0) {
@@ -364,11 +370,17 @@ export function CollegesTab({ colleges: initialColleges = [] }: CollegesTabProps
     };
 
     try {
-      await fetch("/api/admin/colleges", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      }).catch(() => null);
+      const token = getAdminSession();
+      if (token) {
+        await fetch("/api/admin/colleges", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+          },
+          body: JSON.stringify(formData),
+        }).catch(() => null);
+      }
     } catch (e) {}
 
     // Save locally to localStorage so changes persist instantly in static export mode
@@ -398,9 +410,13 @@ export function CollegesTab({ colleges: initialColleges = [] }: CollegesTabProps
     }
 
     try {
-      await fetch(`/api/admin/colleges?slug=${encodeURIComponent(slug)}`, {
-        method: "DELETE",
-      }).catch(() => null);
+      const token = getAdminSession();
+      if (token) {
+        await fetch(`/api/admin/colleges?slug=${encodeURIComponent(slug)}`, {
+          method: "DELETE",
+          headers: { Authorization: `Bearer ${token}` },
+        }).catch(() => null);
+      }
     } catch (err) {}
 
     try {

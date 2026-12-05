@@ -33,20 +33,20 @@ export const metadata: Metadata = {
         siteName: "Career With Mohit",
         images: [
             {
-                url: "/images/tools/mat-predictor-og.jpg", // Make sure this image exists or use a default one
+                url: "/og-image.webp",
                 width: 1200,
                 height: 630,
                 alt: "MAT College Predictor 2027 - Career With Mohit",
             },
         ],
-        locale: "en_US",
+        locale: "en_IN",
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
         title: "MAT College Predictor 2027 | Find Your Dream B-School",
         description: "Free interactive predictor for AIMA MAT 2027. Calculate expected percentile and explore top MBA colleges.",
-        images: ["/images/tools/mat-predictor-og.jpg"],
+        images: ["/og-image.webp"],
     },
 };
 

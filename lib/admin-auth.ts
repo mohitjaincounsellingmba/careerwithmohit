@@ -1,30 +1,50 @@
-export const ADMIN_USERNAME = "careerwithmohit";
-export const ADMIN_PASSWORD = "mohit2027";
-
 const AUTH_KEY = "cwm_admin_token_v1";
 
-export function verifyAdminCredentials(user: string, pass: string): boolean {
-  return user.trim() === ADMIN_USERNAME && pass === ADMIN_PASSWORD;
-}
-
-export function createAdminSessionToken(): string {
-  const tokenPayload = {
-    username: ADMIN_USERNAME,
-    authenticatedAt: Date.now(),
-    expiresAt: Date.now() + 7 * 24 * 60 * 60 * 1000, // 7 days session
-  };
-  return btoa(JSON.stringify(tokenPayload));
+export async function loginAdmin(
+  username: string,
+  password: string
+): Promise<{ success: boolean; token?: string; error?: string }> {
+  try {
+    const res = await fetch("/api/admin-auth", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ username: username.trim(), password }),
+    });
+    const data = await res.json().catch(() => null);
+    if (!res.ok || !data?.success || !data?.token) {
+      return {
+        success: false,
+        error: data?.error || "Invalid username or password. Please check your credentials.",
+      };
+    }
+    saveAdminSession(data.token);
+    return { success: true, token: data.token };
+  } catch {
+    return {
+      success: false,
+      error: "Unable to reach authentication service. Please try again.",
+    };
+  }
 }
 
 export function isSessionValid(token: string | null): boolean {
   if (!token) return false;
+  const dotIdx = token.indexOf(".");
+  if (dotIdx <= 0) return false;
+
+  const payloadB64 = token.slice(0, dotIdx);
+  const sigHex = token.slice(dotIdx + 1);
+  if (!/^[a-f0-9]{64}$/i.test(sigHex)) return false;
+
   try {
-    const jsonStr = atob(token);
+    const padded = payloadB64.replace(/-/g, "+").replace(/_/g, "/");
+    const padLen = (4 - (padded.length % 4)) % 4;
+    const jsonStr = atob(padded + "=".repeat(padLen));
     const data = JSON.parse(jsonStr);
-    if (data.username === ADMIN_USERNAME && data.expiresAt > Date.now()) {
+    if (typeof data.username === "string" && typeof data.expiresAt === "number" && data.expiresAt > Date.now()) {
       return true;
     }
-  } catch (e) {
+  } catch {
     return false;
   }
   return false;

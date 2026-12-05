@@ -451,11 +451,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         url: PAGE_URL,
         siteName: 'CareerWithMohit',
         type: 'website',
+        images: [{ url: 'https://www.careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: config.title }],
       },
       twitter: {
         card: 'summary_large_image',
         title: config.title,
         description: config.desc,
+        images: ['https://www.careerwithmohit.online/og-image.webp'],
       }
     };
   }
@@ -472,11 +474,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         url: PAGE_URL,
         siteName: 'CareerWithMohit',
         type: 'website',
+        images: [{ url: 'https://www.careerwithmohit.online/og-image.webp', width: 1200, height: 630, alt: config.title }],
       },
       twitter: {
         card: 'summary_large_image',
         title: config.title,
         description: config.desc,
+        images: ['https://www.careerwithmohit.online/og-image.webp'],
       }
     };
   }

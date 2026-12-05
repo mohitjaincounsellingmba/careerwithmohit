@@ -13,7 +13,17 @@ export const metadata = {
   openGraph: {
     title: 'MBA / PGDM Admission 2027 Blog | CareerWithMohit',
     description: 'Read latest career insights, MBA admission 2027 updates, and professional growth strategies.',
+    url: "https://www.careerwithmohit.online/blog/",
+    siteName: 'CareerWithMohit',
     type: 'website',
+    locale: 'en_IN',
+    images: [{ url: '/og-image.webp', width: 1200, height: 630, alt: 'CareerWithMohit MBA Admissions Blog' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'MBA / PGDM Admission 2027 Blog | CareerWithMohit',
+    description: 'Read latest career insights, MBA admission 2027 updates, and professional growth strategies.',
+    images: ['/og-image.webp'],
   },
 };
 export default function BlogPage() {

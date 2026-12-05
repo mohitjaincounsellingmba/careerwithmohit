@@ -3,9 +3,8 @@ title: 'Amity University Mumbai PGDM Admission Review 2026: Placements, Fees & C
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Amity University Mumbai PGDM Admission Review 2026: Placements, Fees & Cutoff
+  — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - amity university mumbai review 2026
   - amity university mumbai pgdm placements

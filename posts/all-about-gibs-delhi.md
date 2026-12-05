@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Gitarattan International Business School (GIBS) PGDM Admission Review 2026:
+  Placements, Fees & — 2027 guide & cutoffs.
 keywords:
   - gitarattan international business school (gibs) review 2026
   - gitarattan international business school (gibs) pgdm placements

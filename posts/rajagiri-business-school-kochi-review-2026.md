@@ -4,8 +4,8 @@ title: >-
   2026: Placements, Fees, Courses & Admission
 date: '2026-08-03'
 description: >-
-  Note: Fee structures may vary based on specific specializations, scholarship
-  tiers, and hostel accommodation choices.
+  Rajagiri Business School / Rajagiri College of Social Sciences, Kochi Review
+  2026: Placements, Fees, Courses & — 2027 guide & cutoffs.
 keywords:
   - Rajagiri Business School Kochi review 2026
   - Rajagiri Business School Kochi placements 2026

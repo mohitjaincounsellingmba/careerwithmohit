@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Institute of Marketing & Management (IMM) PGDM Admission Review 2026:
+  Placements, Fees & — 2027 guide & cutoffs.
 keywords:
   - institute of marketing & management (imm) review 2026
   - institute of marketing & management (imm) pgdm placements

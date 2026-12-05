@@ -25,7 +25,16 @@ export const metadata: Metadata = {
     openGraph: {
         title: "JEE Main 2026 Score Calculator & Session 2 Predictor",
         description: "Free online tool to calculate JEE Main 2026 raw score and predict percentile based on the latest Session 2 exam pattern.",
+        url: "https://www.careerwithmohit.online/calculator/jee-main-2026/",
+        siteName: "CareerWithMohit",
         type: "website",
+        images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "JEE Main 2026 Score Calculator" }],
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "JEE Main 2026 Score Calculator & Session 2 Predictor",
+        description: "Calculate JEE Main 2026 raw score and predict percentile.",
+        images: ["/og-image.webp"],
     },
 };
 

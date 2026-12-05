@@ -3,9 +3,8 @@ title: 'MBA Colleges Accepting MAT Score in Kolkata 2026: Fees & Placements'
 date: '2026-06-05'
 category: MBA Admissions
 description: >-
-  The Management Aptitude Test (MAT) is one of the most widely accepted MBA
-  entrance exams in India. Check fees, cutoffs, placements & expert admission
-  tips.
+  MBA Colleges Accepting MAT Score in Kolkata 2026: Fees & Placements — verified
+  guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - MBA Colleges Accepting MAT Score in Kolkata
   - imi kolkata mat cutoff

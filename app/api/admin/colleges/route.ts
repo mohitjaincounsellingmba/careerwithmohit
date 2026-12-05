@@ -4,14 +4,26 @@ import path from "path";
 import matter from "gray-matter";
 import { getAllColleges, clearCollegesCache } from "@/lib/colleges";
 import { slugify } from "@/lib/slugify";
+import { isAdminRequestAuthorized } from "@/lib/server-admin-auth";
 
 export const dynamic = "force-static";
-
 
 const collegesDirectory = path.join(process.cwd(), "colleges");
 const uploadsDirectory = path.join(process.cwd(), "public", "images", "colleges");
 
-export async function GET() {
+function resolveSafeMarkdownPath(rawSlug: string): string | null {
+  const cleanSlug = rawSlug.toLowerCase().trim();
+  if (!/^[a-z0-9-]+$/.test(cleanSlug)) return null;
+  const resolvedBase = path.resolve(collegesDirectory);
+  const resolvedTarget = path.resolve(collegesDirectory, `${cleanSlug}.md`);
+  if (!resolvedTarget.startsWith(resolvedBase + path.sep)) return null;
+  return resolvedTarget;
+}
+
+export async function GET(req: NextRequest) {
+  if (!(await isAdminRequestAuthorized(req))) {
+    return NextResponse.json({ success: false, error: "Unauthorized" }, { status: 401 });
+  }
   try {
     clearCollegesCache();
     const colleges = getAllColleges();
@@ -25,6 +37,9 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await isAdminRequestAuthorized(req))) {
+    return NextResponse.json({ success: false, error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const body = await req.json();
     const {
@@ -59,6 +74,13 @@ export async function POST(req: NextRequest) {
     }
 
     const slug = (customSlug || slugify(name)).toLowerCase().trim();
+    const targetFilePath = resolveSafeMarkdownPath(slug);
+    if (!targetFilePath) {
+      return NextResponse.json(
+        { success: false, error: "Invalid college slug" },
+        { status: 400 }
+      );
+    }
     if (!fs.existsSync(collegesDirectory)) {
       fs.mkdirSync(collegesDirectory, { recursive: true });
     }
@@ -146,7 +168,6 @@ ${specialization ? `### Specializations Offered\n${specialization}` : ""}
     if (state) frontmatter.state = state;
 
     const fileContent = matter.stringify(markdownBody, frontmatter);
-    const targetFilePath = path.join(collegesDirectory, `${slug}.md`);
 
     fs.writeFileSync(targetFilePath, fileContent, "utf8");
 
@@ -168,6 +189,9 @@ ${specialization ? `### Specializations Offered\n${specialization}` : ""}
 }
 
 export async function DELETE(req: NextRequest) {
+  if (!(await isAdminRequestAuthorized(req))) {
+    return NextResponse.json({ success: false, error: "Unauthorized" }, { status: 401 });
+  }
   try {
     const { searchParams } = new URL(req.url);
     const slug = searchParams.get("slug");
@@ -179,7 +203,13 @@ export async function DELETE(req: NextRequest) {
       );
     }
 
-    const filePath = path.join(collegesDirectory, `${slug}.md`);
+    const filePath = resolveSafeMarkdownPath(slug);
+    if (!filePath) {
+      return NextResponse.json(
+        { success: false, error: "Invalid college slug" },
+        { status: 400 }
+      );
+    }
     if (fs.existsSync(filePath)) {
       fs.unlinkSync(filePath);
     }

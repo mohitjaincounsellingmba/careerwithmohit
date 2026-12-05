@@ -109,9 +109,16 @@ export default function SkillAssessmentCertificatePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <Suspense fallback={
-        <div className="min-h-screen bg-[#050811] flex items-center justify-center text-slate-400">
-          <div className="animate-pulse text-sm font-medium">Loading MBA Specialization Assessment Engine...</div>
-        </div>
+        <main className="min-h-screen bg-[#050811] text-white px-4 py-20">
+          <div className="max-w-4xl mx-auto text-center space-y-4">
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
+              Validate Your MBA Specialization &amp; Get Certified
+            </h1>
+            <p className="text-slate-300 text-sm sm:text-base max-w-3xl mx-auto">
+              Attempt 25-minute industry-standard case assessments across 10 MBA Specializations and earn a digital certificate signed by Mohit Jain.
+            </p>
+          </div>
+        </main>
       }>
         <SkillAssessmentApp />
       </Suspense>

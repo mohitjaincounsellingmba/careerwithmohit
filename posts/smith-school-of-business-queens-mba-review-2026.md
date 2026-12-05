@@ -2,8 +2,8 @@
 title: 'Smith School of Business MBA Review 2026: Fees in INR, Placements & Admission'
 date: '2026-04-14'
 description: >-
-  Pursuing an MBA from a global top-tier business school is a transformative
-  career milestone. Check fees, cutoffs, placements & expert admission tips.
+  Smith School of Business MBA Review 2026: Fees in INR, Placements & Admission
+  — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - Smith School of Business MBA 2026
   - Smith School of Business MBA fees in INR

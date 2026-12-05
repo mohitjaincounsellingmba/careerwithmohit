@@ -3,7 +3,7 @@
 import { useState, useEffect, FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { Lock, User, Eye, EyeOff, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
-import { verifyAdminCredentials, createAdminSessionToken, saveAdminSession, getAdminSession, isSessionValid } from "@/lib/admin-auth";
+import { loginAdmin, getAdminSession, isSessionValid } from "@/lib/admin-auth";
 
 export default function AdminLoginPage() {
   const router = useRouter();
@@ -20,21 +20,18 @@ export default function AdminLoginPage() {
     }
   }, [router]);
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setError("");
     setIsLoading(true);
 
-    setTimeout(() => {
-      if (verifyAdminCredentials(username, password)) {
-        const token = createAdminSessionToken();
-        saveAdminSession(token);
-        router.push("/admin");
-      } else {
-        setError("Invalid username or password. Please check your credentials.");
-        setIsLoading(false);
-      }
-    }, 600);
+    const result = await loginAdmin(username, password);
+    if (result.success) {
+      router.push("/admin");
+    } else {
+      setError(result.error || "Invalid username or password. Please check your credentials.");
+      setIsLoading(false);
+    }
   };
 
   return (

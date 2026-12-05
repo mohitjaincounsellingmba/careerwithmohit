@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Quality Curriculum: Tailored directly to industry requirements with standard
-  practical case studies. Check fees, cutoffs, placements & expert admission
-  tips.
+  Jaipuria School of Business PGDM Admission Review 2026: Placements, Fees &
+  Cutoff — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - jaipuria school of business review 2026
   - jaipuria school of business pgdm placements

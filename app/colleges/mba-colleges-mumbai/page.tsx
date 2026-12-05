@@ -19,11 +19,13 @@ export const metadata: Metadata = {
     siteName: 'CareerWithMohit',
     type: 'website',
     locale: 'en_IN',
+    images: [{ url: '/og-image.webp', width: 1200, height: 630, alt: hub.metaTitle }],
   },
   twitter: {
     card: 'summary_large_image',
     title: hub.metaTitle,
     description: hub.metaDescription,
+    images: ['/og-image.webp'],
   },
   other: {
     'geo.region': hub.geoCoordinates.region,

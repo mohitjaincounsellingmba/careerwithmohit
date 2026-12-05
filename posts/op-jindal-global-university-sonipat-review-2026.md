@@ -4,8 +4,8 @@ title: >-
   2026: Placements, Fees, Courses & Admission
 date: '2026-08-03'
 description: >-
-  Note: Fee structures may vary based on specific specializations, scholarship
-  tiers, and hostel accommodation choices.
+  O.P. Jindal Global University (Jindal Global Business School), Sonipat Review
+  2026: Placements, Fees, Courses & — 2027 guide & cutoffs.
 keywords:
   - O.P. Jindal Global University (JGU Sonipat) review 2026
   - O.P. Jindal Global University (JGU Sonipat) placements 2026

@@ -5,8 +5,8 @@ title: >-
 date: '2026-06-27'
 category: MBA Admissions
 description: >-
-  The Xavier Aptitude Test (XAT) is widely regarded as one of the most
-  intellectually stimulating MBA entrance exams in India.
+  XAT 2027 Exam Strategy in Nandurbar: Syllabus, XLRI Cutoffs & MBA Admission
+  2027-28 — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - XAT 2027 preparation in Nandurbar
   - XAT syllabus 2027

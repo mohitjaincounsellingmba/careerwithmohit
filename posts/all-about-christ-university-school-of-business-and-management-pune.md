@@ -5,9 +5,8 @@ title: >-
 date: '2026-06-25'
 category: MBA
 description: >-
-  Looking for admission to Christ University - School of Business and
-  Management? Read our comprehensive PGDM review for 2026 covering total fees,
-  average and highest placement packages, accepted entrance exams, and cutoffs.
+  Christ University Pune Lavasa MBA Admission 2027–2029: Fees, Cutoff &
+  Placements — verified guide on fees, cutoffs, placements & 2027 admissions.
 keywords:
   - christ university - school of business and management review 2026
   - christ university - school of business and management pgdm placements
