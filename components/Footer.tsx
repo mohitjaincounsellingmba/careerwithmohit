@@ -75,6 +75,7 @@ export function Footer() {
       { name: 'Free CBT Mock Test Hub', href: '/mock-tests/', badge: 'Free' },
       { name: 'MBA Form Discount Calculator', href: '/mba-application-form-discount/' },
       { name: 'CAT Score Calculator 2026', href: '/tools/cat-score-calculator/' },
+      { name: 'CMAT 2027 Score Calculator', href: '/tools/cmat-score-calculator/' },
       { name: 'XAT 2027 Cutoff Predictor', href: '/tools/xat-score-calculator-2027/' },
       { name: 'MAT Score Calculator', href: '/tools/mat-score-calculator/' },
       { name: 'Free ATS Resume Builder', href: '/tools/ats-resume-builder/', badge: 'Tool' },

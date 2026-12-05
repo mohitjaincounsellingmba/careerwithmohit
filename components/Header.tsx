@@ -486,6 +486,7 @@ export function Header() {
               </div>
               {[
                 { name: "CAT Score Calculator 2026", href: "/tools/cat-score-calculator/", icon: Calculator },
+                { name: "CMAT 2027 Score Calculator", href: "/tools/cmat-score-calculator/", icon: Calculator },
                 { name: "MBA Form Combo Discounts", href: "/mba-application-form-discount/", icon: Percent },
                 { name: "Free CBT Mock Tests (50+)", href: "/mock-tests/", icon: Target },
                 { name: "Free ATS Resume Builder", href: "/tools/ats-resume-builder/", icon: FileText },

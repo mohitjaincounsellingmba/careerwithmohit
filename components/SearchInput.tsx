@@ -41,6 +41,7 @@ const TRENDING_SEARCHES = [
   { label: "Top MBA Colleges in Delhi NCR", href: "/colleges/mba-colleges-delhi-ncr/", icon: "🏛️", badge: "Hot" },
   { label: "Top 20 IIMs & XLRI Cutoffs", href: "/top-tier-mba-colleges/?tab=iim", icon: "🏆", badge: "Tier-1" },
   { label: "CAT Score Calculator 2026", href: "/tools/cat-score-calculator/", icon: "📊", badge: "AI Tool" },
+  { label: "CMAT 2027 Score Calculator", href: "/tools/cmat-score-calculator/", icon: "🧮", badge: "2027" },
   { label: "MBA Form Combo Discounts (Save ₹5k+)", href: "/mba-application-form-discount/", icon: "💰", badge: "Save ₹" },
   { label: "Top MBA Colleges in Pune", href: "/colleges/mba-colleges-pune/", icon: "📍" },
   { label: "Top Engineering Colleges in Delhi", href: "/colleges/top-engineering-colleges-in-delhi/", icon: "⚡" },
@@ -181,6 +182,7 @@ function SearchInputInner({
     // 2. Match Tools / Calculators / Mock Tests
     const TOOL_KEYWORDS = [
       { name: "CAT Score Calculator 2026", href: "/tools/cat-score-calculator/", keywords: ["cat", "percentile", "calculator", "score", "2026", "response sheet"] },
+      { name: "CMAT 2027 Score Calculator", href: "/tools/cmat-score-calculator/", keywords: ["cmat", "2027", "percentile", "calculator", "score", "response sheet", "admission 2027", "jbims", "nta"] },
       { name: "MBA Application Form Discount Calculator", href: "/mba-application-form-discount/", keywords: ["discount", "form", "combo", "application", "save"] },
       { name: "Free CBT Mock Test Series (50+ Tests)", href: "/mock-tests/", keywords: ["mock", "test", "cbt", "xat", "cat", "mat", "nmat", "snap"] },
       { name: "Free ATS Resume Builder for Placements", href: "/tools/ats-resume-builder/", keywords: ["resume", "ats", "builder", "cv", "placement"] },

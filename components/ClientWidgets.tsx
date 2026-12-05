@@ -18,7 +18,9 @@ export function ClientWidgets() {
   const [shouldRender, setShouldRender] = useState(false);
   const pathname = usePathname();
   const isBlogPost = pathname?.startsWith('/blog/');
-  const isCatCalculator = pathname?.startsWith('/tools/cat-score-calculator');
+  const isScoreCalculator =
+    pathname?.startsWith('/tools/cat-score-calculator') ||
+    pathname?.startsWith('/tools/cmat-score-calculator');
 
   useEffect(() => {
     // Delay loading heavy popups until after the initial critical render & interaction
@@ -58,7 +60,7 @@ export function ClientWidgets() {
     return cleanup;
   }, []);
 
-  if (!shouldRender || isCatCalculator) return null;
+  if (!shouldRender || isScoreCalculator) return null;
 
   // On blog post pages, keep at most ONE small dismissible element (the chat bubble)
   if (isBlogPost) {

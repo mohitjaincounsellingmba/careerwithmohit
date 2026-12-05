@@ -61,7 +61,11 @@ export function EducationTicker() {
     return () => clearInterval(timer);
   }, []);
 
-  if (pathname?.startsWith("/tools/cat-score-calculator") || !isVisible) return null;
+  if (
+    pathname?.startsWith("/tools/cat-score-calculator") ||
+    pathname?.startsWith("/tools/cmat-score-calculator") ||
+    !isVisible
+  ) return null;
 
   const currentAlert = ALERTS[currentIndex];
 

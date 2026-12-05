@@ -81,7 +81,7 @@ if (fs.existsSync(collegesDir)) {
 
 function getMetadataForPath(pagePath) {
   if (pagePath === '/') return { lastmod: STATIC_BASELINE, changefreq: 'daily', priority: '1.0' };
-  if (pagePath === '/blog/' || pagePath === '/colleges/' || pagePath === '/tools/cat-score-calculator/') {
+  if (pagePath === '/blog/' || pagePath === '/colleges/' || pagePath === '/tools/cat-score-calculator/' || pagePath === '/tools/cmat-score-calculator/') {
     return { lastmod: STATIC_BASELINE, changefreq: 'daily', priority: '0.95' };
   }
   if (pagePath.startsWith('/calculator/') || pagePath.startsWith('/tools/')) {

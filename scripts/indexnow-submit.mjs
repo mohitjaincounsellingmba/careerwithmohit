@@ -87,6 +87,7 @@ const coreRoutes = [
   '/starter-kit',
   '/tools/cat-mock-test',
   '/tools/cat-score-calculator',
+  '/tools/cmat-score-calculator',
   '/tools/xat-score-calculator-2027',
   '/tools/btech-college-predictor',
   '/colleges/mba-colleges-delhi-ncr',

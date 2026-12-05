@@ -18,6 +18,7 @@ export function College4SureSeoLinks() {
 
   const toolsAndExams = [
     { name: "CAT 2026 Score & Percentile Calculator", href: "/tools/cat-score-calculator/" },
+    { name: "CMAT 2027 Score & Percentile Calculator", href: "/tools/cmat-score-calculator/" },
     { name: "CUET UG 2026 Score Calculator", href: "/calculator/cuet-ug-2026/" },
     { name: "CUET PG 2027 Score & Rank Predictor", href: "/calculator/cuet-pg-2026/" },
     { name: "MAH MBA CET 2027 Score Calculator", href: "/calculator/mhcet-mba-2026/" },
