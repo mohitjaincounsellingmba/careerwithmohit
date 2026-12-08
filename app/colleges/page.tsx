@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { getAllColleges } from "@/lib/colleges";
-import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
+import { TOTAL_COLLEGES_COUNT, COLLEGES_LAST_UPDATED } from "@/lib/collegeStats";
 import { getSortedPostsData } from "@/lib/markdown";
 import { CollegesClient } from "@/components/CollegesClient";
 import { JsonLd } from "@/components/JsonLd";
@@ -232,7 +232,8 @@ export default function CollegesPage() {
                       <span>2027 Key Regional Education Hubs Comparison Matrix</span>
                     </h3>
                     <p className="text-xs text-slate-500 mt-0.5">
-                      Factual metrics on average fees, placements, and top accepted entrance exams across primary zones.
+                      Factual metrics on average fees, placements, and top accepted entrance exams across primary zones.{" "}
+                      <span className="font-mono">Last updated: {COLLEGES_LAST_UPDATED}</span>
                     </p>
                   </div>
                 </div>

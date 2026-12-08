@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { LeadGenForm } from "@/components/LeadGenForm";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { EXAMS_LAST_UPDATED } from "@/data/exams";
 import {
     Download, FileText, Calendar, ArrowRight,
     CheckCircle2, ShieldCheck, Zap
@@ -57,6 +58,9 @@ export function ResourceClient({ exam, examKey }: ResourceClientProps) {
                     </h1>
                     <p className="text-xl text-slate-600 font-bold max-w-2xl leading-relaxed">
                         {exam.description} Practice with actual questions to understand the difficulty level and exam pattern.
+                    </p>
+                    <p className="mt-3 text-xs font-mono text-slate-500">
+                        Last updated: {EXAMS_LAST_UPDATED}
                     </p>
                 </div>
 

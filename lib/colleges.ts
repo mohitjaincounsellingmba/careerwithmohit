@@ -2,6 +2,8 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 import { MBA_PGDM_COLLEGES_2027 } from '@/data/mbaPgdmColleges2027';
+import { getCollegeSource } from '@/data/collegeSources';
+import { COLLEGES_LAST_UPDATED } from '@/lib/collegeStats';
 
 const collegesDirectory = path.join(process.cwd(), 'colleges');
 
@@ -25,6 +27,10 @@ export interface CollegeMetadata {
   website: string;
   top_recruiters?: string[];
   state?: string;
+  lastUpdated?: string;
+  sourceLabel?: string;
+  sourceUrl?: string;
+  asOfDate?: string;
 }
 
 export interface College extends CollegeMetadata {
@@ -55,9 +61,15 @@ export function getAllColleges(): CollegeMetadata[] {
           const fileContents = fs.readFileSync(fullPath, 'utf8');
           const matterResult = matter(fileContents);
 
+          const data = matterResult.data as Omit<CollegeMetadata, 'slug'>;
+          const src = getCollegeSource(slug);
           markdownColleges.push({
             slug,
-            ...(matterResult.data as Omit<CollegeMetadata, 'slug'>),
+            ...data,
+            lastUpdated: data.lastUpdated || COLLEGES_LAST_UPDATED,
+            sourceLabel: data.sourceLabel || src.sourceLabel,
+            sourceUrl: data.sourceUrl || src.sourceUrl,
+            asOfDate: data.asOfDate || src.asOfDate,
           });
         } catch {
           // ignore corrupted markdown
@@ -76,6 +88,7 @@ export function getAllColleges(): CollegeMetadata[] {
     const cleanName = (item.name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
     if (slug && !existingSlugs.has(slug) && !existingNames.has(cleanName)) {
+      const src = getCollegeSource(slug);
       fallbackColleges.push({
         slug,
         name: item.name,
@@ -95,6 +108,10 @@ export function getAllColleges(): CollegeMetadata[] {
         brochure_url: '#',
         website: 'https://www.careerwithmohit.online',
         top_recruiters: item.topRecruiters || ['Deloitte', 'KPMG', 'ICICI Bank', 'Amazon'],
+        lastUpdated: COLLEGES_LAST_UPDATED,
+        sourceLabel: src.sourceLabel,
+        sourceUrl: src.sourceUrl,
+        asOfDate: src.asOfDate,
       });
       existingSlugs.add(slug);
     }
@@ -113,10 +130,16 @@ export async function getCollegeBySlug(slug: string): Promise<College | null> {
       const fileContents = fs.readFileSync(fullPath, 'utf8');
       const matterResult = matter(fileContents);
 
+      const data = matterResult.data as Omit<CollegeMetadata, 'slug'>;
+      const src = getCollegeSource(slug);
       return {
         slug,
         content: matterResult.content,
-        ...(matterResult.data as Omit<CollegeMetadata, 'slug'>),
+        ...data,
+        lastUpdated: data.lastUpdated || COLLEGES_LAST_UPDATED,
+        sourceLabel: data.sourceLabel || src.sourceLabel,
+        sourceUrl: data.sourceUrl || src.sourceUrl,
+        asOfDate: data.asOfDate || src.asOfDate,
       };
     }
 
@@ -144,6 +167,7 @@ ${(item.highlights || []).map((h) => `- ${h}`).join('\n')}
 For 1-on-1 admission counselling, merit scholarships, and direct seat booking guidance, reach out to career counsellor Mohit Jain.
 `;
 
+      const src = getCollegeSource(slug);
       return {
         slug,
         name: item.name,
@@ -163,6 +187,10 @@ For 1-on-1 admission counselling, merit scholarships, and direct seat booking gu
         brochure_url: '#',
         website: 'https://www.careerwithmohit.online',
         top_recruiters: item.topRecruiters || ['Deloitte', 'KPMG', 'ICICI Bank', 'Amazon'],
+        lastUpdated: COLLEGES_LAST_UPDATED,
+        sourceLabel: src.sourceLabel,
+        sourceUrl: src.sourceUrl,
+        asOfDate: src.asOfDate,
         content,
       };
     }

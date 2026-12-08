@@ -444,6 +444,20 @@ export function CollegeDetailClient({ college, similarColleges = [] }: { college
                 <span className="flex items-center gap-2"><MapPin className="w-4 h-4 text-blue-500" />{college.location}</span>
                 <span className="flex items-center gap-2"><Calendar className="w-4 h-4 text-emerald-500" />Est. {college.established}</span>
                 <span className="flex items-center gap-2"><BookOpen className="w-4 h-4 text-purple-500" />{college.category}</span>
+                <span className="flex items-center gap-2 text-xs font-mono text-slate-500">
+                  Last updated: {college.lastUpdated || "2026-12-09"}
+                </span>
+              </div>
+              <div className="mt-2 text-xs font-mono text-slate-500">
+                Sources:{" "}
+                {college.sourceUrl ? (
+                  <a href={college.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-600">
+                    {college.sourceLabel}
+                  </a>
+                ) : (
+                  <span>source pending</span>
+                )}
+                {college.asOfDate ? ` · As of ${college.asOfDate}` : ""}
               </div>
             </div>
 

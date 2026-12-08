@@ -21,6 +21,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
+import { EXAMS_LAST_UPDATED } from "@/data/exams";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { getSortedPostsData } from "@/lib/markdown";
 import { MockTestsClient } from "@/components/MockTestsClient";
@@ -191,7 +192,7 @@ export default function MockTestHubPage() {
           <div className="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-white/15 px-4 py-1.5 rounded-full mb-8 shadow-sm">
             <Sparkles className="w-4 h-4 text-amber-400 animate-pulse" />
             <span className="text-[11px] font-bold uppercase tracking-widest text-slate-200">
-              National Mock Test Hub · 2026-2027 Admission Cycle
+              National Mock Test Hub · 2026-2027 Admission Cycle · Last updated: {EXAMS_LAST_UPDATED}
             </span>
           </div>
 
