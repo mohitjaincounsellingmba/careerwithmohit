@@ -11,6 +11,7 @@ import OnlineDegreeLeadForm from '@/components/OnlineDegreeLeadForm';
 import { College4SureScrollProgress } from '@/components/College4SureScrollProgress';
 import { College4SureTicker } from '@/components/College4SureTicker';
 import { College4SureSeoLinks } from '@/components/College4SureSeoLinks';
+import { MentorAvatar } from '@/components/MentorAvatar';
 import { COLLEGES } from '@/data/onlineColleges';
 
 const BASE_URL = 'https://www.careerwithmohit.online';
@@ -190,7 +191,7 @@ const jsonLd = {
           name: 'Is an online degree from Indian universities legally valid for government jobs and UPSC?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes, 100%. As per the UGC (Open and Distance Learning Programmes and Online Programmes) Regulations 2020 published in the Gazette of India, degrees obtained through online mode from UGC-DEB approved institutions are treated as equivalent to conventional on-campus degrees. Graduates are fully eligible for UPSC Civil Services, SSC CGL, IBPS Bank PO, State PSCs, and public sector undertakings (PSUs).',
+            text: 'Under Regulation 22 of the UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020 (https://deb.ugc.ac.in/), online degrees awarded by UGC-DEB entitled universities are treated as equivalent to conventional on-campus degrees for higher education and employment, subject to applicable statutory norms.',
           },
         },
         {
@@ -257,7 +258,7 @@ const jsonLd = {
 const FAQ_ITEMS = [
   {
     q: 'Is an online degree from Indian universities legally valid for government jobs & UPSC?',
-    a: 'Yes, 100%. Under the UGC (Open and Distance Learning Programmes and Online Programmes) Regulations 2020 published in the Gazette of India, online degrees from UGC-DEB approved universities are treated as identical and legally equivalent to regular physical classroom degrees. You are fully eligible for UPSC Civil Services (IAS/IPS/IFS), SSC CGL, IBPS Bank PO/Clerk, State PSCs, UGC NET, and PSU recruitment exams.',
+    a: 'Under Regulation 22 of the UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020 (https://deb.ugc.ac.in/), online degrees from UGC-DEB entitled universities are treated as equivalent to conventional classroom degrees for higher education and employment, including UPSC, SSC, and PSU recruitment, subject to regulatory conditions.',
   },
   {
     q: 'What is the total fee for an Online MBA in India in 2027?',
@@ -1049,21 +1050,20 @@ export default function OnlineDegreePage() {
       <section className="py-16 sm:py-20 bg-white border-b border-[#061124]/10">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-[28px] sm:rounded-[36px] bg-[#F8FAFC] border-[1.5px] border-[#061124]/10 p-7 sm:p-10 shadow-[0_18px_44px_-22px_rgba(6,17,36,0.12)] flex flex-col sm:flex-row items-center gap-7">
-            <div className="w-20 h-20 rounded-[22px] bg-gradient-to-br from-[#2563EB] to-[#1E40AF] text-white flex items-center justify-center font-display font-black text-2xl shrink-0 shadow-lg shadow-blue-500/25">
-              MJ
-            </div>
+            <MentorAvatar size="md" />
             <div className="space-y-2 text-center sm:text-left">
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
                 <h3 className="font-display font-extrabold text-xl text-[#061124]">Counselling &amp; Advisory by Mohit Jain</h3>
                 <span className="bg-emerald-100 text-[#059669] text-[10px] font-mono font-extrabold uppercase px-3 py-0.5 rounded-full border border-emerald-200">
-                  Verified Expert
+                  Admissions Mentor
                 </span>
               </div>
+              {/* TODO: Owner to confirm exact verified credential wording */}
               <p className="font-mono text-xs font-extrabold text-[#2563EB]">
-                IIM Bangalore &amp; FMS Delhi Certified in Digital Marketing · 6+ Years Admissions Advisory · 5,000+ Students Mentored
+                Online Degree &amp; MBA Admissions Advisory · CareerWithMohit
               </p>
               <p className="text-xs sm:text-sm text-[#475569] leading-relaxed font-normal">
-                Confused between multiple online universities? Get honest, unbiased profile evaluation, fee negotiation guidance, and scholarship assistance directly with Mohit Jain.
+                Comparing multiple online universities? Get transparent profile evaluation, fee comparison, and UGC-DEB entitlement checks with Mohit Jain.
               </p>
               <div className="pt-3 flex flex-wrap justify-center sm:justify-start gap-3">
                 <a href="tel:+919560020771" className="font-mono text-xs font-bold text-[#061124] bg-white border border-[#061124]/15 px-4 py-2 rounded-full hover:bg-slate-50 flex items-center gap-1.5 shadow-2xs">
@@ -1132,7 +1132,7 @@ export default function OnlineDegreePage() {
               </h2>
 
               <p className="mt-4 text-base sm:text-lg text-white/90 leading-relaxed font-normal">
-                Get an unbiased 1-on-1 profile evaluation call with Mohit Jain (IIM Bangalore &amp; FMS Delhi certified) and find the exact right university based on your budget, specializations, and career goals.
+                Get a 1-on-1 profile evaluation call with Mohit Jain to compare UGC-DEB entitled universities by budget, specializations, and career goals.
               </p>
 
               <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">

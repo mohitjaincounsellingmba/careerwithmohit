@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { submitLead } from '@/lib/leads';
 import { BUDGET_OPTIONS, COURSE_OPTIONS } from '@/lib/constants';
+import { MentorAvatar } from '@/components/MentorAvatar';
 import {
   Sparkles,
   CheckCircle2,
@@ -123,7 +124,7 @@ export function HomeInquirySection({ initialCourse = 'MBA / PGDM' }: HomeInquiry
             Get Your Free <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-200 to-amber-300">Profile Evaluation</span> &amp; Shortlist
           </h2>
           <p className="mt-4 text-sm sm:text-base md:text-lg text-blue-100/80 leading-relaxed font-normal">
-            Directly connect with <strong>Mohit Jain</strong> (IIM Bangalore &amp; FMS Delhi certified) for 1-on-1 college mapping, verified fee audits, form combo discounts, and cutoffs.
+            Directly connect with <strong>Mohit Jain</strong> for 1-on-1 college mapping, fee audits, form combo discounts, and cutoffs.
           </p>
         </div>
 
@@ -133,16 +134,15 @@ export function HomeInquirySection({ initialCourse = 'MBA / PGDM' }: HomeInquiry
           <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
             <div className="rounded-3xl bg-white/5 border border-white/10 p-6 sm:p-8 backdrop-blur-xl shadow-2xl space-y-6">
               <div className="flex items-center gap-4 border-b border-white/10 pb-6">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 font-black text-2xl shadow-lg shadow-amber-500/20 ring-4 ring-white/10">
-                  MJ
-                </div>
+                <MentorAvatar size="sm" className="ring-4 ring-white/10" />
                 <div>
                   <div className="flex items-center gap-2">
                     <h3 className="font-display text-xl font-bold text-white">Mohit Jain</h3>
                     <BadgeCheck className="w-5 h-5 text-cyan-400" />
                   </div>
                   <p className="text-xs text-amber-300 font-semibold">Chief Admissions Mentor &amp; Career Strategist</p>
-                  <p className="text-[11px] text-blue-200/70 mt-0.5">Certified by IIM Bangalore &amp; FMS Delhi</p>
+                  {/* TODO: Owner to confirm exact verified credential wording */}
+                  <p className="text-[11px] text-blue-200/70 mt-0.5">Independent MBA &amp; PGDM Admissions Advisory</p>
                 </div>
               </div>
 

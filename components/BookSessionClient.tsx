@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { MentorAvatar } from '@/components/MentorAvatar';
 import { 
   Video, 
   CheckCircle2, 
@@ -325,7 +326,8 @@ export function BookSessionClient({
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-900 text-xs font-bold shadow-xs">
                 <span className="text-amber-500">⚡</span>
-                <span>100% Free • IIM-B &amp; FMS Certified Mentorship</span>
+                {/* TODO: Owner to confirm exact verified credential wording */}
+                <span>Free 1-on-1 MBA &amp; PGDM Strategy Session</span>
               </div>
 
               {/* Headline */}
@@ -438,20 +440,19 @@ export function BookSessionClient({
 
               {/* Mentor Spotlight Card */}
               <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-indigo-50/70 via-blue-50/50 to-slate-50/70 border border-indigo-100 flex items-center gap-4 shadow-xs">
-                <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-indigo-600 via-indigo-700 to-blue-600 text-white font-black text-xl flex items-center justify-center shadow-md shrink-0">
-                  MJ
-                </div>
+                <MentorAvatar size="sm" />
                 <div>
                   <div className="flex items-center gap-2">
                     <h4 className="text-sm font-extrabold text-slate-900">Mohit Jain</h4>
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-indigo-600 text-white text-[10px] font-extrabold">
                       <BadgeCheck className="w-3 h-3" />
-                      <span>Verified Mentor</span>
+                      <span>Admissions Strategist</span>
                     </span>
                   </div>
-                  <p className="text-xs text-indigo-900 font-medium mt-0.5">Chief MBA Admissions Strategist • IIM-B &amp; FMS Certified</p>
+                  {/* TODO: Owner to confirm exact verified credential wording */}
+                  <p className="text-xs text-indigo-900 font-medium mt-0.5">Founder &amp; Chief MBA Admissions Strategist</p>
                   <p className="text-[11px] text-slate-600 mt-1 italic">
-                    &ldquo;Zero broker bias, zero commission pressure. Pure data &amp; transparent facts for your career.&rdquo;
+                    &ldquo;Data-backed college comparisons and transparent ROI analysis for your MBA shortlist.&rdquo;
                   </p>
                 </div>
               </div>

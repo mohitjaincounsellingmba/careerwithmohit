@@ -2,6 +2,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { ShieldCheck, Award, Calendar, CheckCircle, ExternalLink, BookOpen, MessageSquare } from 'lucide-react';
+import { MentorAvatar } from '@/components/MentorAvatar';
 
 interface AuthorBoxProps {
   author?: string;
@@ -52,10 +53,8 @@ export function AuthorBox({
       {/* AUTHOR BIO & CREDENTIALS */}
       <div className="pt-6 flex flex-col md:flex-row items-start gap-6">
         <div className="relative shrink-0">
-          <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-primary text-white border-4 border-foreground flex items-center justify-center font-display font-black text-2xl sm:text-3xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-            MJ
-          </div>
-          <div className="absolute -bottom-2 -right-2 bg-accent text-foreground p-1 rounded-full border-2 border-foreground" title="Verified Education Counselor">
+          <MentorAvatar size="lg" className="border-4 border-foreground shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]" />
+          <div className="absolute -bottom-2 -right-2 bg-accent text-foreground p-1 rounded-full border-2 border-foreground" title="Admissions Mentor">
             <CheckCircle className="w-4 h-4 text-foreground fill-accent" />
           </div>
         </div>

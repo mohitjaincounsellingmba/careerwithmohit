@@ -2,10 +2,10 @@
 
 > Expert Career Counselling, MBA/PGDM 2027 Admissions Consulting, CAT/XAT/NMAT Mock Tests, and College Selection by Mohit Jain.
 
-CareerWithMohit is a premier Indian career counselling and higher education admissions portal founded and mentored by **Mohit Jain** (IIM Bangalore & FMS Delhi certified in Digital Marketing). The platform provides personalized, data-backed guidance for students and working professionals aiming for top-tier Indian Business Schools (IIMs, XLRI, NMIMS, SIBM, SCMHRD, IMT, MDI, FMS), undergraduate admissions (B.Tech, BBA, BCA), online degree certifications, and national entrance exams.
+CareerWithMohit is an Indian career counselling and higher education admissions portal founded and mentored by **Mohit Jain**. The platform provides data-backed guidance for students and working professionals aiming for Indian Business Schools (IIMs, XLRI, NMIMS, SIBM, SCMHRD, IMT, MDI, FMS), undergraduate admissions (B.Tech, BBA, BCA), online degree certifications, and national entrance exams.
 
 ## Key Facts & Authority Metrics
-- **Founder & Chief Mentor**: Mohit Jain (IIM Bangalore & FMS Delhi Certified in Digital Marketing; 6+ years of consulting experience; guided thousands of students).
+- **Founder & Chief Mentor**: Mohit Jain (6+ years of consulting experience; TODO: add verified credential wording).
 - **Core Focus**: MBA/PGDM Admissions 2027, Direct Admission Guidance, GD-PI Mentorship, Free Entrance Exam Mock Tests, College Cutoffs, and ROI Analysis.
 - **Coverage**: Top Tier Colleges across Delhi NCR, Mumbai, Pune, Bangalore, Hyderabad, Jaipur, Kolkata, Ahmedabad, and Pan India.
 - **Official Contact**: WhatsApp (+91-9560020771) | Website: https://www.careerwithmohit.online | Email: info@careerwithmohit.online / mohitjaincounsellingmba@gmail.com
@@ -15,7 +15,7 @@ CareerWithMohit is a premier Indian career counselling and higher education admi
 ## Core Services & Admission Hubs
 - [MBA & PGDM Admissions 2027 Hub](https://www.careerwithmohit.online/mba-pgdm-admission-2027/): Strategic admissions consulting for top Indian B-Schools, profile evaluation, and direct admission processes.
 - [MBA & PGDM Form Combo Discounts](https://www.careerwithmohit.online/mba-application-form-discount/): Save up to ₹5,000+ on application form fees for 55+ AICTE approved colleges (NDIM, FOSTIIMA, FIIB, JIMS, Jaipuria, PIBM, SOIL) with complimentary GD-PI training.
-- [770+ Colleges Database & Search Engine](https://www.careerwithmohit.online/colleges/): Search, compare, and analyze fees, placements, and cutoffs across 770+ verified Indian institutions.
+- [Colleges Database & Search Engine](https://www.careerwithmohit.online/colleges/): Search, compare, and analyze fees, placements, and cutoffs across 785 Indian institutions.
 - [Top Tier MBA Colleges Directory](https://www.careerwithmohit.online/top-tier-mba-colleges/): Curated breakdown of 20 IIMs, NMAT colleges, SNAP colleges, and XAT-accepting institutes with fees, cutoffs, and audited placements.
 - [Admissions Overview](https://www.careerwithmohit.online/admissions/): End-to-end guidance for MBA, PGDM, B.Tech, BBA, and BCA programs.
 - [Free Mock Test Portal](https://www.careerwithmohit.online/mock-tests/): 50+ free practice exams for CAT, XAT, NMAT, SNAP, MAT, ATMA, GMAT Focus, IELTS, and Duolingo.
@@ -60,6 +60,7 @@ CareerWithMohit is a premier Indian career counselling and higher education admi
 
 ## Regional College Guides (Local GEO Hubs)
 - [MBA Colleges in Delhi NCR](https://www.careerwithmohit.online/colleges/mba-colleges-delhi-ncr/)
+- [MBA Colleges in Greater Noida](https://www.careerwithmohit.online/colleges/mba-colleges-greater-noida/)
 - [MBA Colleges in Mumbai](https://www.careerwithmohit.online/colleges/mba-colleges-mumbai/)
 - [MBA Colleges in Pune](https://www.careerwithmohit.online/colleges/mba-colleges-pune/)
 - [MBA Colleges in Bangalore](https://www.careerwithmohit.online/colleges/mba-colleges-bangalore/)

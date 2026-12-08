@@ -94,6 +94,10 @@ export function College4SureOffersBand() {
                   Book free advisory call
                 </Link>
               </div>
+              {/* TODO: Owner to confirm exact affiliate/referral disclosure wording */}
+              <p className="mt-4 text-[11px] text-purple-100/80 leading-relaxed">
+                Disclosure: Some links or discount codes may earn us a referral fee; this does not change our college data or recommendations.
+              </p>
             </div>
 
             {/* Right Column: Live Offer Cards List */}

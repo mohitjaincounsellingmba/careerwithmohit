@@ -34,7 +34,7 @@ const FAQS: FAQItem[] = [
   {
     category: "Free Student Ecosystem",
     question: "Are the mock test portals and cutoff calculators on the site really free?",
-    answer: "Yes, 100% free with zero paywalls. We built full-length simulators for CAT, XAT, NMAT, SNAP, MAT, ATMA, CMAT, and IELTS with live countdown timers, detailed solutions, and score-to-percentile converters so every student has access to top-tier preparation tools regardless of financial background."
+    answer: "All practice simulators on CareerWithMohit are free with zero paywalls. We built full-length simulators for CAT, XAT, NMAT, SNAP, MAT, ATMA, CMAT, and IELTS with live countdown timers, detailed solutions, and score-to-percentile converters so every student has access to preparation tools."
   }
 ];
 

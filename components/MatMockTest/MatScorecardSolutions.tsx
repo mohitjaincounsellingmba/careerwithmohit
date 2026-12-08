@@ -284,7 +284,7 @@ export function MatScorecardSolutions({ student, answers, onReset, matCycle = 'S
                 <span>Need 1-on-1 MBA / PGDM 2027 Admission Guidance?</span>
               </p>
               <p className="text-xs text-slate-300 font-medium">
-                Talk to Mohit Jain (IIM Bangalore & FMS Delhi Certified Mentor) for shortlisting colleges matching your {analytics.compositeScore} composite score.
+                Talk to Mohit Jain for shortlisting colleges matching your {analytics.compositeScore} composite score.
               </p>
             </div>
             <a

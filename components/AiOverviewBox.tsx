@@ -144,7 +144,7 @@ export function AiOverviewBox({
         <div className="flex items-center gap-2 text-xs text-slate-300">
           <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
           <span>
-            Verified by <strong className="text-white">Mohit Jain</strong> (IIM-B & FMS Certified Admission Mentor)
+            Compiled by <strong className="text-white">Mohit Jain</strong> (MBA Admissions Strategist)
           </span>
         </div>
 

@@ -242,7 +242,7 @@ export const MEGA_MENU_DATA: MegaMenuItem[] = [
     ],
     promoBanner: {
       title: 'Confused about B-School selection?',
-      subtitle: 'Get 100% unbiased admissions roadmap & application discounts with Mohit Jain.',
+      subtitle: 'Get a data-backed admissions roadmap & application discounts with Mohit Jain.',
       ctaText: 'Book Free 1-on-1 Meet',
       ctaHref: '/book-session/',
       badge: 'Free Video Call',

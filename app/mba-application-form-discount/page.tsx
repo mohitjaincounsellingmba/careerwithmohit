@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { MentorAvatar } from '@/components/MentorAvatar';
 import {
   Sparkles,
   Tag,
@@ -199,7 +200,7 @@ const jsonLd = {
           name: 'Are these MBA application form discount coupon codes official and legal?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes, 100%. All application forms and discount vouchers are issued in direct collaboration with the official admissions directorates of the respective institutions (NDIM, FOSTIIMA, FIIB, JIMS, PIBM, SOIL, etc.). You fill out and submit the official college portal form directly.'
+            text: 'All application forms and discount vouchers are issued in collaboration with the participating institutions (NDIM, FOSTIIMA, FIIB, JIMS, PIBM, SOIL, etc.). You fill out and submit the official college portal form directly.'
           }
         },
         {
@@ -250,7 +251,7 @@ const jsonLd = {
 const FAQ_ITEMS = [
   {
     q: 'Are these MBA application form discount coupon codes official and legal?',
-    a: 'Yes, 100%. All application forms and discount vouchers are issued in direct partnership with the official admissions directorates of the respective institutions (NDIM, FOSTIIMA, FIIB, JIMS, PIBM, SOIL, etc.). You fill out and submit the application on the official college ERP portal directly.'
+    a: 'All application forms and discount vouchers are issued in partnership with the participating institutions (NDIM, FOSTIIMA, FIIB, JIMS, PIBM, SOIL, etc.). You fill out and submit the application on the official college ERP portal directly.'
   },
   {
     q: 'How do I use the discount code on the college portal?',
@@ -278,7 +279,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Are all listed PGDM & MBA colleges approved by AICTE, UGC, or AIU?',
-    a: 'Yes, 100% of the colleges featured on CareerWithMohit are approved by AICTE (All India Council for Technical Education) or recognized by UGC, with many holding AIU (Association of Indian Universities) MBA equivalence and NBA/AACSB accreditations.'
+    a: 'The colleges featured on this page hold AICTE approval or UGC recognition; confirm current-cycle status directly on the AICTE/UGC portals.'
   },
   {
     q: 'Is there any hidden fee or extra charge for accessing these discount codes?',
@@ -748,13 +749,13 @@ export default function MbaApplicationFormDiscountPage() {
         </section>
 
         {/* ── 7. E-E-A-T AUTHOR CARD: MOHIT JAIN ── */}
-        <section className="mx-auto max-w-[1220px] px-4 sm:px-6 lg:px-8 mt-16">
+        <section className="mx-auto max-w-[1220px] px-4 sm:px-6 lg:px-8 mt-16 space-y-4">
+          {/* TODO: Owner to confirm exact affiliate/referral disclosure wording */}
+          <div className="rounded-2xl bg-amber-50 border border-amber-200 px-5 py-3 text-xs text-amber-950">
+            <strong>Disclosure:</strong> Some application links and form discount codes may earn us a referral fee from participating institutions; this does not change our college data or recommendations.
+          </div>
           <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6 shadow-sm">
-            <div className="w-24 h-24 rounded-full bg-gradient-to-tr from-purple-600 to-indigo-600 p-1 shrink-0 shadow-md">
-              <div className="w-full h-full rounded-full bg-white flex items-center justify-center font-display font-black text-2xl text-purple-700">
-                MJ
-              </div>
-            </div>
+            <MentorAvatar size="lg" className="rounded-full" />
 
             <div className="space-y-2 text-center md:text-left flex-1">
               <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-purple-50 border border-purple-200 text-[#6336EA] font-mono text-[11px] font-bold">
@@ -807,7 +808,7 @@ export default function MbaApplicationFormDiscountPage() {
                 Unsure Which College Fits Your Percentile &amp; Budget?
               </h2>
               <p className="text-purple-100/90 text-sm sm:text-base max-w-2xl leading-relaxed">
-                Connect with <strong>Mohit Jain</strong> (IIM Bangalore &amp; FMS Certified Mentor) for a 1-on-1 shortlist strategy to map your Dream, Target, and Safe backup business schools.
+                Connect with <strong>Mohit Jain</strong> for a 1-on-1 shortlist strategy to map your Dream, Target, and Safe business schools.
               </p>
             </div>
             

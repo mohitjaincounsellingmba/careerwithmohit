@@ -122,7 +122,7 @@ export default function MockTestHubPage() {
         name: "Are the mock tests on CareerWithMohit completely free?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, 100% of the mock tests on CareerWithMohit are free to access. There are zero paywalls, no credit card requirements, and no hidden fees for attempting any of the practice exams or viewing detailed score analyses.",
+          text: "All practice mock tests on CareerWithMohit are free to access without paywalls or credit card requirements for attempting exams or viewing score analyses.",
         },
       },
       {
@@ -545,7 +545,7 @@ export default function MockTestHubPage() {
               {[
                 {
                   q: "Are the mock tests on CareerWithMohit completely free?",
-                  a: "Yes, 100% of the mock tests on CareerWithMohit are free to access. There are zero paywalls, no credit card requirements, and no hidden fees for attempting any of the practice exams or viewing detailed score analyses.",
+                  a: "All practice mock tests on CareerWithMohit are free to access without paywalls or credit card requirements for attempting exams or viewing score analyses.",
                 },
                 {
                   q: "Which exams are covered in the Mock Test Hub?",

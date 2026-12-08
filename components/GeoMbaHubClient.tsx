@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { GeoMbaHub, GEO_MBA_HUBS } from "@/data/geoMbaHubs";
 import { CollegeMetadata } from "@/lib/colleges";
+import { COLLEGES_LAST_UPDATED } from "@/lib/collegeStats";
 import { CompareDrawer } from "@/components/CompareDrawer";
 import { InquiryForm } from "@/components/InquiryForm";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -221,6 +222,21 @@ export function GeoMbaHubClient({ hub, colleges }: GeoMbaHubClientProps) {
           <p className="mt-4 text-slate-600 text-base sm:text-lg max-w-3xl leading-relaxed">
             {hub.heroSubtitle}
           </p>
+
+          {/* Concise Answer-First Summary (40-60 words, Server-Rendered HTML) */}
+          <div className="mt-5 max-w-4xl rounded-2xl bg-white/95 border border-slate-200 p-4 sm:p-5 shadow-xs">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <span className="font-mono text-[11px] font-extrabold uppercase tracking-wider text-blue-700">
+                {hub.cityName} MBA Quick Answer Summary
+              </span>
+              <span className="font-mono text-[11px] text-slate-500">
+                Last updated: {COLLEGES_LAST_UPDATED}
+              </span>
+            </div>
+            <p className="text-sm text-slate-700 leading-relaxed ai-summary-card">
+              Our {hub.cityName} hub covers {colleges.length} management institutions with 2-year course fees from {hub.stats.feeRange}, average placement packages between {hub.stats.avgPlacement}, and top CTCs reaching {hub.stats.highestPlacement}. Primary accepted entrance exams include {hub.stats.topExams.slice(0, 5).join(", ")}.
+            </p>
+          </div>
 
           {/* Quick Stats Grid */}
           <div className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-5xl">

@@ -33,28 +33,29 @@ const HomeInquirySection = dynamic(
 
 const HOME_FAQS = [
   {
+    // TODO: Owner to confirm exact verified credential wording before referencing specific institutions here.
     question: "How does Mohit Jain assist students with MBA & PGDM admissions 2027?",
-    answer: "Mohit Jain (certified by IIM Bangalore & FMS Delhi) provides personalized 1-on-1 profile evaluation, B-school shortlist mapping (Dream, Target, Safe), application review, GD-PI-WAT interview training, and guidance on direct admission processes in top AICTE/UGC approved business schools across India.",
+    answer: "Mohit Jain provides 1-on-1 profile evaluation, B-school shortlist mapping (Dream, Target, Safe), application review, GD-PI-WAT interview training, and guidance on AICTE/UGC approved business schools across India.",
   },
   {
     question: "How do I compare colleges side by side on fees and placement rate?",
-    answer: "Our interactive Live College Compare engine lets you compare any two institutions across verified placement percentages, highest CTC packages, average salaries, total 2-year course fees, and accepted entrance exams with transparent metric bars.",
+    answer: "Our interactive Live College Compare engine lets you compare institutions across placement rates, highest CTC packages, average salaries, total 2-year course fees, and accepted entrance exams using our single canonical college dataset.",
   },
   {
     question: "How do I save money on MBA application forms with the Form Discount Tool?",
-    answer: "CareerWithMohit offers an MBA Application Form Discount Calculator covering 55+ accredited business schools. By applying in curated combo bundles, candidates save up to ₹5,000+ on official application fees with verified institutional discount codes.",
+    answer: "CareerWithMohit offers an MBA Application Form Discount Calculator covering 55+ accredited business schools. Applying via curated institutional discount codes can reduce official application fees (some links may earn us a referral fee without changing recommendations).",
   },
   {
     question: "Are UGC-DEB approved online degrees legally valid for UPSC, government jobs, and corporate promotions?",
-    answer: "Yes, 100%. Under the UGC (ODL & Online Programmes) Regulations 2020 published in the Gazette of India, online degrees from UGC-DEB entitled universities are legally equivalent to conventional classroom degrees. Graduates are fully eligible for UPSC Civil Services, SSC CGL, IBPS Bank PO, State PSCs, and top MNC hiring.",
+    answer: "Under Regulation 22 of the UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020 (https://deb.ugc.ac.in/), degrees awarded in online mode by UGC-DEB entitled higher educational institutions are treated as equivalent to corresponding conventional degrees for higher education and employment, subject to statutory council norms.",
   },
   {
     question: "Which entrance exam mock tests are available for free on CareerWithMohit?",
-    answer: "CareerWithMohit offers 100% free full-length simulated practice mock tests with live countdown timers and instant score breakdowns for CAT 2026, XAT 2027, NMAT 2026, SNAP 2026, MAT, ATMA, GMAT Focus Edition, and IELTS.",
+    answer: "CareerWithMohit offers free full-length simulated practice mock tests with live countdown timers and instant score breakdowns for CAT 2026, XAT 2027, NMAT 2026, SNAP 2026, MAT, ATMA, GMAT Focus Edition, and IELTS.",
   },
   {
     question: "How do I book a free 1-on-1 video counselling session?",
-    answer: "You can schedule a free 30-minute 1-on-1 video call on Google Meet directly through our Calendly booking portal (/book-session) to evaluate your academic profile, budget, and target B-schools with Mohit Jain.",
+    answer: "You can schedule a free 30-minute 1-on-1 video call on Google Meet directly through our Calendly booking portal (/book-session/) to evaluate your academic profile, budget, and target B-schools with Mohit Jain.",
   },
 ];
 
@@ -126,6 +127,73 @@ export default function Home() {
         comparePairs={homeData.comparePairs}
         lastUpdated={homeData.lastUpdated}
       />
+
+      {/* 1.5 Answer-First Quick Summary & Plain HTML Top-Colleges Table (Server-Rendered GEO/Crawler View) */}
+      <section aria-label="India MBA admissions summary and top colleges table" className="bg-white border-b border-[#061124]/10 py-10">
+        <div className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="rounded-2xl bg-slate-50 border border-slate-200 p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span className="font-mono text-xs font-extrabold uppercase tracking-wider text-blue-700">
+                Quick Answer Summary · India MBA &amp; College Admissions 2027
+              </span>
+              <span className="font-mono text-xs text-slate-500">
+                Last updated: {homeData.lastUpdated}
+              </span>
+            </div>
+            <p className="text-sm sm:text-base text-slate-700 leading-relaxed speakable-summary">
+              CareerWithMohit indexes {homeData.totalCollegesCount} Indian colleges across MBA, PGDM, B.Tech, UG, and UGC-DEB online programs. Top management institutes charge ₹2.32L to ₹29.4L in total fees, report average CTCs from ₹14.5 LPA to ₹35.9 LPA, and accept CAT, XAT, NMAT, SNAP, CMAT, or MAT scores.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-slate-200">
+            <table className="w-full text-left text-xs border-collapse bg-white">
+              <caption className="sr-only">
+                Top MBA and PGDM colleges in India with fees, placements, accepted exams, and data sources
+              </caption>
+              <thead>
+                <tr className="bg-slate-900 text-white uppercase tracking-wider text-[11px]">
+                  <th className="p-3.5">College</th>
+                  <th className="p-3.5">City</th>
+                  <th className="p-3.5">Fees</th>
+                  <th className="p-3.5">Avg CTC</th>
+                  <th className="p-3.5">Highest CTC</th>
+                  <th className="p-3.5">Exam</th>
+                  <th className="p-3.5">Source</th>
+                  <th className="p-3.5">As-of Date</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-slate-700">
+                {homeData.summaryTableRows.map((row) => (
+                  <tr key={row.id} className="hover:bg-slate-50">
+                    <td className="p-3.5 font-bold text-slate-900">
+                      <Link href={`/${row.slug.replace(/^\/|\/$/g, '')}/`} className="hover:text-blue-600 hover:underline">
+                        {row.name}
+                      </Link>
+                    </td>
+                    <td className="p-3.5 whitespace-nowrap">{row.city}</td>
+                    <td className="p-3.5 whitespace-nowrap font-semibold">{row.fees}</td>
+                    <td className="p-3.5 whitespace-nowrap font-bold text-emerald-700">{row.avgPlacement}</td>
+                    <td className="p-3.5 whitespace-nowrap font-semibold">{row.highestPlacement || '—'}</td>
+                    <td className="p-3.5 whitespace-nowrap">{row.exams.join(', ')}</td>
+                    <td className="p-3.5 whitespace-nowrap">
+                      {row.sourceUrl ? (
+                        <a href={row.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">
+                          {row.sourceLabel}
+                        </a>
+                      ) : (
+                        <span className="text-slate-500">source pending</span>
+                      )}
+                    </td>
+                    <td className="p-3.5 whitespace-nowrap font-mono text-[11px] text-slate-500">
+                      {row.asOfDate || homeData.lastUpdated}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
 
       {/* 2. Browse by Field & Stream ("Where to start") */}
       <College4SureStreamGrid />

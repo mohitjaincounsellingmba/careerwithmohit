@@ -36,7 +36,8 @@ const WHY_ITEMS: WhyItem[] = [
   },
   {
     title: "Direct 1-on-1 on Google Meet",
-    desc: "Stuck between three offers? A generic spreadsheet won't solve it. Talk 1-on-1 with Mohit Jain (IIM Bangalore & FMS Delhi credentials).",
+    // TODO: Owner to confirm exact verified credential wording
+    desc: "Stuck between three offers? A generic spreadsheet won't solve it. Talk 1-on-1 with Mohit Jain for data-backed B-school shortlisting.",
     icon: PhoneCall,
     accent: "#0EA5E9",
     accentBg: "rgba(14, 165, 233, 0.12)",

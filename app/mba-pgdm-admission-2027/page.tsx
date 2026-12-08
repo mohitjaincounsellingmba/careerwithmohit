@@ -158,7 +158,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Are all 67+ listed B-Schools approved by AICTE or UGC?',
-    a: 'Yes, 100% of the institutions listed on this portal across Delhi NCR, Gurgaon, Pune, Mumbai, Bangalore, Dehradun, and Jaipur / Rajasthan are approved by AICTE (All India Council for Technical Education) or UGC (University Grants Commission), Government of India.',
+    a: 'The featured B-Schools listed across Delhi NCR, Gurgaon, Pune, Mumbai, Bangalore, Dehradun, and Jaipur / Rajasthan hold AICTE approval or UGC recognition; confirm current-cycle approvals on the AICTE/UGC portals.',
   },
   {
     q: 'What is the average PGDM and MBA fee structure across major cities for 2027?',

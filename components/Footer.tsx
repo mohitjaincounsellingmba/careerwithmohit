@@ -166,19 +166,19 @@ export function Footer() {
                 Need Guidance on Top MBA &amp; PGDM Admissions?
               </h2>
               <p className="text-slate-300 text-sm sm:text-base font-normal max-w-2xl leading-relaxed">
-                Get an unbiased college shortlist (Dream, Target, Safe), form combo discounts, and 1-on-1 interview strategy with <strong className="text-white font-semibold">Mohit Jain</strong>.
+                Get a data-backed college shortlist (Dream, Target, Safe), form combo discounts, and 1-on-1 interview strategy with <strong className="text-white font-semibold">Mohit Jain</strong>.
               </p>
               
               {/* Trust highlights */}
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-1 text-xs text-slate-300">
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> Verified Placement Audits
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> Primary-Sourced Fee &amp; Placement Audits
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> Save ₹5,000+ on Applications
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> Save on Eligible Applications
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> IIM-B &amp; FMS Certified Mentor
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> 1-on-1 MBA Admissions Mentorship
                 </span>
               </div>
             </div>
@@ -217,14 +217,15 @@ export function Footer() {
             <div className="flex flex-col gap-3">
               <Logo variant="footer" size="lg" showTagline={true} />
               <p className="text-slate-400 text-sm font-normal leading-relaxed pr-4">
-                India's trusted higher-education counselling and MBA/PGDM discovery portal. Transparent fee audits, CBT mock engines, and certified admissions mentorship.
+                India&apos;s higher-education counselling and MBA/PGDM discovery portal. Transparent fee audits, CBT mock engines, and 1-on-1 admissions mentorship.
               </p>
             </div>
 
             {/* Mentor Credential Pill */}
+            {/* TODO: Owner to confirm exact verified credential wording */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white/[0.04] border border-white/10 text-xs font-medium text-slate-300">
               <GraduationCap className="w-4 h-4 text-amber-400 shrink-0" />
-              <span>IIM Bangalore &amp; FMS Certified Mentorship</span>
+              <span>Data-Driven MBA &amp; PGDM Admissions Mentorship</span>
             </div>
 
             {/* Direct Helpline & Physical Address Links */}
@@ -247,11 +248,12 @@ export function Footer() {
                 </div>
                 <span className="font-medium">info@careerwithmohit.online</span>
               </a>
+              {/* TODO: Owner to confirm a single physical office address before adding to LocalBusiness schema */}
               <address className="not-italic flex items-start gap-2.5 text-slate-400 text-xs pt-1">
                 <div className="w-7 h-7 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center shrink-0 mt-0.5">
                   <MapPin size={13} className="text-blue-400" />
                 </div>
-                <span className="leading-snug">Connaught Place / South Extension, New Delhi, Delhi 110001, India</span>
+                <span className="leading-snug">New Delhi, Delhi NCR, India (Address confirmation pending)</span>
               </address>
             </div>
 
@@ -383,11 +385,15 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Sub-footer Brand Statement */}
+      {/* Sub-footer Brand Statement & Referral Disclosure */}
       <div className="w-full bg-[#02050A] border-t border-white/5 py-3 relative z-10 text-center">
-        <div className="max-w-7xl mx-auto px-6">
-          <p className="text-[11px] font-medium tracking-wide text-slate-400">
-            India's Strategic Higher Education &amp; Admissions Intelligence Platform • Mentoring Ambitious Students Nationwide
+        <div className="max-w-7xl mx-auto px-6 space-y-1">
+          {/* TODO: Owner to confirm exact affiliate/referral disclosure wording */}
+          <p className="text-[11px] font-normal text-slate-400">
+            Disclosure: Some application links or discount codes may earn us a referral fee; this does not change our college data or recommendations.
+          </p>
+          <p className="text-[11px] font-medium tracking-wide text-slate-500">
+            India&apos;s Higher Education &amp; Admissions Intelligence Platform • Mentoring Students Nationwide
           </p>
         </div>
       </div>

@@ -4,7 +4,7 @@ import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
   title: "Book Free 1-on-1 MBA Counselling with Mohit Jain (Google Meet)",
-  description: "Schedule a free 30-min 1-on-1 video counselling session with Mohit Jain (IIM-B & FMS certified). Live B-school cutoffs, direct admission & profile evaluation.",
+  description: "Schedule a free 30-min 1-on-1 video counselling session with Mohit Jain. Live B-school cutoffs, admission strategy & profile evaluation.",
   keywords: [
     "book face to face MBA counselling",
     "google meet MBA counselling",

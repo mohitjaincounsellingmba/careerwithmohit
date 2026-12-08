@@ -509,7 +509,7 @@ export function CatCollegeCutoffMatcher() {
             <span>Need Profile Evaluation for IIM Shortlisting (CS Score)?</span>
           </p>
           <p className="text-xs text-amber-900 font-medium">
-            Mohit Jain (IIM-B & FMS Certified) evaluates your Composite Score (10th, 12th, graduation %, work experience, gender/academic diversity, and CAT score).
+            Mohit Jain evaluates your Composite Score (10th, 12th, graduation %, work experience, gender/academic diversity, and CAT score).
           </p>
         </div>
 

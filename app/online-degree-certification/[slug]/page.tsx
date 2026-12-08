@@ -130,7 +130,7 @@ const COURSE_MAP: Record<string, CourseConfig> = {
     h1: 'Online MA in English Colleges in India 2027',
     aboutText: 'An Online MA in English Literature is one of the most flexible postgraduate humanities degrees in India. Covering British literature, American poetry, postcolonial theory, linguistics, and cultural studies, it is tailored for educators, content creators, UPSC aspirants, and communication specialists.',
     faqs: [
-      { q: 'Is an Online MA in English valid for UGC-NET & Assistant Professor exams?', a: 'Yes, 100%. Under UGC Regulations 2020, online MA degrees from UGC-DEB recognized institutions are identical to regular classroom degrees and valid for UGC NET, SET, and PhD admissions.' },
+      { q: 'Is an Online MA in English valid for UGC-NET & Assistant Professor exams?', a: 'Under Regulation 22 of the UGC (ODL & Online Programmes) Regulations, 2020 (https://deb.ugc.ac.in/), online MA degrees from UGC-DEB entitled institutions are treated as equivalent to regular classroom degrees for UGC NET, SET, and PhD admissions, subject to university norms.' },
       { q: 'What is the fee structure for an Online MA in English in India?', a: 'Fees range from ₹20,000 (Jamia Millia Islamia Online) up to ₹1,00,000–₹1,20,000 (Amity Online, Jain Online, LPU Online) for the complete 2-year course.' }
     ]
   },

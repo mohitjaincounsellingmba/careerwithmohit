@@ -81,7 +81,7 @@ export function PortalQuickTools() {
       badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
       icon: Video,
       iconColor: "text-indigo-600 bg-indigo-50 border-indigo-200",
-      description: "Schedule a free 30-minute face-to-face video consultation directly with Mohit Jain (certified by IIM Bangalore & FMS Delhi).",
+      description: "Schedule a free 30-minute face-to-face video consultation directly with Mohit Jain for B-school shortlisting and ROI evaluation.",
       features: ["Profile Strength Audit", "Personalized B-School Shortlist", "GD-PI & Direct Admissions Strategy"],
       cta: "Book Free Slot",
       href: "/book-session/",

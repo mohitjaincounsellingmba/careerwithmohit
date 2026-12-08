@@ -583,7 +583,7 @@ export default function MBAInterviewProcessSection() {
           
           <div className="flex items-center gap-2 px-4 py-2 bg-slate-100 rounded-xl text-xs font-semibold text-slate-700 border border-slate-200">
             <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>Verified by IIM / Top B-School Alumni</span>
+            <span>Compiled from Official Admission Guidelines</span>
           </div>
         </div>
       </div>

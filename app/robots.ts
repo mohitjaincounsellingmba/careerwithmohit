@@ -11,7 +11,9 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/private/', '/admin/', '/api/'],
       },
       {
-        // Explicitly allow AI Search Engines, major crawlers & SEO indexers
+        // Explicitly allow AI search/answer crawlers & SEO indexers.
+        // TODO: Confirm whether owner wants AI training crawlers (GPTBot, ClaudeBot, Google-Extended, CCBot) enabled;
+        // also check Cloudflare Dashboard -> Security -> Bots ("Block AI Bots" / Bot Fight Mode) as it can override robots.txt.
         userAgent: [
           'Googlebot',
           'Googlebot-Image',

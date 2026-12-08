@@ -23,19 +23,22 @@ import {
 } from 'lucide-react';
 import { JsonLd } from "@/components/JsonLd";
 import { FounderFaq } from '@/components/FounderFaq';
+import { MentorAvatar } from '@/components/MentorAvatar';
 import { getPersonSchema } from '@/lib/schema';
+import { COLLEGES_LAST_UPDATED } from '@/lib/collegeStats';
 
 export const metadata: Metadata = {
   title: "About Mohit Jain: MBA Admissions Strategist",
-  description: "Meet Mohit Jain — Founder of CareerWithMohit, IIM Bangalore & FMS Delhi certified in Digital Marketing. Uncompromised, ROI-first career guidance and MBA admissions consulting.",
+  // TODO: Owner to confirm exact verified academic/executive credentials before adding institution names here.
+  description: "Meet Mohit Jain — Founder of CareerWithMohit, MBA & PGDM admissions strategist. ROI-first career guidance, entrance exam prep, and college shortlisting.",
   alternates: {
     canonical: "https://www.careerwithmohit.online/about/",
   },
   openGraph: {
     title: "About Mohit Jain | Founder & Chief MBA Admissions Strategist",
-    description: "Learn about Mohit Jain's journey from Accenture & Doubtnut to IIM Bangalore & FMS Delhi digital marketing certifications and building India's student-first admissions advisory.",
+    description: "Learn about Mohit Jain's background, data verification methodology, and ROI-focused MBA & PGDM admissions advisory.",
     type: "profile",
-    url: "/about",
+    url: "/about/",
     siteName: "CareerWithMohit",
     images: [
       {
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "About Mohit Jain | Founder & Chief MBA Admissions Strategist",
-    description: "Learn about Mohit Jain's journey from Accenture & Doubtnut to IIM Bangalore & FMS Delhi digital marketing certifications and uncompromised career guidance.",
+    description: "Learn about Mohit Jain's background, data verification methodology, and ROI-focused MBA & PGDM admissions advisory.",
     images: ["https://www.careerwithmohit.online/og-image.webp"],
   },
 };
@@ -62,41 +65,24 @@ const STATS = [
 ];
 
 const CREDENTIALS = [
+  // TODO: Owner to confirm exact certificate titles, completion dates, and verifiable credential URLs before restoring institutional names.
   {
-    institution: "IIM Bangalore",
-    title: "Digital Marketing & Strategy",
-    badge: "Executive Credential",
-    desc: "Advanced executive certification in digital marketing, consumer behaviour, performance strategy, and growth analytics from India's #1 business school.",
+    institution: "Academic & Executive Credentials [TODO: Confirm]",
+    title: "Digital Marketing & Strategy Training",
+    badge: "Pending Certificate Verification",
+    desc: "Placeholder for verified executive training details. Owner to supply exact program name, year, and credential verification link.",
     color: "bg-blue-600",
     textColor: "text-blue-700",
     bgLight: "bg-blue-50"
   },
   {
-    institution: "FMS Delhi",
-    title: "Digital Marketing & Management",
-    badge: "Executive Credential",
-    desc: "Executive certification in digital marketing strategy, brand architecture, competitive positioning, and consumer acquisition from Faculty of Management Studies (FMS Delhi).",
-    color: "bg-red-600",
-    textColor: "text-red-700",
-    bgLight: "bg-red-50"
-  },
-  {
-    institution: "Six Sigma Institute",
-    title: "Six Sigma Yellow & White Belt",
-    badge: "Process Quality Certified",
-    desc: "Operational frameworks applied directly to streamline application screening, profile optimization, and GD-PI performance.",
+    institution: "Process & Quality Frameworks [TODO: Confirm]",
+    title: "Six Sigma & Quantitative Analysis",
+    badge: "Operations & Data",
+    desc: "Structured process frameworks applied to application screening, profile optimization, and ROI modeling.",
     color: "bg-emerald-600",
     textColor: "text-emerald-700",
     bgLight: "bg-emerald-50"
-  },
-  {
-    institution: "Quantitative Analytics",
-    title: "Business Analytics & Advanced Excel",
-    badge: "Data Modeling Expert",
-    desc: "Quantitative predictive modeling for accurate CAT score-to-percentile forecasting, cut-off simulations, and B-school ROI.",
-    color: "bg-amber-600",
-    textColor: "text-amber-700",
-    bgLight: "bg-amber-50"
   },
 ];
 
@@ -109,8 +95,8 @@ const ADVISORY_PRINCIPLES = [
   },
   {
     number: "02",
-    title: "Zero College Commission Bias",
-    description: "Most consultancies push colleges that pay them the biggest referral checks. CareerWithMohit operates on uncompromised integrity—our allegiance is 100% with the student.",
+    title: "Transparent Referral Disclosure",
+    description: "Some application form links or discount vouchers may earn us an institutional referral fee; we disclose this upfront and keep college fees, cutoffs, and placement tables sourced from official disclosures.",
     icon: ShieldCheck
   },
   {
@@ -152,9 +138,9 @@ const TIMELINE = [
   },
   {
     year: "2022 - 2023",
-    badge: "Executive Certifications",
-    title: "IIM Bangalore & FMS Delhi Certifications",
-    description: "Earned prestigious credentials from IIM Bangalore and FMS Delhi certified in Digital Marketing & Strategic Management, coupled with Six Sigma Yellow/White Belts and Business Analytics credentials.",
+    badge: "Executive Training [TODO: Confirm]",
+    title: "Executive Marketing & Analytics Training",
+    description: "Completed executive training in digital marketing, strategy, and quantitative analytics. (TODO: Owner to confirm exact program titles and certificate links.)",
     icon: Award,
     color: "bg-emerald-500"
   },
@@ -273,7 +259,7 @@ export default function AboutPage() {
               Founder &amp; Lead Strategist
             </span>
             <span className="inline-block px-3.5 py-1.5 rounded-full bg-amber-400/20 border border-amber-300/30 text-amber-200 text-xs sm:text-sm font-semibold backdrop-blur-md">
-              🎓 IIM Bangalore &amp; FMS Delhi Certified
+              MBA &amp; PGDM Admissions Advisory · Last updated: {COLLEGES_LAST_UPDATED}
             </span>
           </div>
 
@@ -289,7 +275,7 @@ export default function AboutPage() {
               </h1>
 
               <p className="text-xl sm:text-2xl font-normal text-blue-100/90 leading-relaxed">
-                I help ambitious students and young professionals navigate <span className="text-white font-semibold underline decoration-amber-400 decoration-2 underline-offset-4">MBA, PGDM, and degree admissions</span> with radical honesty, zero commission bias, and real data.
+                I help ambitious students and young professionals navigate <span className="text-white font-semibold underline decoration-amber-400 decoration-2 underline-offset-4">MBA, PGDM, and degree admissions</span> with transparent ROI comparisons and primary-sourced data.
               </p>
 
               <p className="text-blue-200/80 text-base sm:text-lg leading-relaxed font-normal">
@@ -322,32 +308,27 @@ export default function AboutPage() {
             <div className="lg:col-span-5">
               <div className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-7 sm:p-8 shadow-2xl">
                 <div className="flex items-center gap-4 mb-6 pb-6 border-b border-white/15">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-tr from-blue-600 to-indigo-600 text-white rounded-2xl flex items-center justify-center font-display font-extrabold text-2xl sm:text-3xl shrink-0 shadow-lg shadow-blue-900/40">
-                    MJ
-                  </div>
+                  <MentorAvatar size="md" />
                   <div>
                     <h2 className="text-2xl font-bold text-white tracking-tight">Mohit Jain</h2>
-                    <p className="text-xs sm:text-sm font-medium text-blue-200 uppercase tracking-wider">Chief Mentor &amp; Founder</p>
+                    <p className="text-xs sm:text-sm font-medium text-blue-200 uppercase tracking-wider">Founder &amp; Chief Career Counsellor</p>
                     <p className="text-xs font-semibold text-amber-300 mt-1">CareerWithMohit.online</p>
                   </div>
                 </div>
 
                 <div className="space-y-3.5 mb-6 text-sm text-blue-100">
+                  {/* TODO: Owner to confirm exact verified credentials & certificate links */}
                   <div className="flex items-center gap-3">
                     <Check className="w-4 h-4 text-emerald-400 stroke-[3] shrink-0" />
-                    <span>IIM Bangalore Certified in Digital Marketing</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Check className="w-4 h-4 text-emerald-400 stroke-[3] shrink-0" />
-                    <span>FMS Delhi Certified in Digital Marketing</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <Check className="w-4 h-4 text-emerald-400 stroke-[3] shrink-0" />
-                    <span>Six Sigma Yellow &amp; White Belt Professional</span>
+                    <span>6+ Years in Admissions Consulting &amp; Career Advisory</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <Check className="w-4 h-4 text-emerald-400 stroke-[3] shrink-0" />
                     <span>Ex-Accenture (Amazon Operations) &amp; Doubtnut</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <Check className="w-4 h-4 text-emerald-400 stroke-[3] shrink-0" />
+                    <span>B-School ROI, Fee &amp; Cutoff Modeling</span>
                   </div>
                 </div>
 
@@ -425,8 +406,8 @@ export default function AboutPage() {
             <div className="pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
                 <div className="font-display font-extrabold text-xl text-slate-900">Mohit Jain</div>
-                <div className="text-sm font-medium text-slate-500">Founder &amp; Chief Admissions Strategist</div>
-                <div className="text-xs font-semibold text-blue-600 mt-0.5">IIM Bangalore &amp; FMS Delhi Certified in Digital Marketing</div>
+                <div className="text-sm font-medium text-slate-500">Founder &amp; Chief Career Counsellor</div>
+                <div className="text-xs font-semibold text-blue-600 mt-0.5">6+ Years Admissions Advisory · Ex-Accenture &amp; Doubtnut</div>
               </div>
 
               <div className="flex items-center gap-2.5">
@@ -739,6 +720,50 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* How We Verify Data Methodology Section */}
+      <section id="how-we-verify-data" className="py-20 px-4 sm:px-8 lg:px-12 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold uppercase tracking-wider text-xs mb-3 border border-emerald-200">
+              Editorial &amp; Data Methodology
+            </span>
+            <h2 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
+              How We Verify Data
+            </h2>
+            <p className="text-base text-slate-600 mt-3">
+              Every college card, fee figure, placement statistic, and exam date on CareerWithMohit is maintained in a single canonical dataset (<span className="font-mono text-xs">Last updated: {COLLEGES_LAST_UPDATED}</span>).
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-2">
+              <h3 className="font-display font-bold text-lg text-slate-900">1. NIRF &amp; Statutory Filings</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                National rankings and institutional categories are cross-checked directly against the Ministry of Education&apos;s <a href="https://www.nirfindia.org" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">NIRF India Rankings</a> portal, along with <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">UGC-DEB</a> entitlement lists for online degree programs.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-2">
+              <h3 className="font-display font-bold text-lg text-slate-900">2. Official Placement &amp; Fee Disclosures</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Tuition fees, average/median CTC, and highest package figures are sourced from official institute websites and admission prospectuses. Where a direct placement report URL has not yet been linked, it is marked transparently as <strong>&ldquo;source pending&rdquo;</strong>.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-2">
+              <h3 className="font-display font-bold text-lg text-slate-900">3. Automated Build-Time Consistency Checks</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                An automated validator checks every release so the homepage comparison HUD, top-ranked cards, directory filters, and individual college pages stay synchronized to one source of truth with zero duplicate NIRF ranks.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-2">
+              <h3 className="font-display font-bold text-lg text-slate-900">4. Referral &amp; Form Discount Transparency</h3>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Some application links or discount codes may earn CareerWithMohit an institutional referral fee. Referral relationships do not change college rankings, fees, cutoffs, or placement disclosures.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Interactive FAQ: "Ask Mohit Directly" */}
       <section className="py-20 px-4 sm:px-8 lg:px-12 bg-white border-b border-slate-200">
         <div className="max-w-4xl mx-auto">
@@ -804,7 +829,7 @@ export default function AboutPage() {
             <span>•</span>
             <span>📍 Serving Delhi NCR, Pune, Mumbai, Bangalore &amp; Pan-India</span>
             <span>•</span>
-            <span>⚡ 100% Unbiased Advisory</span>
+            <span>⚡ Transparent Data &amp; ROI Advisory</span>
           </div>
 
         </div>

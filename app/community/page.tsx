@@ -60,7 +60,7 @@ export const metadata: Metadata = {
 const COMMUNITY_FAQS = [
   {
     q: "Is it completely free to join the Telegram and WhatsApp communities?",
-    a: "Yes, 100% free forever. All daily exam questions, downloadable PDF formula compendiums, B-school cutoff alerts, and admissions updates are provided without any charge to support student prep."
+    a: "All daily exam questions, downloadable PDF formula compendiums, B-school cutoff alerts, and admissions updates in our student community are provided free of charge."
   },
   {
     q: "What is the difference between the WhatsApp Community and Telegram Channel?",
