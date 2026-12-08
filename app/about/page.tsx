@@ -27,13 +27,6 @@ import { FounderFaq } from '@/components/FounderFaq';
 export const metadata: Metadata = {
   title: "About Mohit Jain: MBA Admissions Strategist",
   description: "Meet Mohit Jain — Founder of CareerWithMohit, IIM Bangalore & FMS Delhi certified in Digital Marketing. Uncompromised, ROI-first career guidance and MBA admissions consulting.",
-  keywords: [
-    "Mohit Jain", "about Mohit Jain", "CareerWithMohit founder", "expert career counsellor India",
-    "iim bangalore and fms delhi certified in digital marketing", "IIM Bangalore certified in digital marketing",
-    "FMS Delhi certified in digital marketing", "IIM Bangalore certified", "FMS Delhi certified",
-    "digital marketing certified career strategist", "MBA admission consultant Delhi NCR",
-    "MBA career counselling Delhi NCR", "best MBA career counsellor Pune", "direct MBA admission guide"
-  ],
   alternates: {
     canonical: "https://www.careerwithmohit.online/about/",
   },

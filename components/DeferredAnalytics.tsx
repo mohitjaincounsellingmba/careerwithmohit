@@ -51,12 +51,26 @@ export function DeferredAnalytics() {
   return (
     <>
       <Script
+        id="google-tag-manager"
+        strategy="lazyOnload"
+        dangerouslySetInnerHTML={{
+          __html: `
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+          `,
+        }}
+      />
+      <Script
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-NFXN63W2"
+        strategy="lazyOnload"
+      />
+      <Script
         src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-        strategy="afterInteractive"
+        strategy="lazyOnload"
       />
       <Script
         id="google-analytics-init"
-        strategy="afterInteractive"
+        strategy="lazyOnload"
         dangerouslySetInnerHTML={{
           __html: `
             window.dataLayer = window.dataLayer || [];

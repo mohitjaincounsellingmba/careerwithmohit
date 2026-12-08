@@ -47,22 +47,20 @@ export const metadata: Metadata = {
     ],
     apple: "/favicon.png",
   },
-  keywords: [
-    "career counselling", "MBA admissions 2027", "PGDM admission 2027", "B.Tech admissions 2027", "Engineering colleges Delhi NCR",
-    "CAT 2027 preparation", "Direct MBA admission 2027", "MBA specializations 2027", "ROI MBA colleges",
-    "Pune", "Delhi NCR", "Noida", "Gurgaon", "Mumbai", "Bangalore", "Jaipur",
-    "interview prep", "career roadmap 2027",
-    "BBA admission guidance 2027", "BCA college guide 2027", "online mba programs india 2027",
-    "best career counsellor in india", "top pgdm colleges delhi", "admission consultancy", "degree admission 2027"
-  ],
   authors: [{ name: "Mohit Jain" }],
-  verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || "fE7d3H-B_zJ8-nS9u2G5v-Xk4m-L0p3Q1W2E4R5T6Y7",
-    other: {
-      "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION || "B6D0F55359D960CA2DE85C38481A08D1",
-      "p:domain_verify": "4c9220342f1f166f04405394b2d6335e",
-    }
-  },
+  // TODO: Set NEXT_PUBLIC_GOOGLE_VERIFICATION from Google Search Console (or verify domain via DNS TXT record — recommended).
+  ...(process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || process.env.NEXT_PUBLIC_BING_VERIFICATION
+    ? {
+        verification: {
+          ...(process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION
+            ? { google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION }
+            : {}),
+          ...(process.env.NEXT_PUBLIC_BING_VERIFICATION
+            ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } }
+            : {}),
+        },
+      }
+    : {}),
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -81,11 +79,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@careerwithmohit",
+    creator: "@careerwithmohit",
     title: "Mohit Jain | Career Counselling & MBA Admissions Expert 2027",
     description: "Expert career guidance and MBA / PGDM admissions consulting for top-tier B-schools & 2027 admissions.",
     images: ["/og-image.webp"],
   },
-
 
   robots: {
     index: true,
@@ -100,15 +99,7 @@ export const metadata: Metadata = {
   },
   other: {
     "google-adsense-account": "ca-pub-4699585931687069",
-    "geo.region": "IN-DL",
-    "geo.placename": "New Delhi, Delhi NCR, India",
-    "geo.position": "28.6139;77.2090",
-    "ICBM": "28.6139, 77.2090",
     "content-language": "en-IN",
-    "target_country": "IN",
-    "coverage": "Pan India, Delhi NCR, Mumbai, Pune, Bangalore, Hyderabad, Jaipur, Kolkata, Chennai, Ahmedabad, Chandigarh",
-    "distribution": "Global",
-    "rating": "General"
   }
 };
 
@@ -352,22 +343,6 @@ export default function RootLayout({
   return (
     <html lang="en-IN" className={`${bricolage.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}>
       <head>
-        {/* Google Tag Manager & pre-initialized gtag queue */}
-        <script
-          id="google-tag-init"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              window.dataLayer.push({
-                'gtm.start': new Date().getTime(),
-                event: 'gtm.js'
-              });
-              window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
-            `,
-          }}
-        />
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NFXN63W2" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://api.counterapi.dev" />

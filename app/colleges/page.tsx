@@ -10,25 +10,8 @@ import { ChevronDown, Sparkles, MapPin, Building2, Award, IndianRupee, TrendingU
 export const metadata = {
   title: "Top Colleges in India 2027: Fees & Cutoffs",
   description: `Search ${TOTAL_COLLEGES_COUNT} MBA, PGDM & B.Tech colleges across India. Compare fees, 2026-27 placement reports, CAT/JEE cutoffs & NIRF rankings with Mohit Jain.`,
-  keywords: [
-    'top MBA colleges India 2027', 'best PGDM colleges India 2027', 'MBA colleges by state India',
-    'search colleges in India', 'college search engine India', 'compare MBA colleges fees placement',
-    'top engineering colleges India 2027', 'best B.Tech colleges India by state', 'best M.Tech colleges India',
-    'IIT colleges India fees placements', 'NIT colleges cutoffs JEE Main', 'IIIT colleges ranking India',
-    'B.Tech colleges Maharashtra Mumbai Pune', 'B.Tech colleges Karnataka Bangalore', 'B.Tech colleges Tamil Nadu Chennai',
-    'B.Tech colleges Telangana Hyderabad', 'B.Tech colleges Delhi NCR', 'B.Tech colleges Uttar Pradesh Kanpur',
-    'MBA colleges Maharashtra', 'MBA colleges Delhi NCR', 'MBA colleges Bangalore Karnataka',
-    'MBA fees comparison India', 'B.Tech fees comparison India', 'B-school cutoffs CAT XAT MAT CMAT',
-    'JEE Advanced cutoff 2027', 'direct admission engineering MBA 2027', 'Mohit Jain career counseling'
-  ],
   alternates: {
     canonical: "https://www.careerwithmohit.online/colleges/",
-  },
-  other: {
-    'geo.region': 'IN',
-    'geo.placename': 'India',
-    'geo.position': '28.6139;77.2090',
-    'ICBM': '28.6139, 77.2090',
   },
   openGraph: {
     title: 'Top Colleges in India 2027: Search MBA, PGDM & B.Tech Fees, Cutoffs & Placements',

@@ -1063,6 +1063,107 @@ export const GEO_MBA_HUBS: Record<string, GeoMbaHub> = {
       }
     ],
     locationKeywords: ['jaipur', 'rajasthan', 'jodhpur', 'udaipur', 'kota']
+  },
+  'greater-noida': {
+    slug: 'mba-colleges-greater-noida',
+    hubKey: 'greater-noida',
+    route: '/colleges/mba-colleges-greater-noida/',
+    cityName: 'Greater Noida',
+    stateName: 'Uttar Pradesh (Delhi NCR)',
+    tagline: 'Knowledge Park Education Corridor · High-ROI AICTE Campuses',
+    heroTitle: 'Top MBA & PGDM Colleges in Greater Noida (2027–2029): Fees, Cutoffs & Placements',
+    heroSubtitle:
+      'Compare AICTE-approved PGDM and MBA institutes in Greater Noida (Knowledge Park I–III & Yamuna Expressway) including BIMTECH, IBI, IILM, GNIOT, Lloyd, Accurate, and Sparsh Global Business School.',
+    metaTitle: 'Top MBA Colleges in Greater Noida 2027: Fees & Cutoffs',
+    metaDescription:
+      'Compare top MBA & PGDM colleges in Greater Noida for 2027–2029. Check verified fees, placement averages, CAT/MAT/CMAT cutoffs & direct admission details.',
+    keywords: [
+      'top MBA colleges in Greater Noida 2027',
+      'best PGDM colleges in Greater Noida',
+      'BIMTECH Greater Noida MBA fees',
+      'IBI Greater Noida placements',
+      'MBA colleges in Knowledge Park Greater Noida'
+    ],
+    geoCoordinates: {
+      latitude: '28.4744',
+      longitude: '77.5040',
+      region: 'IN-UP',
+      placename: 'Greater Noida, Uttar Pradesh, India'
+    },
+    stats: {
+      totalColleges: '25+ B-Schools',
+      avgPlacement: '₹5.50 - ₹11.10 LPA',
+      highestPlacement: '₹15.00 - ₹24.40 LPA',
+      feeRange: '₹2.80L - ₹14.00L',
+      topExams: ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA']
+    },
+    cutoffsTable: [
+      {
+        collegeName: 'BIMTECH, Greater Noida',
+        exam: 'CAT / XAT / CMAT / MAT',
+        cutoff: '70 - 75 %ile',
+        fee: '₹14.0 Lakhs',
+        avgPlacement: '₹11.1 LPA',
+        slug: 'bimtech-greater-noida'
+      },
+      {
+        collegeName: 'I Business Institute (IBI), Greater Noida',
+        exam: 'CAT / XAT / CMAT / MAT',
+        cutoff: '50 - 65 %ile',
+        fee: '₹7.5 Lakhs',
+        avgPlacement: '₹7.50 LPA',
+        slug: 'ibi-greater-noida'
+      },
+      {
+        collegeName: 'Sparsh Global Business School (SGBS)',
+        exam: 'CAT / XAT / MAT / CMAT',
+        cutoff: '55 - 65 %ile',
+        fee: '₹8.0 Lakhs',
+        avgPlacement: '₹7.5 LPA',
+        slug: 'sparsh-global-greater-noida'
+      },
+      {
+        collegeName: 'Accurate Institute of Management',
+        exam: 'CAT / MAT / CMAT',
+        cutoff: '50 - 60 %ile',
+        fee: '₹6.5 Lakhs',
+        avgPlacement: '₹6.5 LPA',
+        slug: 'accurate-greater-noida'
+      },
+      {
+        collegeName: 'Lloyd Business School, Greater Noida',
+        exam: 'MAT / CMAT / CAT',
+        cutoff: '50 - 60 %ile',
+        fee: '₹6.5 Lakhs',
+        avgPlacement: '₹6.0 LPA',
+        slug: 'lloyd-business-school-greater-noida'
+      }
+    ],
+    roiHighlights: [
+      {
+        title: 'Dedicated Residential Campuses in Knowledge Park',
+        description:
+          'Greater Noida offers large residential campuses with lower tuition and hostel costs compared to South Delhi and Gurugram.'
+      },
+      {
+        title: 'Noida–Greater Noida Corporate Expressway Access',
+        description:
+          'Direct Aqua Line metro connectivity to Noida Sector 62, Sector 125, and Delhi NCR corporate corridors supports corporate mentorship and summer internships.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Which is the top PGDM college in Greater Noida?',
+        answer:
+          'BIMTECH Greater Noida (#64 NIRF Management 2024) leads Greater Noida management institutes with ₹14.0 Lakhs total fee and ₹11.1 LPA average package.'
+      },
+      {
+        question: 'What are the budget MBA/PGDM options in Greater Noida under ₹8 Lakhs?',
+        answer:
+          'Budget options in Greater Noida include I Business Institute (₹7.5 Lakhs, ₹7.50 LPA avg), Accurate Institute of Management (₹6.5 Lakhs, ₹6.5 LPA avg), and Lloyd Business School (₹6.5 Lakhs, ₹6.0 LPA avg).'
+      }
+    ],
+    locationKeywords: ['greater noida', 'greater-noida', 'knowledge park']
   }
 };
 

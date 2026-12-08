@@ -12,7 +12,7 @@ export function College4SureSeoLinks() {
     { name: "👑 MBA Colleges in Jaipur", href: "/colleges/mba-colleges-jaipur/" },
     { name: "🪁 MBA Colleges in Ahmedabad", href: "/colleges/mba-colleges-ahmedabad/" },
     { name: "🌉 MBA Colleges in Kolkata", href: "/colleges/mba-colleges-kolkata/" },
-    { name: "🏎️ MBA Colleges in Noida & Greater Noida", href: "/colleges/mba-colleges-delhi-ncr/" },
+    { name: "🏎️ MBA Colleges in Greater Noida", href: "/colleges/mba-colleges-greater-noida/" },
     { name: "🏙️ Top Engineering Colleges in Delhi", href: "/colleges/top-engineering-colleges-in-delhi/" },
   ];
 

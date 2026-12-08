@@ -20,7 +20,7 @@ const CITIES = [
   { name: "Bangalore", symbol: "💻", landmark: "Silicon Valley", href: "/colleges/mba-colleges-bangalore/" },
   { name: "Kolkata", symbol: "🌉", landmark: "Howrah Bridge", href: "/colleges/mba-colleges-kolkata/" },
   { name: "Jaipur", symbol: "👑", landmark: "Hawa Mahal", href: "/colleges/mba-colleges-jaipur/" },
-  { name: "Greater Noida", symbol: "🏎️", landmark: "Buddh Circuit", href: "/colleges/mba-colleges-delhi-ncr/" },
+  { name: "Greater Noida", symbol: "🏎️", landmark: "Buddh Circuit", href: "/colleges/mba-colleges-greater-noida/" },
   { name: "Faridabad", symbol: "🏭", landmark: "Surajkund Hub", href: "/colleges/mba-colleges-delhi-ncr/" },
   { name: "Gurgaon", symbol: "🏙️", landmark: "Cyber Hub", href: "/colleges/mba-colleges-delhi-ncr/" },
   { name: "Dehradun", symbol: "🏔️", landmark: "Doon Valley", href: "/colleges/#location=Dehradun" },

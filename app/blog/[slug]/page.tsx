@@ -578,12 +578,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     ogImageUrl = `https://www.careerwithmohit.online${ogImageUrl}`;
   }
 
-  const geoResult = detectGeoFocus(postData.title || "", postData.content || "", postData.keywords || [], (postData as any).location);
-
-  const postKeywords = geoResult.hasGeo
-    ? [...cleanedKeywords, ...geoResult.keywords, "Mohit Jain"]
-    : [...cleanedKeywords, "Career Counselling India", "Mohit Jain"];
-
   const otherMeta: Record<string, string> = {
     "citation_title": cleanedTitle,
     "citation_author": "Mohit Jain",
@@ -592,18 +586,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     "citation_publisher": "CareerWithMohit",
   };
 
-  if (geoResult.hasGeo && geoResult.placename) {
-    otherMeta["geo.region"] = geoResult.regionCode;
-    otherMeta["geo.placename"] = geoResult.placename;
-    otherMeta["geo.position"] = geoResult.position;
-    otherMeta["ICBM"] = geoResult.position.replace(';', ', ');
-    otherMeta["coverage"] = geoResult.placename;
-  }
-
   return {
     title: postTitle.length > 52 ? { absolute: postTitle } : postTitle,
     description: postDescription,
-    keywords: postKeywords,
     openGraph: {
       title: postTitle,
       description: postDescription,

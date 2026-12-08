@@ -1,4 +1,5 @@
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { College4SureScrollProgress } from "@/components/College4SureScrollProgress";
@@ -7,16 +8,27 @@ import { College4SureStreamGrid } from "@/components/College4SureStreamGrid";
 import { College4SureOffersBand } from "@/components/College4SureOffersBand";
 import { College4SureCollegeGrid } from "@/components/College4SureCollegeGrid";
 import { College4SureWhyGrid } from "@/components/College4SureWhyGrid";
-import { College4SureReviewsMarquee } from "@/components/College4SureReviewsMarquee";
 import { College4SureCtaBanner } from "@/components/College4SureCtaBanner";
 import { College4SureSeoLinks } from "@/components/College4SureSeoLinks";
-import { HomeCollegeExplorer } from "@/components/HomeCollegeExplorer";
-import { HomeInquirySection } from "@/components/HomeInquirySection";
-import { ExamTrackerSection } from "@/components/ExamTrackerSection";
-import { InteractiveRoiCalculator } from "@/components/InteractiveRoiCalculator";
-import HomeMockTestSlider from "@/components/HomeMockTestSlider";
 import { getHomeCollegeData } from "@/lib/homeCollegeData";
 import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
+
+const HomeCollegeExplorer = dynamic(
+  () => import("@/components/HomeCollegeExplorer").then((m) => m.HomeCollegeExplorer)
+);
+const InteractiveRoiCalculator = dynamic(
+  () => import("@/components/InteractiveRoiCalculator").then((m) => m.InteractiveRoiCalculator)
+);
+const HomeMockTestSlider = dynamic(() => import("@/components/HomeMockTestSlider"));
+const ExamTrackerSection = dynamic(
+  () => import("@/components/ExamTrackerSection").then((m) => m.ExamTrackerSection)
+);
+const College4SureReviewsMarquee = dynamic(
+  () => import("@/components/College4SureReviewsMarquee").then((m) => m.College4SureReviewsMarquee)
+);
+const HomeInquirySection = dynamic(
+  () => import("@/components/HomeInquirySection").then((m) => m.HomeInquirySection)
+);
 
 const HOME_FAQS = [
   {

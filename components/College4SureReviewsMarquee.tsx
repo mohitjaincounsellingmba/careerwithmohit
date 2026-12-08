@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import { Star } from "lucide-react";
 
 interface Review {
@@ -63,6 +64,12 @@ const REVIEWS: Review[] = [
 ];
 
 export function College4SureReviewsMarquee() {
+  const [hasHydrated, setHasHydrated] = useState(false);
+
+  useEffect(() => {
+    setHasHydrated(true);
+  }, []);
+
   return (
     <section className="py-16 sm:py-24 bg-[#F1F5F9]/80 border-b border-[#061124]/10 overflow-hidden">
       <div className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 mb-10">
@@ -145,8 +152,8 @@ export function College4SureReviewsMarquee() {
             </figure>
           ))}
 
-          {/* Second loop for seamless infinite slide */}
-          {REVIEWS.map((rev, idx) => (
+          {/* Second loop for seamless infinite slide (client-side only to avoid duplicate HTML) */}
+          {hasHydrated && REVIEWS.map((rev, idx) => (
             <figure
               key={`r2-${idx}`}
               aria-hidden="true"

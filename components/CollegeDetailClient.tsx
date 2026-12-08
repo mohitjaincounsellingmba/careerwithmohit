@@ -389,6 +389,8 @@ export function CollegeDetailClient({ college, similarColleges = [] }: { college
             <img 
               src={getCollegeCampusImage(college)} 
               alt={`${college.name} campus architecture and grounds`}
+              width={1200}
+              height={400}
               className="w-full h-full object-cover"
               loading="eager"
             />

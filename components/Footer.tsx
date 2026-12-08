@@ -70,7 +70,7 @@ export function Footer() {
       { name: 'High ROI B-Schools (< ₹10 Lakhs)', href: '/colleges/' },
       { name: 'Online Degrees & Certifications Hub', href: '/online-degree-certification/' },
       { name: 'Direct MBA Admission Guide', href: '/blog/direct-mba-pgdm-admission-2027-2029-management-quota-guide/' },
-      { name: 'Study Abroad & Global MBA', href: '/inquiry/' },
+      { name: 'Study Abroad & Global MBA', href: '/abroad-education/' },
     ],
     tools: [
       { name: 'Free CBT Mock Test Hub', href: '/mock-tests/', badge: 'Free' },

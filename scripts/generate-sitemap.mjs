@@ -4,7 +4,16 @@ import path from 'path';
 console.log('🗺️ Generating unified, 100% indexable production sitemap...');
 
 const BASE_URL = 'https://www.careerwithmohit.online';
-const STATIC_BASELINE = '2026-11-20T00:00:00.000Z';
+let STATIC_BASELINE = '2026-12-09T00:00:00.000Z';
+try {
+  const statsPath = path.join(process.cwd(), 'data', 'generated-college-stats.json');
+  if (fs.existsSync(statsPath)) {
+    const stats = JSON.parse(fs.readFileSync(statsPath, 'utf8'));
+    if (stats.lastUpdated) {
+      STATIC_BASELINE = new Date(stats.lastUpdated).toISOString();
+    }
+  }
+} catch {}
 const MAX_URLS_PER_SITEMAP = 50000;
 
 // 1. Load all redirect sources from functions/_middleware.ts & public/_redirects
@@ -73,7 +82,17 @@ if (fs.existsSync(collegesDir)) {
     if (!file.endsWith('.md')) continue;
     const slug = file.replace(/\.md$/, '');
     try {
-      const stat = fs.statSync(path.join(collegesDir, file));
+      const fullPath = path.join(collegesDir, file);
+      const content = fs.readFileSync(fullPath, 'utf8');
+      const dateMatch = content.match(/^lastUpdated:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
+      if (dateMatch) {
+        const parsed = new Date(dateMatch[1]);
+        if (!Number.isNaN(parsed.getTime())) {
+          collegeLastmod.set(slug.toLowerCase(), parsed.toISOString());
+          continue;
+        }
+      }
+      const stat = fs.statSync(fullPath);
       collegeLastmod.set(slug.toLowerCase(), stat.mtime.toISOString());
     } catch {}
   }

@@ -182,13 +182,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description = (lastSpace > 120 ? truncated.slice(0, lastSpace) : truncated) + "...";
   }
 
-  const keywords = getCategoryKeywords(college);
-  const geoInfo = getCollegeGeo(college.location);
-
   return {
     title: title.length > 52 ? { absolute: title } : title,
     description,
-    keywords: [...keywords, `${college.location} Colleges`, "MBA Admissions 2027", "Direct Admission India"],
     alternates: {
       canonical: `https://www.careerwithmohit.online/colleges/${slug}/`,
     },
@@ -213,13 +209,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       description,
       images: ["https://www.careerwithmohit.online/og-image.webp"],
     },
-    other: {
-      "geo.region": geoInfo.regionCode,
-      "geo.placename": geoInfo.placename,
-      "geo.position": geoInfo.position,
-      "ICBM": geoInfo.position.replace(';', ', '),
-      "coverage": geoInfo.placename
-    }
   };
 }
 

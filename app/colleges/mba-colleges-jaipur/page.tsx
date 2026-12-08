@@ -8,7 +8,6 @@ const hub = GEO_MBA_HUBS['jaipur'];
 export const metadata: Metadata = {
   title: hub.metaTitle,
   description: hub.metaDescription,
-  keywords: hub.keywords,
   alternates: {
     canonical: `https://www.careerwithmohit.online${hub.route}`,
   },
@@ -26,12 +25,6 @@ export const metadata: Metadata = {
     title: hub.metaTitle,
     description: hub.metaDescription,
     images: ['/og-image.webp'],
-  },
-  other: {
-    'geo.region': hub.geoCoordinates.region,
-    'geo.placename': hub.geoCoordinates.placename,
-    'geo.position': `${hub.geoCoordinates.latitude};${hub.geoCoordinates.longitude}`,
-    ICBM: `${hub.geoCoordinates.latitude}, ${hub.geoCoordinates.longitude}`,
   },
 };
 

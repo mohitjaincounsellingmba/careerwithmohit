@@ -85,13 +85,6 @@ export const metadata: Metadata = {
     images: ["/og-image.webp"],
   },
   other: {
-    "geo.region": "IN-DL",
-    "geo.placename":
-      "New Delhi, Delhi NCR, Mumbai, Pune, Bengaluru, Hyderabad, Kolkata, Ahmedabad, India",
-    "geo.position": "28.6139;77.2090",
-    ICBM: "28.6139, 77.2090",
-    "DC.coverage":
-      "India, Mumbai, Pune, Delhi NCR, Bengaluru, Hyderabad, Kolkata, Ahmedabad",
     robots:
       "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   },
