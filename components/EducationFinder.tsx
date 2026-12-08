@@ -196,7 +196,7 @@ export function EducationFinder() {
       if (inPageExplorer && !searchQuery.trim() && !selectedLocation && !selectedBudget) {
         inPageExplorer.scrollIntoView({ behavior: "smooth" });
       } else {
-        router.push(`/colleges${queryString ? `?${queryString}` : ""}`);
+        router.push(`/colleges/${queryString ? `#${queryString}` : ""}`);
       }
     } else if (activeTab === "online") {
       router.push("/online-degree-certification/");

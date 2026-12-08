@@ -11,9 +11,9 @@ export default function HomeSearch() {
   const handleHomeSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (homeSearch.trim()) {
-      router.push(`/colleges?search=${encodeURIComponent(homeSearch.trim())}`);
+      router.push(`/colleges/#search=${encodeURIComponent(homeSearch.trim())}`);
     } else {
-      router.push("/colleges");
+      router.push("/colleges/");
     }
   };
 

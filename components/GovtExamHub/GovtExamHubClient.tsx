@@ -31,7 +31,7 @@ export function GovtExamHubClient({ exams }: { exams: ExamConfig[] }) {
 
   const startTest = () => {
     if (selectedExam) {
-      router.push(`/tools/mock-test/${selectedExam.slug}?set=${selectedSet}`);
+      router.push(`/tools/mock-test/${selectedExam.slug}/`);
     }
   };
 

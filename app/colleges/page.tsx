@@ -60,12 +60,12 @@ export default function CollegesPage() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "CareerWithMohit College Search Portal",
-    "url": "https://www.careerwithmohit.online/colleges",
+    "url": "https://www.careerwithmohit.online/colleges/",
     "potentialAction": {
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://www.careerwithmohit.online/colleges?search={search_term_string}"
+        "urlTemplate": "https://www.careerwithmohit.online/colleges/?search={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     }
@@ -80,7 +80,7 @@ export default function CollegesPage() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.careerwithmohit.online"
+        "item": "https://www.careerwithmohit.online/"
       },
       {
         "@type": "ListItem",

@@ -54,7 +54,7 @@ export function SearchResults({
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchInput.trim()) {
-      router.push(`/search?q=${encodeURIComponent(searchInput.trim())}`);
+      router.push(`/search/?q=${encodeURIComponent(searchInput.trim())}`);
     }
   };
 
@@ -181,7 +181,7 @@ export function SearchResults({
                 <span>Colleges &amp; Institutes ({matchedColleges.length})</span>
               </h2>
               <Link
-                href={`/colleges?search=${encodeURIComponent(query)}`}
+                href={`/colleges/#search=${encodeURIComponent(query)}`}
                 className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1"
               >
                 <span>View with filters</span>

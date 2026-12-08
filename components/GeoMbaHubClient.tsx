@@ -86,7 +86,7 @@ export function GeoMbaHubClient({ hub, colleges }: GeoMbaHubClientProps) {
   const handleClearAllCompare = () => setComparedColleges([]);
   const handleCompareNow = () => {
     const slugsStr = comparedColleges.map((c) => c.slug).join(",");
-    router.push(`/colleges/compare?slugs=${slugsStr}`);
+    router.push(`/colleges/compare/#slugs=${slugsStr}`);
   };
 
   // Helper for numeric fee calculation

@@ -104,7 +104,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      router.push(`/colleges?search=${encodeURIComponent(searchQuery.trim())}`);
+      router.push(`/colleges/#search=${encodeURIComponent(searchQuery.trim())}`);
       setShowSuggestions(false);
     }
   };
@@ -163,7 +163,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
   const handleCompareClick = () => {
     if (comparedColleges.length < 2) return;
     const slugs = comparedColleges.map((c) => c.slug).join(',');
-    router.push(`/colleges/compare?slugs=${slugs}`);
+    router.push(`/colleges/compare/#slugs=${slugs}`);
   };
 
   // --- Predictor Active Tab ---
@@ -308,7 +308,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
                       {suggestions.cities.map((city) => (
                         <Link
                           key={city}
-                          href={`/colleges?search=${encodeURIComponent(city)}`}
+                          href={`/colleges/#search=${encodeURIComponent(city)}`}
                           onClick={() => setShowSuggestions(false)}
                           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-blue-400 text-xs font-semibold text-slate-700 hover:text-blue-600 transition-all shadow-sm"
                         >
@@ -330,7 +330,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
                       {suggestions.courses.map((course) => (
                         <Link
                           key={course}
-                          href={`/colleges?search=${encodeURIComponent(course)}`}
+                          href={`/colleges/#search=${encodeURIComponent(course)}`}
                           onClick={() => setShowSuggestions(false)}
                           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50/80 border border-blue-100 hover:border-blue-300 text-xs font-semibold text-blue-700 transition-all"
                         >
@@ -350,8 +350,8 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
             <span className="text-xs text-slate-300 font-medium mr-1">Trending:</span>
             {[
               { label: 'Top 20 IIMs', href: '/top-tier-mba-colleges/' },
-              { label: 'Delhi NCR B-Schools', href: '/colleges/?search=Delhi' },
-              { label: 'Pune Tier-1 PGDM', href: '/colleges/?search=Pune' },
+              { label: 'Delhi NCR B-Schools', href: '/colleges/mba-colleges-delhi-ncr/' },
+              { label: 'Pune Tier-1 PGDM', href: '/colleges/mba-colleges-pune/' },
               { label: 'Budget < ₹10L', href: '/colleges/' },
               { label: 'Direct Admissions', href: '/inquiry/' },
               { label: 'Online MBA 2027', href: '/online-degree-certification/' },
@@ -393,7 +393,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {/* MBA / PGDM */}
           <Link
-            href="/colleges/?category=Management"
+            href="/colleges/#category=Management"
             className="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-blue-300 transition-all flex flex-col justify-between"
           >
             <div>
@@ -420,7 +420,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
 
           {/* Engineering (B.Tech) */}
           <Link
-            href="/colleges/?category=Engineering"
+            href="/colleges/#category=Engineering"
             className="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-indigo-300 transition-all flex flex-col justify-between"
           >
             <div>
@@ -447,7 +447,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
 
           {/* Undergrad UG */}
           <Link
-            href="/colleges/?category=UG%20Courses"
+            href="/colleges/#category=UG%20Courses"
             className="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col justify-between"
           >
             <div>
@@ -707,12 +707,12 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
           {[
-            { name: 'Delhi NCR', count: '45+ Campuses', tag: 'Top ROI', href: '/colleges/?search=Delhi' },
-            { name: 'Pune', count: '32+ Campuses', tag: 'Oxford of East', href: '/colleges/?search=Pune' },
-            { name: 'Bangalore', count: '38+ Campuses', tag: 'Tech Hub', href: '/colleges/?search=Bangalore' },
-            { name: 'Mumbai', count: '24+ Campuses', tag: 'Finance Capital', href: '/colleges/?search=Mumbai' },
-            { name: 'Noida', count: '28+ Campuses', tag: 'Corporate Belt', href: '/colleges/?search=Noida' },
-            { name: 'Jaipur', count: '16+ Campuses', tag: 'Heritage Hub', href: '/colleges/?search=Jaipur' },
+            { name: 'Delhi NCR', count: '45+ Campuses', tag: 'Top ROI', href: '/colleges/mba-colleges-delhi-ncr/' },
+            { name: 'Pune', count: '32+ Campuses', tag: 'Oxford of East', href: '/colleges/mba-colleges-pune/' },
+            { name: 'Bangalore', count: '38+ Campuses', tag: 'Tech Hub', href: '/colleges/mba-colleges-bangalore/' },
+            { name: 'Mumbai', count: '24+ Campuses', tag: 'Finance Capital', href: '/colleges/mba-colleges-mumbai/' },
+            { name: 'Noida', count: '28+ Campuses', tag: 'Corporate Belt', href: '/colleges/mba-colleges-delhi-ncr/' },
+            { name: 'Jaipur', count: '16+ Campuses', tag: 'Heritage Hub', href: '/colleges/mba-colleges-jaipur/' },
           ].map((hub) => (
             <Link
               key={hub.name}
@@ -839,7 +839,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
                   View Details
                 </Link>
                 <Link
-                  href={`/inquiry?college=${encodeURIComponent(college.name)}`}
+                  href="/inquiry/"
                   className="flex-1 text-center py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-xs font-bold text-white transition-all shadow-sm"
                 >
                   Enquire Now

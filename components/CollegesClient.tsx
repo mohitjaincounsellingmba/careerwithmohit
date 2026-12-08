@@ -281,14 +281,21 @@ export function CollegesClient({
     if (typeof window === 'undefined') return;
 
     const readParams = () => {
+      const hashStr = window.location.hash ? window.location.hash.slice(1) : '';
+      const hp = new URLSearchParams(hashStr.includes('=') ? hashStr : '');
       const sp = new URLSearchParams(window.location.search);
-      const q = sp.get('search') || sp.get('q') || '';
+      const getParam = (key: string) => sp.get(key) || hp.get(key);
+
+      const q = getParam('search') || getParam('q') || getParam('city') || getParam('location') || '';
       if (q) setSearchQuery(q);
 
-      const st = sp.get('state');
+      const st = getParam('state');
       if (st) setSelectedState(st);
 
-      const cat = sp.get('category') || sp.get('stream');
+      const own = getParam('ownership');
+      if (own) setSelectedOwnership(own);
+
+      const cat = getParam('category') || getParam('stream');
       if (cat) {
         const cleanCat = cat.toLowerCase();
         if (cleanCat.includes('manage') || cleanCat === 'mba' || cleanCat === 'pgdm') setSelectedCategory('Management');
@@ -296,13 +303,13 @@ export function CollegesClient({
         else if (cleanCat.includes('ug') || cleanCat === 'bba' || cleanCat === 'bca') setSelectedCategory('UG Courses');
       }
 
-      const bdg = sp.get('budget') || sp.get('fees');
+      const bdg = getParam('budget') || getParam('fees');
       if (bdg) setSelectedFeeRange(bdg);
 
-      const exm = sp.get('exam');
+      const exm = getParam('exam');
       if (exm) setSelectedExam(exm);
 
-      const srt = sp.get('sort');
+      const srt = getParam('sort');
       if (srt) setSortBy(srt);
     };
 
@@ -312,7 +319,11 @@ export function CollegesClient({
       readParams();
     };
     window.addEventListener('popstate', handlePopState);
-    return () => window.removeEventListener('popstate', handlePopState);
+    window.addEventListener('hashchange', handlePopState);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener('hashchange', handlePopState);
+    };
   }, []);
 
   // Click outside listener for search autocomplete popover
@@ -423,6 +434,8 @@ export function CollegesClient({
         const feeVal = parseFeeNum(college.fees);
         if (selectedFeeRange === "under-5" || selectedFeeRange === "Under ₹5 L") {
           if (feeVal > 5) return false;
+        } else if (selectedFeeRange === "under-10l") {
+          if (feeVal > 10) return false;
         } else if (selectedFeeRange === "5-10" || selectedFeeRange === "₹5 – 10 L") {
           if (feeVal < 5 || feeVal > 10) return false;
         } else if (selectedFeeRange === "10-20" || selectedFeeRange === "₹10 – 20 L") {
@@ -683,7 +696,7 @@ export function CollegesClient({
               <span>Free 1-on-1 Shortlist</span>
             </a>
             <Link
-              href="/inquiry/?type=counselling"
+              href="/inquiry/"
               className="px-6 py-3.5 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs uppercase tracking-wider rounded-full transition-all flex items-center gap-2"
             >
               <span>Explore Waivers &rarr;</span>

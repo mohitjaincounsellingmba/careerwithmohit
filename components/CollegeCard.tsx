@@ -230,7 +230,7 @@ export function CollegeCard({
               } else if (college.brochure_url && college.brochure_url !== "#") {
                 window.open(college.brochure_url, "_blank", "noopener,noreferrer");
               } else {
-                window.location.href = `/inquiry?college=${college.slug}&type=brochure`;
+                window.location.href = `/inquiry/`;
               }
             }}
             className="px-3 py-2 rounded-xl border border-slate-200 text-slate-700 hover:text-violet-700 hover:border-violet-300 hover:bg-violet-50/50 text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5"
@@ -400,7 +400,7 @@ export function CollegeCard({
                 } else if (college.brochure_url && college.brochure_url !== "#") {
                   window.open(college.brochure_url, "_blank", "noopener,noreferrer");
                 } else {
-                  window.location.href = `/inquiry?college=${college.slug}&type=brochure`;
+                  window.location.href = `/inquiry/`;
                 }
               }}
               className="px-3 py-2 rounded-xl border border-slate-200 text-slate-700 hover:text-violet-700 hover:border-violet-300 hover:bg-violet-50/50 text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5"

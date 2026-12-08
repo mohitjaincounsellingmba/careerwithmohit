@@ -13,11 +13,11 @@ const CITIES = [
   { name: "Bangalore", symbol: "💻", landmark: "Silicon Valley", href: "/colleges/mba-colleges-bangalore/" },
   { name: "Kolkata", symbol: "🌉", landmark: "Howrah Bridge", href: "/colleges/mba-colleges-kolkata/" },
   { name: "Jaipur", symbol: "👑", landmark: "Hawa Mahal", href: "/colleges/mba-colleges-jaipur/" },
-  { name: "Greater Noida", symbol: "🏎️", landmark: "Buddh Circuit", href: "/colleges/?location=Greater+Noida" },
-  { name: "Faridabad", symbol: "🏭", landmark: "Surajkund Hub", href: "/colleges/?location=Faridabad" },
-  { name: "Gurgaon", symbol: "🏙️", landmark: "Cyber Hub", href: "/colleges/?location=Gurgaon" },
-  { name: "Dehradun", symbol: "🏔️", landmark: "Doon Valley", href: "/colleges/?location=Dehradun" },
-  { name: "Chandigarh", symbol: "✋", landmark: "The Open Hand", href: "/colleges/?location=Chandigarh" },
+  { name: "Greater Noida", symbol: "🏎️", landmark: "Buddh Circuit", href: "/colleges/mba-colleges-delhi-ncr/" },
+  { name: "Faridabad", symbol: "🏭", landmark: "Surajkund Hub", href: "/colleges/mba-colleges-delhi-ncr/" },
+  { name: "Gurgaon", symbol: "🏙️", landmark: "Cyber Hub", href: "/colleges/mba-colleges-delhi-ncr/" },
+  { name: "Dehradun", symbol: "🏔️", landmark: "Doon Valley", href: "/colleges/#location=Dehradun" },
+  { name: "Chandigarh", symbol: "✋", landmark: "The Open Hand", href: "/colleges/#location=Chandigarh" },
 ];
 
 export function College4SureHero() {
@@ -44,7 +44,7 @@ export function College4SureHero() {
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
+      router.push(`/search/?q=${encodeURIComponent(searchQuery.trim())}`);
     } else {
       router.push("/colleges/");
     }

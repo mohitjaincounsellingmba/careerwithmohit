@@ -75,7 +75,7 @@ export function MbaCollegesPuneClient({
   const handleClearAllCompare = () => setComparedColleges([]);
   const handleCompareNow = () => {
     const slugsStr = comparedColleges.map((c) => c.slug).join(",");
-    router.push(`/colleges/compare?slugs=${slugsStr}`);
+    router.push(`/colleges/compare/#slugs=${slugsStr}`);
   };
 
   // Extract Stats
@@ -463,7 +463,7 @@ export function MbaCollegesPuneClient({
                               </a>
                             )}
                             <Link 
-                              href={`/inquiry?college=${college.slug}`}
+                              href="/inquiry/"
                               className="bg-primary-brand border-2 border-foreground text-white py-2 px-5 text-center text-xs font-black uppercase tracking-wider hover:bg-primary-brand/90 flex items-center justify-center gap-1 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] transition-all"
                             >
                               Apply Now <ChevronRight className="w-3.5 h-3.5" />
@@ -520,7 +520,7 @@ export function MbaCollegesPuneClient({
                           <td className="p-4 border-r-2 border-foreground text-emerald-600 font-black">{c.avg_placement}</td>
                           <td className="p-4 border-r-2 border-foreground font-bold">{c.exams.join(', ')}</td>
                           <td className="p-4">
-                            <Link href={`/inquiry?college=${c.slug}`} className="bg-primary-brand text-white border-2 border-foreground px-3 py-1.5 text-[10px] font-black uppercase tracking-wider hover:bg-primary-brand/90 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] block text-center">
+                            <Link href="/inquiry/" className="bg-primary-brand text-white border-2 border-foreground px-3 py-1.5 text-[10px] font-black uppercase tracking-wider hover:bg-primary-brand/90 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] block text-center">
                               Apply
                             </Link>
                           </td>

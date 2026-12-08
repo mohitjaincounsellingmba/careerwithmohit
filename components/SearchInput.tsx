@@ -39,7 +39,7 @@ const ROTATING_PLACEHOLDERS = [
 // Curated Top Trending Searches
 const TRENDING_SEARCHES = [
   { label: "Top MBA Colleges in Delhi NCR", href: "/colleges/mba-colleges-delhi-ncr/", icon: "🏛️", badge: "Hot" },
-  { label: "Top 20 IIMs & XLRI Cutoffs", href: "/top-tier-mba-colleges/?tab=iim", icon: "🏆", badge: "Tier-1" },
+  { label: "Top 20 IIMs & XLRI Cutoffs", href: "/top-tier-mba-colleges/", icon: "🏆", badge: "Tier-1" },
   { label: "CAT Score Calculator 2026", href: "/tools/cat-score-calculator/", icon: "📊", badge: "AI Tool" },
   { label: "CMAT 2027 Score Calculator", href: "/tools/cmat-score-calculator/", icon: "🧮", badge: "2027" },
   { label: "MBA Form Combo Discounts (Save ₹5k+)", href: "/mba-application-form-discount/", icon: "💰", badge: "Save ₹" },
@@ -245,7 +245,7 @@ function SearchInputInner({
     if (clean) {
       saveRecentSearch(clean);
       setIsOpen(false);
-      router.push(`/search?q=${encodeURIComponent(clean)}`);
+      router.push(`/search/?q=${encodeURIComponent(clean)}`);
       if (onSearch) onSearch();
     }
   };

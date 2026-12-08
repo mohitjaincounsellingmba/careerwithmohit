@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ArrowLeft, Building2, GraduationCap, IndianRupee, MapPin, Trophy } from "lucide-react";
@@ -12,7 +13,23 @@ function amount(value: string) {
 
 export function CollegeCompareClient({ colleges }: { colleges: CollegeMetadata[] }) {
   const searchParams = useSearchParams();
-  const selectedSlugs = (searchParams.get("slugs") || "").split(",").filter(Boolean).slice(0, 4);
+  const [hashSlugs, setHashSlugs] = useState<string[]>([]);
+
+  useEffect(() => {
+    const readHash = () => {
+      const hashStr = window.location.hash ? window.location.hash.slice(1) : "";
+      const hp = new URLSearchParams(hashStr.includes("=") ? hashStr : "");
+      const raw = hp.get("slugs") || [hp.get("c1"), hp.get("c2")].filter(Boolean).join(",");
+      setHashSlugs(raw.split(",").filter(Boolean).slice(0, 4));
+    };
+    readHash();
+    window.addEventListener("hashchange", readHash);
+    return () => window.removeEventListener("hashchange", readHash);
+  }, []);
+
+  const queryRaw = searchParams.get("slugs") || [searchParams.get("c1"), searchParams.get("c2")].filter(Boolean).join(",");
+  const querySlugs = queryRaw.split(",").filter(Boolean).slice(0, 4);
+  const selectedSlugs = querySlugs.length > 0 ? querySlugs : hashSlugs;
   const selected = colleges.filter((college) => selectedSlugs.includes(college.slug));
 
   if (!selected.length) {

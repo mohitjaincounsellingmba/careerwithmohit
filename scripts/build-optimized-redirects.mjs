@@ -56,14 +56,6 @@ const BAD_REDIRECT_SOURCES = new Set([
   '/&',
   '/robot.txt',
   '/sell-your-coaching-online',
-  '/colleges/loyola-institute-of-business-administration',
-  '/colleges/imi-bhubaneswar',
-  '/colleges/all-about-ahmedabad-university',
-  '/colleges/ubs-chandigarh',
-  '/colleges/sibm-noida',
-  '/blog/mbbs-vs-bams-career-comparison',
-  '/blog/mbbs-vs-bds-career-comparison',
-  '/blog/next-exam-preparation-guide',
 ]);
 
 for (const line of lines) {
@@ -237,6 +229,63 @@ const topAliases = [
   ['/all-about-tapmi', '/blog/all-about-tapmi/'],
   ['/all-about-jims-rohini', '/blog/all-about-jims-rohini/'],
   ['/all-about-iiebm-pune', '/blog/all-about-iiebm-pune/'],
+
+  // Missing GSC 404s, deleted colleges, and unmapped historical slugs (Single-Hop 301)
+  ['/colleges/iilm-greater-noida', '/colleges/iilm-university-greater-noida/'],
+  ['/colleges/asm-apeejay-dwarka', '/colleges/asm-apeejay-delhi/'],
+  ['/colleges/empi-chattarpur', '/colleges/empi-delhi/'],
+  ['/colleges/ndim', '/colleges/ndim-delhi/'],
+  ['/colleges/first-bridge-gurgaon', '/blog/first-bridge-business-school-gurgaon-pgdm-admission-2027-29/'],
+  ['/colleges/loyola-institute-of-business-administration', '/blog/all-about-loyola-college-chennai-bba-admission-2026/'],
+  ['/colleges/ubs-chandigarh', '/colleges/ubs-panjab-university/'],
+  ['/colleges/sibm-noida', '/blog/sibm-noida-review-2026/'],
+  ['/colleges/all-about-ahmedabad-university', '/colleges/mba-colleges-ahmedabad/'],
+  ['/colleges/imi-bhubaneswar', '/colleges/'],
+  ['/calculator/cat-percentile', '/tools/cat-score-calculator/'],
+  ['/calculator/college-predictor', '/tools/btech-college-predictor/'],
+  ['/blog/executive-mba-for-working-professionals-2027-ugc-entitled-vs-online-degrees-guide', '/blog/executive-mba-working-professionals-2027-ugc-entitled-vs-online-degrees/'],
+  ['/blog/all-about-iilm-institute-for-higher-education', '/colleges/iilm-institute-for-higher-education/'],
+  ['/blog/all-about-christ-university-school-of-business-and-management', '/blog/christ-university-bangalore-executive-mba-review/'],
+  ['/blog/all-about-kirloskar-institute-of-management', '/blog/all-about-kirloskar-institute-of-management-pune/'],
+  ['/blog/amity-university-bangalore-mba-admission-2027-29', '/blog/amity-university-gurgaon-mba-admission-2027-29/'],
+  ['/blog/best-bdes-design-colleges-india-2026-citywise', '/colleges/'],
+  ['/blog/first-post', '/blog/'],
+  ['/blog/the-truth-about-mba-admission-commissions-to-consultants', '/mba-pgdm-admission-2027/'],
+  ['/blog/why-never-join-ifeel-pune-honest-review-2026', '/colleges/mba-colleges-pune/'],
+  ['/blog/top-cmat-colleges-delhi-ncr', '/blog/top-10-cmat-colleges-cutoff-fees-placements-2026/'],
+  ['/blog/snap-2026-27-speed-accuracy-blueprint-crack-sibm-pune-scmhrd-in-60-minutes', '/blog/snap-2026-27-speed-accuracy-blueprint-sibm-pune/'],
+  ['/blog/xat-2027-decision-making-verbal-ability-mastery-guide-crack-xlri-calls', '/blog/xat-2027-decision-making-verbal-ability-mastery-guide/'],
+  ['/blog/cat-exam-preparation-whatsapp-group-links', '/blog/cat-2026-whatsapp-group-links-top-coaching/'],
+  ['/blog/cat-exam-preparation-whatsapp-group-links-2026', '/blog/cat-2026-whatsapp-group-links-top-coaching/'],
+  ['/blog/cmat-exam-preparation-whatsapp-group-links', '/blog/all-about-cmat-exam/'],
+  ['/blog/cmat-exam-preparation-whatsapp-group-links-2026', '/blog/all-about-cmat-exam/'],
+  ['/blog/gmat-exam-preparation-whatsapp-group-links', '/blog/all-about-gmat-exam-colleges-cutoffs/'],
+  ['/blog/gmat-exam-preparation-whatsapp-group-links-2026', '/blog/all-about-gmat-exam-colleges-cutoffs/'],
+  ['/blog/nmat-exam-preparation-whatsapp-group-links', '/blog/nmat-exam-2026-2027-accepting-colleges-mumbai-bangalore-pune-delhi/'],
+  ['/blog/nmat-exam-preparation-whatsapp-group-links-2026', '/blog/nmat-exam-2026-2027-accepting-colleges-mumbai-bangalore-pune-delhi/'],
+  ['/blog/snap-exam-preparation-whatsapp-group-links', '/blog/snap-exam-updated-syllabus-2026/'],
+  ['/blog/snap-exam-preparation-whatsapp-group-links-2026', '/blog/snap-exam-updated-syllabus-2026/'],
+  ['/blog/xat-exam-preparation-whatsapp-group-links', '/blog/xat-exam-2027-last-date-of-registration/'],
+  ['/blog/xat-exam-preparation-whatsapp-group-links-2026', '/blog/xat-exam-2027-last-date-of-registration/'],
+  ['/blog/mbbs-vs-bams-career-comparison', '/blog/'],
+  ['/blog/mbbs-vs-bds-career-comparison', '/blog/'],
+  ['/blog/next-exam-preparation-guide', '/blog/'],
+  ['/blog/ims-ghaziabad-pgdm-review-2026', '/blog/ims-ghaziabad-executive-mba-review/'],
+  ['/blog/its-ghaziabad-mohan-nagar-review-2026', '/blog/its-ghaziabad-mohan-nagar-mba-pgdm-review-2027-fees-placements-cutoff/'],
+  ['/blog/jaipuria-noida-mba-pgdm-review-2027-fees-placements-cutoff', '/blog/jaipuria-noida-application-form-2027-dates-fees-cutoff-selection/'],
+  ['/blog/ndim-vs-fostiima-pgdm-comparison-2026', '/blog/ndim-vs-delhi-school-of-business-dsb-comparison-2026/'],
+  ['/blog/fiib-delhi-mba-pgdm-review-2027-fees-placements-cutoff', '/blog/fiib-delhi-pgdm-admission-2027-29/'],
+  ['/blog/fostiima-business-school-delhi-pgdm-admission-2027-29', '/blog/fostiima-business-school-review-2026/'],
+  ['/blog/jagsom-mumbai-mba-admission-2027-29', '/blog/jagsom-mumbai-karjat-review-2026/'],
+  ['/blog/jagsom-mumbai-mba-pgdm-review-2027-fees-placements-cutoff', '/blog/jagsom-mumbai-karjat-review-2026/'],
+  ['/blog/jims-kalkaji-delhi-pgdm-admission-2027-29', '/blog/jims-kalkaji-review-2026/'],
+  ['/blog/ndim-delhi-mba-pgdm-admission-2027-29', '/blog/ndim-delhi-review-2026/'],
+  ['/blog/atlas-skilltech-university-mumbai-mba-admission-2027-29', '/blog/atlas-skilltech-university-mumbai-review-2026/'],
+  ['/blog/amity-university-mumbai-mba-admission-2027-29', '/blog/amity-university-mumbai-review-2026/'],
+  ['/blog/isms-pune-mba-pgdm-admission-2027-29', '/blog/isms-pune-mba-pgdm-review-2027-fees-placements-cutoff/'],
+  ['/blog/its-ghaziabad-mohan-nagar-mba-pgdm-admission-2027-29', '/blog/its-ghaziabad-mohan-nagar-mba-pgdm-review-2027-fees-placements-cutoff/'],
+  ['/blog/lloyd-business-school-greater-noida-mba-pgdm-admission-2027-29', '/blog/lloyd-business-school-greater-noida-mba-pgdm-review-2027-fees-placements-cutoff/'],
+  ['/blog/riim-pune-mba-pgdm-admission-2027-29', '/blog/riim-pune-mba-pgdm-review-2027-fees-placements-cutoff/'],
 ];
 
 for (const [from, to] of topAliases) {
@@ -290,8 +339,67 @@ if (fs.existsSync(archivedDir)) {
         specificMap.set(normFrom, { to: `/blog/${baseReview}/`, status: '301' });
         continue;
       }
+      const baseMbaReview26 = archSlug.replace(/-mba-admission-2027-29$/, '-review-2026').replace(/-pgdm-admission-2027-29$/, '-review-2026').replace(/-mba-pgdm-admission-2027-29$/, '-review-2026');
+      if (activePostSet.has(baseMbaReview26)) {
+        specificMap.set(normFrom, { to: `/blog/${baseMbaReview26}/`, status: '301' });
+        continue;
+      }
+      const baseOnline = archSlug.replace(/-online-review-2027-29$/, '-online-mba-review-2026');
+      if (activePostSet.has(baseOnline)) {
+        specificMap.set(normFrom, { to: `/blog/${baseOnline}/`, status: '301' });
+        continue;
+      }
+    }
+    if (archSlug.endsWith('-mba-pgdm-review-2027-fees-placements-cutoff')) {
+      const base26 = archSlug.replace(/-mba-pgdm-review-2027-fees-placements-cutoff$/, '-review-2026');
+      if (activePostSet.has(base26)) {
+        specificMap.set(normFrom, { to: `/blog/${base26}/`, status: '301' });
+        continue;
+      }
+      const base25 = archSlug.replace(/-mba-pgdm-review-2027-fees-placements-cutoff$/, '-review-2025');
+      if (activePostSet.has(base25)) {
+        specificMap.set(normFrom, { to: `/blog/${base25}/`, status: '301' });
+        continue;
+      }
+    }
+    if (archSlug.endsWith('-mba-review-2027-fees-placements-cutoff')) {
+      const base26 = archSlug.replace(/-mba-review-2027-fees-placements-cutoff$/, '-review-2026');
+      if (activePostSet.has(base26)) {
+        specificMap.set(normFrom, { to: `/blog/${base26}/`, status: '301' });
+        continue;
+      }
     }
   }
+}
+
+// Also map any remaining deleted posts in git history via deterministic suffix transforms (zero guessing)
+try {
+  const deletedList = execSync('git log --all --diff-filter=D --summary -- "posts/*.md" | grep "delete mode" | awk "{print \\$4}" | sort -u', { maxBuffer: 30 * 1024 * 1024 }).toString().split('\n').filter(Boolean);
+  for (const filePath of deletedList) {
+    const slug = filePath.replace(/^posts\//, '').replace(/\.md$/, '');
+    if (activePostSet.has(slug)) continue;
+    const normFrom = normalizeRoute(`/blog/${slug}`.toLowerCase());
+    if (specificMap.has(normFrom)) continue;
+    const candidates = [
+      slug.replace(/-2027-29$/, '-2026'),
+      slug.replace(/-2027-29$/, '-2025'),
+      slug.replace(/-2027-29$/, ''),
+      slug.replace(/-online-review-2027-29$/, '-online-mba-review-2026'),
+      slug.replace(/-online-mba-review-2027-29$/, '-online-review-2026'),
+      slug.replace(/-mba-pgdm-review-2027-fees-placements-cutoff$/, '-review-2026'),
+      slug.replace(/-mba-pgdm-review-2027-fees-placements-cutoff$/, '-review-2025'),
+      slug.replace(/-mba-review-2027-fees-placements-cutoff$/, '-review-2026'),
+      slug.replace(/-mba-pgdm-admission-2027-29$/, '-review-2026'),
+      slug.replace(/-pgdm-admission-2027-29$/, '-review-2026'),
+      slug.replace(/-mba-admission-2027-29$/, '-review-2026'),
+    ];
+    const matched = candidates.find(c => c !== slug && activePostSet.has(c));
+    if (matched) {
+      specificMap.set(normFrom, { to: `/blog/${matched}/`, status: '301' });
+    }
+  }
+} catch (e) {
+  console.warn('⚠️ Could not extract git deletions:', e.message);
 }
 
 // -----------------------------------------------------------------------------
@@ -569,8 +677,18 @@ export const onRequest: PagesFunction = async (context) => {
     pathname === '/llms-full.txt' ||
     /^\\/[a-f0-9]{32}\\.txt$/i.test(pathname);
 
-  const cleanPath = pathname.toLowerCase();
-  const normPath = cleanPath.length > 1 && cleanPath.endsWith('/') ? cleanPath.slice(0, -1) : cleanPath;
+  const collapsedPath = pathname.toLowerCase().replace(/\\/{2,}/g, '/');
+  let cleanPath = collapsedPath;
+  if (cleanPath === '/index.html') {
+    cleanPath = '/';
+  } else if (cleanPath.endsWith('/index.html')) {
+    cleanPath = cleanPath.slice(0, -'index.html'.length);
+  }
+  let decodedNorm = cleanPath;
+  try {
+    decodedNorm = decodeURIComponent(cleanPath);
+  } catch {}
+  const normPath = decodedNorm.length > 1 && decodedNorm.endsWith('/') ? decodedNorm.slice(0, -1) : decodedNorm;
 
   // Strip tracking query parameters when canonicalizing/redirecting
   const cleanSearchParams = new URLSearchParams();

@@ -243,14 +243,16 @@ function BlogListInner({ initialPosts }: { initialPosts: PostData[] }) {
 
     const readParams = () => {
       const urlParams = new URLSearchParams(window.location.search);
-      const catParam = urlParams.get('category');
-      const qParam = urlParams.get('q') || '';
-      const sortParam = urlParams.get('sort') as 'latest' | 'views' | 'oldest';
+      const hashRaw = window.location.hash ? window.location.hash.slice(1) : '';
+      const hashParams = hashRaw.includes('=') ? new URLSearchParams(hashRaw) : null;
+      const catParam = urlParams.get('category') || hashParams?.get('category') || '';
+      const qParam = urlParams.get('q') || hashParams?.get('q') || '';
+      const sortParam = (urlParams.get('sort') || hashParams?.get('sort')) as 'latest' | 'views' | 'oldest';
       
       if (catParam) {
         setSelectedCategory(matchCategoryParam(catParam));
-      } else if (window.location.hash) {
-        const hashCat = decodeURIComponent(window.location.hash.replace('#', ''));
+      } else if (hashRaw && !hashRaw.includes('=')) {
+        const hashCat = decodeURIComponent(hashRaw);
         setSelectedCategory(matchCategoryParam(hashCat));
       }
       
@@ -271,7 +273,7 @@ function BlogListInner({ initialPosts }: { initialPosts: PostData[] }) {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
-  // Sync state changes back to URL without reloading
+  // Sync state changes back to URL hash without generating query-string URLs
   const updateUrl = useCallback((category: string, query: string, sort: string) => {
     if (typeof window === 'undefined') return;
     const params = new URLSearchParams();
@@ -284,7 +286,7 @@ function BlogListInner({ initialPosts }: { initialPosts: PostData[] }) {
     if (sort && sort !== 'latest') {
       params.set('sort', sort);
     }
-    const newUrl = `${window.location.pathname}${params.toString() ? `?${params.toString()}` : ''}`;
+    const newUrl = `${window.location.pathname}${params.toString() ? `#${params.toString()}` : ''}`;
     window.history.replaceState(null, '', newUrl);
   }, []);
 

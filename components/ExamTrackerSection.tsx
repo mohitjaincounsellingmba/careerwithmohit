@@ -49,7 +49,7 @@ const EXAMS_DATA: ExamInfo[] = [
     pattern: "120 Mins • 66 Qs (VARC 24, DILR 20, QA 22) • +3/-1 Marking",
     mockHref: "/tools/cat-mock-test/",
     calcHref: "/tools/cat-score-calculator/",
-    guideHref: "/top-tier-mba-colleges/?tab=iim",
+    guideHref: "/top-tier-mba-colleges/",
   },
   {
     id: "xat",
@@ -66,7 +66,7 @@ const EXAMS_DATA: ExamInfo[] = [
     pattern: "210 Mins • 95 Qs (VALR, DM, QA-DI, GK & Essay) • Decision Making Focus",
     mockHref: "/tools/xat-mock-test/",
     calcHref: "/tools/xat-score-calculator-2027/",
-    guideHref: "/top-tier-mba-colleges/?tab=xat",
+    guideHref: "/top-tier-mba-colleges/",
   },
   {
     id: "nmat",
@@ -82,7 +82,7 @@ const EXAMS_DATA: ExamInfo[] = [
     targetScore: "235+ Scaled Score for NMIMS Mumbai",
     pattern: "120 Mins • 108 Qs (Language 36, Logical 36, Quant 36) • Zero Negative",
     mockHref: "/tools/nmat-mock-test/",
-    guideHref: "/top-tier-mba-colleges/?tab=nmat",
+    guideHref: "/top-tier-mba-colleges/",
   },
   {
     id: "snap",
@@ -98,7 +98,7 @@ const EXAMS_DATA: ExamInfo[] = [
     targetScore: "98.5+ %ile for SIBM & SCMHRD",
     pattern: "60 Mins • 60 Qs (Speed Exam: 1 Min/Q) • +1/-0.25 Marking",
     mockHref: "/tools/snap-mock-test/",
-    guideHref: "/top-tier-mba-colleges/?tab=snap",
+    guideHref: "/top-tier-mba-colleges/",
   },
   {
     id: "mat",

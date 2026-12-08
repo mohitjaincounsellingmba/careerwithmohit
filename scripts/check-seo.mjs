@@ -184,9 +184,11 @@ for (const { full, rel } of htmlFiles) {
     const html = fs.readFileSync(full, 'utf8');
     // Strip Next.js RSC script payload before scanning <a href>
     const bodyOnly = html.split('<script>self.__next_f')[0] || html;
-    for (const m of bodyOnly.matchAll(/<a\b[^>]*\bhref=["']([^"'#?]+)["']/gi)) {
-      let href = m[1].trim();
-      if (!href || href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('javascript:')) continue;
+    for (const m of bodyOnly.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["']/gi)) {
+      let rawHref = m[1].trim();
+      if (!rawHref || rawHref.startsWith('#') || rawHref.startsWith('mailto:') || rawHref.startsWith('tel:') || rawHref.startsWith('javascript:')) continue;
+      let href = rawHref.split('#')[0];
+      if (!href) continue;
       if (/^https?:\/\//i.test(href)) {
         if (!href.includes('careerwithmohit.online')) continue;
         if (href.startsWith('http://') || href.startsWith('https://careerwithmohit.online')) {
@@ -196,6 +198,16 @@ for (const { full, rel } of htmlFiles) {
         href = href.replace(/^https?:\/\/(?:www\.)?careerwithmohit\.online/i, '') || '/';
       }
       if (!href.startsWith('/')) continue;
+      if (href.includes('?')) {
+        redirectingInternalLinks++;
+        if (redirectingInternalLinks <= 15) failures.push(`Query-string internal link on ${pagePath}: ${rawHref}`);
+        continue;
+      }
+      if (href.includes('//')) {
+        redirectingInternalLinks++;
+        if (redirectingInternalLinks <= 15) failures.push(`Double-slash internal link on ${pagePath}: ${rawHref}`);
+        continue;
+      }
       if (href.startsWith('/_next') || href.startsWith('/images') || href.startsWith('/papers') || href.startsWith('/brochures') || href.startsWith('/api')) continue;
       if (/\.(pdf|png|jpg|jpeg|webp|svg|ico|xml|txt|json|csv)$/i.test(href)) continue;
 

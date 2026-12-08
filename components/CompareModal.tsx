@@ -44,7 +44,7 @@ export function CompareModal({
 
           <div className="flex items-center gap-3">
             <Link
-              href={`/colleges/compare?slugs=${colleges.map(c => c.slug).join(",")}`}
+              href={`/colleges/compare/#slugs=${colleges.map(c => c.slug).join(",")}`}
               className="hidden sm:inline-flex items-center gap-1 text-xs font-bold text-amber-300 hover:text-white underline underline-offset-4"
             >
               <span>Full Page View</span>
@@ -208,7 +208,7 @@ export function CompareModal({
                         if (onDownloadBrochure) {
                           onDownloadBrochure(college);
                         } else {
-                          window.location.href = `/inquiry?college=${college.slug}&type=brochure`;
+                          window.location.href = `/inquiry/`;
                         }
                       }}
                       className="block w-full text-center py-2 px-3 bg-white border border-slate-200 text-slate-700 hover:border-violet-300 hover:text-violet-700 font-bold text-xs rounded-xl transition-all"
