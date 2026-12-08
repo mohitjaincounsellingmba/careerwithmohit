@@ -142,13 +142,7 @@ export default function CatMockTestToolPage() {
           "price": "0",
           "priceCurrency": "INR"
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "8450",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
+        // TODO: Add AggregateRating only when verified, attributable user reviews are collected.
         "author": {
           "@type": "Person",
           "name": "Mohit Jain",

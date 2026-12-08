@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { JsonLd } from "@/components/JsonLd";
 import { FounderFaq } from '@/components/FounderFaq';
+import { getPersonSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
   title: "About Mohit Jain: MBA Admissions Strategist",
@@ -217,76 +218,41 @@ const MENTORSHIP_PROGRAMS = [
 ];
 
 export default function AboutPage() {
+  const personSchema = getPersonSchema();
   const aboutSchema = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://www.careerwithmohit.online/#person-mohit-jain",
-      "name": "Mohit Jain",
-      "image": "https://www.careerwithmohit.online/og-image.webp",
-      "description": "Founder of CareerWithMohit, Chief Career Counsellor & MBA Admissions Strategist, IIM Bangalore and FMS Delhi certified in Digital Marketing.",
-      "jobTitle": "Founder & Chief Admissions Strategist",
-      "url": "https://www.careerwithmohit.online/about",
-      "worksFor": {
-        "@type": "EducationalOrganization",
-        "name": "CareerWithMohit",
-        "url": "https://www.careerwithmohit.online"
-      },
-      "alumniOf": [
-        { "@type": "CollegeOrUniversity", "name": "IIM Bangalore" },
-        { "@type": "CollegeOrUniversity", "name": "Faculty of Management Studies (FMS Delhi)" }
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Digital Marketing & Strategy Certification",
-          "recognizedBy": { "@type": "EducationalOrganization", "name": "IIM Bangalore" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Digital Marketing & Management Certification",
-          "recognizedBy": { "@type": "EducationalOrganization", "name": "Faculty of Management Studies (FMS Delhi)" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Six Sigma Yellow & White Belt",
-          "credentialCategory": "Professional Certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Business Analytics & Quantitative Modeling",
-          "credentialCategory": "Professional Certificate"
-        }
-      ],
-      "knowsAbout": [
-        "Digital Marketing & Strategy",
-        "MBA Admissions 2027",
-        "PGDM Admissions 2027",
-        "Direct MBA Admission Guidance",
-        "CAT Score to Percentile Mapping",
-        "XAT 2027 Preparation Strategy",
-        "NMAT & SNAP Selection",
-        "GD-PI-WAT Interview Mentorship",
-        "B-School ROI & Fee Analysis",
-        "Six Sigma Quality Frameworks"
-      ],
-      "sameAs": [
-        "https://wa.me/919560020771",
-        "https://www.youtube.com/@careerwithmohit",
-        "https://www.linkedin.com/in/mohit-jain-career-counsellor",
-        "https://www.instagram.com/careerwithmohit"
-      ]
-    },
+    "url": "https://www.careerwithmohit.online/about/",
+    "mainEntity": personSchema,
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": ["h1", ".founder-letter", ".founder-stats", ".founder-principles"]
     }
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.careerwithmohit.online/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About Mohit Jain",
+        "item": "https://www.careerwithmohit.online/about/"
+      }
+    ]
+  };
+
   return (
     <div className="w-full bg-slate-50 min-h-screen">
       <JsonLd data={aboutSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       {/* Hero: Founder Profile Header - Modern EdTech Style */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#0A192F] via-[#0F2744] to-[#123058] text-white py-20 md:py-28 px-4 sm:px-8 lg:px-12 border-b border-blue-900/40">

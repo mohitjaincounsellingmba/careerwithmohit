@@ -36,7 +36,6 @@ import {
 import Link from "next/link";
 import { College, CollegeMetadata } from "@/lib/colleges";
 import { getCollegeCampusImage } from "@/lib/collegeImages";
-import { JsonLd } from "./JsonLd";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { ReviewSection } from "./ReviewSection";
 import { CutoffsSection } from "./CutoffsSection";
@@ -278,96 +277,6 @@ export function CollegeDetailClient({ college, similarColleges = [] }: { college
 
     return offered;
   }, [college.category, college.content, college.courses]);
-
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://www.careerwithmohit.online"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Colleges",
-        "item": "https://www.careerwithmohit.online/colleges"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": college.name,
-        "item": `https://www.careerwithmohit.online/colleges/${college.slug}`
-      }
-    ]
-  };
-
-  const collegeSchema = {
-    "@context": "https://schema.org",
-    "@type": "CollegeOrUniversity",
-    "name": college.name,
-    "description": `${college.name} in ${college.location}: Check fees structure ${college.fees}, average placement ${college.avg_placement}, highest package ${college.highest_placement}, and admission process for 2027.`,
-    "url": `https://www.careerwithmohit.online/colleges/${college.slug}`,
-    "logo": college.logo || "https://www.careerwithmohit.online/logo.webp",
-    "image": "https://www.careerwithmohit.online/og-image.webp",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": college.location,
-      "addressRegion": addressRegion,
-      "addressCountry": "IN"
-    },
-    "foundingDate": college.established.toString(),
-    "sameAs": college.website ? [college.website] : [],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": `Courses Offered at ${college.name}`,
-      "itemListElement": college.courses.map((course) => ({
-        "@type": "Course",
-        "name": course,
-        "provider": {
-          "@type": "CollegeOrUniversity",
-          "name": college.name
-        }
-      })),
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": `https://www.careerwithmohit.online/colleges/${college.slug}`
-    }
-  };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": `What is the fee structure at ${college.name} for 2027?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `The fees at ${college.name} are approximately ${college.fees}. This may vary based on the specific course and specialization.`
-        }
-      },
-      {
-        "@type": "Question",
-        "name": `What are the placement statistics for ${college.name}?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `For the 2027 batch, ${college.name} reported an average placement of ${college.avg_placement} and a highest package of ${college.highest_placement}.`
-        }
-      },
-      {
-        "@type": "Question",
-        "name": `Which entrance exams are accepted by ${college.name}?`,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": `${college.name} accepts exams like ${(college.exams || []).join(", ") || "Direct Admission"}.`
-        }
-      }
-    ],
-  };
 
   const tabs = ["Overview", "Programs & Fees", "Placements", "Cutoffs", "Admissions", "Campus Life", "Reviews", "Q&A Community"];
 

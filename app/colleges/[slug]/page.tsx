@@ -232,29 +232,23 @@ export default async function CollegeDetailPage({ params }: PageProps) {
   // Do not serialize the complete college directory into every college page.
   const similarColleges = getSimilarColleges(college, getAllColleges());
   const geoInfo = getCollegeGeo(college.location);
-  const coords = geoInfo.position.split(';');
 
+  // TODO: Do not add AggregateRating until real, attributable student reviews exist for this institution.
   const jsonLdOrg = {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
+    "@type": "CollegeOrUniversity",
     "name": college.name,
     "url": `https://www.careerwithmohit.online/colleges/${slug}/`,
     "logo": college.logo ? (college.logo.startsWith('http') ? college.logo : `https://www.careerwithmohit.online${college.logo}`) : "https://www.careerwithmohit.online/logo.webp",
+    ...(college.established ? { "foundingDate": String(college.established) } : {}),
+    ...(college.website && college.website.startsWith('http') && !college.website.includes('careerwithmohit.online')
+      ? { "sameAs": [college.website] }
+      : {}),
     "address": {
       "@type": "PostalAddress",
       "addressLocality": college.location,
       "addressRegion": geoInfo.regionCode.replace('IN-', ''),
       "addressCountry": "IN"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": coords[0],
-      "longitude": coords[1]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.5",
-      "reviewCount": "150"
     }
   };
 
@@ -262,15 +256,15 @@ export default async function CollegeDetailPage({ params }: PageProps) {
     "@context": "https://schema.org",
     "@type": "EducationalOccupationalProgram",
     "name": `${college.name} ${college.category === 'Management' ? 'MBA / PGDM Program' : college.category === 'Engineering' ? 'B.Tech Program' : 'Degree Programs'}`,
-    "description": `Comprehensive higher education program at ${college.name}, ${college.location}. Accepted exams: ${college.exams.join(', ')}.`,
+    "description": `Comprehensive higher education program at ${college.name}, ${college.location}. Fees: ${college.fees}. Accepted exams: ${(college.exams || []).join(', ')}.`,
     "provider": {
-      "@type": "EducationalOrganization",
+      "@type": "CollegeOrUniversity",
       "name": college.name,
       "url": `https://www.careerwithmohit.online/colleges/${slug}/`
     },
     "offers": {
       "@type": "Offer",
-      "price": college.fees,
+      "description": `Course fee: ${college.fees}`,
       "priceCurrency": "INR"
     }
   };

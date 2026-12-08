@@ -12,6 +12,7 @@ import { College4SureCtaBanner } from "@/components/College4SureCtaBanner";
 import { College4SureSeoLinks } from "@/components/College4SureSeoLinks";
 import { getHomeCollegeData } from "@/lib/homeCollegeData";
 import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
+import { getPersonSchema } from "@/lib/schema";
 
 const HomeCollegeExplorer = dynamic(
   () => import("@/components/HomeCollegeExplorer").then((m) => m.HomeCollegeExplorer)
@@ -95,6 +96,8 @@ export const metadata: Metadata = {
 
 export default function Home() {
   const homeData = getHomeCollegeData();
+  const personSchema = getPersonSchema();
+  // TODO: Do not add Review or AggregateRating JSON-LD schema until testimonials are verified and independently attributable.
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -111,6 +114,7 @@ export default function Home() {
 
   return (
     <div className="w-full bg-[#F8FAFC] text-[#061124] selection:bg-[#F59E0B] selection:text-[#061124]">
+      <JsonLd data={personSchema} />
       <JsonLd data={faqSchema} />
 
       {/* Top Multi-Color Gradient Scroll Progress & Back to Top */}

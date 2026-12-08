@@ -80,18 +80,8 @@ export default function MbaCollegesDelhiNcrPage() {
     author: {
       '@type': 'Person',
       name: 'Mohit Jain',
-      jobTitle: 'Senior MBA Admissions Consultant',
+      jobTitle: 'Founder & Chief Career Counsellor',
       url: 'https://www.careerwithmohit.online/about/',
-      alumniOf: [
-        {
-          '@type': 'EducationalOrganization',
-          name: 'Indian Institute of Management Bangalore (IIMB)',
-        },
-        {
-          '@type': 'EducationalOrganization',
-          name: 'Faculty of Management Studies (FMS Delhi)',
-        },
-      ],
     },
     mainEntity: {
       '@type': 'ItemList',
@@ -103,34 +93,6 @@ export default function MbaCollegesDelhiNcrPage() {
         url: `https://www.careerwithmohit.online/colleges/${college.slug}/`,
       })),
     },
-  };
-
-  const localOrgSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'EducationalOrganization',
-    name: 'Career With Mohit - Delhi NCR MBA Admission Guidance',
-    url: 'https://www.careerwithmohit.online',
-    description: `Expert 1-on-1 MBA & PGDM admission counselling, GD-PI prep, and college shortlisting in ${hub.cityName}.`,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Delhi NCR',
-      addressRegion: 'Delhi',
-      addressCountry: 'India',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: hub.geoCoordinates.latitude,
-      longitude: hub.geoCoordinates.longitude,
-    },
-    areaServed: [
-      { '@type': 'City', name: 'Delhi' },
-      { '@type': 'City', name: 'Noida' },
-      { '@type': 'City', name: 'Greater Noida' },
-      { '@type': 'City', name: 'Gurgaon' },
-      { '@type': 'City', name: 'Ghaziabad' },
-      { '@type': 'City', name: 'Faridabad' },
-      { '@type': 'Country', name: 'India' },
-    ],
   };
 
   const faqSchema = {
@@ -155,10 +117,6 @@ export default function MbaCollegesDelhiNcrPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localOrgSchema) }}
       />
       <script
         type="application/ld+json"

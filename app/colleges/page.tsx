@@ -70,7 +70,7 @@ export default function CollegesPage() {
         "@type": "ListItem",
         "position": 2,
         "name": "Colleges Directory",
-        "item": "https://www.careerwithmohit.online/colleges"
+        "item": "https://www.careerwithmohit.online/colleges/"
       }
     ]
   };

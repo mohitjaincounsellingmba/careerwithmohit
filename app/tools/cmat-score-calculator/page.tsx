@@ -190,13 +190,7 @@ export default function CmatScoreCalculatorPage() {
       price: "0",
       priceCurrency: "INR",
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      bestRating: "5",
-      worstRating: "1",
-      ratingCount: "1240",
-    },
+    // TODO: Add AggregateRating only when verified, attributable user reviews are collected.
     creator: {
       "@type": "Person",
       name: "Mohit Jain",
