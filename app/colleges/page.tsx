@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { getAllColleges } from "@/lib/colleges";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import { getSortedPostsData } from "@/lib/markdown";
 import { CollegesClient } from "@/components/CollegesClient";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,7 +9,7 @@ import { ChevronDown, Sparkles, MapPin, Building2, Award, IndianRupee, TrendingU
 
 export const metadata = {
   title: "Top Colleges in India 2027: Fees & Cutoffs",
-  description: "Search 770+ verified MBA, PGDM & B.Tech colleges across India. Compare fees, 2026-27 placement reports, CAT/JEE cutoffs & NIRF rankings with Mohit Jain.",
+  description: `Search ${TOTAL_COLLEGES_COUNT} MBA, PGDM & B.Tech colleges across India. Compare fees, 2026-27 placement reports, CAT/JEE cutoffs & NIRF rankings with Mohit Jain.`,
   keywords: [
     'top MBA colleges India 2027', 'best PGDM colleges India 2027', 'MBA colleges by state India',
     'search colleges in India', 'college search engine India', 'compare MBA colleges fees placement',
@@ -148,7 +149,7 @@ export default function CollegesPage() {
         "name": "How does the CareerWithMohit college search engine work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our intelligent college search engine allows students to search across 770+ colleges using college names, acronyms (e.g. NDIM, IIMB, DTU, FMS, COEP, SIBM), state or city names (e.g. MBA in Pune, BTech in Bangalore), entrance exams (CAT, JEE Main, CMAT, XAT, MAT), or fee ranges with instant autocomplete suggestions."
+          "text": `Our intelligent college search engine allows students to search across ${colleges.length} colleges using college names, acronyms (e.g. NDIM, IIMB, DTU, FMS, COEP, SIBM), state or city names (e.g. MBA in Pune, BTech in Bangalore), entrance exams (CAT, JEE Main, CMAT, XAT, MAT), or fee ranges with instant autocomplete suggestions.`
         }
       },
       {

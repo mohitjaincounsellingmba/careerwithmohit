@@ -13,7 +13,7 @@ courses:
   - M.Tech Computer Engineering
 established: 1985
 ownership: Central University (Govt. of India)
-ranking: 'NIRF Rank #3 (Overall Universities 2024) / Top 25 Engineering'
+ranking: 'NIRF Top 25 Engineering (2024) · Central University'
 fees: '₹60,000 - ₹80,000 (Total 4 Years) • High ROI'
 avg_placement: ₹10.20 LPA
 highest_placement: ₹40.00 LPA

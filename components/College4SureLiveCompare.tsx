@@ -2,181 +2,32 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { ArrowRight, Sparkles, Scale } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import type { HomeComparePair } from "@/lib/homeCollegeData";
 
-interface ComparePair {
-  stream: string;
-  collegeA: {
-    name: string;
-    meta: string;
-    placementRate: string;
-    placementPct: number;
-    highestPackage: string;
-    highestPct: number;
-    totalFees: string;
-    feesPct: number;
-    slug: string;
-  };
-  collegeB: {
-    name: string;
-    meta: string;
-    placementRate: string;
-    placementPct: number;
-    highestPackage: string;
-    highestPct: number;
-    totalFees: string;
-    feesPct: number;
-    slug: string;
-  };
+interface College4SureLiveCompareProps {
+  pairs: HomeComparePair[];
 }
 
-const COMPARISON_PAIRS: ComparePair[] = [
-  {
-    stream: "Top Tier MBA",
-    collegeA: {
-      name: "IIM Ahmedabad (IIMA)",
-      meta: "NIRF 1 · Govt · Est. 1961",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹2.20 Crore",
-      highestPct: 95,
-      totalFees: "₹25.0 Lakhs",
-      feesPct: 80,
-      slug: "/top-tier-mba-colleges",
-    },
-    collegeB: {
-      name: "IIM Bangalore (IIMB)",
-      meta: "NIRF 2 · Govt · Est. 1973",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹1.15 Crore",
-      highestPct: 75,
-      totalFees: "₹24.5 Lakhs",
-      feesPct: 78,
-      slug: "/top-tier-mba-colleges",
-    },
-  },
-  {
-    stream: "Private B-Schools",
-    collegeA: {
-      name: "SIBM Pune (Symbiosis)",
-      meta: "SNAP 98.5%ile · Est. 1978",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹35.2 LPA",
-      highestPct: 65,
-      totalFees: "₹24.2 Lakhs",
-      feesPct: 75,
-      slug: "/colleges",
-    },
-    collegeB: {
-      name: "NMIMS Mumbai (SBM)",
-      meta: "NMAT 232+ · Est. 1981",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹67.8 LPA",
-      highestPct: 85,
-      totalFees: "₹26.5 Lakhs",
-      feesPct: 84,
-      slug: "/colleges",
-    },
-  },
-  {
-    stream: "Delhi NCR Flagship",
-    collegeA: {
-      name: "FORE School of Management",
-      meta: "CAT/XAT 85%ile · South Delhi",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹30.0 LPA",
-      highestPct: 60,
-      totalFees: "₹18.9 Lakhs",
-      feesPct: 58,
-      slug: "/colleges",
-    },
-    collegeB: {
-      name: "IMT Ghaziabad (PGDM)",
-      meta: "CAT/XAT 90%ile · Delhi NCR",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹65.6 LPA",
-      highestPct: 82,
-      totalFees: "₹21.5 Lakhs",
-      feesPct: 68,
-      slug: "/colleges",
-    },
-  },
-  {
-    stream: "Engineering (B.Tech)",
-    collegeA: {
-      name: "IIT Madras - Chennai",
-      meta: "NIRF 1 Engg · Est. 1959",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹1.31 Crore",
-      highestPct: 90,
-      totalFees: "₹11.6 Lakhs",
-      feesPct: 35,
-      slug: "/colleges",
-    },
-    collegeB: {
-      name: "IIT Delhi - Hauz Khas",
-      meta: "NIRF 2 Engg · Est. 1961",
-      placementRate: "100%",
-      placementPct: 100,
-      highestPackage: "₹2.00 Crore",
-      highestPct: 94,
-      totalFees: "₹8.63 Lakhs",
-      feesPct: 28,
-      slug: "/colleges",
-    },
-  },
-  {
-    stream: "UGC Online Degrees",
-    collegeA: {
-      name: "Amity University Online",
-      meta: "NAAC A+ · WES Canada Valid",
-      placementRate: "100% WES",
-      placementPct: 100,
-      highestPackage: "₹18.0 LPA",
-      highestPct: 45,
-      totalFees: "₹1.99 Lakhs",
-      feesPct: 12,
-      slug: "/online-degree-certification/amity-university-online",
-    },
-    collegeB: {
-      name: "Jain University Online",
-      meta: "NAAC A++ · FinTech Electives",
-      placementRate: "100% Valid",
-      placementPct: 100,
-      highestPackage: "₹21.5 LPA",
-      highestPct: 52,
-      totalFees: "₹1.96 Lakhs",
-      feesPct: 11,
-      slug: "/online-degree-certification/jain-university-online",
-    },
-  },
-];
-
-export function College4SureLiveCompare() {
+export function College4SureLiveCompare({ pairs }: College4SureLiveCompareProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
 
   useEffect(() => {
-    if (isPaused) return;
+    if (isPaused || pairs.length <= 1) return;
 
     const interval = setInterval(() => {
       if (document.hidden) return;
       setIsTransitioning(true);
       setTimeout(() => {
-        setCurrentIndex((prev) => (prev + 1) % COMPARISON_PAIRS.length);
+        setCurrentIndex((prev) => (prev + 1) % pairs.length);
         setIsTransitioning(false);
       }, 260);
     }, 4800);
 
     return () => clearInterval(interval);
-  }, [isPaused]);
+  }, [isPaused, pairs.length]);
 
   const handleSelectStream = (idx: number) => {
     setIsTransitioning(true);
@@ -186,7 +37,8 @@ export function College4SureLiveCompare() {
     }, 200);
   };
 
-  const current = COMPARISON_PAIRS[currentIndex];
+  const current = pairs[currentIndex] || pairs[0];
+  if (!current) return null;
 
   return (
     <div
@@ -309,6 +161,22 @@ export function College4SureLiveCompare() {
         </div>
       </div>
 
+      {/* Source Attribution Line */}
+      <div className="text-[10px] text-slate-500 font-mono mb-3 flex flex-wrap items-center justify-between gap-2">
+        <span>
+          Sources:{" "}
+          {current.collegeA.sourceUrl ? (
+            <a href={current.collegeA.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-600">
+              {current.collegeA.sourceLabel}
+            </a>
+          ) : (
+            <span>source pending</span>
+          )}
+          {" · "}
+          As of {current.collegeA.asOfDate}
+        </span>
+      </div>
+
       {/* Footer bar with Stream Pips and Compare Link */}
       <div className="flex items-center justify-between gap-3 pt-3.5 border-t border-dashed border-slate-200">
         <Link
@@ -321,7 +189,7 @@ export function College4SureLiveCompare() {
 
         {/* Clickable Pips with Accessible Touch Target Area */}
         <div className="flex items-center gap-1">
-          {COMPARISON_PAIRS.map((pair, idx) => (
+          {pairs.map((pair, idx) => (
             <button
               key={idx}
               type="button"

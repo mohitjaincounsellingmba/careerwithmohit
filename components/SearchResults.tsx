@@ -6,6 +6,7 @@ import { useSearchParams, useRouter } from "next/navigation";
 import type { PostData } from "@/lib/blog-categories";
 import type { CollegeMetadata } from "@/lib/colleges";
 import { searchColleges } from "@/lib/collegeSearch";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import {
   Search,
   Building2,
@@ -82,7 +83,7 @@ export function SearchResults({
             <p className="text-xs sm:text-sm text-blue-100/80 mb-6">
               {normalized
                 ? `Found ${matchedColleges.length} colleges and ${matchedPosts.length} articles matching your search.`
-                : "Search across 770+ colleges, exam cutoffs, placement reports, and expert guidance articles."}
+                : `Search across ${TOTAL_COLLEGES_COUNT} colleges, exam cutoffs, placement reports, and expert guidance articles.`}
             </p>
 
             {/* Interactive Search Input Box */}
@@ -160,7 +161,7 @@ export function SearchResults({
                 href="/colleges/"
                 className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-all shadow-sm"
               >
-                Browse 770+ Colleges Directory
+                Browse {TOTAL_COLLEGES_COUNT} Colleges Directory
               </Link>
               <Link
                 href="/blog/"

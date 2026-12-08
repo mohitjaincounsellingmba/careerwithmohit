@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import {
   ChevronRight,
   Sparkles,
@@ -188,7 +189,7 @@ export function MegaMenuDropdown({ item, onClose }: MegaMenuDropdownProps) {
                 onClick={onClose}
                 className="font-bold text-blue-600 hover:underline flex items-center gap-1"
               >
-                <span>770+ Colleges Directory</span>
+                <span>{TOTAL_COLLEGES_COUNT} Colleges Directory</span>
                 <ChevronRight className="w-3 h-3" />
               </Link>
             </div>

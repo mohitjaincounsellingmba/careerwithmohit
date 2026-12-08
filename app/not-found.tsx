@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import { Compass, BookOpen, GraduationCap, Laptop, Home, Search, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -46,7 +47,7 @@ export default function NotFound() {
                 <h3 className="text-lg font-black uppercase text-foreground group-hover:text-primary transition-colors">
                   College Directory
                 </h3>
-                <span className="text-xs font-bold text-slate-500">770+ MBA & Engineering Colleges</span>
+                <span className="text-xs font-bold text-slate-500">{TOTAL_COLLEGES_COUNT} MBA &amp; Engineering Colleges</span>
               </div>
             </div>
             <p className="text-sm font-bold text-slate-600">

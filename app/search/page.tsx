@@ -1,11 +1,12 @@
 import { Suspense } from "react";
 import { getSortedPostsData } from "@/lib/markdown";
 import { getAllColleges } from "@/lib/colleges";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import { SearchResults } from "@/components/SearchResults";
 
 export const metadata = {
   title: { absolute: "Search Colleges & Admissions Insights | CareerWithMohit" },
-  description: "Search 770+ colleges, cutoffs, placements, and expert admission guidance on CareerWithMohit.",
+  description: `Search ${TOTAL_COLLEGES_COUNT} colleges, cutoffs, placements, and expert admission guidance on CareerWithMohit.`,
   alternates: { canonical: "https://www.careerwithmohit.online/search/" },
   robots: { index: false, follow: true },
 };

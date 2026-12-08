@@ -35,6 +35,7 @@ import { Logo } from "./Logo";
 import { EducationTicker } from "./EducationTicker";
 import { MegaMenuDropdown } from "./MegaMenuDropdown";
 import { MEGA_MENU_DATA, MegaMenuItem } from "@/data/megaMenuData";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 
 // Course icon mapping for navigation ribbon
 const COURSE_ICONS: Record<string, any> = {
@@ -491,7 +492,7 @@ export function Header() {
                 { name: "Free CBT Mock Tests (50+)", href: "/mock-tests/", icon: Target },
                 { name: "Free ATS Resume Builder", href: "/tools/ats-resume-builder/", icon: FileText },
                 { name: "Accreditation & UGC-DEB Checker", href: "/tools/accreditation-checker/", icon: ShieldCheck },
-                { name: "Colleges Directory (770+)", href: "/colleges/", icon: Building2 },
+                { name: `Colleges Directory (${TOTAL_COLLEGES_COUNT})`, href: "/colleges/", icon: Building2 },
               ].map((tool) => {
                 const Icon = tool.icon;
                 return (

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { CheckCircle2, Clock, Calculator, PhoneCall, ArrowRight } from "lucide-react";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 
 interface WhyItem {
   title: string;
@@ -28,7 +29,7 @@ const WHY_ITEMS: WhyItem[] = [
   },
   {
     title: "Fees & ROI you can plan for",
-    desc: "Real-world course fee audits across 770+ colleges with integrated payback period calculations before you pay a single application fee.",
+    desc: `Real-world course fee audits across ${TOTAL_COLLEGES_COUNT} colleges with integrated payback period calculations before you pay a single application fee.`,
     icon: Calculator,
     accent: "#10B981",
     accentBg: "rgba(16, 185, 129, 0.12)",

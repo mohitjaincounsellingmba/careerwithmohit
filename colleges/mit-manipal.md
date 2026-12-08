@@ -13,7 +13,7 @@ courses:
   - M.Tech Machine Learning & AI
 established: 1957
 ownership: Private Deemed University
-ranking: 'NIRF Rank #61 (Engineering 2024) • MAHE IoE'
+ranking: 'NIRF Rank #56 (Engineering 2024) • MAHE IoE'
 fees: ₹14.00 - ₹19.50 Lakhs (Total 4 Years)
 avg_placement: ₹12.50 LPA
 highest_placement: ₹54.75 LPA

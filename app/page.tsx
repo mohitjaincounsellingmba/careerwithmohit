@@ -15,6 +15,8 @@ import { HomeInquirySection } from "@/components/HomeInquirySection";
 import { ExamTrackerSection } from "@/components/ExamTrackerSection";
 import { InteractiveRoiCalculator } from "@/components/InteractiveRoiCalculator";
 import HomeMockTestSlider from "@/components/HomeMockTestSlider";
+import { getHomeCollegeData } from "@/lib/homeCollegeData";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 
 const HOME_FAQS = [
   {
@@ -47,14 +49,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Top Colleges & MBA Admissions in India | CareerWithMohit",
   },
-  description: "Compare 770+ verified colleges on fees and placements. Practice free CBT mock tests, track exam dates, and get 1-on-1 MBA guidance with Mohit Jain.",
-  keywords: [
-    "education portal india", "college search portal", "career counsellor India", "MBA admission guidance 2027", "PGDM admission 2027", "B.Tech admission expert",
-    "free cat mock test 2026", "free xat mock test 2027", "nmat practice test", "snap mock test", "mba form combo discounts",
-    "best career counsellor Delhi NCR", "degree admission 2027", "Direct MBA admission 2027", "ROI MBA colleges",
-    "online degree courses india 2027", "ugc deb approved online universities", "online mba colleges fees",
-    "Noida", "Ghaziabad", "Pune", "Mumbai", "Bangalore", "Jaipur", "Delhi NCR"
-  ],
+  description: `Compare ${TOTAL_COLLEGES_COUNT} colleges on fees and placements. Practice free CBT mock tests, track exam dates, and get 1-on-1 MBA guidance with Mohit Jain.`,
   alternates: {
     canonical: "https://www.careerwithmohit.online/",
     languages: {
@@ -64,7 +59,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Top Colleges & MBA Admissions in India | CareerWithMohit",
-    description: "Compare 770+ verified colleges on fees and placements. Practice free CBT mock tests, track exam dates, and get 1-on-1 MBA guidance with Mohit Jain.",
+    description: `Compare ${TOTAL_COLLEGES_COUNT} colleges on fees and placements. Practice free CBT mock tests, track exam dates, and get 1-on-1 MBA guidance with Mohit Jain.`,
     url: "https://www.careerwithmohit.online/",
     siteName: "CareerWithMohit",
     type: "website",
@@ -81,12 +76,14 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Top Colleges & MBA Admissions in India | CareerWithMohit",
-    description: "Compare 770+ verified colleges on fees and placements with 1-on-1 MBA guidance.",
+    description: `Compare ${TOTAL_COLLEGES_COUNT} colleges on fees and placements with 1-on-1 MBA guidance.`,
     images: ["/og-image.webp"],
   },
 };
 
 export default function Home() {
+  const homeData = getHomeCollegeData();
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -108,7 +105,11 @@ export default function Home() {
       <College4SureScrollProgress />
 
       {/* 1. Hero Section with Search & Live Compare HUD */}
-      <College4SureHero />
+      <College4SureHero
+        totalCollegesCount={homeData.totalCollegesCount}
+        comparePairs={homeData.comparePairs}
+        lastUpdated={homeData.lastUpdated}
+      />
 
       {/* 2. Browse by Field & Stream ("Where to start") */}
       <College4SureStreamGrid />
@@ -120,12 +121,15 @@ export default function Home() {
 
       {/* 4. Top Ranked Colleges Grid ("Compare before you apply") */}
       <div className="section-deferred">
-        <College4SureCollegeGrid />
+        <College4SureCollegeGrid colleges={homeData.featuredCards} />
       </div>
 
       {/* 5. Unified Pan-India Colleges & B-Schools Discovery Hub */}
       <div className="bg-white py-12 border-b border-[#061124]/10 section-deferred">
-        <HomeCollegeExplorer />
+        <HomeCollegeExplorer
+          colleges={homeData.explorerColleges}
+          totalCollegesCount={homeData.totalCollegesCount}
+        />
       </div>
 
       {/* 6. Why Students Talk to Mohit Jain First ("Before you apply") */}
@@ -135,7 +139,7 @@ export default function Home() {
 
       {/* 7. Live Interactive MBA ROI & Financial Payback Calculator */}
       <div className="section-deferred">
-        <InteractiveRoiCalculator />
+        <InteractiveRoiCalculator defaults={homeData.roiDefaults} />
       </div>
 
       {/* 8. Free Full-Length CBT Mock Tests Radar */}
@@ -171,7 +175,7 @@ export default function Home() {
                 Strategic Guidance for Top MBA Colleges &amp; Competitive Entrance Exams in India
               </h2>
               <p className="mt-4 text-slate-600 text-base leading-relaxed speakable-summary">
-                Choosing the right business school is one of the most significant investments in your career. With over 770+ accredited institutions in India offering MBA and PGDM programs, candidates often struggle with confusing placement statistics, unverified average packages, and fluctuating cutoffs. <strong>CareerWithMohit</strong> provides transparent, data-driven admissions consulting and unbiased mentorship led by <strong>Mohit Jain</strong>, an alumnus with executive marketing and strategy credentials recognized by top business schools like the <strong>Indian Institute of Management (IIM Bangalore)</strong> and the Faculty of Management Studies (FMS Delhi).
+                Choosing the right business school is one of the most significant investments in your career. With {homeData.totalCollegesCount} institutions indexed across India offering MBA, PGDM, and degree programs, candidates often struggle with confusing placement statistics, unverified average packages, and fluctuating cutoffs. <strong>CareerWithMohit</strong> provides transparent, data-driven admissions consulting led by <strong>Mohit Jain</strong>.
               </p>
             </div>
 

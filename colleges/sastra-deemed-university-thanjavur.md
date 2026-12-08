@@ -13,7 +13,7 @@ courses:
   - M.Tech High Performance Computing
 established: 1984
 ownership: Private Deemed University
-ranking: 'NIRF Rank #28 (Engineering 2024) • NAAC A++'
+ranking: 'NIRF Rank #38 (Engineering 2024) • NAAC A++'
 fees: ₹6.50 - ₹8.00 Lakhs (Total 4 Years)
 avg_placement: ₹8.50 LPA
 highest_placement: ₹34.00 LPA

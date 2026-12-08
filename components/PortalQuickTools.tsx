@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import {
   Building2,
   Target,
@@ -19,14 +20,14 @@ export function PortalQuickTools() {
   const tools = [
     {
       id: "colleges",
-      title: "770+ Colleges Directory",
+      title: `${TOTAL_COLLEGES_COUNT} Colleges Directory`,
       badge: "Verified 2027",
       badgeColor: "bg-blue-100 text-blue-800 border-blue-200",
       icon: Building2,
       iconColor: "text-blue-600 bg-blue-50 border-blue-200",
       description: "Search MBA, PGDM, B.Tech & BBA colleges across India. Compare fees, verified 2025-26 placement audits, and cutoff percentiles.",
       features: ["NIRF & Placement Audits", "Delhi NCR, Pune & Bangalore Hubs", "Budget & Cutoff Filters"],
-      cta: "Explore 770+ Colleges",
+      cta: `Explore ${TOTAL_COLLEGES_COUNT} Colleges`,
       href: "/colleges/",
       highlight: false,
       accentBorder: "hover:border-blue-400",

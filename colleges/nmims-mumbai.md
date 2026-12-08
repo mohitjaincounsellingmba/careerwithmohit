@@ -9,7 +9,7 @@ courses:
   - PGDM
 established: 1981
 ownership: Private
-ranking: '#19 (NIRF 2024)'
+ranking: '#21 (NIRF 2024)'
 fees: ₹21.6 Lakhs
 avg_placement: ₹22.5 LPA
 highest_placement: ₹42 LPA

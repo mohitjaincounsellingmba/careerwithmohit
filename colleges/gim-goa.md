@@ -11,7 +11,7 @@ courses:
   - 'PGDM Banking, Financial Services & Insurance (BFSI)'
 established: 1993
 ownership: Private Autonomous
-ranking: 'NIRF Rank #33 (Management 2024)'
+ranking: 'NIRF Rank #37 (Management 2024)'
 fees: ₹19.50 Lakhs (Total)
 avg_placement: ₹15.20 LPA
 highest_placement: ₹55.00 LPA

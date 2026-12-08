@@ -11,7 +11,7 @@ courses:
   - M.Tech
 established: 1956
 ownership: Private
-ranking: '#28 (NIRF Engineering 2024)'
+ranking: '#29 (NIRF Engineering 2024)'
 fees: ₹5.5 Lakhs (per year)
 avg_placement: ₹9.2 LPA
 highest_placement: ₹50 LPA

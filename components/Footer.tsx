@@ -18,6 +18,7 @@ import {
   MapPin
 } from 'lucide-react';
 import { Logo } from './Logo';
+import { TOTAL_COLLEGES_COUNT } from '@/lib/collegeStats';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -64,7 +65,7 @@ export function Footer() {
   const footerNavigation = {
     admissions: [
       { name: 'MBA / PGDM Admissions 2027', href: '/mba-pgdm-admission-2027/', highlight: true },
-      { name: 'Top Tier MBA Directory (770+ Colleges)', href: '/top-tier-mba-colleges/' },
+      { name: `Top Tier MBA Directory (${TOTAL_COLLEGES_COUNT} Colleges)`, href: '/top-tier-mba-colleges/' },
       { name: 'Application Form Discounts (Save ₹5k+)', href: '/mba-application-form-discount/', badge: 'Save ₹' },
       { name: 'High ROI B-Schools (< ₹10 Lakhs)', href: '/colleges/' },
       { name: 'Online Degrees & Certifications Hub', href: '/online-degree-certification/' },

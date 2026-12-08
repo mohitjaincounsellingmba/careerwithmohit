@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Phone, Sparkles } from "lucide-react";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 
 export function College4SureTicker() {
   const updates = [
@@ -10,7 +11,7 @@ export function College4SureTicker() {
     { title: "Save up to ₹5,000+ on MBA Application Forms", href: "/mba-application-form-discount/" },
     { title: "Top Online MBA & MCA Entitled Universities 2027", href: "/online-degree-certification/" },
     { title: "Direct 1-on-1 Profile Assessment with Mohit Jain", href: "/book-session/" },
-    { title: "Top 770+ Colleges Verified Placement & Fee Audits", href: "/colleges/" },
+    { title: `Top ${TOTAL_COLLEGES_COUNT} Colleges Placement & Fee Audits`, href: "/colleges/" },
   ];
 
   return (

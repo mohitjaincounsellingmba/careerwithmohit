@@ -14,7 +14,7 @@ courses:
   - M.Tech Cyber Security
 established: 1963
 ownership: Public Autonomous (Govt. of India)
-ranking: 'NIRF Rank #58 (Engineering 2024)'
+ranking: 'NIRF Rank #81 (Engineering 2024)'
 fees: ₹5.50 - ₹6.50 Lakhs (Total 4 Years)
 avg_placement: ₹14.20 LPA
 highest_placement: ₹54.00 LPA

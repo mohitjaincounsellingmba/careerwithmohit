@@ -9,7 +9,7 @@ courses:
   - MBA
 established: 1949
 ownership: Private
-ranking: '#8 (NIRF 2024)'
+ranking: '#9 (NIRF 2024)'
 fees: ₹26 Lakhs
 avg_placement: ₹30.5 LPA
 highest_placement: ₹80 LPA

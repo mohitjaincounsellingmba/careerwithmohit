@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import { MEGA_MENU_DATA } from "@/data/megaMenuData";
 import { FEATURED_DIRECTORY_COLLEGES } from "@/lib/featuredColleges";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 
 const CITIES = [
   { label: "All Cities", value: "all" },
@@ -85,7 +86,7 @@ export function ShikshaCollegeExplorer() {
               href="/colleges/"
               className="text-xs font-bold text-blue-600 hover:text-blue-700 flex items-center gap-1 transition-colors"
             >
-              <span>View All 770+</span>
+              <span>View All {TOTAL_COLLEGES_COUNT}</span>
               <ChevronRight className="w-3.5 h-3.5" />
             </Link>
           </div>

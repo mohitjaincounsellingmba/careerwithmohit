@@ -13,7 +13,7 @@ courses:
   - M.Tech Computer Science
 established: 1946
 ownership: Govt. Aided / Private Autonomous
-ranking: 'NIRF Rank #73 (Engineering 2024)'
+ranking: 'NIRF Rank #101-150 Band (Engineering 2024)'
 fees: ₹4.50 - ₹12.00 Lakhs (KCET / COMEDK / Management)
 avg_placement: ₹11.50 LPA
 highest_placement: ₹50.00 LPA

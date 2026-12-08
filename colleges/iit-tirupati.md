@@ -14,7 +14,7 @@ courses:
   - M.Tech Computer Science
 established: 2015
 ownership: Public Autonomous (Govt. of India)
-ranking: 'NIRF Rank #59 (Engineering 2024)'
+ranking: 'NIRF Rank #61 (Engineering 2024)'
 fees: ₹8.50 - ₹9.50 Lakhs (Total 4 Years)
 avg_placement: ₹14.80 LPA
 highest_placement: ₹46.00 LPA

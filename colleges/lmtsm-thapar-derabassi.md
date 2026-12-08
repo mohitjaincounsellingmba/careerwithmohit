@@ -10,7 +10,7 @@ courses:
   - MBA Sustainability
 established: 2007
 ownership: Private Deemed University (Thapar Institute)
-ranking: 'NIRF Rank #49 (Management 2024) · AACSB Member'
+ranking: 'NIRF Rank #44 (Management 2024) · AACSB Member'
 fees: ₹9.80 Lakhs (Total)
 avg_placement: ₹7.60 LPA
 highest_placement: ₹21.35 LPA

@@ -4,20 +4,20 @@ import React, { useState } from "react";
 import Link from "next/link";
 import {
   Calculator,
-  IndianRupee,
-  TrendingUp,
-  Clock,
   Sparkles,
   ArrowRight,
-  ShieldCheck,
   CheckCircle2,
-  Percent
 } from "lucide-react";
+import type { HomeRoiDefaults } from "@/lib/homeCollegeData";
 
-export function InteractiveRoiCalculator() {
-  const [totalFee, setTotalFee] = useState<number>(1200000); // 12 Lakhs
-  const [expectedSalary, setExpectedSalary] = useState<number>(1400000); // 14 Lakhs
-  const [currentSalary, setCurrentSalary] = useState<number>(350000); // 3.5 Lakhs
+interface InteractiveRoiCalculatorProps {
+  defaults?: HomeRoiDefaults;
+}
+
+export function InteractiveRoiCalculator({ defaults }: InteractiveRoiCalculatorProps) {
+  const [totalFee, setTotalFee] = useState<number>(defaults?.totalFeeRupees ?? 1950000);
+  const [expectedSalary, setExpectedSalary] = useState<number>(defaults?.expectedSalaryRupees ?? 1500000);
+  const [currentSalary, setCurrentSalary] = useState<number>(defaults?.currentSalaryRupees ?? 400000);
 
   // Calculations
   const salaryHike = Math.max(0, expectedSalary - currentSalary);
@@ -148,14 +148,29 @@ export function InteractiveRoiCalculator() {
             </div>
 
             {/* Quick Context Summary Pill */}
-            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-center justify-between text-xs text-slate-700">
-              <span className="flex items-center gap-1.5 font-semibold">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                Annual Salary Delta:
-              </span>
-              <strong className="font-bold text-[#0F1026] font-mono text-sm">
-                +{formatLakhs(salaryHike)} / Year (+{salaryHikePercent}%)
-              </strong>
+            <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-1.5 text-xs text-slate-700">
+              <div className="flex items-center justify-between">
+                <span className="flex items-center gap-1.5 font-semibold">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                  Annual Salary Delta:
+                </span>
+                <strong className="font-bold text-[#0F1026] font-mono text-sm">
+                  +{formatLakhs(salaryHike)} / Year (+{salaryHikePercent}%)
+                </strong>
+              </div>
+              {defaults && (
+                <div className="text-[11px] font-mono text-slate-500 pt-1 border-t border-slate-200/70">
+                  Default benchmark: {defaults.benchmarkLabel} · Source:{" "}
+                  {defaults.sourceUrl ? (
+                    <a href={defaults.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-600">
+                      {defaults.sourceLabel}
+                    </a>
+                  ) : (
+                    <span>source pending</span>
+                  )}{" "}
+                  (as of {defaults.asOfDate})
+                </div>
+              )}
             </div>
           </div>
 

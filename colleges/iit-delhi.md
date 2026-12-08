@@ -10,16 +10,16 @@ courses:
   - B.Tech IT
   - B.Tech ME
   - B.Tech EE
-established: 2000
-ownership: Private / Govt.
-ranking: Top Engineering College
+established: 1961
+ownership: Government
+ranking: '#2 (NIRF Engineering 2024)'
 fees: ₹9.5 Lakhs
 avg_placement: ₹25.8 LPA
 highest_placement: ₹2.0 CPA
 exams:
   - JEE Advanced
   - CAT
-website: ''
+website: 'https://home.iitd.ac.in'
 brochure_url: ''
 seo_title: 'IIT Delhi (Indian Institute of Technology) B.Tech Fees, Cuto'
 seo_description: >-

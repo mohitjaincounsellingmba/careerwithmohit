@@ -5,6 +5,13 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Search, Sparkles, ArrowRight, Zap } from "lucide-react";
 import { College4SureLiveCompare } from "./College4SureLiveCompare";
+import type { HomeComparePair } from "@/lib/homeCollegeData";
+
+interface College4SureHeroProps {
+  totalCollegesCount: number;
+  comparePairs: HomeComparePair[];
+  lastUpdated: string;
+}
 
 const CITIES = [
   { name: "Delhi NCR", symbol: "🏛️", landmark: "India Gate", href: "/colleges/mba-colleges-delhi-ncr/" },
@@ -20,7 +27,7 @@ const CITIES = [
   { name: "Chandigarh", symbol: "✋", landmark: "The Open Hand", href: "/colleges/#location=Chandigarh" },
 ];
 
-export function College4SureHero() {
+export function College4SureHero({ totalCollegesCount, comparePairs, lastUpdated }: College4SureHeroProps) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
   const [cityIndex, setCityIndex] = useState(0);
@@ -67,7 +74,7 @@ export function College4SureHero() {
             {/* Eyebrow Pill */}
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-xs font-mono text-xs font-bold uppercase tracking-wider mb-6 text-emerald-700">
               <span className="w-2 h-2 rounded-full bg-emerald-500 shadow-[0_0_8px_#10B981] animate-ping" />
-              <span>770+ colleges · Verified by IIM &amp; FMS Alumni</span>
+              <span>{totalCollegesCount} colleges · Last updated: {lastUpdated}</span>
             </div>
 
             {/* Main Display Headline (100% Semantic Pan-India H1 for Maximum SEO Ranking) */}
@@ -180,7 +187,7 @@ export function College4SureHero() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-9 max-w-xl">
               <div className="rounded-[20px] bg-white/95 backdrop-blur-md border border-slate-200/80 p-3.5 sm:p-4 shadow-[0_8px_20px_-4px_rgba(15,23,42,0.06)] hover:shadow-md hover:border-blue-300 hover:-translate-y-1 transition-all group">
                 <b className="block font-display font-black text-2xl sm:text-3xl text-blue-600 leading-none">
-                  770+
+                  {totalCollegesCount}
                 </b>
                 <span className="block font-mono text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-500 mt-1.5">
                   Colleges
@@ -218,7 +225,7 @@ export function College4SureHero() {
 
           {/* Right Column: Live Interactive Compare Card */}
           <div className="lg:pl-4">
-            <College4SureLiveCompare />
+            <College4SureLiveCompare pairs={comparePairs} />
           </div>
         </div>
       </div>

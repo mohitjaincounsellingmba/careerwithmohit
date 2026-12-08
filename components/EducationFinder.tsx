@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import {
   GraduationCap,
   Cpu,
@@ -298,7 +299,7 @@ export function EducationFinder() {
                     placeholder={
                       activeTab === "btech"
                         ? "Search B.Tech colleges (IIT, DTU, COEP, CS)..."
-                        : "Search 770+ colleges (IIM, FMS, NMIMS, Pune)..."
+                        : `Search ${TOTAL_COLLEGES_COUNT} colleges (IIM, FMS, NMIMS, Pune)...`
                     }
                     value={searchQuery}
                     onChange={(e) => {

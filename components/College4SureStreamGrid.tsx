@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { TOTAL_COLLEGES_COUNT } from "@/lib/collegeStats";
 import {
   GraduationCap,
   Cpu,
@@ -100,7 +101,7 @@ export function College4SureStreamGrid() {
             href="/colleges/"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white hover:bg-[#2563EB] text-[#061124] hover:text-white border border-[#061124]/15 font-bold text-sm transition-all shadow-sm group self-start sm:self-auto"
           >
-            <span>All 770+ Colleges</span>
+            <span>All {TOTAL_COLLEGES_COUNT} Colleges</span>
             <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>

@@ -716,6 +716,36 @@ function buildAdminDataset() {
   fs.writeFileSync(collegesOutputPath, JSON.stringify({ success: true, count: indexedColleges.length, colleges: indexedColleges }));
   const collegesFileSizeKb = (fs.statSync(collegesOutputPath).size / 1024).toFixed(1);
   console.log(`Lightweight colleges dataset written to ${collegesOutputPath} (${collegesFileSizeKb} KB)`);
+
+  // Also compute exact totalCollegesCount matching lib/colleges.ts (colleges/*.md + non-duplicate MBA_PGDM_COLLEGES_2027 fallbacks)
+  const mba2027Path = path.join(dataDir, 'mbaPgdmColleges2027.ts');
+  const existingSlugs = new Set(indexedColleges.map(c => c.slug));
+  const existingNames = new Set(indexedColleges.map(c => (c.name || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
+  let fallbackCollegesCount = 0;
+  if (fs.existsSync(mba2027Path)) {
+    const mbaContent = fs.readFileSync(mba2027Path, 'utf8');
+    const blocks = mbaContent.split(/\n  \{/).slice(1);
+    for (const b of blocks) {
+      const name = (b.match(/name:\s*'([^']+)'/) || [])[1] || '';
+      const uSlug = (b.match(/universitySlug:\s*'([^']+)'/) || [])[1];
+      const slug = uSlug || ((b.match(/slug:\s*'([^']+)'/) || [])[1] || '').replace(/^blog\//, '');
+      const cleanName = name.toLowerCase().replace(/[^a-z0-9]/g, '');
+      if (slug && !existingSlugs.has(slug) && !existingNames.has(cleanName)) {
+        fallbackCollegesCount++;
+        existingSlugs.add(slug);
+      }
+    }
+  }
+  const statsOutPath = path.join(dataDir, 'generated-college-stats.json');
+  const prevStats = fs.existsSync(statsOutPath) ? JSON.parse(fs.readFileSync(statsOutPath, 'utf8')) : {};
+  const statsPayload = {
+    totalCollegesCount: indexedColleges.length + fallbackCollegesCount,
+    mdCollegesCount: indexedColleges.length,
+    fallbackCollegesCount,
+    lastUpdated: prevStats.lastUpdated || '2026-12-09',
+  };
+  fs.writeFileSync(statsOutPath, JSON.stringify(statsPayload, null, 2) + '\n');
+  console.log(`College stats written to ${statsOutPath} (total=${statsPayload.totalCollegesCount})`);
 }
 
 buildAdminDataset();

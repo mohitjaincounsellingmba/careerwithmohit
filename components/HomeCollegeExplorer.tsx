@@ -31,9 +31,18 @@ import {
 } from 'lucide-react';
 
 import { FEATURED_DIRECTORY_COLLEGES, type FeaturedCollege } from '@/lib/featuredColleges';
+import { TOTAL_COLLEGES_COUNT } from '@/lib/collegeStats';
 export { FEATURED_DIRECTORY_COLLEGES, type FeaturedCollege };
 
-export function HomeCollegeExplorer() {
+interface HomeCollegeExplorerProps {
+  colleges?: FeaturedCollege[];
+  totalCollegesCount?: number;
+}
+
+export function HomeCollegeExplorer({
+  colleges = FEATURED_DIRECTORY_COLLEGES,
+  totalCollegesCount = TOTAL_COLLEGES_COUNT,
+}: HomeCollegeExplorerProps) {
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [searchFilter, setSearchFilter] = useState('');
   const [selectedLocation, setSelectedLocation] = useState('all');
@@ -46,7 +55,7 @@ export function HomeCollegeExplorer() {
 
   // Filtered & sorted colleges
   const filteredColleges = useMemo(() => {
-    return FEATURED_DIRECTORY_COLLEGES.filter((col) => {
+    return colleges.filter((col) => {
       // Category stream match
       let matchesCategory = true;
       if (activeCategory === 'all') {
@@ -143,7 +152,7 @@ export function HomeCollegeExplorer() {
       }
       return 0; // default featured order
     });
-  }, [activeCategory, selectedLocation, selectedBudget, selectedExam, selectedSort, quickTag, searchFilter]);
+  }, [colleges, activeCategory, selectedLocation, selectedBudget, selectedExam, selectedSort, quickTag, searchFilter]);
 
   const displayedColleges = useMemo(() => {
     return filteredColleges.slice(0, displayCount);
@@ -191,7 +200,7 @@ export function HomeCollegeExplorer() {
               Interactive <span className="text-blue-600">College Search</span> &amp; Explorer
             </h2>
             <p className="text-sm sm:text-base font-normal text-slate-600 leading-relaxed">
-              Instantly filter 770+ verified MBA, PGDM, B.Tech &amp; Online universities by audited CTC placements, fee structures, cutoffs, and state hubs.
+              Instantly filter {colleges.length} featured top MBA, PGDM, B.Tech &amp; Online institutions below, or browse all {totalCollegesCount} colleges in the full directory.
             </p>
           </div>
 
@@ -221,7 +230,7 @@ export function HomeCollegeExplorer() {
               href="/colleges/"
               className="inline-flex h-11 items-center justify-center gap-1.5 px-5 rounded-xl bg-slate-900 hover:bg-blue-600 text-white font-bold text-xs uppercase tracking-wider transition-all shadow-sm whitespace-nowrap"
             >
-              <span>All 770+ Directory</span>
+              <span>All {totalCollegesCount} Directory</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -230,7 +239,7 @@ export function HomeCollegeExplorer() {
         {/* ── 1. STREAM & CATEGORY TABS ── */}
         <div className="flex items-center gap-2 overflow-x-auto pb-2 mb-4 no-scrollbar">
           {[
-            { id: 'all', label: '🌐 All Streams', badge: `${FEATURED_DIRECTORY_COLLEGES.length}+ Campuses` },
+            { id: 'all', label: '🌐 All Streams', badge: `${colleges.length} Featured` },
             { id: 'mba', label: '🎓 MBA & PGDM', badge: 'Tier-1 & AICTE' },
             { id: 'aicte', label: '🏷️ AICTE Verified Forms', badge: 'Save ₹5,000+' },
             { id: 'roi', label: '💰 High ROI (< ₹10L)', badge: 'FMS, DBE, JBIMS' },
@@ -485,7 +494,7 @@ export function HomeCollegeExplorer() {
             </span>
             <span>
               Showing <strong className="text-slate-900 font-extrabold">{displayedColleges.length}</strong> of{' '}
-              <strong className="text-blue-600 font-extrabold">{filteredColleges.length}</strong> matching verified institutions
+              <strong className="text-blue-600 font-extrabold">{filteredColleges.length}</strong> featured institutions ({totalCollegesCount} total in full directory)
             </span>
           </div>
 
@@ -584,6 +593,19 @@ export function HomeCollegeExplorer() {
                     Inquire
                   </button>
                 </div>
+                <div className="mt-3 pt-2 border-t border-slate-100 text-[10px] font-mono text-slate-500 flex items-center justify-between gap-2">
+                  <span className="truncate">
+                    Sources:{' '}
+                    {college.sourceUrl ? (
+                      <a href={college.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-600">
+                        {college.sourceLabel}
+                      </a>
+                    ) : (
+                      <span>source pending</span>
+                    )}
+                  </span>
+                  {college.asOfDate && <span className="shrink-0">As of {college.asOfDate}</span>}
+                </div>
               </div>
             ))}
           </div>
@@ -636,8 +658,18 @@ export function HomeCollegeExplorer() {
                         <div className="font-bold text-amber-800">{col.cutoff}</div>
                         <div className="text-[10px] text-slate-500 mt-0.5">{col.exams.join(', ')}</div>
                       </td>
-                      <td className="p-3.5 text-[11px] text-slate-600 max-w-[160px] truncate">
-                        {col.ranking}
+                      <td className="p-3.5 text-[11px] text-slate-600 max-w-[180px]">
+                        <div className="truncate">{col.ranking}</div>
+                        <div className="text-[10px] font-mono text-slate-500 mt-0.5 truncate">
+                          Source:{' '}
+                          {col.sourceUrl ? (
+                            <a href={col.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-600">
+                              {col.sourceLabel}
+                            </a>
+                          ) : (
+                            <span>source pending</span>
+                          )}
+                        </div>
                       </td>
                       <td className="p-3.5 text-right whitespace-nowrap">
                         <div className="flex items-center justify-end gap-2">
@@ -688,7 +720,7 @@ export function HomeCollegeExplorer() {
                 href="/colleges/"
                 className="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition-all"
               >
-                Search Full 770+ Directory &rarr;
+                Search Full {totalCollegesCount} Directory &rarr;
               </Link>
             </div>
           </div>
@@ -719,7 +751,7 @@ export function HomeCollegeExplorer() {
               Looking for a Specific College, City, or Detailed Cutoff Analysis?
             </h3>
             <p className="text-xs sm:text-sm text-blue-200/90 max-w-2xl font-normal leading-relaxed">
-              Explore all 770+ verified MBA, PGDM, B.Tech, and UGC Online universities across Delhi NCR, Mumbai, Pune, Bangalore, Hyderabad, and Pan-India.
+              Explore all {totalCollegesCount} MBA, PGDM, B.Tech, and UGC Online institutions across Delhi NCR, Mumbai, Pune, Bangalore, Hyderabad, and Pan-India.
             </p>
           </div>
 
@@ -728,7 +760,7 @@ export function HomeCollegeExplorer() {
               href="/colleges/"
               className="px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm transition-all shadow-lg shadow-amber-950/20 whitespace-nowrap flex items-center gap-1.5"
             >
-              <span>Explore All 770+ Colleges</span>
+              <span>Explore All {totalCollegesCount} Colleges</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <button
