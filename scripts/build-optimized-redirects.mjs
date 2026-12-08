@@ -58,6 +58,22 @@ const BAD_REDIRECT_SOURCES = new Set([
   '/sell-your-coaching-online',
 ]);
 
+// 0. Seed committed historical redirects snapshot (prevents rule loss on shallow CI clones like Cloudflare Pages)
+const historicalRedirectsPath = path.join(process.cwd(), 'seo-recovery', 'historical-redirects.json');
+if (fs.existsSync(historicalRedirectsPath)) {
+  try {
+    const historicalData = JSON.parse(fs.readFileSync(historicalRedirectsPath, 'utf8'));
+    for (const [from, to] of Object.entries(historicalData)) {
+      const nf = normalizeRoute(from);
+      if (BAD_REDIRECT_SOURCES.has(nf) || !to) continue;
+      specificMap.set(nf, { to: to.endsWith('/') ? to : `${to}/`, status: '301' });
+    }
+    console.log(`📚 Seeded ${Object.keys(historicalData).length} committed historical redirects.`);
+  } catch (e) {
+    console.warn('⚠️ Could not read historical-redirects.json:', e.message);
+  }
+}
+
 for (const line of lines) {
   const parts = line.split(/\s+/);
   if (parts.length < 2) continue;
@@ -593,6 +609,18 @@ for (const [from, dest] of Object.entries(combinedMap)) {
 const csvPath = path.join(process.cwd(), 'REDIRECT_MAP.csv');
 fs.writeFileSync(csvPath, csvLines.join('\n') + '\n', 'utf8');
 console.log(`✅ Generated REDIRECT_MAP.csv with ${Object.keys(combinedMap).length} mapped 301 rules.`);
+
+// Persist full redirect snapshot when full git history is available (not on shallow CI clones)
+try {
+  const commitCount = Number(execSync('git rev-list --count HEAD', { encoding: 'utf8' }).trim() || '0');
+  if (commitCount > 1 && !process.env.CF_PAGES) {
+    const sortedSnapshot = Object.fromEntries(
+      Object.entries(combinedMap).sort(([a], [b]) => a.localeCompare(b))
+    );
+    fs.writeFileSync(historicalRedirectsPath, JSON.stringify(sortedSnapshot, null, 2) + '\n', 'utf8');
+    console.log(`💾 Updated seo-recovery/historical-redirects.json (${Object.keys(sortedSnapshot).length} rules).`);
+  }
+} catch {}
 
 const middlewareContent = `// Cloudflare Pages Edge Middleware — Complete Zero-Loss Redirect & Canonical Handler
 // Canonical Host: ${CANONICAL_ORIGIN} | Trailing Slash: true | Single-Hop 301 Guarantee
