@@ -876,7 +876,7 @@ export function AdmissionsClient({ colleges, posts }: AdmissionsClientProps) {
             </h2>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-              Don&apos;t risk your career on misleading marketing brochures. Consult directly with Mohit Jain (IIM-B certified counselor) for realistic cutoff assessment, scholarship mapping, and direct admission routes.
+              Don&apos;t risk your career on misleading marketing brochures. Consult directly with Mohit Jain for realistic cutoff assessment, scholarship mapping, and direct admission routes.
             </p>
 
             {/* Checklist */}

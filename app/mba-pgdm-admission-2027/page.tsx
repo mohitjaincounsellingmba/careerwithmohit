@@ -576,7 +576,7 @@ export default function MbaPgdmAdmission2027Page() {
               </h2>
 
               <p className="mt-4 text-base sm:text-lg text-purple-100/90 leading-relaxed font-normal">
-                Talk it through with Mohit Jain (certified by IIM Bangalore &amp; FMS Delhi). Free 30-minute strategic profile review on Google Meet — real insights, verified fee reviews, and GD-PI guidance.
+                Talk it through with Mohit Jain. Free 30-minute strategic profile review on Google Meet — real insights, verified fee reviews, and GD-PI guidance.
               </p>
 
               <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">

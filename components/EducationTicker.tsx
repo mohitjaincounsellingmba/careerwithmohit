@@ -35,7 +35,7 @@ const ALERTS: AlertItem[] = [
     id: 3,
     badge: "1-ON-1 COUNSELLING",
     badgeColor: "bg-blue-400 text-slate-950 font-extrabold",
-    text: "Free 30-Min Face-to-Face Video Session with Mohit Jain (IIM-B Certified)",
+    text: "Free 30-Min Face-to-Face Video Session with Mohit Jain (Admissions Mentor)",
     linkText: "Book Slot on Meet",
     href: "/book-session/",
   },

@@ -116,7 +116,7 @@ export default function InquiryPage() {
           </h1>
 
           <p className="text-base sm:text-lg font-medium text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Get a <strong className="text-blue-600 font-bold">100% Free Profile Evaluation</strong> for the 2027 intake. Connect directly with Mohit Jain (IIM &amp; FMS Alumni) to evaluate top B-Schools and Degree programs.
+            Get a <strong className="text-blue-600 font-bold">Free Profile Evaluation</strong> for the 2027 intake. Connect directly with Mohit Jain to evaluate top B-Schools and Degree programs.
           </p>
         </div>
 

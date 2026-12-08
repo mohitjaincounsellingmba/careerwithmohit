@@ -101,7 +101,7 @@ export default function CollegesPage() {
     "name": "CareerWithMohit College Advisory",
     "url": "https://www.careerwithmohit.online/colleges",
     "logo": "https://www.careerwithmohit.online/logo.webp",
-    "description": "Pan-India college directory, MBA/PGDM & B.Tech admission counseling, cutoffs analysis, and ROI evaluation by IIM-B certified mentor Mohit Jain.",
+    "description": "Pan-India college directory, MBA/PGDM & B.Tech admission counseling, cutoffs analysis, and ROI evaluation by Mohit Jain.",
     "areaServed": {
       "@type": "Country",
       "name": "India"
@@ -440,7 +440,7 @@ export default function CollegesPage() {
                 </div>
                 
                 <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
-                  <span>Certified Mentor (IIM-B)</span>
+                  <span>Admissions Mentor (Mohit Jain)</span>
                   <span className="font-bold text-slate-200">5,000+ Guided</span>
                 </div>
               </div>

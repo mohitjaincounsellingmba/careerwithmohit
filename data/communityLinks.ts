@@ -69,7 +69,7 @@ export const COMMUNITY_CONFIG = {
       "Verified Student & Alumni Feedback for 650+ B-Schools",
       "GD-PI-WAT Real Interview Transcripts & Current Affairs",
       "Direct Admission & Merit Scholarship Opportunities",
-      "1-on-1 Guidance Access with Mohit Jain (IIM-B / FMS Delhi Certified)",
+      "1-on-1 Guidance Access with Mohit Jain (Admissions Mentor)",
     ],
   },
 };

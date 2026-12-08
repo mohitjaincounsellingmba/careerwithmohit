@@ -20,7 +20,7 @@ CareerWithMohit is an Indian career counselling and higher education admissions 
 - [Admissions Overview](https://www.careerwithmohit.online/admissions/): End-to-end guidance for MBA, PGDM, B.Tech, BBA, and BCA programs.
 - [Free Mock Test Portal](https://www.careerwithmohit.online/mock-tests/): 50+ free practice exams for CAT, XAT, NMAT, SNAP, MAT, ATMA, GMAT Focus, IELTS, and Duolingo.
 - [Direct Inquiry & WhatsApp Booking](https://www.careerwithmohit.online/inquiry/): Book a 1-on-1 profile evaluation and strategy session.
-- [About Mohit Jain](https://www.careerwithmohit.online/about/): Background, credentials, certifications (IIM-B, FMS), and track record.
+- [About Mohit Jain](https://www.careerwithmohit.online/about/): Background, data verification methodology, and admissions track record.
 - [Starter Kit](https://www.careerwithmohit.online/starter-kit/): Free MBA interview prep and GD-PI starter kit.
 
 ---

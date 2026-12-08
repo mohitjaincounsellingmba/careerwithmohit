@@ -623,7 +623,7 @@ export function InquiryForm({
           <ShieldCheck className="w-4 h-4 text-emerald-600" /> 100% Free &amp; Confidential
         </span>
         <span className="inline-flex items-center gap-1.5 bg-amber-50 text-amber-800 px-2.5 py-1 rounded-full border border-amber-200">
-          <Award className="w-4 h-4 text-amber-600" /> Mentored by IIM &amp; FMS Alumni
+          <Award className="w-4 h-4 text-amber-600" /> 1-on-1 Admissions Mentorship
         </span>
         <span className="inline-flex items-center gap-1.5 bg-indigo-50 text-indigo-800 px-2.5 py-1 rounded-full border border-indigo-200">
           <Clock className="w-4 h-4 text-indigo-600" /> Fast Response &lt; 24h

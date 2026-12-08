@@ -681,7 +681,7 @@ export function CollegesClient({
               Application Fee Waivers &amp; Free 1-on-1 Profile Assessment
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-2xl">
-              Get up to 100% application fee discounts on premier AICTE &amp; UGC recognized colleges. Receive a custom college shortlist tailored to your budget and percentile with Mohit Jain (IIM-B certified).
+              Get application fee discounts on AICTE &amp; UGC recognized colleges. Receive a custom college shortlist tailored to your budget and percentile with Mohit Jain.
             </p>
           </div>
 

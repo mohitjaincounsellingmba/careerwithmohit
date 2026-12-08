@@ -100,7 +100,7 @@ export function InquiryPopup() {
                     <Sparkles className="w-3.5 h-3.5 text-amber-400" /> Free Admission Strategy Session
                   </span>
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/10 text-white text-[11px] font-bold backdrop-blur-sm">
-                    <Award className="w-3.5 h-3.5 text-blue-300" /> IIM &amp; FMS Alumni Mentored
+                    <Award className="w-3.5 h-3.5 text-blue-300" /> 1-on-1 Admissions Mentorship
                   </span>
                 </div>
 
