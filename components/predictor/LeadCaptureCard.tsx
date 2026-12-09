@@ -2,19 +2,30 @@
 
 import React, { useState } from "react";
 import { CheckCircle2, Send, Shield } from "lucide-react";
-import { LeadSubmission, MatchedCollegeResult } from "@/lib/predictor/types";
-
-const LEADS_STORAGE_KEY = "cwm_predictor_leads_v1";
+import { MatchedCollegeResult, StudentProfile } from "@/lib/predictor/types";
+import {
+  savePredictorStudentLead,
+  StudentContactInfo,
+} from "@/lib/predictor/leadHelper";
 
 interface LeadCaptureCardProps {
+  profile: StudentProfile;
   topMatches: MatchedCollegeResult[];
+  existingContact?: StudentContactInfo | null;
 }
 
-export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
-  const [name, setName] = useState("");
-  const [phone, setPhone] = useState("");
-  const [email, setEmail] = useState("");
-  const [consent, setConsent] = useState(false);
+export function LeadCaptureCard({
+  profile,
+  topMatches,
+  existingContact,
+}: LeadCaptureCardProps) {
+  const [name, setName] = useState(existingContact?.name || "");
+  const [phone, setPhone] = useState(existingContact?.number || "");
+  const [email, setEmail] = useState(existingContact?.email || "");
+  const [location, setLocation] = useState(
+    existingContact?.location || profile.referenceCity || ""
+  );
+  const [consent, setConsent] = useState(true);
   const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -26,6 +37,7 @@ export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
     const trimmedName = name.trim();
     const cleanedPhone = phone.replace(/\D/g, "");
     const trimmedEmail = email.trim();
+    const trimmedLocation = location.trim();
 
     if (trimmedName.length < 2) {
       setError("Please enter your full name.");
@@ -39,73 +51,48 @@ export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
       setError("Please enter a valid email address.");
       return;
     }
+    if (trimmedLocation.length < 2) {
+      setError("Please enter your city / location.");
+      return;
+    }
     if (!consent) {
       setError("Please tick the consent box before submitting.");
       return;
     }
 
     setSubmitting(true);
-    const summary = topMatches
-      .slice(0, 5)
-      .map(
-        (m) =>
-          `${m.college.name.replace(/\s*\(Sample Data\)\s*/gi, "")} (${m.category}, ${m.matchScore}/100)`
-      )
-      .join(", ");
-
-    const entry: LeadSubmission = {
-      id: `lead_${Date.now()}`,
-      name: trimmedName,
-      phone: cleanedPhone,
-      email: trimmedEmail,
-      consent: true,
-      submittedAt: new Date().toISOString(),
-      topMatchesSummary: summary,
-    };
-
-    try {
-      const existingRaw = localStorage.getItem(LEADS_STORAGE_KEY);
-      const existing = existingRaw ? JSON.parse(existingRaw) : [];
-      localStorage.setItem(
-        LEADS_STORAGE_KEY,
-        JSON.stringify([entry, ...(Array.isArray(existing) ? existing : [])])
-      );
-    } catch {
-      // Ignore storage quota issues
-    }
-
-    // Best-effort post to existing /api/leads endpoint when deployed
-    try {
-      await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: trimmedName,
-          phone: cleanedPhone,
-          email: trimmedEmail,
-          source: "mba-pgdm-college-predictor",
-          notes: summary,
-        }),
-      });
-    } catch {
-      // Offline/static fallback already saved to localStorage
-    }
+    const res = await savePredictorStudentLead(
+      {
+        name: trimmedName,
+        number: cleanedPhone,
+        email: trimmedEmail,
+        location: trimmedLocation,
+        consent: true,
+      },
+      profile,
+      topMatches,
+      "MBA/PGDM College Predictor (1-on-1 Callback)"
+    );
 
     setSubmitting(false);
-    setSubmitted(true);
+    if (res.success) {
+      setSubmitted(true);
+    } else {
+      setError(res.error || "Unable to submit request. Please try again.");
+    }
   };
 
   if (submitted) {
     return (
-      <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 text-emerald-950">
+      <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 text-emerald-950 print:hidden">
         <div className="flex items-start gap-3">
           <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
           <div>
             <h4 className="text-base sm:text-lg font-bold">
-              Profile Request Received!
+              Priority Counselling Request Received!
             </h4>
             <p className="text-sm text-emerald-800 mt-1">
-              Thank you, {name}. Our MBA counselling team will reach out with application deadlines, fee waiver codes, and GD-PI tips for your shortlisted B-schools.
+              Thank you, {name}. Your complete profile &amp; college requirements have been shared with our MBA counselling team.
             </p>
           </div>
         </div>
@@ -120,21 +107,25 @@ export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
     >
       <div className="mb-4">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-800 mb-2">
-          <Shield className="w-3.5 h-3.5" /> Optional Free Counselling
+          <Shield className="w-3.5 h-3.5" /> 1-on-1 MBA Counselling
         </span>
         <h3
           id="lead-capture-title"
           className="text-lg sm:text-xl font-bold text-slate-900"
         >
-          Want a 1-on-1 Profile Review &amp; Application Fee Discount Codes?
+          {existingContact
+            ? `Want a 1-on-1 Strategy Call, ${existingContact.name}?`
+            : "Want a 1-on-1 Profile Review & Application Fee Discount Codes?"}
         </h3>
         <p className="text-xs sm:text-sm text-slate-600 mt-1">
-          Leave your details (completely optional) to get personalised GD-PI &amp; form-filling guidance.
+          {existingContact
+            ? "Updated your filters above? Confirm or send your latest requirements for GD-PI prep & form waiver codes."
+            : "Leave your details to get personalised GD-PI & form-filling guidance with your saved requirements."}
         </p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-4">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           <div>
             <label
               htmlFor="lead-name"
@@ -186,6 +177,23 @@ export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
               className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none"
             />
           </div>
+
+          <div>
+            <label
+              htmlFor="lead-location"
+              className="block text-xs font-semibold text-slate-700 mb-1"
+            >
+              City / Location
+            </label>
+            <input
+              id="lead-location"
+              type="text"
+              value={location}
+              onChange={(e) => setLocation(e.target.value)}
+              placeholder="e.g. Mumbai, Delhi"
+              className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none"
+            />
+          </div>
         </div>
 
         <label className="flex items-start gap-2.5 cursor-pointer text-xs sm:text-sm text-slate-700">
@@ -212,7 +220,11 @@ export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
           className="min-h-[46px] inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 text-sm font-semibold transition-all cursor-pointer disabled:opacity-60"
         >
           <Send className="w-4 h-4" />
-          {submitting ? "Submitting..." : "Get Free Profile Review"}
+          {submitting
+            ? "Submitting..."
+            : existingContact
+            ? "Request Priority Callback"
+            : "Get Free Profile Review"}
         </button>
       </form>
     </section>

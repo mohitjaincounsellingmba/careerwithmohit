@@ -33,12 +33,14 @@ import {
 } from "@/lib/predictor/types";
 import { CollegeCard } from "./CollegeCard";
 import { LeadCaptureCard } from "./LeadCaptureCard";
+import { StudentContactInfo } from "@/lib/predictor/leadHelper";
 
 interface Step7ResultsProps {
   profile: StudentProfile;
   colleges: CollegeRecord[];
   shortlistIds: string[];
   compareIds: string[];
+  studentContact?: StudentContactInfo | null;
   disclaimerText: string;
   onUpdateProfile: (updater: (prev: StudentProfile) => StudentProfile) => void;
   onToggleShortlist: (id: string) => void;
@@ -55,6 +57,7 @@ export function Step7Results({
   colleges,
   shortlistIds,
   compareIds,
+  studentContact,
   disclaimerText,
   onUpdateProfile,
   onToggleShortlist,
@@ -572,7 +575,11 @@ export function Step7Results({
       )}
 
       {/* Optional Lead Capture Form */}
-      <LeadCaptureCard topMatches={filteredMatches} />
+      <LeadCaptureCard
+        profile={profile}
+        topMatches={filteredMatches}
+        existingContact={studentContact}
+      />
 
       {/* Sticky Compare Floating Tray */}
       {compareIds.length > 0 && (

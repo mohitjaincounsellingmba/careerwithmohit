@@ -15,8 +15,9 @@ import {
   Sparkles,
 } from "lucide-react";
 import { PREDICTOR_TRANSLATIONS, SupportedLocale } from "@/lib/predictor/i18n";
-import { matchColleges } from "@/lib/predictor/matcher";
+import { groupMatchesByCity, matchColleges } from "@/lib/predictor/matcher";
 import { getCollegeRepository } from "@/lib/predictor/repository";
+import { StudentContactInfo } from "@/lib/predictor/leadHelper";
 import {
   CollegeRecord,
   DEFAULT_STUDENT_PROFILE,
@@ -34,6 +35,7 @@ import { Step7Results } from "./Step7Results";
 import { CollegeDetailModal } from "./CollegeDetailModal";
 import { CompareDrawerModal } from "./CompareDrawerModal";
 import { ShortlistModal } from "./ShortlistModal";
+import { LeadGateModal } from "./LeadGateModal";
 
 const WIZARD_STATE_KEY = "cwm_mba_predictor_wizard_v1";
 const TOTAL_STEPS = 7;
@@ -62,6 +64,9 @@ export function PredictorApp() {
   );
   const [compareOpen, setCompareOpen] = useState(false);
   const [shortlistOpen, setShortlistOpen] = useState(false);
+  const [leadGateOpen, setLeadGateOpen] = useState(false);
+  const [studentContact, setStudentContact] =
+    useState<StudentContactInfo | null>(null);
 
   // PWA install prompt & iOS guide
   const [installPrompt, setInstallPrompt] =
@@ -85,12 +90,18 @@ export function PredictorApp() {
         if (parsed.profile) {
           setProfile({ ...DEFAULT_STUDENT_PROFILE, ...parsed.profile });
         }
+        if (parsed.studentContact && parsed.studentContact.name) {
+          setStudentContact(parsed.studentContact);
+        }
         if (
           typeof parsed.step === "number" &&
           parsed.step >= 1 &&
           parsed.step <= TOTAL_STEPS
         ) {
-          setStep(parsed.step);
+          // Ensure Step 7 cannot be resumed without unlocking contact details
+          setStep(
+            parsed.step === 7 && !parsed.studentContact?.name ? 6 : parsed.step
+          );
         }
         if (Array.isArray(parsed.shortlistIds)) {
           setShortlistIds(parsed.shortlistIds);
@@ -114,7 +125,13 @@ export function PredictorApp() {
     try {
       localStorage.setItem(
         WIZARD_STATE_KEY,
-        JSON.stringify({ step, profile, shortlistIds, locale })
+        JSON.stringify({
+          step,
+          profile,
+          shortlistIds,
+          locale,
+          studentContact,
+        })
       );
     } catch {
       // Ignore storage quota issues
@@ -254,6 +271,10 @@ export function PredictorApp() {
   const handleNext = () => {
     if (!validateStep(step)) return;
     setErrors({});
+    if (step === 6 && !studentContact) {
+      setLeadGateOpen(true);
+      return;
+    }
     setStep((s) => Math.min(TOTAL_STEPS, s + 1));
     if (typeof window !== "undefined") {
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -280,6 +301,8 @@ export function PredictorApp() {
     setStep(1);
     setErrors({});
     setCompareIds([]);
+    setStudentContact(null);
+    setLeadGateOpen(false);
     try {
       localStorage.removeItem(WIZARD_STATE_KEY);
     } catch {
@@ -306,6 +329,11 @@ export function PredictorApp() {
   const matchedAll = useMemo(
     () => matchColleges(colleges, profile, "best_match"),
     [colleges, profile]
+  );
+
+  const matchedCityCount = useMemo(
+    () => groupMatchesByCity(matchedAll, "best_match").length,
+    [matchedAll]
   );
 
   const matchedMap = useMemo(() => {
@@ -579,6 +607,7 @@ export function PredictorApp() {
             colleges={colleges}
             shortlistIds={shortlistIds}
             compareIds={compareIds}
+            studentContact={studentContact}
             disclaimerText={t.disclaimer}
             onUpdateProfile={setProfile}
             onToggleShortlist={toggleShortlist}
@@ -682,6 +711,23 @@ export function PredictorApp() {
         onShareWhatsApp={() => handleShareWhatsApp(matchedAll)}
         onPrintPdf={handlePrintPdf}
         onClose={() => setShortlistOpen(false)}
+      />
+
+      <LeadGateModal
+        open={leadGateOpen}
+        profile={profile}
+        matches={matchedAll}
+        cityCount={matchedCityCount}
+        initialContact={studentContact}
+        onSuccess={(contact) => {
+          setStudentContact(contact);
+          setLeadGateOpen(false);
+          setStep(7);
+          if (typeof window !== "undefined") {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        }}
+        onClose={() => setLeadGateOpen(false)}
       />
     </div>
   );

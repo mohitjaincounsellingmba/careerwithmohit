@@ -66,6 +66,16 @@ test.describe("MBA/PGDM College Predictor", () => {
     ).toBeVisible();
     await page.getByRole("button", { name: "Predict My Colleges" }).click();
 
+    // Lead Gate: Name, Phone, Email, Location before unlocking Step 7 Results
+    await expect(
+      page.getByRole("heading", { name: /Enter Your Details to Unlock Results/i })
+    ).toBeVisible();
+    await page.locator("#gate-name").fill("Riya Verma");
+    await page.locator("#gate-phone").fill("9876543210");
+    await page.locator("#gate-email").fill("riya.verma@example.com");
+    await page.locator("#gate-location").fill("Pune");
+    await page.getByRole("button", { name: /Unlock My College List/i }).click();
+
     // Step 7: Results (City-wise grouped)
     await expect(
       page.getByRole("heading", { name: "Your Predicted Colleges", exact: true })

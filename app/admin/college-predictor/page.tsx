@@ -14,9 +14,15 @@ import {
   Search,
   Trash2,
   Upload,
+  Users,
   X,
 } from "lucide-react";
 import { getAdminSession, isSessionValid, loginAdmin } from "@/lib/admin-auth";
+import { fetchAllLeads, LeadItem } from "@/lib/leads";
+import {
+  PREDICTOR_LEADS_STORAGE_KEY,
+  PredictorLeadRecord,
+} from "@/lib/predictor/leadHelper";
 import {
   CSV_TEMPLATE_HEADER,
   getCollegeRepository,
@@ -67,7 +73,9 @@ export default function PredictorAdminPage() {
   const [authError, setAuthError] = useState("");
   const [authLoading, setAuthLoading] = useState(false);
 
+  const [activeTab, setActiveTab] = useState<"colleges" | "leads">("colleges");
   const [colleges, setColleges] = useState<CollegeRecord[]>([]);
+  const [studentLeads, setStudentLeads] = useState<PredictorLeadRecord[]>([]);
   const [search, setSearch] = useState("");
   const [statusMessage, setStatusMessage] = useState("");
 
@@ -95,6 +103,72 @@ export default function PredictorAdminPage() {
   useEffect(() => {
     if (!unlocked) return;
     repo.getAll().then(setColleges);
+
+    const loadLeads = async () => {
+      const merged: PredictorLeadRecord[] = [];
+      const seenKeys = new Set<string>();
+
+      try {
+        const raw = localStorage.getItem(PREDICTOR_LEADS_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as PredictorLeadRecord[];
+          if (Array.isArray(parsed)) {
+            for (const item of parsed) {
+              merged.push(item);
+              seenKeys.add(`${item.number}_${item.email}_${item.submittedAt.slice(0, 16)}`);
+            }
+          }
+        }
+      } catch {
+        // Ignore storage read error
+      }
+
+      try {
+        const all = await fetchAllLeads();
+        for (const l of all as LeadItem[]) {
+          if (!String(l.source || "").includes("MBA/PGDM College Predictor")) {
+            continue;
+          }
+          const d = (l.details || {}) as Record<string, unknown>;
+          const key = `${l.number}_${l.email}_${String(l.timestamp || "").slice(0, 16)}`;
+          if (seenKeys.has(key)) continue;
+          seenKeys.add(key);
+          merged.push({
+            id: l.id,
+            name: l.name,
+            number: l.number,
+            email: l.email,
+            location: l.location,
+            submittedAt: l.timestamp,
+            requirements: {
+              tenthPct: parseFloat(String(d.tenthPct || "0")) || 0,
+              twelfthPct: parseFloat(String(d.twelfthPct || "0")) || 0,
+              graduationPct: parseFloat(String(d.graduationPct || "0")) || 0,
+              gradInputMode: String(d.gradInputMode || "percentage"),
+              graduationStream: String(d.graduationStream || "Not specified"),
+              exams: String(d.examsSummary || l.targetExam || ""),
+              workExperience: String(d.workExperience || ""),
+              workIndustry: String(d.workIndustry || "Not specified"),
+              specializations: String(d.specializations || ""),
+              minPlacementLPA: parseFloat(String(d.minPlacementLPA || "0").replace(/[^\d.]/g, "")) || 0,
+              preferredLocations: String(d.preferredLocations || l.preferredLocation || ""),
+              referenceCity: String(d.referenceCity || l.location || ""),
+              budgetRange: String(d.budgetRange || l.budget || ""),
+              collegeTypes: String(d.collegeTypes || "All"),
+              programTypes: String(d.programTypes || l.course || "MBA / PGDM"),
+              matchedCount: Number(d.matchedCount || 0),
+              topMatches: String(d.topMatchedColleges || l.college || ""),
+            },
+          });
+        }
+      } catch {
+        // Ignore remote error
+      }
+
+      setStudentLeads(merged);
+    };
+
+    loadLeads();
   }, [unlocked, repo]);
 
   const handleUnlock = async (e: React.FormEvent) => {
@@ -224,6 +298,65 @@ export default function PredictorAdminPage() {
       "predictor-colleges.seed.json",
       "application/json"
     );
+  };
+
+  const handleDownloadLeadsCsv = () => {
+    const header = [
+      "Submitted At",
+      "Name",
+      "Phone",
+      "Email",
+      "Location",
+      "10th %",
+      "12th %",
+      "Grad %",
+      "Stream",
+      "Exams & Percentiles",
+      "Work-Ex",
+      "Industry",
+      "Specialisations",
+      "Min Package (LPA)",
+      "Preferred Locations",
+      "Budget",
+      "College Type",
+      "Program Type",
+      "Matched Count",
+      "Top Matches",
+    ];
+    const esc = (v: unknown) => {
+      const s = String(v ?? "");
+      return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+    };
+    const rows = [
+      header.join(","),
+      ...studentLeads.map((l) =>
+        [
+          l.submittedAt,
+          l.name,
+          l.number,
+          l.email,
+          l.location,
+          l.requirements.tenthPct,
+          l.requirements.twelfthPct,
+          l.requirements.graduationPct,
+          l.requirements.graduationStream,
+          l.requirements.exams,
+          l.requirements.workExperience,
+          l.requirements.workIndustry,
+          l.requirements.specializations,
+          l.requirements.minPlacementLPA,
+          l.requirements.preferredLocations,
+          l.requirements.budgetRange,
+          l.requirements.collegeTypes,
+          l.requirements.programTypes,
+          l.requirements.matchedCount,
+          l.requirements.topMatches,
+        ]
+          .map(esc)
+          .join(",")
+      ),
+    ];
+    downloadBlob(rows.join("\n"), "predictor-student-leads.csv", "text/csv;charset=utf-8");
   };
 
   const handleResetSeed = async () => {
@@ -403,7 +536,48 @@ export default function PredictorAdminPage() {
           </div>
         )}
 
+        {/* Section Tabs */}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="inline-flex rounded-2xl border border-slate-200 bg-white p-1 shadow-xs">
+            <button
+              type="button"
+              onClick={() => setActiveTab("colleges")}
+              className={`min-h-[42px] rounded-xl px-4 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                activeTab === "colleges"
+                  ? "bg-indigo-600 text-white"
+                  : "text-slate-700 hover:bg-slate-50"
+              }`}
+            >
+              Colleges ({colleges.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab("leads")}
+              className={`min-h-[42px] inline-flex items-center gap-2 rounded-xl px-4 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                activeTab === "leads"
+                  ? "bg-indigo-600 text-white"
+                  : "text-slate-700 hover:bg-slate-50"
+              }`}
+            >
+              <Users className="w-4 h-4" />
+              Student Leads ({studentLeads.length})
+            </button>
+          </div>
+
+          {activeTab === "leads" && studentLeads.length > 0 && (
+            <button
+              type="button"
+              onClick={handleDownloadLeadsCsv}
+              className="min-h-[42px] inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-4 text-xs sm:text-sm font-semibold cursor-pointer"
+            >
+              <Download className="w-4 h-4" />
+              Export Leads CSV
+            </button>
+          )}
+        </div>
+
         {/* Search & Table */}
+        {activeTab === "colleges" ? (
         <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-4">
           <div className="relative max-w-md">
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -489,6 +663,81 @@ export default function PredictorAdminPage() {
             </table>
           </div>
         </div>
+        ) : (
+        <div className="space-y-4">
+          {studentLeads.length === 0 ? (
+            <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-sm text-slate-600">
+              No student requirement leads captured yet on this browser/session. Complete the predictor flow or check your Firestore/Google Sheets webhook.
+            </div>
+          ) : (
+            studentLeads.map((lead) => (
+              <div
+                key={lead.id}
+                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs space-y-3"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                      {lead.name}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-600">
+                      <span className="font-semibold text-indigo-700">{lead.number}</span> •{" "}
+                      <span>{lead.email}</span> •{" "}
+                      <span className="font-medium">{lead.location}</span>
+                    </p>
+                  </div>
+                  <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">
+                    {new Date(lead.submittedAt).toLocaleString("en-IN")}
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-xl bg-slate-50 border border-slate-200/70 p-3 text-xs">
+                  <div>
+                    <span className="block text-slate-500">Academics (10/12/Grad)</span>
+                    <span className="font-semibold text-slate-900">
+                      {lead.requirements.tenthPct}% / {lead.requirements.twelfthPct}% /{" "}
+                      {lead.requirements.graduationPct}% ({lead.requirements.graduationStream})
+                    </span>
+                  </div>
+                  <div>
+                    <span className="block text-slate-500">Entrance Exams</span>
+                    <span className="font-semibold text-slate-900">
+                      {lead.requirements.exams || "N/A"}
+                    </span>
+                  </div>
+                  <div>
+                    <span className="block text-slate-500">Work-Ex &amp; Min Package</span>
+                    <span className="font-semibold text-slate-900">
+                      {lead.requirements.workExperience} ({lead.requirements.workIndustry}) • ₹
+                      {lead.requirements.minPlacementLPA} LPA
+                    </span>
+                  </div>
+                  <div>
+                    <span className="block text-slate-500">Budget &amp; Preferences</span>
+                    <span className="font-semibold text-slate-900">
+                      {lead.requirements.budgetRange} • {lead.requirements.programTypes} •{" "}
+                      {lead.requirements.preferredLocations}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="text-xs text-slate-700 space-y-1">
+                  <p>
+                    <span className="font-semibold text-slate-900">Specialisations: </span>
+                    {lead.requirements.specializations}
+                  </p>
+                  <p>
+                    <span className="font-semibold text-slate-900">
+                      Matched ({lead.requirements.matchedCount}):{" "}
+                    </span>
+                    {lead.requirements.topMatches}
+                  </p>
+                </div>
+              </div>
+            ))
+          )}
+        </div>
+        )}
       </div>
 
       {/* Add / Edit College Modal */}
