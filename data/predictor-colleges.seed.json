@@ -1,0 +1,2065 @@
+[
+  {
+    "id": "iim-ahmedabad",
+    "name": "IIM Ahmedabad (Sample Data)",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Consulting",
+      "Marketing",
+      "General Management",
+      "Product Management",
+      "Agri-Business Management",
+      "Entrepreneurship"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 99
+    },
+    "minTenth": 80,
+    "minTwelfth": 80,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 34.4,
+    "medianPlacementLPA": 32.8,
+    "highestPlacementLPA": 115,
+    "totalFees": 2500000,
+    "website": "https://www.iima.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-bangalore",
+    "name": "IIM Bangalore (Sample Data)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Consulting",
+      "Product Management",
+      "Finance",
+      "Business Analytics",
+      "Marketing",
+      "General Management",
+      "Entrepreneurship"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 98.5
+    },
+    "minTenth": 75,
+    "minTwelfth": 75,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 35.9,
+    "medianPlacementLPA": 32.5,
+    "highestPlacementLPA": 110,
+    "totalFees": 2450000,
+    "website": "https://www.iimb.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-calcutta",
+    "name": "IIM Calcutta (Sample Data)",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Consulting",
+      "Product Management",
+      "Marketing",
+      "Operations Management",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 99
+    },
+    "minTenth": 75,
+    "minTwelfth": 75,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 35.1,
+    "medianPlacementLPA": 33,
+    "highestPlacementLPA": 120,
+    "totalFees": 2700000,
+    "website": "https://www.iimcal.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "fms-delhi",
+    "name": "FMS Delhi - Faculty of Management Studies (Sample Data)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Consulting",
+      "General Management",
+      "Operations Management",
+      "Human Resource Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 98.5
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 34.1,
+    "medianPlacementLPA": 31,
+    "highestPlacementLPA": 123,
+    "totalFees": 200000,
+    "website": "https://fms.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-lucknow",
+    "name": "IIM Lucknow (Sample Data)",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Consulting",
+      "Marketing",
+      "Operations Management",
+      "Agri-Business Management",
+      "Human Resource Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 96.5
+    },
+    "minTenth": 70,
+    "minTwelfth": 70,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 30,
+    "medianPlacementLPA": 27,
+    "highestPlacementLPA": 75,
+    "totalFees": 2075000,
+    "website": "https://www.iiml.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-kozhikode",
+    "name": "IIM Kozhikode (Sample Data)",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Consulting",
+      "Marketing",
+      "General Management",
+      "Product Management",
+      "Human Resource Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 95.5
+    },
+    "minTenth": 70,
+    "minTwelfth": 70,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 28,
+    "medianPlacementLPA": 27,
+    "highestPlacementLPA": 72,
+    "totalFees": 2050000,
+    "website": "https://www.iimk.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-indore",
+    "name": "IIM Indore (Sample Data)",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Consulting",
+      "Finance",
+      "Marketing",
+      "Sales",
+      "Operations Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 95
+    },
+    "minTenth": 75,
+    "minTwelfth": 75,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 25.6,
+    "medianPlacementLPA": 24.5,
+    "highestPlacementLPA": 100,
+    "totalFees": 2117000,
+    "website": "https://www.iimidr.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-mumbai",
+    "name": "IIM Mumbai (Formerly NITIE) (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Supply Chain & Logistics",
+      "Operations Management",
+      "Consulting",
+      "Business Analytics",
+      "Energy & Environment Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 96
+    },
+    "minTenth": 65,
+    "minTwelfth": 65,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 31,
+    "medianPlacementLPA": 28.5,
+    "highestPlacementLPA": 78.2,
+    "totalFees": 2100000,
+    "website": "https://iimmumbai.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "xlri-jamshedpur",
+    "name": "XLRI Jamshedpur (Sample Data)",
+    "city": "Jamshedpur",
+    "state": "Jharkhand",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Human Resource Management",
+      "Consulting",
+      "Finance",
+      "Marketing",
+      "General Management",
+      "Product Management"
+    ],
+    "acceptedExams": [
+      "XAT"
+    ],
+    "examCutoffs": {
+      "XAT": 94
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 29.8,
+    "medianPlacementLPA": 28,
+    "highestPlacementLPA": 75,
+    "totalFees": 2860000,
+    "website": "https://www.xlri.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "spjimr-mumbai",
+    "name": "SPJIMR Mumbai (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Operations Management",
+      "Supply Chain & Logistics",
+      "Information Technology / IT & Systems",
+      "Consulting",
+      "Family Business"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 94
+    },
+    "minTenth": 75,
+    "minTwelfth": 75,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 33,
+    "medianPlacementLPA": 31.5,
+    "highestPlacementLPA": 81,
+    "totalFees": 2250000,
+    "website": "https://www.spjimr.org",
+    "isSampleData": true
+  },
+  {
+    "id": "jbims-mumbai",
+    "name": "JBIMS Mumbai (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Consulting",
+      "Banking & Insurance",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "MAH-CET",
+      "CAT",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "MAH-CET": 99.7,
+      "CAT": 97,
+      "CMAT": 99.8
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 26.1,
+    "medianPlacementLPA": 25,
+    "highestPlacementLPA": 87.1,
+    "totalFees": 600000,
+    "website": "https://jbims.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "mdi-gurgaon",
+    "name": "MDI Gurgaon (Sample Data)",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Human Resource Management",
+      "International Business",
+      "Consulting",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 94.5
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 25.5,
+    "medianPlacementLPA": 24.2,
+    "highestPlacementLPA": 63.3,
+    "totalFees": 2416000,
+    "website": "https://www.mdi.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iift-delhi",
+    "name": "IIFT New Delhi (Sample Data)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "International Business",
+      "Finance",
+      "Marketing",
+      "Supply Chain & Logistics",
+      "Consulting",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 95
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 27.3,
+    "medianPlacementLPA": 25,
+    "highestPlacementLPA": 85.4,
+    "totalFees": 2170000,
+    "website": "https://www.iift.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "tiss-mumbai",
+    "name": "TISS Mumbai (HRM & LR) (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Human Resource Management",
+      "Consulting",
+      "Rural Management",
+      "Healthcare & Hospital Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CUET PG"
+    ],
+    "examCutoffs": {
+      "CUET PG": 97
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 26.3,
+    "medianPlacementLPA": 25.2,
+    "highestPlacementLPA": 49,
+    "totalFees": 240000,
+    "website": "https://tiss.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "sjmsom-iit-bombay",
+    "name": "SJMSOM IIT Bombay (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Operations Management",
+      "Consulting",
+      "Product Management",
+      "Finance",
+      "Supply Chain & Logistics",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 96.5
+    },
+    "minTenth": 70,
+    "minTwelfth": 70,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 28,
+    "medianPlacementLPA": 26.7,
+    "highestPlacementLPA": 72,
+    "totalFees": 1460000,
+    "website": "https://www.som.iitb.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "dms-iit-delhi",
+    "name": "DMS IIT Delhi (Sample Data)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Information Technology / IT & Systems",
+      "Business Analytics",
+      "Operations Management",
+      "Finance",
+      "Marketing",
+      "Consulting"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 96
+    },
+    "minTenth": 65,
+    "minTwelfth": 65,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 24.5,
+    "medianPlacementLPA": 23,
+    "highestPlacementLPA": 41.1,
+    "totalFees": 1120000,
+    "website": "https://dms.iitd.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "sibm-pune",
+    "name": "SIBM Pune (Sample Data)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Human Resource Management",
+      "Operations Management",
+      "Business Analytics",
+      "Entrepreneurship"
+    ],
+    "acceptedExams": [
+      "SNAP"
+    ],
+    "examCutoffs": {
+      "SNAP": 97.5
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 28.1,
+    "medianPlacementLPA": 25,
+    "highestPlacementLPA": 49,
+    "totalFees": 2450000,
+    "website": "https://www.sibm.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "scmhrd-pune",
+    "name": "SCMHRD Pune (Sample Data)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Human Resource Management",
+      "Business Analytics",
+      "Marketing",
+      "Finance",
+      "Operations Management",
+      "Energy & Environment Management"
+    ],
+    "acceptedExams": [
+      "SNAP"
+    ],
+    "examCutoffs": {
+      "SNAP": 95.5
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 24.3,
+    "medianPlacementLPA": 22.8,
+    "highestPlacementLPA": 42,
+    "totalFees": 2380000,
+    "website": "https://www.scmhrd.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "nmims-mumbai",
+    "name": "NMIMS Mumbai (SBM) (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Business Analytics",
+      "Digital Marketing",
+      "Healthcare & Hospital Management"
+    ],
+    "acceptedExams": [
+      "NMAT"
+    ],
+    "examCutoffs": {
+      "NMAT": 94
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 25.1,
+    "medianPlacementLPA": 23,
+    "highestPlacementLPA": 67.7,
+    "totalFees": 2500000,
+    "website": "https://sbm.nmims.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-shillong",
+    "name": "IIM Shillong (Sample Data)",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Consulting",
+      "Finance",
+      "Marketing",
+      "Operations Management",
+      "Energy & Environment Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 92.5
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 26.1,
+    "medianPlacementLPA": 25.6,
+    "highestPlacementLPA": 71.5,
+    "totalFees": 2418000,
+    "website": "https://www.iimshillong.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iim-udaipur",
+    "name": "IIM Udaipur (Sample Data)",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Supply Chain & Logistics",
+      "Consulting",
+      "Finance",
+      "Marketing",
+      "Digital Marketing",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 92
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 18.8,
+    "medianPlacementLPA": 18,
+    "highestPlacementLPA": 46.7,
+    "totalFees": 2150000,
+    "website": "https://www.iimu.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "vgsom-iit-kgp",
+    "name": "VGSoM IIT Kharagpur (Sample Data)",
+    "city": "Kharagpur",
+    "state": "West Bengal",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Operations Management",
+      "Business Analytics",
+      "Consulting",
+      "Finance",
+      "Information Technology / IT & Systems",
+      "Supply Chain & Logistics"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 92
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 60,
+    "workExRequired": 0,
+    "avgPlacementLPA": 21.8,
+    "medianPlacementLPA": 20.5,
+    "highestPlacementLPA": 43.3,
+    "totalFees": 1200000,
+    "website": "https://som.iitkgp.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "ximb-bhubaneswar",
+    "name": "XIM University (XIMB) (Sample Data)",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "type": "Private",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Human Resource Management",
+      "Rural Management",
+      "Finance",
+      "Marketing",
+      "Consulting",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "XAT",
+      "CAT",
+      "NMAT"
+    ],
+    "examCutoffs": {
+      "XAT": 89,
+      "CAT": 90,
+      "NMAT": 88
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 19.5,
+    "medianPlacementLPA": 18.4,
+    "highestPlacementLPA": 71.5,
+    "totalFees": 2130000,
+    "website": "https://xim.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "imt-ghaziabad",
+    "name": "IMT Ghaziabad (Sample Data)",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Marketing",
+      "Sales",
+      "Finance",
+      "Banking & Insurance",
+      "Digital Marketing",
+      "Operations Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT"
+    ],
+    "examCutoffs": {
+      "CAT": 90,
+      "XAT": 89
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 17.3,
+    "medianPlacementLPA": 16,
+    "highestPlacementLPA": 34,
+    "totalFees": 2150000,
+    "website": "https://www.imt.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "imi-new-delhi",
+    "name": "IMI New Delhi (Sample Data)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Finance",
+      "Banking & Insurance",
+      "Human Resource Management",
+      "Marketing",
+      "Consulting",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT"
+    ],
+    "examCutoffs": {
+      "CAT": 88.5,
+      "XAT": 88
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 16.7,
+    "medianPlacementLPA": 16,
+    "highestPlacementLPA": 70.9,
+    "totalFees": 2080000,
+    "website": "https://www.imi.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "great-lakes-chennai",
+    "name": "Great Lakes Institute of Management Chennai (Sample Data)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Business Analytics",
+      "Consulting",
+      "Product Management",
+      "Finance",
+      "Marketing",
+      "Information Technology / IT & Systems"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "NMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 85,
+      "XAT": 84,
+      "NMAT": 85
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 15.1,
+    "medianPlacementLPA": 14.5,
+    "highestPlacementLPA": 37,
+    "totalFees": 1995000,
+    "website": "https://www.greatlakes.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "great-lakes-pgpm",
+    "name": "Great Lakes Chennai PGPM (Work-Ex Track) (Sample Data)",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Product Management",
+      "Consulting",
+      "Business Analytics",
+      "Information Technology / IT & Systems",
+      "Finance"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "NMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 87,
+      "XAT": 85,
+      "NMAT": 86
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 2,
+    "avgPlacementLPA": 17.3,
+    "medianPlacementLPA": 16,
+    "highestPlacementLPA": 39.3,
+    "totalFees": 2125000,
+    "website": "https://www.greatlakes.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "gim-goa",
+    "name": "Goa Institute of Management (GIM) (Sample Data)",
+    "city": "Goa",
+    "state": "Goa",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Business Analytics",
+      "Healthcare & Hospital Management",
+      "Banking & Insurance",
+      "Finance",
+      "Marketing",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 85,
+      "XAT": 84,
+      "CMAT": 96
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 14.9,
+    "medianPlacementLPA": 14.3,
+    "highestPlacementLPA": 55,
+    "totalFees": 1950000,
+    "website": "https://gim.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "tapmi-manipal",
+    "name": "TAPMI Manipal (Sample Data)",
+    "city": "Manipal",
+    "state": "Karnataka",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Banking & Insurance",
+      "Human Resource Management",
+      "Marketing",
+      "Sales",
+      "International Business"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "NMAT",
+      "SNAP"
+    ],
+    "examCutoffs": {
+      "CAT": 85,
+      "XAT": 83,
+      "NMAT": 85,
+      "SNAP": 86
+    },
+    "minTenth": 60,
+    "minTwelfth": 60,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 14.6,
+    "medianPlacementLPA": 14,
+    "highestPlacementLPA": 32.2,
+    "totalFees": 1750000,
+    "website": "https://www.tapmi.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "simsree-mumbai",
+    "name": "SIMSREE Mumbai (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Banking & Insurance",
+      "Retail Management",
+      "Operations Management"
+    ],
+    "acceptedExams": [
+      "MAH-CET",
+      "CMAT",
+      "CAT"
+    ],
+    "examCutoffs": {
+      "MAH-CET": 99.4,
+      "CMAT": 99.2,
+      "CAT": 93
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 15.2,
+    "medianPlacementLPA": 14.8,
+    "highestPlacementLPA": 26,
+    "totalFees": 135000,
+    "website": "https://simsree.org",
+    "isSampleData": true
+  },
+  {
+    "id": "kj-somaiya-mumbai",
+    "name": "K J Somaiya Institute of Management (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Healthcare & Hospital Management",
+      "Sports Management",
+      "Retail Management",
+      "Human Resource Management",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "NMAT",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 83,
+      "XAT": 80,
+      "NMAT": 83,
+      "CMAT": 94
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 12.7,
+    "medianPlacementLPA": 12.1,
+    "highestPlacementLPA": 28.5,
+    "totalFees": 2080000,
+    "website": "https://simsr.somaiya.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "fore-delhi",
+    "name": "FORE School of Management New Delhi (Sample Data)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "International Business",
+      "Finance",
+      "Marketing",
+      "Business Analytics",
+      "Human Resource Management",
+      "Information Technology / IT & Systems"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT"
+    ],
+    "examCutoffs": {
+      "CAT": 84,
+      "XAT": 82
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 16,
+    "medianPlacementLPA": 15.2,
+    "highestPlacementLPA": 70,
+    "totalFees": 1827000,
+    "website": "https://www.fsm.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "irma-anand",
+    "name": "IRMA Anand (Rural Management) (Sample Data)",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Rural Management",
+      "Agri-Business Management",
+      "Supply Chain & Logistics",
+      "Consulting",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 82,
+      "XAT": 80,
+      "CMAT": 95
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 14.1,
+    "medianPlacementLPA": 14,
+    "highestPlacementLPA": 26.5,
+    "totalFees": 1620000,
+    "website": "https://www.irma.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "siib-pune",
+    "name": "SIIB Pune (Symbiosis Institute of International Business) (Sample Data)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "International Business",
+      "Agri-Business Management",
+      "Energy & Environment Management",
+      "Supply Chain & Logistics",
+      "Marketing"
+    ],
+    "acceptedExams": [
+      "SNAP"
+    ],
+    "examCutoffs": {
+      "SNAP": 92
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 13.5,
+    "medianPlacementLPA": 12.8,
+    "highestPlacementLPA": 24.6,
+    "totalFees": 1980000,
+    "website": "https://www.siib.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "welingkar-mumbai",
+    "name": "Welingkar (WeSchool) Mumbai (Sample Data)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Media & Communication",
+      "Retail Management",
+      "Healthcare & Hospital Management",
+      "Business Analytics",
+      "Entrepreneurship",
+      "Family Business",
+      "Finance",
+      "Marketing"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT",
+      "MAH-CET",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "CAT": 80,
+      "XAT": 78,
+      "CMAT": 92,
+      "MAH-CET": 97.5,
+      "ATMA": 88
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 12.2,
+    "medianPlacementLPA": 11.8,
+    "highestPlacementLPA": 40,
+    "totalFees": 1400000,
+    "website": "https://www.welingkar.org",
+    "isSampleData": true
+  },
+  {
+    "id": "pumba-pune",
+    "name": "PUMBA - Savitribai Phule Pune University (Sample Data)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Operations Management",
+      "Supply Chain & Logistics",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "MAH-CET",
+      "CMAT",
+      "CAT",
+      "MAT",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "MAH-CET": 98,
+      "CMAT": 95,
+      "CAT": 85,
+      "MAT": 90,
+      "ATMA": 90
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 10.2,
+    "medianPlacementLPA": 9.5,
+    "highestPlacementLPA": 19,
+    "totalFees": 140000,
+    "website": "https://www.pumba.in",
+    "isSampleData": true
+  },
+  {
+    "id": "bimtech-greater-noida",
+    "name": "BIMTECH Greater Noida (Sample Data)",
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Banking & Insurance",
+      "Retail Management",
+      "International Business",
+      "Finance",
+      "Marketing",
+      "Human Resource Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT",
+      "MAT"
+    ],
+    "examCutoffs": {
+      "CAT": 75,
+      "XAT": 73,
+      "CMAT": 88,
+      "MAT": 88
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 11.1,
+    "medianPlacementLPA": 10.5,
+    "highestPlacementLPA": 24.4,
+    "totalFees": 1400000,
+    "website": "https://www.bimtech.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "bhu-varanasi",
+    "name": "FMS BHU Varanasi (Sample Data)",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "International Business",
+      "Agri-Business Management",
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CUET PG",
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CUET PG": 92,
+      "CAT": 82
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 11.3,
+    "medianPlacementLPA": 10.5,
+    "highestPlacementLPA": 23.5,
+    "totalFees": 105000,
+    "website": "https://www.bhu.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "ubs-chandigarh",
+    "name": "UBS Chandigarh (Panjab University) (Sample Data)",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Human Resource Management",
+      "International Business",
+      "Finance",
+      "Marketing",
+      "Entrepreneurship"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 85
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 13.7,
+    "medianPlacementLPA": 12.5,
+    "highestPlacementLPA": 58.4,
+    "totalFees": 80000,
+    "website": "https://ubs.puchd.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "nmims-bangalore",
+    "name": "NMIMS Bengaluru (Sample Data)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Product Management",
+      "Operations Management"
+    ],
+    "acceptedExams": [
+      "NMAT"
+    ],
+    "examCutoffs": {
+      "NMAT": 86
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 14.1,
+    "medianPlacementLPA": 13.2,
+    "highestPlacementLPA": 43.2,
+    "totalFees": 2150000,
+    "website": "https://bengaluru.nmims.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "sibm-bangalore",
+    "name": "SIBM Bengaluru (Sample Data)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Operations Management",
+      "Family Business"
+    ],
+    "acceptedExams": [
+      "SNAP"
+    ],
+    "examCutoffs": {
+      "SNAP": 89
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 14.4,
+    "medianPlacementLPA": 13.6,
+    "highestPlacementLPA": 24,
+    "totalFees": 2120000,
+    "website": "https://www.sibmbengaluru.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "christ-bangalore",
+    "name": "Christ University Bengaluru (School of Business) (Sample Data)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "type": "Deemed",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Business Analytics",
+      "Hospitality & Tourism",
+      "International Business"
+    ],
+    "acceptedExams": [
+      "MAT",
+      "CMAT",
+      "CAT",
+      "XAT",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "MAT": 75,
+      "CMAT": 78,
+      "CAT": 68,
+      "XAT": 68,
+      "ATMA": 75
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 8.6,
+    "medianPlacementLPA": 8,
+    "highestPlacementLPA": 20,
+    "totalFees": 940000,
+    "website": "https://christuniversity.in",
+    "isSampleData": true
+  },
+  {
+    "id": "imt-hyderabad",
+    "name": "IMT Hyderabad (Sample Data)",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Business Analytics",
+      "Operations Management",
+      "Supply Chain & Logistics",
+      "Sales"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 72,
+      "XAT": 70,
+      "CMAT": 80
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 12.3,
+    "medianPlacementLPA": 11.5,
+    "highestPlacementLPA": 25.5,
+    "totalFees": 1500000,
+    "website": "https://www.imthyderabad.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "xime-bangalore",
+    "name": "XIME Bengaluru (Sample Data)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Operations Management",
+      "Business Analytics",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT",
+      "MAT",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "CAT": 70,
+      "XAT": 70,
+      "CMAT": 78,
+      "MAT": 78,
+      "ATMA": 78
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 10.6,
+    "medianPlacementLPA": 10,
+    "highestPlacementLPA": 18.5,
+    "totalFees": 1250000,
+    "website": "https://xime.org",
+    "isSampleData": true
+  },
+  {
+    "id": "imdr-pune",
+    "name": "NIA Pune / NICMAR Pune (Real Estate & Infra) (Sample Data)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Private",
+    "programs": [
+      "PGDM",
+      "MBA"
+    ],
+    "specializations": [
+      "Real Estate",
+      "Banking & Insurance",
+      "Operations Management",
+      "Supply Chain & Logistics",
+      "Finance"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "CMAT",
+      "MAT",
+      "MAH-CET"
+    ],
+    "examCutoffs": {
+      "CAT": 70,
+      "XAT": 68,
+      "CMAT": 78,
+      "MAT": 75,
+      "MAH-CET": 84
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 11.2,
+    "medianPlacementLPA": 10.5,
+    "highestPlacementLPA": 25,
+    "totalFees": 1350000,
+    "website": "https://www.nicmar.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "nirma-ahmedabad",
+    "name": "Institute of Management, Nirma University (Sample Data)",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "type": "Private",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Family Business",
+      "Entrepreneurship",
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Operations Management"
+    ],
+    "acceptedExams": [
+      "CAT"
+    ],
+    "examCutoffs": {
+      "CAT": 78
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 12.2,
+    "medianPlacementLPA": 11.5,
+    "highestPlacementLPA": 30,
+    "totalFees": 1320000,
+    "website": "https://management.nirmauni.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "jaipuria-noida",
+    "name": "Jaipuria Institute of Management Noida (Sample Data)",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Marketing",
+      "Digital Marketing",
+      "Finance",
+      "Sales",
+      "Retail Management",
+      "Business Analytics"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "MAT",
+      "CMAT",
+      "XAT",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "CAT": 65,
+      "MAT": 72,
+      "CMAT": 75,
+      "XAT": 65,
+      "ATMA": 72
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 9.8,
+    "medianPlacementLPA": 9.2,
+    "highestPlacementLPA": 22,
+    "totalFees": 1375000,
+    "website": "https://www.jaipuria.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "soil-gurgaon",
+    "name": "SOIL Institute of Management Gurugram (Sample Data)",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "type": "Private",
+    "programs": [
+      "PGDM"
+    ],
+    "specializations": [
+      "Human Resource Management",
+      "Business Analytics",
+      "Marketing",
+      "Product Management",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "XAT",
+      "NMAT",
+      "MAT",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "CAT": 70,
+      "XAT": 68,
+      "NMAT": 75,
+      "MAT": 75,
+      "CMAT": 78
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 11.4,
+    "medianPlacementLPA": 10.8,
+    "highestPlacementLPA": 27,
+    "totalFees": 1590000,
+    "website": "https://www.soilindia.net",
+    "isSampleData": true
+  },
+  {
+    "id": "sies-navi-mumbai",
+    "name": "SIES School of Business Studies Navi Mumbai (Sample Data)",
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "type": "Private",
+    "programs": [
+      "PGDM",
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Sales",
+      "Healthcare & Hospital Management",
+      "Digital Marketing",
+      "Human Resource Management"
+    ],
+    "acceptedExams": [
+      "MAH-CET",
+      "CMAT",
+      "MAT",
+      "ATMA",
+      "CAT"
+    ],
+    "examCutoffs": {
+      "MAH-CET": 91,
+      "CMAT": 82,
+      "MAT": 80,
+      "ATMA": 80,
+      "CAT": 70
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 9.1,
+    "medianPlacementLPA": 8.6,
+    "highestPlacementLPA": 20,
+    "totalFees": 1000000,
+    "website": "https://www.siessbs.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "indira-pune",
+    "name": "Indira Institute of Management Pune (Sample Data)",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Private",
+    "programs": [
+      "PGDM",
+      "MBA"
+    ],
+    "specializations": [
+      "Marketing",
+      "Finance",
+      "Digital Marketing",
+      "Supply Chain & Logistics",
+      "Human Resource Management",
+      "Hospitality & Tourism"
+    ],
+    "acceptedExams": [
+      "MAH-CET",
+      "CMAT",
+      "MAT",
+      "ATMA",
+      "CAT"
+    ],
+    "examCutoffs": {
+      "MAH-CET": 86,
+      "CMAT": 78,
+      "MAT": 72,
+      "ATMA": 72,
+      "CAT": 62
+    },
+    "minTenth": 45,
+    "minTwelfth": 45,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 8.2,
+    "medianPlacementLPA": 7.6,
+    "highestPlacementLPA": 16.5,
+    "totalFees": 920000,
+    "website": "https://indiraiimp.edu.in",
+    "isSampleData": true
+  },
+  {
+    "id": "davv-indore",
+    "name": "IMS DAVV Indore (Sample Data)",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Healthcare & Hospital Management",
+      "Media & Communication",
+      "General Management"
+    ],
+    "acceptedExams": [
+      "CUET PG",
+      "CMAT"
+    ],
+    "examCutoffs": {
+      "CUET PG": 82,
+      "CMAT": 80
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 7.8,
+    "medianPlacementLPA": 7,
+    "highestPlacementLPA": 18,
+    "totalFees": 180000,
+    "website": "https://www.ims.dauniv.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "uoh-hyderabad",
+    "name": "School of Management Studies, Univ. of Hyderabad (Sample Data)",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Healthcare & Hospital Management",
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Operations Management"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "CUET PG"
+    ],
+    "examCutoffs": {
+      "CAT": 78,
+      "CUET PG": 86
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 55,
+    "workExRequired": 0,
+    "avgPlacementLPA": 8.9,
+    "medianPlacementLPA": 8,
+    "highestPlacementLPA": 18.5,
+    "totalFees": 165000,
+    "website": "https://uohyd.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "jnu-delhi",
+    "name": "ABV-SME Jawaharlal Nehru University (JNU) (Sample Data)",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "International Business",
+      "Energy & Environment Management",
+      "General Management",
+      "Finance",
+      "Marketing"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "CUET PG"
+    ],
+    "examCutoffs": {
+      "CAT": 82,
+      "CUET PG": 90
+    },
+    "minTenth": 55,
+    "minTwelfth": 55,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 10.5,
+    "medianPlacementLPA": 9.5,
+    "highestPlacementLPA": 22,
+    "totalFees": 1200000,
+    "website": "https://www.jnu.ac.in",
+    "isSampleData": true
+  },
+  {
+    "id": "iismi-kolkata",
+    "name": "IISWBM Kolkata (Sample Data)",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "type": "Government",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Sports Management",
+      "Human Resource Management",
+      "Energy & Environment Management",
+      "Media & Communication",
+      "Finance",
+      "Marketing"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "MAT",
+      "CMAT",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "CAT": 70,
+      "MAT": 78,
+      "CMAT": 78,
+      "ATMA": 76
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 8.5,
+    "medianPlacementLPA": 7.8,
+    "highestPlacementLPA": 18,
+    "totalFees": 680000,
+    "website": "https://www.iiswbm.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "amity-noida",
+    "name": "Amity Business School Noida (Sample Data)",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "type": "Private",
+    "programs": [
+      "MBA"
+    ],
+    "specializations": [
+      "Digital Marketing",
+      "Media & Communication",
+      "Hospitality & Tourism",
+      "Real Estate",
+      "Entrepreneurship",
+      "Family Business",
+      "Finance",
+      "Marketing",
+      "Sales"
+    ],
+    "acceptedExams": [
+      "MAT",
+      "CMAT",
+      "ATMA",
+      "CAT",
+      "XAT",
+      "NMAT"
+    ],
+    "examCutoffs": {
+      "MAT": 60,
+      "CMAT": 62,
+      "ATMA": 60,
+      "CAT": 55,
+      "XAT": 55,
+      "NMAT": 62
+    },
+    "minTenth": 45,
+    "minTwelfth": 45,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 7.5,
+    "medianPlacementLPA": 6.8,
+    "highestPlacementLPA": 21,
+    "totalFees": 1460000,
+    "website": "https://www.amity.edu",
+    "isSampleData": true
+  },
+  {
+    "id": "rajagiri-kochi",
+    "name": "Rajagiri Business School Kochi (Sample Data)",
+    "city": "Kochi",
+    "state": "Kerala",
+    "type": "Private",
+    "programs": [
+      "PGDM",
+      "MBA"
+    ],
+    "specializations": [
+      "Finance",
+      "Marketing",
+      "Human Resource Management",
+      "Operations Management",
+      "Business Analytics",
+      "International Business"
+    ],
+    "acceptedExams": [
+      "CAT",
+      "CMAT",
+      "MAT",
+      "ATMA"
+    ],
+    "examCutoffs": {
+      "CAT": 65,
+      "CMAT": 72,
+      "MAT": 72,
+      "ATMA": 70
+    },
+    "minTenth": 50,
+    "minTwelfth": 50,
+    "minGraduation": 50,
+    "workExRequired": 0,
+    "avgPlacementLPA": 8,
+    "medianPlacementLPA": 7.5,
+    "highestPlacementLPA": 16,
+    "totalFees": 890000,
+    "website": "https://www.rajagiribusinessschool.edu.in",
+    "isSampleData": true
+  }
+]

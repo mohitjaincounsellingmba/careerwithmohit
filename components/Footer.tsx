@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { 
   Instagram, 
   Linkedin, 
@@ -23,6 +24,21 @@ import { TOTAL_COLLEGES_COUNT } from '@/lib/collegeStats';
 export function Footer() {
   const currentYear = new Date().getFullYear();
   const [visits, setVisits] = useState<number | null>(null);
+  const pathname = usePathname();
+  const [hideChrome, setHideChrome] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const isPredictor = pathname?.startsWith('/college-predictor');
+    if (!isPredictor) {
+      setHideChrome(false);
+      return;
+    }
+    const params = new URLSearchParams(window.location.search);
+    const inIframe = window.self !== window.top;
+    const isStandalone = window.matchMedia?.('(display-mode: standalone)')?.matches;
+    setHideChrome(params.get('embed') === '1' || inIframe || Boolean(isStandalone));
+  }, [pathname]);
 
   useEffect(() => {
     let ignore = false;
@@ -144,8 +160,10 @@ export function Footer() {
     }
   ];
 
+  if (hideChrome) return null;
+
   return (
-    <footer className="relative bg-gradient-to-b from-[#0B1528] via-[#070E1B] to-[#03070E] text-slate-300 overflow-hidden border-t border-blue-900/40">
+    <footer className="relative print:hidden bg-gradient-to-b from-[#0B1528] via-[#070E1B] to-[#03070E] text-slate-300 overflow-hidden border-t border-blue-900/40">
       {/* Subtle Background Glows */}
       <div className="absolute top-0 left-1/4 w-[500px] h-[250px] bg-blue-600/10 blur-[120px] pointer-events-none rounded-full" />
       <div className="absolute bottom-0 right-1/4 w-[500px] h-[250px] bg-indigo-600/10 blur-[120px] pointer-events-none rounded-full" />

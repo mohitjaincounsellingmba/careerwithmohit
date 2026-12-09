@@ -63,10 +63,24 @@ export function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeMegaMenuId, setActiveMegaMenuId] = useState<string | null>(null);
   const [mobileExpandedId, setMobileExpandedId] = useState<string | null>("mba");
+  const [hideChrome, setHideChrome] = useState(false);
 
   const headerRef = useRef<HTMLDivElement>(null);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const pathname = usePathname();
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const isPredictor = pathname?.startsWith("/college-predictor");
+    if (!isPredictor) {
+      setHideChrome(false);
+      return;
+    }
+    const params = new URLSearchParams(window.location.search);
+    const inIframe = window.self !== window.top;
+    const isStandalone = window.matchMedia?.("(display-mode: standalone)")?.matches;
+    setHideChrome(params.get("embed") === "1" || inIframe || Boolean(isStandalone));
+  }, [pathname]);
 
   // Prevent background scroll when mobile menu is open
   useEffect(() => {
@@ -127,15 +141,19 @@ export function Header() {
 
   const activeMegaMenuItem = MEGA_MENU_DATA.find((item) => item.id === activeMegaMenuId);
 
+  if (hideChrome) return null;
+
   return (
     <>
       {/* 1. Live Admissions Alert Ticker Bar */}
-      <EducationTicker />
+      <div className="print:hidden">
+        <EducationTicker />
+      </div>
 
       {/* 2. Main Navigation Header Container */}
       <header
         ref={headerRef}
-        className="sticky top-0 z-40 w-full bg-white border-b border-slate-200/90 shadow-2xs transition-all"
+        className="sticky top-0 z-40 w-full bg-white border-b border-slate-200/90 shadow-2xs transition-all print:hidden"
         role="banner"
       >
         {/* Tier 1: Brand Logo + Education Portal Search Bar + Direct Actions */}

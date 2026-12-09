@@ -1,0 +1,31 @@
+{
+  "name": "MBA/PGDM College Predictor — CareerWithMohit",
+  "short_name": "MBA Predictor",
+  "description": "Personalised MBA & PGDM college predictor for Indian B-school aspirants across CAT, XAT, SNAP, NMAT, MAT, ATMA, CMAT, CUET PG & MAH-CET.",
+  "start_url": "/college-predictor/",
+  "scope": "/college-predictor/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4F46E5",
+  "categories": ["education", "career"],
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

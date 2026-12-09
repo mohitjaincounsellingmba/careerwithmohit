@@ -1,0 +1,220 @@
+"use client";
+
+import React, { useState } from "react";
+import { CheckCircle2, Send, Shield } from "lucide-react";
+import { LeadSubmission, MatchedCollegeResult } from "@/lib/predictor/types";
+
+const LEADS_STORAGE_KEY = "cwm_predictor_leads_v1";
+
+interface LeadCaptureCardProps {
+  topMatches: MatchedCollegeResult[];
+}
+
+export function LeadCaptureCard({ topMatches }: LeadCaptureCardProps) {
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [email, setEmail] = useState("");
+  const [consent, setConsent] = useState(false);
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError("");
+
+    const trimmedName = name.trim();
+    const cleanedPhone = phone.replace(/\D/g, "");
+    const trimmedEmail = email.trim();
+
+    if (trimmedName.length < 2) {
+      setError("Please enter your full name.");
+      return;
+    }
+    if (!/^[6-9]\d{9}$/.test(cleanedPhone)) {
+      setError("Please enter a valid 10-digit Indian mobile number.");
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      setError("Please enter a valid email address.");
+      return;
+    }
+    if (!consent) {
+      setError("Please tick the consent box before submitting.");
+      return;
+    }
+
+    setSubmitting(true);
+    const summary = topMatches
+      .slice(0, 5)
+      .map(
+        (m) =>
+          `${m.college.name.replace(/\s*\(Sample Data\)\s*/gi, "")} (${m.category}, ${m.matchScore}/100)`
+      )
+      .join(", ");
+
+    const entry: LeadSubmission = {
+      id: `lead_${Date.now()}`,
+      name: trimmedName,
+      phone: cleanedPhone,
+      email: trimmedEmail,
+      consent: true,
+      submittedAt: new Date().toISOString(),
+      topMatchesSummary: summary,
+    };
+
+    try {
+      const existingRaw = localStorage.getItem(LEADS_STORAGE_KEY);
+      const existing = existingRaw ? JSON.parse(existingRaw) : [];
+      localStorage.setItem(
+        LEADS_STORAGE_KEY,
+        JSON.stringify([entry, ...(Array.isArray(existing) ? existing : [])])
+      );
+    } catch {
+      // Ignore storage quota issues
+    }
+
+    // Best-effort post to existing /api/leads endpoint when deployed
+    try {
+      await fetch("/api/leads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: trimmedName,
+          phone: cleanedPhone,
+          email: trimmedEmail,
+          source: "mba-pgdm-college-predictor",
+          notes: summary,
+        }),
+      });
+    } catch {
+      // Offline/static fallback already saved to localStorage
+    }
+
+    setSubmitting(false);
+    setSubmitted(true);
+  };
+
+  if (submitted) {
+    return (
+      <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 text-emerald-950">
+        <div className="flex items-start gap-3">
+          <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
+          <div>
+            <h4 className="text-base sm:text-lg font-bold">
+              Profile Request Received!
+            </h4>
+            <p className="text-sm text-emerald-800 mt-1">
+              Thank you, {name}. Our MBA counselling team will reach out with application deadlines, fee waiver codes, and GD-PI tips for your shortlisted B-schools.
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <section
+      aria-labelledby="lead-capture-title"
+      className="rounded-2xl border border-indigo-200 bg-white p-5 sm:p-6 shadow-xs print:hidden"
+    >
+      <div className="mb-4">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-800 mb-2">
+          <Shield className="w-3.5 h-3.5" /> Optional Free Counselling
+        </span>
+        <h3
+          id="lead-capture-title"
+          className="text-lg sm:text-xl font-bold text-slate-900"
+        >
+          Want a 1-on-1 Profile Review &amp; Application Fee Discount Codes?
+        </h3>
+        <p className="text-xs sm:text-sm text-slate-600 mt-1">
+          Leave your details (completely optional) to get personalised GD-PI &amp; form-filling guidance.
+        </p>
+      </div>
+
+      <form onSubmit={handleSubmit} className="space-y-4">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label
+              htmlFor="lead-name"
+              className="block text-xs font-semibold text-slate-700 mb-1"
+            >
+              Full Name
+            </label>
+            <input
+              id="lead-name"
+              type="text"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder="e.g. Aarav Sharma"
+              className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="lead-phone"
+              className="block text-xs font-semibold text-slate-700 mb-1"
+            >
+              Mobile Number
+            </label>
+            <input
+              id="lead-phone"
+              type="tel"
+              inputMode="numeric"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              placeholder="10-digit mobile"
+              className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="lead-email"
+              className="block text-xs font-semibold text-slate-700 mb-1"
+            >
+              Email Address
+            </label>
+            <input
+              id="lead-email"
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="you@example.com"
+              className="w-full min-h-[44px] rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none"
+            />
+          </div>
+        </div>
+
+        <label className="flex items-start gap-2.5 cursor-pointer text-xs sm:text-sm text-slate-700">
+          <input
+            type="checkbox"
+            checked={consent}
+            onChange={(e) => setConsent(e.target.checked)}
+            className="mt-0.5 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+          />
+          <span>
+            I agree to receive personalised MBA/PGDM admission updates and counselling assistance via WhatsApp, call, or email.
+          </span>
+        </label>
+
+        {error && (
+          <p role="alert" className="text-xs sm:text-sm font-medium text-red-700">
+            {error}
+          </p>
+        )}
+
+        <button
+          type="submit"
+          disabled={submitting}
+          className="min-h-[46px] inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 text-sm font-semibold transition-all cursor-pointer disabled:opacity-60"
+        >
+          <Send className="w-4 h-4" />
+          {submitting ? "Submitting..." : "Get Free Profile Review"}
+        </button>
+      </form>
+    </section>
+  );
+}

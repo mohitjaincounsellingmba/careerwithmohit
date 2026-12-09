@@ -20,7 +20,9 @@ export function ClientWidgets() {
   const isBlogPost = pathname?.startsWith('/blog/');
   const isScoreCalculator =
     pathname?.startsWith('/tools/cat-score-calculator') ||
-    pathname?.startsWith('/tools/cmat-score-calculator');
+    pathname?.startsWith('/tools/cmat-score-calculator') ||
+    pathname?.startsWith('/college-predictor') ||
+    pathname?.startsWith('/admin/college-predictor');
 
   useEffect(() => {
     // Delay loading heavy popups until after the initial critical render & interaction
