@@ -89,6 +89,7 @@ export function Footer() {
       { name: 'Study Abroad & Global MBA', href: '/abroad-education/' },
     ],
     tools: [
+      { name: 'MBA/PGDM College Predictor', href: '/college-predictor/', badge: 'New' },
       { name: 'Free CBT Mock Test Hub', href: '/mock-tests/', badge: 'Free' },
       { name: 'MBA Form Discount Calculator', href: '/mba-application-form-discount/' },
       { name: 'CAT Score Calculator 2026', href: '/tools/cat-score-calculator/' },
