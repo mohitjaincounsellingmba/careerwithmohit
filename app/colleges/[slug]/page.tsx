@@ -205,6 +205,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     twitter: {
       card: "summary_large_image",
+      site: "@careerwithmohit",
       title: `${college.name} – Fees, Placement, Admission 2027`,
       description,
       images: ["https://www.careerwithmohit.online/og-image.webp"],

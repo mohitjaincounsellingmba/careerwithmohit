@@ -89,6 +89,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@careerwithmohit",
+    creator: "@careerwithmohit",
     title: "Top Colleges & MBA Admissions in India | CareerWithMohit",
     description: `Compare ${TOTAL_COLLEGES_COUNT} colleges on fees and placements with 1-on-1 MBA guidance.`,
     images: ["/og-image.webp"],

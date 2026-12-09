@@ -51,6 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@careerwithmohit",
     title: "About Mohit Jain | Founder & Chief MBA Admissions Strategist",
     description: "Learn about Mohit Jain's background, data verification methodology, and ROI-focused MBA & PGDM admissions advisory.",
     images: ["https://www.careerwithmohit.online/og-image.webp"],

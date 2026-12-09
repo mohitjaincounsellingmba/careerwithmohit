@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    site: '@careerwithmohit',
     title: hub.metaTitle,
     description: hub.metaDescription,
     images: ['/og-image.webp'],

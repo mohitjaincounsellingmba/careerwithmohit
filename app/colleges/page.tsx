@@ -30,6 +30,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    site: '@careerwithmohit',
     title: 'Top MBA, PGDM & B.Tech Colleges in India 2027 | College Search Engine',
     description: 'Explore verified data on top colleges across India. Compare fees, rankings & placements.',
     images: ['https://www.careerwithmohit.online/og-image.webp'],
