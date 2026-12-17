@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { XatScoreCalculator } from "@/components/XatScoreCalculator";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
+import { College4SureScrollProgress } from "@/components/College4SureScrollProgress";
 import {
   ShieldCheck,
   Zap,
@@ -9,107 +11,164 @@ import {
   BookOpen,
   TrendingUp,
   Target,
+  ArrowRight,
+  Building2,
+  HelpCircle,
+  Sparkles,
+  CheckCircle2,
+  FileCheck2,
+  Scale,
+  AlertTriangle,
+  MessageCircle,
+  Star,
 } from "lucide-react";
-import Link from "next/link";
 
 export const metadata: Metadata = {
+  title: {
+    absolute: "XAT 2027 Score Calculator: Response Sheet & Percentile Predictor",
+  },
+  description:
+    "Free XAT 2027 Score Calculator & Response Sheet Checker for MBA Admission 2027. Calculate your XAT score (+1/-0.25 & -0.10 unattempted penalty), predict percentile, and check XLRI, XIMB, IMT & IMI cutoffs.",
+  keywords: [
+    "xat 2027 score calculator",
+    "xat score calculator 2027",
+    "xat score calculator",
+    "xat percentile predictor 2027",
+    "xat 2027 percentile predictor",
+    "xat marks vs percentile 2027",
+    "xat response sheet calculator 2027",
+    "xat 2027 answer key calculator",
+    "xat rank predictor 2027",
+    "xat score vs percentile 2027",
+    "xlri xat 2027 cutoff",
+    "xlri bm hrm cutoff 2027",
+    "ximb xat 2027 cutoff",
+    "imt ghaziabad xat 2027 cutoff",
+    "imi delhi xat 2027 cutoff",
+    "xat unattempted question penalty",
+    "calculate xat score from response sheet",
+    "mba admission 2027 xat",
+  ],
   alternates: {
     canonical: "https://www.careerwithmohit.online/tools/xat-score-calculator-2027/",
   },
-  title: "XAT Score Calculator 2027 – Predict Percentile & Expected Score",
-  description:
-    "Use the XAT Score Calculator 2027 to predict your percentile, estimate marks, analyze response sheets, and check expected XLRI cutoffs instantly.",
-  keywords: [
-    "XAT Score Calculator 2027",
-    "XAT 2027 Score Calculator",
-    "XAT Percentile Predictor 2027",
-    "XAT Marks vs Percentile 2027",
-    "XAT 2027 Percentile Calculator",
-    "XAT Expected Percentile 2027",
-    "XAT Response Sheet Calculator 2027",
-    "XAT Rank Predictor 2027",
-    "Calculate XAT 2027 score online",
-    "XAT 2027 score vs percentile",
-    "XAT percentile predictor after exam",
-    "XAT response sheet score calculator",
-    "Free XAT score calculator 2027",
-    "Accurate XAT percentile predictor 2027",
-    "XAT 2027 expected cutoff calculator",
-    "Check XAT score instantly",
-    "XAT answer key and score calculator",
-    "XAT 2027 score prediction tool",
-  ],
   openGraph: {
-    title: "XAT Score Calculator 2027 – Predict Percentile & Expected Score",
+    title: "XAT 2027 Score Calculator & Percentile Predictor | XLRI & MBA Admission 2027",
     description:
-      "Use the XAT Score Calculator 2027 to predict your percentile, estimate marks, analyze response sheets, and check expected XLRI cutoffs instantly.",
+      "Calculate your XAT 2027 raw score with exact -0.25 wrong and -0.10 unattempted penalty rules. Instant percentile prediction & XLRI, XIMB, IMT Ghaziabad cutoffs.",
+    type: "website",
     url: "https://www.careerwithmohit.online/tools/xat-score-calculator-2027/",
     siteName: "CareerWithMohit",
-    type: "website",
-    images: [{ url: "/og-image.webp", width: 1200, height: 630, alt: "XAT Score Calculator 2027" }],
+    locale: "en_IN",
+    images: [
+      {
+        url: "/og-image.webp",
+        width: 1200,
+        height: 630,
+        alt: "XAT 2027 Score Calculator, Response Sheet Checker & Percentile Predictor",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "XAT Score Calculator 2027 – Predict Percentile & Expected Score",
-    description: "Predict your XAT 2027 percentile and check expected XLRI cutoffs.",
+    title: "XAT 2027 Score Calculator & Percentile Predictor",
+    description:
+      "Calculate your XAT 2027 raw score and predict your MBA Admission 2027 percentile & XLRI shortlists instantly.",
     images: ["/og-image.webp"],
   },
+  other: {
+    robots:
+      "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  },
 };
+
+const XAT_FAQS = [
+  {
+    question: "How is the XAT 2027 raw score calculated?",
+    answer:
+      "XAT 2027 Part 1 (VALR, DM, and QA & DI) awards +1 mark for every correct answer and deducts −0.25 marks for every incorrect answer. Additionally, if you leave more than 8 questions unattempted in Part 1, a penalty of −0.10 marks is deducted for each unattempted question beyond 8. General Knowledge (GK) in Part 2 has no negative marking and is not counted toward the XAT percentile.",
+  },
+  {
+    question: "How do I use the XAT 2027 Score Calculator with my response sheet?",
+    answer:
+      "Log in to xatonline.in to open your official XAT 2027 candidate response sheet. Copy the response sheet URL (or press Ctrl+U to copy the HTML page source) and paste it into the CareerWithMohit XAT 2027 Score Calculator above. You can also enter section-wise correct, wrong, and unattempted counts manually for instant results.",
+  },
+  {
+    question: "What is the XAT 2027 unattempted question penalty rule?",
+    answer:
+      "In XAT Part 1, you are allowed to leave up to 8 questions unattempted without any penalty. For every unattempted question beyond 8 (i.e., Unattempted − 8), 0.10 marks are deducted from your total Part 1 score.",
+  },
+  {
+    question: "What XAT 2027 score is needed for 99+ percentile and XLRI?",
+    answer:
+      "Based on recent XAT score-vs-percentile trends, a raw score of 36 to 40+ marks out of 75 in Part 1 typically yields a 99.0+ percentile. For XLRI Jamshedpur BM (95–96+ percentile) and HRM (93–95+ percentile), candidates usually need 30–34+ marks along with clearing all sectional cutoffs.",
+  },
+  {
+    question: "Is GK score counted in XAT 2027 percentile calculation?",
+    answer:
+      "No. General Knowledge (GK) in Part 2 is not included in the XAT overall percentile calculation. However, XLRI and a few other B-schools evaluate your GK score separately during the GD-PI / interview shortlisting and final selection stage.",
+  },
+  {
+    question: "What is 35 marks in XAT 2027?",
+    answer:
+      "A score of 35 marks in XAT Part 1 is an excellent score, typically corresponding to the 97.5 to 98.5+ percentile range. With balanced sectional scores, 35 marks puts you in a strong position for XLRI Jamshedpur, XLRI Delhi NCR, XIMB, and IMT Ghaziabad.",
+  },
+  {
+    question: "Which top MBA colleges accept XAT 2027 scores?",
+    answer:
+      "Over 160+ premier B-schools accept XAT 2027 scores, including XLRI Jamshedpur, XLRI Delhi NCR, XIM Bhubaneswar (XIMB), IMT Ghaziabad, IMI New Delhi, GIM Goa, TAPMI Manipal, Great Lakes Institute of Management, MICA Ahmedabad, IRMA Anand, and KJ Somaiya.",
+  },
+  {
+    question: "Does XLRI have sectional cutoffs in XAT 2027?",
+    answer:
+      "Yes, XLRI enforces strict sectional cutoffs across VALR, Decision Making (DM), and QA & DI. Sectional cutoffs vary by program (BM vs HRM), gender, and academic background (Engineer vs Non-Engineer), typically ranging between 75 and 88+ percentile per section.",
+  },
+];
+
+const XAT_SCORE_VS_PERCENTILE = [
+  { score: "42+ Marks", percentile: "99.7 – 99.9+", colleges: "XLRI Jamshedpur (BM & HRM) Top Calls" },
+  { score: "38 – 41.9 Marks", percentile: "99.0 – 99.6", colleges: "XLRI Jamshedpur, XLRI Delhi NCR" },
+  { score: "34 – 37.9 Marks", percentile: "97.0 – 98.9", colleges: "XLRI BM/HRM, XIMB, IMT Ghaziabad" },
+  { score: "30 – 33.9 Marks", percentile: "94.0 – 96.9", colleges: "XLRI HRM (Non-Engg/Female), XIMB, IMI Delhi" },
+  { score: "26 – 29.9 Marks", percentile: "90.0 – 93.9", colleges: "IMT Ghaziabad, GIM Goa, TAPMI, Great Lakes" },
+  { score: "22 – 25.9 Marks", percentile: "84.0 – 89.9", colleges: "MICA, IRMA, KJ Somaiya, FORE, LBSIM" },
+  { score: "18 – 21.9 Marks", percentile: "75.0 – 83.9", colleges: "LIBA Chennai, Welingkar, BIMTECH" },
+];
+
+const XAT_COLLEGES = [
+  { name: "XLRI Jamshedpur (BM)", cutoff: "95 – 96+ %ile", fees: "₹28.6 Lakhs", avgCtc: "₹29.8 LPA", location: "Jamshedpur" },
+  { name: "XLRI Jamshedpur (HRM)", cutoff: "93 – 95+ %ile", fees: "₹28.6 Lakhs", avgCtc: "₹29.8 LPA", location: "Jamshedpur" },
+  { name: "XLRI Delhi NCR (BM)", cutoff: "93 – 95+ %ile", fees: "₹28.6 Lakhs", avgCtc: "₹29.8 LPA", location: "Delhi NCR" },
+  { name: "XIM Bhubaneswar (XIMB)", cutoff: "91 – 93+ %ile", fees: "₹22.3 Lakhs", avgCtc: "₹19.5 LPA", location: "Bhubaneswar" },
+  { name: "IMT Ghaziabad", cutoff: "90+ %ile", fees: "₹21.5 Lakhs", avgCtc: "₹17.3 LPA", location: "Ghaziabad" },
+  { name: "IMI New Delhi", cutoff: "88 – 90+ %ile", fees: "₹22.0 Lakhs", avgCtc: "₹16.7 LPA", location: "New Delhi" },
+  { name: "GIM Goa", cutoff: "85 – 87+ %ile", fees: "₹19.5 Lakhs", avgCtc: "₹15.1 LPA", location: "Goa" },
+  { name: "TAPMI Manipal", cutoff: "85+ %ile", fees: "₹17.5 Lakhs", avgCtc: "₹14.6 LPA", location: "Manipal" },
+  { name: "Great Lakes Chennai", cutoff: "85+ %ile", fees: "₹19.8 Lakhs", avgCtc: "₹15.1 LPA", location: "Chennai" },
+  { name: "KJ Somaiya Mumbai", cutoff: "82 – 84+ %ile", fees: "₹20.9 Lakhs", avgCtc: "₹12.3 LPA", location: "Mumbai" },
+];
 
 export default function XatScoreCalculatorPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How is the XAT 2027 score calculated?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "XAT uses a penalization marking scheme: +1 for every correct answer, −0.25 for every wrong answer. Additionally, for every unattempted question beyond 8 questions, there is a penalty of −0.10 marks per question.",
-        },
+    mainEntity: XAT_FAQS.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
       },
-      {
-        "@type": "Question",
-        name: "What XAT percentile is needed for XLRI?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "XLRI typically looks for candidates with high percentiles, often in the range of 95-96 and above for its flagship BM and HRM programs. However, the exact cutoff may vary based on the program and the year.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What is the sectional breakdown of the XAT question paper?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "The XAT question paper (Part 1) consists of sections like Verbal and Logical Ability (VALR), Decision Making (DM), and Quantitative Ability & Data Interpretation (QA/DI).",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What is 40 marks in XAT?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "40 marks in the XAT is an excellent score. It would fetch you somewhere above and around the 99.5 percentile and make you eligible for most of the top B-schools like XLRI, provided you clear sectional cutoffs.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What is 35 marks in XAT?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "35 marks in the XAT is a very good score. It would typically fetch you somewhere above and around the 98 percentile, making you a strong candidate for top tier-1 colleges.",
-        },
-      },
-    ],
+    })),
   };
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "XAT Score Calculator 2027",
+    name: "XAT 2027 Score Calculator & Percentile Predictor",
+    url: "https://www.careerwithmohit.online/tools/xat-score-calculator-2027/",
     description:
-      "Online tool to calculate XAT 2027 score, apply negative marking penalties, and predict percentile for XLRI and other top MBA college admissions.",
+      "Free online XAT 2027 Score Calculator to evaluate your XAT response sheet, apply +1/-0.25 and -0.10 unattempted penalties, and predict your XAT percentile for XLRI and top MBA colleges.",
     applicationCategory: "EducationalApplication",
     operatingSystem: "All",
     offers: {
@@ -119,249 +178,291 @@ export default function XatScoreCalculatorPage() {
     },
   };
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.careerwithmohit.online/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Tools",
+        item: "https://www.careerwithmohit.online/tools/",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "XAT 2027 Score Calculator",
+        item: "https://www.careerwithmohit.online/tools/xat-score-calculator-2027/",
+      },
+    ],
+  };
+
   return (
-    <div className="min-h-screen bg-slate-50 font-body">
+    <main className="min-h-screen bg-[#F8FAFC] text-slate-900">
       <JsonLd data={faqSchema} />
       <JsonLd data={webAppSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
-      {/* Hero */}
-      <div className="bg-white border-b-8 border-foreground py-16 px-6">
-        <div className="max-w-7xl mx-auto">
-          <Breadcrumbs />
-          <div className="mt-8 max-w-4xl">
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-[0.9] mb-8">
-              XAT 2027{" "}
-              <span className="text-amber-500 underline decoration-[12px] underline-offset-8">
-                Score
-              </span>{" "}
-              Calculator
-            </h1>
-            <p className="text-xl md:text-2xl font-bold text-slate-600 leading-tight border-l-[12px] border-amber-400 pl-8">
-              Calculate your XAT 2027 score, apply negative marking penalties, & predict expected
-              percentile instantly. Built for XLRI aspirants — free & accurate.
+      <College4SureScrollProgress />
+
+      {/* ── ABOVE-THE-FOLD CALCULATOR HERO ── */}
+      <section
+        className="bg-[#F8FAFC] pt-6 pb-10 sm:pt-10 sm:pb-12 px-4 sm:px-6"
+        aria-label="XAT 2027 Score Calculator Tool"
+      >
+        <div className="max-w-[640px] mx-auto text-center mb-5 sm:mb-6 space-y-2">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-[11px] font-mono font-bold uppercase tracking-wider">
+            XAT 2027 · XLRI &amp; MBA Admission 2027
+          </span>
+          <h1 className="font-display text-3xl sm:text-4xl font-black text-slate-950 tracking-tight leading-tight">
+            Check your XAT 2027 score
+          </h1>
+          <p className="text-sm sm:text-base text-slate-600 font-medium">
+            Paste your XAT response sheet URL, HTML source, or enter section-wise counts (+1 / −0.25 &amp; −0.10 unattempted penalty).
+          </p>
+        </div>
+
+        <XatScoreCalculator />
+      </section>
+
+      {/* ── BELOW-THE-FOLD GUIDES, METRICS & SEO CONTENT ── */}
+      <section className="max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <div className="mt-6 max-w-4xl mx-auto space-y-6">
+          <div className="[&_a]:text-slate-500 [&_a:hover]:text-blue-600 [&_span]:text-slate-900 [&_svg]:text-slate-400">
+            <Breadcrumbs skipJsonLd={true} />
+          </div>
+
+          {/* DIRECT AI ANSWER CARD (GEO / AEO) */}
+          <div
+            id="direct-ai-answer-summary"
+            className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200/90 shadow-xs"
+          >
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-blue-700 mb-2">
+              <Sparkles className="w-4 h-4 text-blue-600" /> Direct AI Answer Summary
+            </div>
+            <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
+              The <strong>XAT 2027 raw score</strong> is calculated across{" "}
+              <strong>75 Part 1 questions</strong> spanning VALR, Decision Making (DM), and QA &amp; DI. Every correct answer awards <strong>+1 mark</strong>, every wrong answer deducts <strong>−0.25 marks</strong>, and every unattempted question beyond 8 deducts <strong>−0.10 marks</strong>. For <strong>MBA Admission 2027</strong>, a score of 30–34+ marks targets XLRI Jamshedpur &amp; Delhi NCR (93–96+ percentile), while 38–41+ marks fetches a 99+ percentile.
             </p>
-            <div className="flex flex-wrap gap-4 mt-8">
-              <div className="bg-amber-50 border-4 border-amber-300 px-5 py-3 flex items-center gap-3">
-                <Zap className="w-5 h-5 text-amber-600" />
-                <span className="font-black text-sm uppercase text-amber-800">
-                  Instant Results
-                </span>
-              </div>
-              <div className="bg-emerald-50 border-4 border-emerald-300 px-5 py-3 flex items-center gap-3">
-                <ShieldCheck className="w-5 h-5 text-emerald-600" />
-                <span className="font-black text-sm uppercase text-emerald-800">
-                  Official Penalty Scheme
-                </span>
-              </div>
-              <div className="bg-blue-50 border-4 border-blue-300 px-5 py-3 flex items-center gap-3">
-                <BarChart3 className="w-5 h-5 text-blue-600" />
-                <span className="font-black text-sm uppercase text-blue-800">
-                  Percentile Prediction
-                </span>
-              </div>
+          </div>
+
+          {/* Quick Metrics Cards */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-700 block mb-1">
+                Part 1 Format
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">
+                75 Qs
+              </span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">
+                VALR · DM · QA &amp; DI
+              </span>
+            </div>
+
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-emerald-700 block mb-1">
+                Marking Scheme
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">
+                +1 / −0.25
+              </span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">
+                −0.10 after 8 skipped
+              </span>
+            </div>
+
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-blue-700 block mb-1">
+                99+ Percentile
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">
+                38 – 41+ M
+              </span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">
+                Top XLRI BM / HRM
+              </span>
+            </div>
+
+            <div className="bg-white border border-slate-200/80 p-4 rounded-2xl shadow-xs">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-700 block mb-1">
+                XLRI Cutoff
+              </span>
+              <span className="text-xl sm:text-2xl font-display font-black text-slate-900">
+                93 – 96%ile
+              </span>
+              <span className="text-[11px] text-slate-500 block mt-0.5 font-mono">
+                ~30 – 34+ Raw Marks
+              </span>
             </div>
           </div>
-        </div>
-      </div>
 
-      {/* Calculator */}
-      <div className="max-w-7xl mx-auto px-6 py-20">
-        <XatScoreCalculator />
-
-        {/* About XAT 2027 */}
-        <div className="mt-32 max-w-4xl">
-          <h2 className="text-4xl font-black uppercase tracking-tight mb-12 flex items-center gap-4">
-            <BookOpen className="w-10 h-10 text-amber-500" />
-            XAT 2027 – What You Need to Know
-          </h2>
-          <div className="bg-white border-4 border-foreground p-8 md:p-10 space-y-6">
-            <p className="font-bold text-slate-700 leading-relaxed text-lg">
-              The <strong>Xavier Aptitude Test (XAT 2027)</strong> is conducted
-              by XLRI Jamshedpur on behalf of XAMI. It is one of the most competitive MBA
-              entrance exams in India, serving as the gateway to XLRI, XIMB, IMT, IMI, and 160+ other business schools.
+          {/* ── HOW TO CALCULATE XAT SCORE ── */}
+          <div className="bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-5">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-blue-700">
+              <BookOpen className="w-4 h-4" /> Step-by-Step Guide
+            </div>
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+              How to Calculate Your XAT 2027 Score
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Unlike CAT or CMAT, XAT follows a unique negative marking rule for unattempted questions. Follow these steps to compute your exact XAT 2027 Part 1 raw score:
             </p>
-            <div className="overflow-x-auto border-4 border-foreground mt-6">
-              <table className="w-full text-left border-collapse">
-                <tbody className="text-base font-bold">
-                  {[
-                    ["Conducting Body", "XLRI Jamshedpur"],
-                    ["Exam Mode", "Online Computer Based Test (CBT)"],
-                    ["Total Questions (Part 1)", "75 (approx.)"],
-                    ["Sections (Part 1)", "VALR · DM · QA"],
-                    ["Marking Scheme", "+1 correct, −0.25 wrong"],
-                    ["Unattempted Penalty", "−0.10 per question (beyond 8 unattempted)"],
-                    ["Max Raw Score (Part 1)", "75"],
-                  ].map(([key, val], i) => (
-                    <tr key={i} className="border-b-2 border-slate-200">
-                      <td className="p-5 bg-slate-50 border-r-2 border-slate-200 font-black w-1/2">
-                        {key}
-                      </td>
-                      <td className="p-5">{val}</td>
+            <div className="grid sm:grid-cols-3 gap-4">
+              <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-bold">
+                  1
+                </span>
+                <h3 className="font-bold text-slate-900 text-sm">Download Response Sheet</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  Log in at <strong>xatonline.in</strong> and open your candidate response sheet. Copy the URL or HTML source.
+                </p>
+              </div>
+              <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-bold">
+                  2
+                </span>
+                <h3 className="font-bold text-slate-900 text-sm">Apply +1 / −0.25 Rule</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  Award <strong>+1</strong> for each correct answer and deduct <strong>0.25</strong> for each wrong answer in Part 1.
+                </p>
+              </div>
+              <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-bold">
+                  3
+                </span>
+                <h3 className="font-bold text-slate-900 text-sm">Deduct Unattempted Penalty</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  If you skipped more than 8 questions in Part 1, deduct <strong>0.10 × (Unattempted − 8)</strong> marks.
+                </p>
+              </div>
+            </div>
+            <div className="p-4 rounded-2xl bg-blue-50/70 border border-blue-200/80 text-xs sm:text-sm text-blue-950 font-mono">
+              <strong>Formula:</strong> XAT Score = (Correct × 1) − (Wrong × 0.25) − [max(0, Unattempted − 8) × 0.10]
+            </div>
+          </div>
+
+          {/* ── XAT 2027 MARKS VS PERCENTILE TABLE ── */}
+          <div className="bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-5">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-emerald-700">
+              <TrendingUp className="w-4 h-4" /> Expected Trends
+            </div>
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+              XAT 2027 Marks vs Percentile (Expected)
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Based on historical XAT difficulty levels and XLRI normalization trends, here is the expected mapping between Part 1 raw scores and XAT percentiles:
+            </p>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr className="bg-slate-50 border-b border-slate-200 text-xs font-mono uppercase text-slate-600">
+                    <th className="py-3 px-4 font-bold">XAT Raw Score (Part 1)</th>
+                    <th className="py-3 px-4 font-bold">Expected Percentile</th>
+                    <th className="py-3 px-4 font-bold">Target B-Schools</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {XAT_SCORE_VS_PERCENTILE.map((row) => (
+                    <tr key={row.score} className="hover:bg-slate-50/70 transition-colors">
+                      <td className="py-3 px-4 font-bold text-slate-900">{row.score}</td>
+                      <td className="py-3 px-4 font-mono font-bold text-blue-700">{row.percentile}</td>
+                      <td className="py-3 px-4 text-slate-600">{row.colleges}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
           </div>
-        </div>
 
-        {/* How to use */}
-        <div className="mt-32 max-w-4xl">
-          <h2 className="text-4xl font-black uppercase tracking-tight mb-12 flex items-center gap-4">
-            <Target className="w-10 h-10 text-amber-500" />
-            How to Use This Calculator
-          </h2>
-          <div className="space-y-4">
-            {[
-              {
-                step: "01",
-                title: "Select Section",
-                desc: 'Click on VALR, DM, or QA tab to enter responses for each section.',
-              },
-              {
-                step: "02",
-                title: "Enter Correct Answers",
-                desc: "Count the number of questions you answered correctly in the section (+1 mark each).",
-              },
-              {
-                step: "03",
-                title: "Enter Wrong Answers",
-                desc: "Count the number of questions you answered incorrectly (attracts −0.25 penalty).",
-              },
-              {
-                step: "04",
-                title: "Unattempted Penalty is Auto-calculated",
-                desc: "Our calculator automatically detects your unattempted questions and applies the −0.10 penalty if they exceed 8.",
-              },
-              {
-                step: "05",
-                title: "Repeat for All Sections",
-                desc: "Fill in all three sections to get your final expected score and percentile prediction.",
-              },
-            ].map(({ step, title, desc }) => (
-              <div
-                key={step}
-                className="bg-white border-4 border-foreground p-6 flex gap-6 items-start"
-              >
-                <div className="bg-foreground text-white w-14 h-14 flex items-center justify-center font-black text-xl shrink-0 border-4 border-amber-400">
-                  {step}
-                </div>
-                <div>
-                  <h4 className="font-black uppercase text-lg mb-1">{title}</h4>
-                  <p className="font-bold text-slate-600">{desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Features */}
-        <div className="mt-32 grid grid-cols-1 md:grid-cols-3 gap-8">
-          {[
-            {
-              icon: <ShieldCheck className="w-12 h-12 text-amber-500 mb-6" />,
-              title: "Accurate Penalty",
-              desc: "Strictly follows XAT's unique marking scheme, including the complex unattempted question penalty.",
-            },
-            {
-              icon: <TrendingUp className="w-12 h-12 text-blue-600 mb-6" />,
-              title: "Percentile Predictor",
-              desc: "Based on historical XAT data trends to give you a reliable percentile estimate instantly.",
-            },
-            {
-              icon: <Zap className="w-12 h-12 text-emerald-600 mb-6" />,
-              title: "Section-wise Insights",
-              desc: "See individual section scores and predict if you will meet strict sectional cutoffs for XLRI.",
-            },
-          ].map(({ icon, title, desc }, i) => (
-            <div
-              key={i}
-              className="p-8 border-4 border-foreground bg-white shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]"
-            >
-              {icon}
-              <h4 className="text-xl font-black uppercase mb-4">{title}</h4>
-              <p className="font-bold text-slate-600">{desc}</p>
+          {/* ── TOP COLLEGES ACCEPTING XAT 2027 ── */}
+          <div className="bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-5">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-indigo-700">
+              <Building2 className="w-4 h-4" /> B-School Cutoffs
             </div>
-          ))}
-        </div>
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+              Top MBA Colleges Accepting XAT 2027 &amp; Expected Cutoffs
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200">
+              <table className="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr className="bg-slate-50 border-b border-slate-200 text-xs font-mono uppercase text-slate-600">
+                    <th className="py-3 px-4 font-bold">Institute</th>
+                    <th className="py-3 px-4 font-bold">Expected Cutoff</th>
+                    <th className="py-3 px-4 font-bold">Total Fees</th>
+                    <th className="py-3 px-4 font-bold">Avg. CTC</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {XAT_COLLEGES.map((college) => (
+                    <tr key={college.name} className="hover:bg-slate-50/70 transition-colors">
+                      <td className="py-3 px-4 font-bold text-slate-900">{college.name}</td>
+                      <td className="py-3 px-4 font-mono font-semibold text-emerald-700">{college.cutoff}</td>
+                      <td className="py-3 px-4 text-slate-600">{college.fees}</td>
+                      <td className="py-3 px-4 font-semibold text-slate-800">{college.avgCtc}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
 
-        {/* FAQ */}
-        <div className="mt-32 max-w-4xl">
-          <h2 className="text-4xl font-black uppercase tracking-tight mb-12">
-            XAT 2027 Score Calculator – FAQs
-          </h2>
-          <div className="space-y-4">
-            {[
-              {
-                q: "How is the XAT 2027 score calculated?",
-                a: "XAT uses +1 for correct answers and −0.25 for wrong answers. There is also a penalty of −0.10 marks for every unattempted question, but only after the first 8 unattempted questions.",
-              },
-              {
-                q: "What is a good XAT score for XLRI?",
-                a: "A raw score of 35-40+ is generally considered excellent and can fetch a 98-99+ percentile, which is usually required for XLRI's BM and HRM programs. However, you must also clear sectional cutoffs.",
-              },
-              {
-                q: "Does the unattempted penalty make a big difference?",
-                a: "It can. If you leave 30 questions unattempted, you get a penalty of (30-8) * 0.10 = -2.2 marks. In competitive exams, 2.2 marks can drop your percentile significantly.",
-              },
-              {
-                q: "Are General Knowledge (GK) and Essay counted in percentile?",
-                a: "No, GK and Essay Writing are not counted for the final XAT percentile calculation used for shortlisting by XLRI and other colleges. However, they may be evaluated during the interview stage.",
-              },
-              {
-                q: "Is this calculator accurate?",
-                a: "Our calculator accurately calculates your raw score based on official marking schemes. The predicted percentile is an estimate based on historical trends; actual cutoffs will depend on the difficulty of XAT 2027.",
-              },
-            ].map(({ q, a }, i) => (
-              <details
-                key={i}
-                className="bg-white border-4 border-foreground p-6 group cursor-pointer"
+          {/* ── FAQS ── */}
+          <div className="bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-8 shadow-xs space-y-5">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-slate-600">
+              <HelpCircle className="w-4 h-4" /> Frequently Asked Questions
+            </div>
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+              XAT 2027 Score Calculator FAQs
+            </h2>
+            <div className="divide-y divide-slate-200/80">
+              {XAT_FAQS.map((faq) => (
+                <div key={faq.question} className="py-4 first:pt-0 last:pb-0 space-y-1.5">
+                  <h3 className="font-bold text-slate-900 text-base">{faq.question}</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── BOTTOM CTA ── */}
+      <section className="py-14 sm:py-20 bg-slate-50 border-t border-slate-200/80">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6">
+          <div className="rounded-3xl bg-slate-950 text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-blue-300 text-xs font-mono font-bold uppercase tracking-wider">
+              <Star className="w-3.5 h-3.5" /> Free MBA Admission Guidance
+            </span>
+            <h2 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight tracking-tight">
+              Confused about XLRI or XAT colleges?
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
+              Compare your XAT 2027 percentile against top B-schools, check sectional cutoffs, and get personalized GD-PI call predictions.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <Link
+                href="/tools/cmat-score-calculator/"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm transition-colors"
               >
-                <summary className="text-lg font-black uppercase flex justify-between items-center list-none">
-                  {q}
-                  <span className="group-open:rotate-180 transition-transform ml-4 shrink-0">
-                    ▼
-                  </span>
-                </summary>
-                <p className="mt-4 font-bold text-slate-600 leading-relaxed">{a}</p>
-              </details>
-            ))}
+                CMAT Score Calculator <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/colleges/"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition-colors"
+              >
+                Explore Top MBA Colleges
+              </Link>
+            </div>
           </div>
         </div>
-
-        {/* Internal Links */}
-        <div className="mt-32">
-          <h3 className="text-2xl font-black uppercase mb-6">
-            Related XAT Resources
-          </h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <Link
-              href="/tools/xat-mock-test/"
-              className="bg-white border-4 border-foreground p-6 font-black hover:bg-amber-50 transition-colors flex items-center justify-between group"
-            >
-              <span>Free XAT 2027 Mock Test →</span>
-            </Link>
-            <Link
-              href="/previous-year-papers/"
-              className="bg-white border-4 border-foreground p-6 font-black hover:bg-amber-50 transition-colors flex items-center justify-between group"
-            >
-              <span>XAT Previous Year Papers →</span>
-            </Link>
-            <Link
-              href="/colleges/"
-              className="bg-white border-4 border-foreground p-6 font-black hover:bg-amber-50 transition-colors flex items-center justify-between group"
-            >
-              <span>Top MBA Colleges 2027 →</span>
-            </Link>
-            <Link
-              href="/services/"
-              className="bg-white border-4 border-foreground p-6 font-black hover:bg-amber-50 transition-colors flex items-center justify-between group"
-            >
-              <span>Book Admission Counselling Session →</span>
-            </Link>
-          </div>
-        </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 }
