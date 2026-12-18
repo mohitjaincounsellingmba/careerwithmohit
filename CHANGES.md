@@ -1,3 +1,12 @@
+## 2026-12-18 — Technical SEO Audit & Cleanup
+- **AUDIT.md**: Created full read-only technical SEO audit ranking root causes of the 12,994 non-indexed URLs in Google Search Console.
+- **public/_redirects**: Added 30 single-hop 301 redirects for previously uncovered `posts_archived_duplicates/` slugs (mapping 26 mock-test duplicates to `/mock-tests/` or `/tools/atma-mock-test/`, 3 college duplicates to `/colleges/*`, and 1 BBA list to `/blog/`).
+- **redirect-map.csv**: Generated consolidated 2,158-row redirect map (`old_url,new_url,status_code`) from `public/_redirects` and `functions/_middleware.ts`.
+- **content-review.csv**: Generated 1,963-row content review sheet flagging thin (`< 600` words) and `noindex: true` posts with recommended actions (`improve`, `merge_or_improve`, `remove_or_redirect`) without deleting any live content.
+- **Verification**: Ran `npm run seo:check` (6,892 HTML pages, 5,444 sitemap URLs, 375,619 internal links, 0 failures).
+
+---
+
 # CHANGES.md — Technical SEO & URL Recovery Architecture
 
 > **Branch**: `seo-url-recovery`  
