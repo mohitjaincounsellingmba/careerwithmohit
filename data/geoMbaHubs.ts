@@ -1164,6 +1164,423 @@ export const GEO_MBA_HUBS: Record<string, GeoMbaHub> = {
       }
     ],
     locationKeywords: ['greater noida', 'greater-noida', 'knowledge park']
+  },
+  noida: {
+    slug: 'mba-colleges-noida',
+    hubKey: 'noida',
+    route: '/colleges/mba-colleges-noida/',
+    cityName: 'Noida',
+    stateName: 'Uttar Pradesh (Delhi NCR)',
+    tagline: 'IT & Corporate Hub · Sector 62 & Sector 125 Expressway Corridor',
+    heroTitle: 'Top MBA & PGDM Colleges in Noida (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Compare top AICTE & UGC approved MBA and PGDM colleges in Noida including Jaipuria Institute of Management, Symbiosis (SCMS/SIBM Noida), Amity University, and JIIT. Check verified fees, CAT/MAT/CMAT cutoffs, and placement packages.',
+    metaTitle: 'Top MBA Colleges in Noida 2027: Fees, Cutoffs & Placements',
+    metaDescription:
+      'Explore best MBA & PGDM colleges in Noida for 2027. Compare fees (₹4L–₹16L), average packages, CAT/MAT/CMAT cutoffs & apply with expert counselling.',
+    keywords: [
+      'mba colleges in noida',
+      'top mba colleges in noida',
+      'pgdm colleges in noida',
+      'best mba colleges in noida with fees',
+      'mba admission in noida 2027'
+    ],
+    geoCoordinates: {
+      latitude: '28.5355',
+      longitude: '77.3910',
+      region: 'IN-UP',
+      placename: 'Noida'
+    },
+    stats: {
+      totalColleges: '35+',
+      avgPlacement: '₹7.5 – ₹12.5 LPA',
+      highestPlacement: '₹24+ LPA',
+      feeRange: '₹4.5 Lakhs – ₹16.0 Lakhs',
+      topExams: ['CAT', 'XAT', 'CMAT', 'MAT', 'NMAT', 'CUET PG']
+    },
+    cutoffsTable: [
+      {
+        collegeName: 'Jaipuria Institute of Management, Noida',
+        exam: 'CAT / CMAT / MAT',
+        cutoff: '75–85%ile',
+        fee: '₹14.75 Lakhs',
+        avgPlacement: '₹11.08 LPA'
+      },
+      {
+        collegeName: 'Amity Business School, Noida',
+        exam: 'CAT / MAT / NMAT',
+        cutoff: '70%ile+',
+        fee: '₹13.80 Lakhs',
+        avgPlacement: '₹8.50 LPA'
+      },
+      {
+        collegeName: 'Jaypee Business School (JBS), Noida',
+        exam: 'CAT / MAT / CMAT',
+        cutoff: '65%ile+',
+        fee: '₹9.80 Lakhs',
+        avgPlacement: '₹7.80 LPA'
+      },
+      {
+        collegeName: 'Asia-Pacific Institute / Sector 62 B-Schools',
+        exam: 'MAT / CMAT / ATMA',
+        cutoff: '60%ile+',
+        fee: '₹6.50 Lakhs',
+        avgPlacement: '₹6.50 LPA'
+      }
+    ],
+    roiHighlights: [
+      {
+        title: 'Direct Access to Noida IT & FinTech Parks',
+        description:
+          'Sector 62, Sector 125, and the Noida-Greater Noida Expressway host major IT, consulting, and FinTech recruiters including Deloitte, EY, KPMG, HCL, and Paytm.'
+      },
+      {
+        title: 'Strong Mid-Budget PGDM ROI',
+        description:
+          'Several AICTE-approved PGDM institutes in Noida offer total fees between ₹7L and ₹14L with average packages of ₹7.5L–₹11L.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Which is the best MBA/PGDM college in Noida?',
+        answer:
+          'Jaipuria Institute of Management Noida, Amity Business School, and Jaypee Business School (JBS) are among the top-ranked MBA/PGDM colleges in Noida.'
+      },
+      {
+        question: 'What is the average fee for an MBA in Noida?',
+        answer:
+          'MBA/PGDM fees in Noida typically range from ₹4.5 Lakhs to ₹16.0 Lakhs depending on the university or autonomous PGDM institute.'
+      },
+      {
+        question: 'Which entrance exams are accepted by Noida MBA colleges?',
+        answer:
+          'Most Noida MBA/PGDM colleges accept CAT, XAT, CMAT, MAT, ATMA, and CUET PG scores.'
+      }
+    ],
+    locationKeywords: ['noida', 'sector 62', 'sector 125']
+  },
+  ghaziabad: {
+    slug: 'mba-colleges-ghaziabad',
+    hubKey: 'ghaziabad',
+    route: '/colleges/mba-colleges-ghaziabad/',
+    cityName: 'Ghaziabad',
+    stateName: 'Uttar Pradesh (Delhi NCR)',
+    tagline: 'Legacy Management Hub · Home to IMT Ghaziabad & Top PGDM Campuses',
+    heroTitle: 'Top MBA & PGDM Colleges in Ghaziabad (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Explore top MBA and PGDM colleges in Ghaziabad including IMT Ghaziabad, Jaipuria Ghaziabad, ITS, and KIET. Compare verified fees, CAT/XAT/CMAT cutoffs, and placement records.',
+    metaTitle: 'Top MBA Colleges in Ghaziabad 2027: Fees, Cutoffs & ROI',
+    metaDescription:
+      'Find the best MBA & PGDM colleges in Ghaziabad for 2027. Compare IMT Ghaziabad & top B-schools by fees, placements, CAT/CMAT cutoffs & apply.',
+    keywords: [
+      'mba colleges in ghaziabad',
+      'top mba colleges in ghaziabad',
+      'pgdm colleges in ghaziabad',
+      'imt ghaziabad fees placements',
+      'best mba colleges in ghaziabad'
+    ],
+    geoCoordinates: {
+      latitude: '28.6692',
+      longitude: '77.4538',
+      region: 'IN-UP',
+      placename: 'Ghaziabad'
+    },
+    stats: {
+      totalColleges: '25+',
+      avgPlacement: '₹6.5 – ₹17.35 LPA',
+      highestPlacement: '₹34+ LPA',
+      feeRange: '₹3.5 Lakhs – ₹21.5 Lakhs',
+      topExams: ['CAT', 'XAT', 'GMAT', 'CMAT', 'MAT', 'CUET PG']
+    },
+    cutoffsTable: [
+      {
+        collegeName: 'IMT Ghaziabad',
+        exam: 'CAT / XAT / GMAT',
+        cutoff: '90%ile+',
+        fee: '₹21.53 Lakhs',
+        avgPlacement: '₹17.35 LPA'
+      },
+      {
+        collegeName: 'Jaipuria School of Business, Ghaziabad',
+        exam: 'CAT / CMAT / MAT',
+        cutoff: '65%ile+',
+        fee: '₹9.95 Lakhs',
+        avgPlacement: '₹7.50 LPA'
+      },
+      {
+        collegeName: 'ITS School of Management, Ghaziabad',
+        exam: 'MAT / CMAT / CAT',
+        cutoff: '60%ile+',
+        fee: '₹6.80 Lakhs',
+        avgPlacement: '₹6.50 LPA'
+      }
+    ],
+    roiHighlights: [
+      {
+        title: 'Premier Tier-1 & Tier-2 Mix',
+        description:
+          'Ghaziabad hosts IMT Ghaziabad (one of India’s top marketing & finance B-schools) alongside affordable AICTE-approved PGDM colleges.'
+      },
+      {
+        title: 'Delhi-Meerut RRTS & Metro Connectivity',
+        description:
+          'RapidX (RRTS) and Delhi Metro Red/Blue lines connect Ghaziabad campuses directly to Delhi, Noida, and Gurugram corporate hubs.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Which is the No. 1 MBA college in Ghaziabad?',
+        answer:
+          'IMT Ghaziabad is the top-ranked management institute in Ghaziabad with an average package of ₹17.35 LPA and a 90%+ CAT/XAT cutoff.'
+      },
+      {
+        question: 'Are there affordable MBA colleges in Ghaziabad under ₹8 Lakhs?',
+        answer:
+          'Yes, institutes like ITS School of Management and AKTU-affiliated colleges offer MBA/PGDM programs between ₹3.5 Lakhs and ₹7.5 Lakhs.'
+      }
+    ],
+    locationKeywords: ['ghaziabad', 'raj nagar', 'indirapuram', 'mohan nagar']
+  },
+  dehradun: {
+    slug: 'mba-colleges-dehradun',
+    hubKey: 'dehradun',
+    route: '/colleges/mba-colleges-dehradun/',
+    cityName: 'Dehradun',
+    stateName: 'Uttarakhand',
+    tagline: 'Education Capital of Uttarakhand · Residential & University Campuses',
+    heroTitle: 'Top MBA Colleges in Dehradun (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Compare top MBA colleges in Dehradun including UPES, Graphic Era University, Doon Business School (DBS), and Uttaranchal University. Check fees, specializations, CAT/MAT cutoffs, and placements.',
+    metaTitle: 'Top MBA Colleges in Dehradun 2027: Fees, Cutoffs & Placements',
+    metaDescription:
+      'Explore the best MBA colleges in Dehradun for 2027. Compare UPES, Graphic Era, DBS & more by fees, placements, eligibility & admission process.',
+    keywords: [
+      'mba colleges in dehradun',
+      'top mba colleges in dehradun',
+      'best mba colleges in dehradun with fees',
+      'upes dehradun mba fees placements',
+      'mba admission in dehradun 2027'
+    ],
+    geoCoordinates: {
+      latitude: '30.3165',
+      longitude: '78.0322',
+      region: 'IN-UT',
+      placename: 'Dehradun'
+    },
+    stats: {
+      totalColleges: '25+',
+      avgPlacement: '₹5.5 – ₹8.5 LPA',
+      highestPlacement: '₹27+ LPA',
+      feeRange: '₹3.0 Lakhs – ₹15.5 Lakhs',
+      topExams: ['CAT', 'MAT', 'CMAT', 'XAT', 'NMAT', 'UPESMET']
+    },
+    cutoffsTable: [
+      {
+        collegeName: 'UPES School of Business, Dehradun',
+        exam: 'CAT / MAT / UPESMET / NMAT',
+        cutoff: '65%ile+',
+        fee: '₹15.40 Lakhs',
+        avgPlacement: '₹8.10 LPA'
+      },
+      {
+        collegeName: 'Doon Business School (DBS), Dehradun',
+        exam: 'CAT / MAT / CMAT',
+        cutoff: '60%ile+',
+        fee: '₹8.90 Lakhs',
+        avgPlacement: '₹7.20 LPA'
+      },
+      {
+        collegeName: 'Graphic Era University, Dehradun',
+        exam: 'CAT / MAT / CMAT',
+        cutoff: '60%ile+',
+        fee: '₹6.50 Lakhs',
+        avgPlacement: '₹6.80 LPA'
+      },
+      {
+        collegeName: 'Uttaranchal University, Dehradun',
+        exam: 'MAT / CMAT / University Test',
+        cutoff: '55%ile+',
+        fee: '₹4.80 Lakhs',
+        avgPlacement: '₹5.80 LPA'
+      }
+    ],
+    roiHighlights: [
+      {
+        title: 'Domain-Specific MBA Specializations',
+        description:
+          'Dehradun universities like UPES are known for niche MBA tracks in Energy Trading, Oil & Gas, Logistics & Supply Chain, and Business Analytics.'
+      },
+      {
+        title: 'Lower Cost of Living & Residential Campuses',
+        description:
+          'Students benefit from safe residential campuses and lower living expenses compared to metro cities while receiving national corporate placements.'
+      }
+    ],
+    faqs: [
+      {
+        question: 'Which are the top MBA colleges in Dehradun?',
+        answer:
+          'UPES School of Business, Doon Business School (DBS), Graphic Era University, and Uttaranchal University are among the top MBA colleges in Dehradun.'
+      },
+      {
+        question: 'What is the fee for an MBA in Dehradun?',
+        answer:
+          'MBA fees in Dehradun range from ₹3.0 Lakhs to ₹15.5 Lakhs depending on the university and specialization.'
+      }
+    ],
+    locationKeywords: ['dehradun', 'uttarakhand']
+  },
+  chennai: {
+    slug: 'mba-colleges-chennai',
+    hubKey: 'chennai',
+    route: '/colleges/mba-colleges-chennai/',
+    cityName: 'Chennai',
+    stateName: 'Tamil Nadu',
+    tagline: 'Automobile, SaaS & Manufacturing Hub · Home to IIT Madras DoMS & Great Lakes',
+    heroTitle: 'Top MBA & PGDM Colleges in Chennai (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Compare top MBA and PGDM colleges in Chennai including IIT Madras (DoMS), Great Lakes Institute of Management, LIBA, and SRM. Check verified fees, CAT/XAT/TANCET cutoffs, and placement packages.',
+    metaTitle: 'Top MBA Colleges in Chennai 2027: Fees, Cutoffs & Placements',
+    metaDescription:
+      'Explore best MBA & PGDM colleges in Chennai for 2027. Compare IIT Madras, Great Lakes, LIBA & more by fees, placements, CAT/TANCET cutoffs & apply.',
+    keywords: [
+      'mba colleges in chennai',
+      'top mba colleges in chennai',
+      'pgdm colleges in chennai',
+      'best mba colleges in chennai with fees'
+    ],
+    geoCoordinates: { latitude: '13.0827', longitude: '80.2707', region: 'IN-TN', placename: 'Chennai' },
+    stats: {
+      totalColleges: '55+',
+      avgPlacement: '₹8.0 – ₹20.0 LPA',
+      highestPlacement: '₹35+ LPA',
+      feeRange: '₹2.0 Lakhs – ₹21.0 Lakhs',
+      topExams: ['CAT', 'XAT', 'GMAT', 'TANCET', 'CMAT', 'MAT']
+    },
+    cutoffsTable: [
+      { collegeName: 'IIT Madras (DoMS)', exam: 'CAT', cutoff: '95%ile+', fee: '₹10.50 Lakhs', avgPlacement: '₹16.93 LPA' },
+      { collegeName: 'Great Lakes Institute of Management, Chennai', exam: 'CAT / XAT / GMAT', cutoff: '85%ile+', fee: '₹19.95 Lakhs', avgPlacement: '₹15.10 LPA' },
+      { collegeName: 'LIBA (Loyola Institute of Business Administration)', exam: 'CAT / XAT', cutoff: '80%ile+', fee: '₹16.80 Lakhs', avgPlacement: '₹11.20 LPA' }
+    ],
+    roiHighlights: [
+      {
+        title: 'Strong ROI at Public & Legacy Institutes',
+        description: 'IIT Madras DoMS and Anna University offer exceptional ROI with low tuition and strong consulting/analytics placements.'
+      },
+      {
+        title: 'SaaS, FinTech & Auto Corridor',
+        description: 'Chennai hosts Zoho, Freshworks, Hyundai, Ford, and major global capability centers (GCCs) hiring MBA graduates.'
+      }
+    ],
+    faqs: [
+      { question: 'Which is the top MBA college in Chennai?', answer: 'IIT Madras (DoMS), Great Lakes Institute of Management, and LIBA are the top-ranked MBA/PGDM colleges in Chennai.' },
+      { question: 'Which entrance exams are accepted for MBA in Chennai?', answer: 'Top Chennai B-schools accept CAT, XAT, GMAT, and TANCET (for Tamil Nadu state universities).' }
+    ],
+    locationKeywords: ['chennai', 'tamil nadu']
+  },
+  chandigarh: {
+    slug: 'mba-colleges-chandigarh',
+    hubKey: 'chandigarh',
+    route: '/colleges/mba-colleges-chandigarh/',
+    cityName: 'Chandigarh',
+    stateName: 'Chandigarh / Punjab',
+    tagline: 'Tricity Education Hub · UBS Panjab University & Chandigarh University',
+    heroTitle: 'Top MBA Colleges in Chandigarh (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Compare top MBA colleges in Chandigarh & Tricity including UBS Panjab University, Chandigarh University (CU), and Chitkara Business School. Check fees, CAT/MAT cutoffs, and placements.',
+    metaTitle: 'Top MBA Colleges in Chandigarh 2027: Fees, Cutoffs & ROI',
+    metaDescription:
+      'Find best MBA colleges in Chandigarh for 2027. Compare UBS Panjab University, Chandigarh University & Chitkara by fees, placements & cutoffs.',
+    keywords: ['mba colleges in chandigarh', 'top mba colleges in chandigarh', 'ubs chandigarh mba fees placements'],
+    geoCoordinates: { latitude: '30.7333', longitude: '76.7794', region: 'IN-CH', placename: 'Chandigarh' },
+    stats: {
+      totalColleges: '25+',
+      avgPlacement: '₹6.5 – ₹13.7 LPA',
+      highestPlacement: '₹28+ LPA',
+      feeRange: '₹1.0 Lakh – ₹8.5 Lakhs',
+      topExams: ['CAT', 'CMAT', 'MAT', 'NMAT', 'CUCET']
+    },
+    cutoffsTable: [
+      { collegeName: 'UBS (University Business School), Panjab University', exam: 'CAT', cutoff: '85%ile+', fee: '₹1.05 Lakhs', avgPlacement: '₹13.70 LPA' },
+      { collegeName: 'Chandigarh University (CU)', exam: 'CAT / MAT / CUCET', cutoff: '60%ile+', fee: '₹5.80 Lakhs', avgPlacement: '₹7.50 LPA' },
+      { collegeName: 'Chitkara Business School', exam: 'CAT / MAT / NMAT', cutoff: '60%ile+', fee: '₹6.90 Lakhs', avgPlacement: '₹7.20 LPA' }
+    ],
+    roiHighlights: [
+      { title: 'Unbeatable Government University ROI', description: 'UBS Panjab University charges ~₹1.05 Lakhs total fee with an average package above ₹13 LPA.' }
+    ],
+    faqs: [
+      { question: 'Which is the best ROI MBA college in Chandigarh?', answer: 'University Business School (UBS), Panjab University offers the best ROI in Chandigarh with ~₹1.05 Lakhs total fee and ₹13.7 LPA average package.' }
+    ],
+    locationKeywords: ['chandigarh', 'mohali', 'panchkula']
+  },
+  lucknow: {
+    slug: 'mba-colleges-lucknow',
+    hubKey: 'lucknow',
+    route: '/colleges/mba-colleges-lucknow/',
+    cityName: 'Lucknow',
+    stateName: 'Uttar Pradesh',
+    tagline: 'Home to IIM Lucknow, Jaipuria Lucknow & Top UP B-Schools',
+    heroTitle: 'Top MBA & PGDM Colleges in Lucknow (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Compare top MBA & PGDM colleges in Lucknow including IIM Lucknow, Jaipuria Institute of Management, IIMT, and Amity Lucknow. Check fees, CAT/CMAT cutoffs, and placements.',
+    metaTitle: 'Top MBA Colleges in Lucknow 2027: Fees, Cutoffs & Placements',
+    metaDescription:
+      'Explore best MBA & PGDM colleges in Lucknow for 2027. Compare IIM Lucknow, Jaipuria Lucknow & more by fees, placements & CAT/MAT cutoffs.',
+    keywords: ['mba colleges in lucknow', 'top mba colleges in lucknow', 'pgdm colleges in lucknow'],
+    geoCoordinates: { latitude: '26.8467', longitude: '80.9462', region: 'IN-UP', placename: 'Lucknow' },
+    stats: {
+      totalColleges: '35+',
+      avgPlacement: '₹6.0 – ₹30.0 LPA',
+      highestPlacement: '₹75+ LPA',
+      feeRange: '₹2.5 Lakhs – ₹20.75 Lakhs',
+      topExams: ['CAT', 'XAT', 'CMAT', 'MAT', 'CUET PG']
+    },
+    cutoffsTable: [
+      { collegeName: 'IIM Lucknow', exam: 'CAT', cutoff: '97%ile+', fee: '₹20.75 Lakhs', avgPlacement: '₹30.00 LPA' },
+      { collegeName: 'Jaipuria Institute of Management, Lucknow', exam: 'CAT / CMAT / MAT', cutoff: '70%ile+', fee: '₹13.75 Lakhs', avgPlacement: '₹10.50 LPA' }
+    ],
+    roiHighlights: [
+      { title: 'IIM Lucknow Flagship Ecosystem', description: 'IIM Lucknow anchors the city’s management ecosystem with global consulting and finance recruiters.' }
+    ],
+    faqs: [
+      { question: 'Which are the top MBA colleges in Lucknow?', answer: 'IIM Lucknow and Jaipuria Institute of Management Lucknow are the top-ranked management institutes in Lucknow.' }
+    ],
+    locationKeywords: ['lucknow']
+  },
+  indore: {
+    slug: 'mba-colleges-indore',
+    hubKey: 'indore',
+    route: '/colleges/mba-colleges-indore/',
+    cityName: 'Indore',
+    stateName: 'Madhya Pradesh',
+    tagline: 'Central India’s Management Hub · Home to IIM Indore & Jaipuria Indore',
+    heroTitle: 'Top MBA & PGDM Colleges in Indore (2027–2029): Fees, Placements & Admission',
+    heroSubtitle:
+      'Compare top MBA & PGDM colleges in Indore including IIM Indore, Jaipuria Indore, Prestige Institute (PIMR), and Devi Ahilya Vishwavidyalaya (IMS DAVV). Check fees, cutoffs, and placements.',
+    metaTitle: 'Top MBA Colleges in Indore 2027: Fees, Cutoffs & Placements',
+    metaDescription:
+      'Find best MBA & PGDM colleges in Indore for 2027. Compare IIM Indore, IMS DAVV, Jaipuria Indore & PIMR by fees, placements & cutoffs.',
+    keywords: ['mba colleges in indore', 'top mba colleges in indore', 'best mba colleges in indore with fees'],
+    geoCoordinates: { latitude: '22.7196', longitude: '75.8577', region: 'IN-MP', placename: 'Indore' },
+    stats: {
+      totalColleges: '40+',
+      avgPlacement: '₹6.0 – ₹25.68 LPA',
+      highestPlacement: '₹1 Cr+',
+      feeRange: '₹1.5 Lakhs – ₹21.17 Lakhs',
+      topExams: ['CAT', 'CMAT', 'MAT', 'XAT', 'CUET PG']
+    },
+    cutoffsTable: [
+      { collegeName: 'IIM Indore', exam: 'CAT', cutoff: '95%ile+', fee: '₹21.17 Lakhs', avgPlacement: '₹25.68 LPA' },
+      { collegeName: 'IMS DAVV, Indore', exam: 'CMAT / CUET PG', cutoff: '80%ile+', fee: '₹1.80 Lakhs', avgPlacement: '₹7.50 LPA' },
+      { collegeName: 'Jaipuria Institute of Management, Indore', exam: 'CAT / CMAT / MAT', cutoff: '65%ile+', fee: '₹11.75 Lakhs', avgPlacement: '₹9.50 LPA' }
+    ],
+    roiHighlights: [
+      { title: 'Top-Tier + High-ROI State University Options', description: 'Indore offers both IIM Indore and ultra-affordable IMS DAVV (~₹1.8L total fee).' }
+    ],
+    faqs: [
+      { question: 'Which are the top MBA colleges in Indore?', answer: 'IIM Indore, IMS DAVV, Jaipuria Indore, and Prestige Institute (PIMR) are the top MBA colleges in Indore.' }
+    ],
+    locationKeywords: ['indore']
   }
 };
 
