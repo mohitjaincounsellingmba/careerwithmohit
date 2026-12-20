@@ -596,13 +596,13 @@ export function EducationFinder() {
               <Link href="/tools/cat-mock-test/" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
                 🎯 CAT Mock
               </Link>
-              <Link href="/tools/tools/xat-mock-test//" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
+              <Link href="/tools/xat-mock-test/" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
                 ⚡ XAT Mock
               </Link>
-              <Link href="/tools/tools/nmat-mock-test//" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
+              <Link href="/tools/nmat-mock-test/" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
                 📈 NMAT Practice
               </Link>
-              <Link href="/tools/tools/snap-mock-test//" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
+              <Link href="/tools/snap-mock-test/" className="px-3 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-rose-200 border border-white/10 font-semibold">
                 ⏱️ SNAP Speed Test
               </Link>
             </div>

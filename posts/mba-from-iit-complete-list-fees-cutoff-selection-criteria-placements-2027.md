@@ -224,7 +224,7 @@ For granular batch-wise breakdowns, explore our dedicated reports:
 - **Candidates Aiming Exclusively for Traditional Sales, Advertising, or Luxury Brand Management**: Legacy marketing powerhouses like IIMs, XLRI, MDI, MICA, and SIBM Pune still offer wider FMCG/media brand roles than newer IITs.
 - **3-Year Non-Tech Graduates Targeting Kharagpur or Kanpur**: Double-check degree-duration rules before paying the application fee at VGSoM IIT Kharagpur or DoMS IIT Kanpur—your form will be rejected at verification if you do not hold a 4-year degree or a Master's.
 
-[MockTestCard title="Preparing for XAT 2027 or Backup Entrance Exams?" link="/mock-tests" questions="Full-Length" time="CBT Mode"]
+[MockTestCard title="Preparing for XAT 2027 or Backup Entrance Exams?" link="/mock-tests/" questions="Full-Length" time="CBT Mode"]
 
 ---
 
@@ -258,7 +258,7 @@ For granular batch-wise breakdowns, explore our dedicated reports:
 
 ### 🚀 Boost Your Preparation & Test Analytics
 
-Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests/)** to get real-time exam experience and detailed performance analytics.
 
 ---
 
