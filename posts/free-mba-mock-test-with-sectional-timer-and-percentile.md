@@ -93,3 +93,11 @@ Taking a 2-hour mock test is only 30% of the preparation; the real score gains h
 2. Select your target exam (CAT, XAT, SNAP, NMAT, or CMAT).
 3. Ensure a distraction-free environment and start the test in full-screen mode.
 4. Review your instant percentile, detailed AIR rank, and question-by-question explanations immediately upon completion.
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---

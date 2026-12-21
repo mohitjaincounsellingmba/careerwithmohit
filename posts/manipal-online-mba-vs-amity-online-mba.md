@@ -46,3 +46,11 @@ faqs:
 3. **Placement Assistance:** Both provide virtual career fairs, resume building, and interview prep, though neither guarantees 100% placement—your prior work experience and skills remain the primary driver.
 
 *Compare more programs on our [Online MBA Colleges in India](/online-degree-certification/online-mba/) hub or [talk to Mohit Jain](/book-session/) for personalized university shortlisting.*
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---

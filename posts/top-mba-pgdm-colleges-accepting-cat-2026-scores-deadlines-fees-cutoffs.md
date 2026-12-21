@@ -247,3 +247,11 @@ Most institutions in this band run rolling selection rounds into early 2027 and 
 ---
 
 *Need help finalizing your December 2026 application shortlist or preparing for upcoming WAT-PI rounds? Reach out via our [Free Counselling Portal](/inquiry/) or explore [Top MBA/PGDM Colleges Accepting Admissions in 2027](/top-tier-mba-colleges/).*
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---

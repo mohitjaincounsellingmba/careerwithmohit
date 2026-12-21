@@ -40,3 +40,11 @@ faqs:
 4. **LMS Onboarding:** Receive student credentials and start live/recorded classes.
 
 *Check [Online MBA fees in India](/blog/online-mba-fees-in-india/) or explore [top Online MBA colleges](/online-degree-certification/online-mba/).*
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---

@@ -37,3 +37,11 @@ faqs:
 | **Best For** | Working professionals, budget learners | Freshers, career switchers targeting Tier-1 B-schools |
 
 *Explore [top Online MBA colleges in India](/online-degree-certification/online-mba/) or browse [top-tier regular MBA colleges](/top-tier-mba-colleges/).*
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---

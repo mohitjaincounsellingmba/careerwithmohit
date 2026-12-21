@@ -56,3 +56,11 @@ faqs:
 Always verify the university's current academic-year entitlement on the official **UGC-DEB portal (`deb.ugc.ac.in`)** before paying any registration or semester fee.
 
 *Explore the complete list of [UGC-approved Online MBA colleges in India](/online-degree-certification/online-mba/) or [book a free 1-on-1 counselling session](/book-session/) to compare scholarship & EMI options.*
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---

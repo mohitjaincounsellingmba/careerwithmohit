@@ -232,3 +232,11 @@ Because this bracket focuses heavily on communication skills, psychometric essay
 ---
 
 *Need help finalizing your XAT 2027 college shortlist or preparing for XLRI Decision Making and PI rounds? Connect via our [Free Counselling Portal](/inquiry/) or compare [Top MBA/PGDM Colleges Accepting CAT 2026 Scores](/blog/top-mba-pgdm-colleges-accepting-cat-2026-scores-deadlines-fees-cutoffs/).*
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---
