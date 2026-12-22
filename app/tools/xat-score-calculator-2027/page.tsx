@@ -76,9 +76,16 @@ export const metadata: Metadata = {
       "Calculate your XAT 2027 raw score and predict your MBA Admission 2027 percentile & XLRI shortlists instantly.",
     images: ["/og-image.webp"],
   },
-  other: {
-    robots:
-      "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -171,10 +178,33 @@ export default function XatScoreCalculatorPage() {
       "Free online XAT 2027 Score Calculator to evaluate your XAT response sheet, apply +1/-0.25 and -0.10 unattempted penalties, and predict your XAT percentile for XLRI and top MBA colleges.",
     applicationCategory: "EducationalApplication",
     operatingSystem: "All",
+    browserRequirements: "Requires JavaScript. Requires HTML5.",
+    softwareVersion: "2027.1",
+    dateModified: "2026-12-22",
+    inLanguage: "en-IN",
+    isAccessibleForFree: true,
+    publisher: {
+      "@type": "Organization",
+      name: "CareerWithMohit",
+      url: "https://www.careerwithmohit.online/",
+    },
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "INR",
+    },
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "XAT 2027 Score Calculator: Response Sheet & Percentile Predictor",
+    url: "https://www.careerwithmohit.online/tools/xat-score-calculator-2027/",
+    dateModified: "2026-12-22",
+    inLanguage: "en-IN",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["#direct-ai-answer-summary"],
     },
   };
 
@@ -207,6 +237,7 @@ export default function XatScoreCalculatorPage() {
     <main className="min-h-screen bg-[#F8FAFC] text-slate-900">
       <JsonLd data={faqSchema} />
       <JsonLd data={webAppSchema} />
+      <JsonLd data={webPageSchema} />
       <JsonLd data={breadcrumbSchema} />
 
       <College4SureScrollProgress />
@@ -221,7 +252,7 @@ export default function XatScoreCalculatorPage() {
             XAT 2027 · XLRI &amp; MBA Admission 2027
           </span>
           <h1 className="font-display text-3xl sm:text-4xl font-black text-slate-950 tracking-tight leading-tight">
-            Check your XAT 2027 score
+            XAT Score Calculator 2027
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-medium">
             Paste your XAT response sheet URL, HTML source, or enter section-wise counts (+1 / −0.25 &amp; −0.10 unattempted penalty).
