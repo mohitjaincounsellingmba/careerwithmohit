@@ -1192,9 +1192,9 @@ export function AtsResumeBuilder() {
                                     
                                     {/* Header */}
                                     <div className={`pb-3 border-b-2`} style={{ borderColor: currentTemplate.accentColor }}>
-                                        <h1 className="text-2xl sm:text-3xl font-black tracking-tight uppercase" style={{ color: currentTemplate.accentColor }}>
+                                        <div className="text-2xl sm:text-3xl font-black tracking-tight uppercase" style={{ color: currentTemplate.accentColor }}>
                                             {resumeData.personal.fullName || "YOUR FULL NAME"}
-                                        </h1>
+                                        </div>
                                         <p className="text-xs font-bold text-slate-700 mt-0.5 tracking-wide uppercase">
                                             {resumeData.personal.targetRole}
                                         </p>
@@ -1344,9 +1344,9 @@ export function AtsResumeBuilder() {
                                     {/* Left Sidebar (35%) */}
                                     <div className="col-span-4 space-y-4 pr-3 border-r-2" style={{ borderColor: currentTemplate.accentColor }}>
                                         <div>
-                                            <h1 className="text-xl font-black uppercase leading-tight" style={{ color: currentTemplate.accentColor }}>
+                                            <div className="text-xl font-black uppercase leading-tight" style={{ color: currentTemplate.accentColor }}>
                                                 {resumeData.personal.fullName}
-                                            </h1>
+                                            </div>
                                             <p className="text-[10px] font-bold text-slate-700 mt-1 uppercase">
                                                 {resumeData.personal.targetRole}
                                             </p>
