@@ -28,7 +28,7 @@ import { MockTestsClient } from "@/components/MockTestsClient";
 import { ALL_MOCK_TESTS } from "@/data/mockTests";
 
 export const metadata: Metadata = {
-  title: "Free Mock Tests: CAT, XAT, NMAT & SNAP CBT",
+  title: "Free Online Mock Test Series 2026-2027: CAT, XAT, JEE & NEET CBT",
   description:
     "Practice 100% free online CBT mock tests for CAT 2026, XAT 2027, SNAP, NMAT & CMAT. Instant score analysis and percentile predictor by Mohit Jain.",
   keywords: [
@@ -198,9 +198,9 @@ export default function MockTestHubPage() {
 
           <div className="max-w-4xl">
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.05] mb-6">
-              Free Mock Test Series <br />
+              Free Online Mock Test Series <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400">
-                2026-2027 Practice Papers
+                2026-2027: CAT, XAT, JEE &amp; NEET
               </span>
             </h1>
             <p className="text-lg md:text-xl font-medium text-slate-300 border-l-2 border-amber-400/80 pl-5 mb-10 leading-relaxed max-w-3xl">
@@ -502,6 +502,87 @@ export default function MockTestHubPage() {
                   </li>
                 </ul>
               </div>
+            </div>
+          </section>
+
+          {/* Exam Pattern & CBT Comparison Table */}
+          <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <div className="mb-6">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2">
+                2026–2027 Entrance Exam Pattern &amp; Marking Scheme
+              </h2>
+              <p className="text-slate-600 text-sm sm:text-base">
+                Compare official CBT duration, question counts, and negative marking rules replicated across our free mock test series.
+              </p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr className="border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+                    <th className="py-3 px-4 font-bold">Exam</th>
+                    <th className="py-3 px-4 font-bold">Duration</th>
+                    <th className="py-3 px-4 font-bold">Questions</th>
+                    <th className="py-3 px-4 font-bold">Marking Scheme</th>
+                    <th className="py-3 px-4 font-bold">Action</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 text-slate-700">
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-slate-900">CAT 2026</td>
+                    <td className="py-3 px-4">120 mins (40m/sec)</td>
+                    <td className="py-3 px-4">66–68</td>
+                    <td className="py-3 px-4">+3 / -1 (No neg. for TITA)</td>
+                    <td className="py-3 px-4">
+                      <Link href="/tools/cat-mock-test/" className="text-amber-600 font-semibold hover:underline">Start Mock →</Link>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-slate-900">XAT 2027</td>
+                    <td className="py-3 px-4">180 mins</td>
+                    <td className="py-3 px-4">95</td>
+                    <td className="py-3 px-4">+1 / -0.25 (-0.10 unattempted &gt;8)</td>
+                    <td className="py-3 px-4">
+                      <Link href="/tools/xat-mock-test/" className="text-amber-600 font-semibold hover:underline">Start Mock →</Link>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-slate-900">NMAT 2026</td>
+                    <td className="py-3 px-4">120 mins</td>
+                    <td className="py-3 px-4">108</td>
+                    <td className="py-3 px-4">Adaptive (No negative marking)</td>
+                    <td className="py-3 px-4">
+                      <Link href="/tools/nmat-mock-test/" className="text-amber-600 font-semibold hover:underline">Start Mock →</Link>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-slate-900">SNAP 2026</td>
+                    <td className="py-3 px-4">60 mins</td>
+                    <td className="py-3 px-4">60</td>
+                    <td className="py-3 px-4">+1 / -0.25</td>
+                    <td className="py-3 px-4">
+                      <Link href="/tools/snap-mock-test/" className="text-amber-600 font-semibold hover:underline">Start Mock →</Link>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-slate-900">JEE Main 2027</td>
+                    <td className="py-3 px-4">180 mins</td>
+                    <td className="py-3 px-4">75</td>
+                    <td className="py-3 px-4">+4 / -1</td>
+                    <td className="py-3 px-4">
+                      <Link href="/tools/jee-main-mock-test/" className="text-blue-600 font-semibold hover:underline">Start Mock →</Link>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-slate-900">NEET UG 2027</td>
+                    <td className="py-3 px-4">180 mins</td>
+                    <td className="py-3 px-4">180</td>
+                    <td className="py-3 px-4">+4 / -1</td>
+                    <td className="py-3 px-4">
+                      <Link href="/tools/mock-test/neet/" className="text-blue-600 font-semibold hover:underline">Start Mock →</Link>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </section>
 
