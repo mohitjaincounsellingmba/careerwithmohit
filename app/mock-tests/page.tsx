@@ -543,6 +543,8 @@ export default function MockTestHubPage() {
                     <td className="py-3 px-4">+1 / -0.25 (-0.10 unattempted &gt;8)</td>
                     <td className="py-3 px-4">
                       <Link href="/tools/xat-mock-test/" className="text-amber-600 font-semibold hover:underline">Start Mock →</Link>
+                      <span className="mx-2 text-slate-300">|</span>
+                      <Link href="/tools/xat-score-calculator-2027/" className="text-slate-700 font-semibold hover:underline">Score Calculator →</Link>
                     </td>
                   </tr>
                   <tr>
