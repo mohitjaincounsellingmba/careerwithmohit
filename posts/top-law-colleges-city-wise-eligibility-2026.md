@@ -130,3 +130,11 @@ In this 2026 guide, we break down the **top law colleges in India city-wise**, a
 - **Target Top Private Law Schools (SLS Pune, JGLS, Christ) if:** You missed the top 500 CLAT ranks but can invest ₹15–30 Lakhs for strong corporate networking, moot court culture, and structured placements.
 
 [InquiryCard title="Get Personalized Law Admission Guidance" description="Talk to Mohit Jain for CLAT, AILET & private law school counselling" cta="Book Free Counselling" type="admission"]
+
+---
+
+### 🚀 Boost Your Preparation & Test Analytics
+
+Looking for more resources? **[Explore Our Free MBA & Entrance Exam CBT Mock Test Series 2027](/mock-tests)** to get real-time exam experience and detailed performance analytics.
+
+---
