@@ -40,18 +40,17 @@ allFiles.forEach(filePath => {
   let content = fs.readFileSync(filePath, 'utf8');
   let original = content;
 
-  // 1. Replace www.careerwithmohit.online -> careerwithmohit.online
-  if (content.includes('www.careerwithmohit.online')) {
-    content = content.replace(/https:\/\/www\.careerwithmohit\.online/g, 'https://careerwithmohit.online');
-    content = content.replace(/http:\/\/www\.careerwithmohit\.online/g, 'https://careerwithmohit.online');
+  // 1. Replace non-www careerwithmohit.online -> www.careerwithmohit.online
+  if (content.includes('://careerwithmohit.online')) {
+    content = content.replace(/https?:\/\/careerwithmohit\.online/g, 'https://www.careerwithmohit.online');
     domainFixCount++;
   }
 
   // 2. Normalize canonical declarations to have trailing slashes
-  // Matches canonical: '/some-path/' or canonical: "https://careerwithmohit.online/some-path/"
-  content = content.replace(/canonical:\s*(['"`])(https:\/\/careerwithmohit\.online(\/[^'"`]*?)?)\1/g, (match, quote, url) => {
-    if (url === 'https://careerwithmohit.online') {
-      return `canonical: ${quote}https://careerwithmohit.online/${quote}`;
+  // Matches canonical: '/some-path/' or canonical: "https://www.careerwithmohit.online/some-path/"
+  content = content.replace(/canonical:\s*(['"`])(https:\/\/www\.careerwithmohit\.online(\/[^'"`]*?)?)\1/g, (match, quote, url) => {
+    if (url === 'https://www.careerwithmohit.online') {
+      return `canonical: ${quote}https://www.careerwithmohit.online/${quote}`;
     }
     if (!url.endsWith('/') && !/\.[a-zA-Z0-9]+$/.test(url)) {
       return `canonical: ${quote}${url}/${quote}`;
@@ -69,8 +68,8 @@ allFiles.forEach(filePath => {
     return match;
   });
 
-  // Handle PAGE_URL or template literals like `https://careerwithmohit.online${hub.route}`
-  content = content.replace(/canonical:\s*`https:\/\/careerwithmohit\.online\${hub\.route}`/g, 'canonical: `https://careerwithmohit.online${hub.route}/`');
+  // Handle PAGE_URL or template literals like `https://www.careerwithmohit.online${hub.route}`
+  content = content.replace(/canonical:\s*`https:\/\/www\.careerwithmohit\.online\${hub\.route}`/g, 'canonical: `https://www.careerwithmohit.online${hub.route}/`');
 
   if (content !== original) {
     fs.writeFileSync(filePath, content, 'utf8');
